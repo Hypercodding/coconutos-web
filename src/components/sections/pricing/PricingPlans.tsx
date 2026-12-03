@@ -1,7 +1,8 @@
 'use client';
 
-import { AnimatePresence, m } from 'motion/react';
 import { useState } from 'react';
+import { AnimatedPrice } from '@/components/ui/AnimatedPrice';
+import { RevealItem, RevealStagger } from '@/components/ui/Reveal';
 import { Badge } from '@/components/ui/Badge';
 import { buttonClass } from '@/components/ui/Button';
 import { Container } from '@/components/ui/Container';
@@ -84,8 +85,10 @@ export function PricingPlans({
 
       <section aria-label={s.eyebrow} className="pt-10 lg:pt-14">
         <Container>
-          <ul
+          <RevealStagger
+            as="ul"
             role="list"
+            stagger={0.07}
             className="m-0 grid list-none grid-cols-1 items-stretch gap-6 p-0 md:grid-cols-2 lg:grid-cols-4 lg:gap-4"
           >
             {plans.map((p, i) => {
@@ -99,11 +102,12 @@ export function PricingPlans({
                     ? s.billedY.replace('{p}', formatPrice(cur, monthly * 10))
                     : s.billedM;
               return (
-                <li key={p.name} className="flex">
+                <RevealItem as="li" key={p.name} className="flex">
                   <article
                     aria-labelledby={`plan-${i}`}
                     className={cn(
                       'relative box-border flex w-full flex-col gap-[18px] rounded-[18px] px-6 pt-7 pb-6',
+                      'transition-[transform,box-shadow] duration-150 ease-out hover:-translate-y-0.5 hover:shadow-[0_12px_28px_rgba(18,26,22,0.10)]',
                       pop ? 'border-2 border-ink bg-lime-faint' : 'border border-line-3 bg-paper',
                     )}
                   >
@@ -120,19 +124,11 @@ export function PricingPlans({
                     </div>
                     <div className="flex flex-col gap-1">
                       <p className="m-0 flex flex-wrap items-baseline gap-x-2 gap-y-1">
-                        <AnimatePresence mode="popLayout" initial={false}>
-                          <m.strong
-                            key={`${cur}-${bill}`}
-                            dir="ltr"
-                            className="text-[44px] leading-none font-semibold tracking-[-0.03em] tabular-nums [unicode-bidi:isolate]"
-                            initial={{ opacity: 0, y: 8 }}
-                            animate={{ opacity: 1, y: 0 }}
-                            exit={{ opacity: 0, y: -8 }}
-                            transition={{ duration: 0.2 }}
-                          >
-                            {formatPrice(cur, per)}
-                          </m.strong>
-                        </AnimatePresence>
+                        <AnimatedPrice
+                          cur={cur}
+                          value={per}
+                          className="text-[44px] leading-none font-semibold tracking-[-0.03em]"
+                        />
                         <span className="text-sm text-muted">{i === 0 ? s.free : s.per}</span>
                       </p>
                       <p className="m-0 min-h-[18px] text-[13px] text-muted" aria-live="polite">
@@ -173,10 +169,10 @@ export function PricingPlans({
                       </ul>
                     </div>
                   </article>
-                </li>
+                </RevealItem>
               );
             })}
-          </ul>
+          </RevealStagger>
           <p className="t-body m-0 mt-5 text-sm text-muted">{s.foot}</p>
         </Container>
       </section>

@@ -11,8 +11,12 @@ export const PLAN_NAMES = ['Free', 'Starter', 'Pro', 'Business'] as const;
 
 /** Numbers stay in Western digits in every language (spec), so formatting uses en-US. */
 export function formatPrice(cur: Currency, n: number) {
-  const s = Math.round(n).toLocaleString('en-US');
-  return cur === 'USD' ? `$${s}` : `${cur} ${s}`;
+  return `${pricePrefix(cur)}${Math.round(n).toLocaleString('en-US')}`;
+}
+
+/** What goes before the number: "$" for USD, "PKR " / "AED " otherwise. */
+export function pricePrefix(cur: Currency) {
+  return cur === 'USD' ? '$' : `${cur} `;
 }
 
 /**

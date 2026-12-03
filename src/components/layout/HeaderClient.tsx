@@ -3,7 +3,7 @@
 import * as Dialog from '@radix-ui/react-dialog';
 import * as DM from '@radix-ui/react-dropdown-menu';
 import { AnimatePresence, m } from 'motion/react';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, usePathname } from '@/i18n/navigation';
 import { dirFor } from '@/i18n/routing';
 import { cn } from '@/lib/cn';
@@ -29,8 +29,34 @@ export type HeaderStrings = {
   languages: { code: string; name: string }[];
 };
 
-const pill =
-  'border border-[rgba(18,26,22,0.09)] bg-white/80 backdrop-blur-[16px] backdrop-saturate-[1.6] shadow-[0_1px_2px_rgba(18,26,22,0.04),0_10px_30px_rgba(18,26,22,0.07)]';
+const pill = 'relative isolate border border-[rgba(18,26,22,0.09)] bg-white/80';
+
+/**
+ * Glass layer behind the header pill: blur and shadow fade in (200 ms) once the page has scrolled
+ * past 8 px. Only opacity animates.
+ */
+function Glass({ on }: { on: boolean }) {
+  return (
+    <span
+      aria-hidden="true"
+      className={cn(
+        'pointer-events-none absolute -inset-px -z-10 rounded-[inherit] border border-[rgba(18,26,22,0.06)] bg-white/40 shadow-[0_1px_2px_rgba(18,26,22,0.04),0_10px_30px_rgba(18,26,22,0.09)] backdrop-blur-[16px] backdrop-saturate-[1.6] transition-opacity duration-200 ease-out',
+        on ? 'opacity-100' : 'opacity-0',
+      )}
+    />
+  );
+}
+
+function useScrolled(threshold = 8) {
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const on = () => setScrolled(window.scrollY > threshold);
+    on();
+    window.addEventListener('scroll', on, { passive: true });
+    return () => window.removeEventListener('scroll', on);
+  }, [threshold]);
+  return scrolled;
+}
 const popover =
   'z-40 rounded-2xl border border-line bg-paper p-2.5 shadow-[0_18px_48px_rgba(18,26,22,0.14)] outline-none';
 
@@ -47,19 +73,24 @@ export function HeaderClient({
 }) {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const scrolled = useScrolled();
   const productActive = s.product_items.some((p) => isActive(pathname, p.href));
   const dir = dirFor(locale);
   const current = s.languages.find((l) => l.code === locale);
 
   return (
     <>
-      <header className="sticky top-0 z-30 px-3 pt-2.5 lg:px-0 lg:pt-4">
+      <header
+        data-scrolled={scrolled ? '' : undefined}
+        className="sticky top-0 z-30 px-3 pt-2.5 lg:px-0 lg:pt-4"
+      >
         <div className="mx-auto w-full max-w-[1440px] lg:px-10 xl:px-[104px]">
           {/* Desktop */}
           <nav
             aria-label={s.mainNav}
             className={cn('hidden h-16 items-center gap-6 rounded-2xl ps-5 pe-3 lg:flex', pill)}
           >
+            <Glass on={scrolled} />
             <Link
               href="/"
               aria-label={s.home}
@@ -72,7 +103,7 @@ export function HeaderClient({
                 <DM.Root modal={false} dir={dir}>
                   <DM.Trigger
                     className={cn(
-                      'group flex h-10 cursor-pointer items-center gap-1.5 rounded-lg ps-3 pe-2.5 text-[15px] font-medium',
+                      'group flex h-10 cursor-pointer items-center gap-1.5 rounded-lg ps-3 pe-2.5 text-[15px] font-medium transition-colors duration-[120ms]',
                       'data-[state=open]:bg-sand data-[state=open]:text-ink',
                       productActive
                         ? 'bg-sand text-ink'
@@ -84,7 +115,7 @@ export function HeaderClient({
                       name="chevronDown"
                       size={14}
                       strokeWidth={2.2}
-                      className="transition-transform group-data-[state=open]:rotate-180"
+                      className="transition-transform duration-200 ease-out group-data-[state=open]:rotate-180"
                     />
                   </DM.Trigger>
                   <DM.Portal>
@@ -94,7 +125,7 @@ export function HeaderClient({
                       aria-label={s.productPages}
                       className={cn(
                         popover,
-                        'grid w-[560px] gap-0.5 data-[state=open]:animate-fade-in',
+                        'grid w-[560px] gap-0.5 data-[state=open]:animate-drop-in',
                       )}
                     >
                       {s.product_items.map((p) => {
@@ -135,7 +166,7 @@ export function HeaderClient({
                       href={n.href}
                       aria-current={on ? 'page' : undefined}
                       className={cn(
-                        'flex h-10 items-center rounded-lg px-3 text-[15px] font-medium whitespace-nowrap no-underline',
+                        'flex h-10 items-center rounded-lg px-3 text-[15px] font-medium whitespace-nowrap no-underline transition-colors duration-[120ms] hover:bg-sand-2',
                         on ? 'bg-sand text-ink' : 'text-ink-2 hover:text-ink',
                       )}
                     >
@@ -157,7 +188,7 @@ export function HeaderClient({
                 <DM.Content
                   align="end"
                   sideOffset={14}
-                  className={cn(popover, 'w-[220px] p-1.5 data-[state=open]:animate-fade-in')}
+                  className={cn(popover, 'w-[220px] p-1.5 data-[state=open]:animate-drop-in')}
                 >
                   {s.languages.map((l) => (
                     <DM.Item key={l.code} asChild>
@@ -199,6 +230,7 @@ export function HeaderClient({
               aria-label={s.mainNav}
               className={cn('rounded-[14px] ps-3.5 pe-1.5 lg:hidden', pill)}
             >
+              <Glass on={scrolled} />
               <div className="flex h-14 items-center gap-1.5">
                 <Link
                   href="/"
@@ -242,10 +274,10 @@ export function HeaderClient({
                     <m.div
                       lang={locale}
                       className="fixed inset-x-3 top-2.5 z-50 max-h-[calc(100dvh-20px)] overflow-y-auto rounded-[14px] border border-[rgba(18,26,22,0.09)] bg-paper ps-3.5 pe-1.5 shadow-[0_8px_24px_rgba(18,26,22,0.12)] outline-none lg:hidden"
-                      initial={{ opacity: 0, y: -8 }}
+                      initial={{ opacity: 0, y: -24 }}
                       animate={{ opacity: 1, y: 0 }}
-                      exit={{ opacity: 0, y: -8 }}
-                      transition={{ duration: 0.18, ease: 'easeOut' }}
+                      exit={{ opacity: 0, y: -16 }}
+                      transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
                     >
                       <Dialog.Title className="sr-only">{s.mainNav}</Dialog.Title>
                       <div className="flex h-14 items-center gap-1.5">

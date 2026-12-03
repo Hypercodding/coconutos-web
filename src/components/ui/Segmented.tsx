@@ -39,7 +39,7 @@ export function Segmented({
           value={o.value}
           lang={o.lang}
           className={cn(
-            'flex cursor-pointer items-center justify-center gap-1.5 rounded-lg border-0 bg-transparent px-3.5 text-sm font-semibold text-ink transition-shadow',
+            'flex cursor-pointer items-center justify-center gap-1.5 rounded-lg border-0 bg-transparent px-3.5 text-sm font-semibold text-ink transition-[background-color,box-shadow,transform] duration-150 ease-out active:scale-[0.97]',
             'data-[state=checked]:bg-paper data-[state=checked]:shadow-[0_1px_2px_rgba(18,26,22,0.18),0_0_0_1px_#121A16]',
             size === 'md' ? 'min-h-11' : 'min-h-9',
             o.mono && 'min-w-[52px] font-mono',

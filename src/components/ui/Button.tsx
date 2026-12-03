@@ -7,7 +7,7 @@ export type ButtonVariant = 'lime' | 'ink' | 'line' | 'ghost' | 'line-dark';
 export type ButtonSize = 'md' | 'lg';
 
 const base =
-  'inline-flex items-center justify-center gap-2 rounded-xl font-semibold no-underline text-center transition-[background-color,border-color,box-shadow] duration-150 cursor-pointer disabled:cursor-not-allowed disabled:opacity-60 select-none';
+  'inline-flex items-center justify-center gap-2 rounded-xl font-semibold no-underline text-center transition-[background-color,border-color,box-shadow,color,transform] duration-[120ms] ease-out active:scale-[0.98] disabled:active:scale-100 cursor-pointer disabled:cursor-not-allowed disabled:opacity-60 select-none';
 const variants: Record<ButtonVariant, string> = {
   lime: 'bg-lime text-ink hover:bg-[#bde33c]',
   ink: 'bg-ink text-white hover:bg-[#26302b]',

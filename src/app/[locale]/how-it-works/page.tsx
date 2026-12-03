@@ -16,7 +16,11 @@ export default async function HowPage({ params }: LocaleParams) {
   const t = await getTranslations({ locale: cl, namespace: 'How' });
   const stages = t.raw('stages') as Step[];
   return (
-    <PageShell locale={locale} contentLang={cl} closing={t('closing')}>
+    <PageShell
+      locale={locale}
+      contentLang={cl}
+      closing={{ title: t('closing'), lead: t('closingLead') }}
+    >
       <Breadcrumbs locale={locale} trail={[{ name: t('meta.title'), path: '/how-it-works' }]} />
       <PageHero eyebrow={t('eyebrow')} title={t('h1')} lead={t('lead')} className="pb-section">
         <StepChips

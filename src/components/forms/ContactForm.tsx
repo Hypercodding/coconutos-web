@@ -4,7 +4,14 @@ import { submitContact } from '@/app/actions/leads';
 import { contactSchema, type ContactInput } from '@/lib/leads/schemas';
 import { Button } from '@/components/ui/Button';
 import { Field, Input, Select, Textarea } from '@/components/ui/Field';
-import { ErrorSummary, FormStatus, Honeypot, useLeadForm, type FormStrings } from './useLeadForm';
+import {
+  ErrorSummary,
+  FormStatus,
+  Honeypot,
+  PrivacyNote,
+  useLeadForm,
+  type FormStrings,
+} from './useLeadForm';
 
 export type ContactStrings = FormStrings & {
   name: string;
@@ -113,8 +120,9 @@ export function ContactForm({
         <Button type="submit" variant="ink" block disabled={pending} aria-disabled={pending}>
           {pending ? s.sending : s.submit}
         </Button>
-        <span className="text-sm text-muted">{s.reply}</span>
+        <span className="text-sm text-ink-2">{s.reply}</span>
       </div>
+      <PrivacyNote strings={s} />
     </form>
   );
 }

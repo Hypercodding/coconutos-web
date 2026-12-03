@@ -20,7 +20,9 @@
     "closeMenu": "Close menu",
     "language": "Language",
     "blog": "Blog",
-    "mainNav": "Main"
+    "mainNav": "Main",
+    "languageSoon": "Other languages for this page are on the way.",
+    "englishOnly": "This page is in English for now."
   },
   "Footer": {
     "lead": "Built by the team behind Coconut Studio, who run their own client work on CoconutOS. Private beta February to March 2027, public launch April 2027.",
@@ -80,7 +82,8 @@
     "ads": "Advertising",
     "adsD": "Lets ad platforms measure our campaigns. Off unless you turn it on.",
     "alwaysOn": "Always on",
-    "close": "Close"
+    "close": "Close",
+    "privacy": "Privacy policy"
   },
   "NotFound": {
     "title": "Page not found",
@@ -673,7 +676,8 @@
       "foot": "Prices per person on your team, per month. Clients use the portal free, always. Pay yearly and get two months free. No card needed to start.",
       "seeAll": "See full pricing"
     },
-    "closing": "Start with your next client."
+    "closing": "Start with your next client.",
+    "closingLead": "Built by the team behind Coconut Studio, who run their own client work on CoconutOS. Private beta February to March 2027, public launch April 2027."
   },
   "Stage": {
     "crumbBase": "coconutstudio.coconutos.com / ",
@@ -957,7 +961,8 @@
         }
       ]
     },
-    "closing": "See it with your next client."
+    "closing": "See it with your next client.",
+    "closingLead": "Set up in an afternoon, then send your first quote the same day."
   },
   "WhatsApp": {
     "meta": {
@@ -1148,7 +1153,8 @@
         }
       ]
     },
-    "closing": "Send your next quote on WhatsApp."
+    "closing": "Send your next quote on WhatsApp.",
+    "closingLead": "Connect your business number, send the quote as a link, and see the moment it is opened."
   },
   "Portal": {
     "meta": {
@@ -1257,7 +1263,8 @@
         "Available in English now; more languages will follow."
       ]
     },
-    "closing": "Give your next client one link."
+    "closing": "Give your next client one link.",
+    "closingLead": "Free for every client, on every plan. They sign in with a code, never a password."
   },
   "Security": {
     "meta": {
@@ -1362,7 +1369,8 @@
       "email": "security@coconutos.com",
       "post": ". A person replies within one working day, and we will tell you what we fixed."
     },
-    "closing": "Questions about security? Ask the founders."
+    "closing": "Questions about security? Ask the founders.",
+    "closingLead": "Email security@coconutos.com or message us on WhatsApp. One of us will answer, not a ticket queue."
   },
   "Partners": {
     "meta": {
@@ -1454,27 +1462,26 @@
       "reply": "We reply to every application within a week.",
       "success": "Thank you. Your application is in, and we will reply within a week."
     },
-    "closing": "Help us build the tool you want to use."
+    "closing": "Help us build the tool you want to use.",
+    "closingLead": "Private beta from February to March 2027. Applying takes about two minutes."
   },
   "Contact": {
     "meta": {
       "title": "Contact",
       "description": "Talk to the people building CoconutOS. Chat on WhatsApp, book a 20-minute call, or write to us. You will hear back from a person, usually one of the founders."
     },
-    "eyebrow": "CONTACT",
+    "eyebrow": "Contact",
     "h1": "Talk to the people building it.",
     "lead": "Questions before you sign up, help with your workspace, or an idea for us. You will hear back from a person, usually one of the founders.",
     "ways": [
       {
-        "k": "FASTEST",
         "t": "Chat on WhatsApp",
-        "d": "Ask anything. We reply within 2 working hours, Monday to Friday.",
+        "d": "The fastest way. We reply within 2 working hours, Monday to Friday.",
         "cta": "Open WhatsApp",
         "href": "whatsapp",
         "primary": true
       },
       {
-        "k": "SEE IT WORKING",
         "t": "Book a 20-minute call",
         "d": "We show you CoconutOS with an example from your own kind of work.",
         "cta": "Pick a time",
@@ -1482,37 +1489,28 @@
         "primary": false
       },
       {
-        "k": "ALREADY A CUSTOMER",
-        "t": "Get help",
-        "d": "Search the help centre, or message us from inside your workspace.",
-        "cta": "Open the help centre",
-        "href": "help",
+        "t": "Already a customer?",
+        "d": "Email support, or message us from inside your workspace.",
+        "cta": "Email support",
+        "href": "support",
         "primary": false
       }
     ],
     "write": {
-      "eyebrow": "WRITE TO US",
-      "h2": "Prefer to write it down?",
+      "h2": "Write to us",
+      "lead": "Questions, help with your workspace, or an idea for us.",
+      "orEmail": "Or email",
+      "or": "or",
+      "otherWays": "Other ways to reach us",
       "mails": [
-        {
-          "t": "General",
-          "e": "hello@coconutos.com"
-        },
-        {
-          "t": "Support",
-          "e": "support@coconutos.com"
-        },
-        {
-          "t": "Security",
-          "e": "security@coconutos.com"
-        },
-        {
-          "t": "Press",
-          "e": "press@coconutos.com"
-        }
+        "hello@coconutos.com",
+        "support@coconutos.com",
+        "security@coconutos.com",
+        "press@coconutos.com"
       ]
     },
-    "closing": "Start with your next client."
+    "closing": "Rather just try it?",
+    "closingLead": "Start free with your next client. If you get stuck, the founders are one message away."
   },
   "Form": {
     "name": "Your name",
@@ -1547,7 +1545,9 @@
     },
     "success": "Thank you. Your message is on its way, and a person will reply within 2 working hours.",
     "failed": "Sorry, we could not send that. Please try again, or write to hello@coconutos.com.",
-    "rateLimited": "You have sent a few messages in a short time. Please wait a minute and try again."
+    "rateLimited": "You have sent a few messages in a short time. Please wait a minute and try again.",
+    "privacy": "We only use your details for what you ask here. See our {link}.",
+    "privacyLink": "privacy policy"
   },
   "A11y": {
     "meta": {
@@ -1637,23 +1637,29 @@
       ]
     },
     "written": "Statement written 3 December 2026. We review it every six months and with every major release.",
-    "closing": "Start with your next client."
+    "closing": "Built to work for every client.",
+    "closingLead": "Try CoconutOS with your next client, and tell us the moment something gets in your way."
   },
   "Blog": {
     "meta": {
       "title": "Blog",
       "description": "Notes from the team building CoconutOS: running client work, getting paid on time, and what we are shipping."
     },
-    "eyebrow": "BLOG",
+    "eyebrow": "Blog",
     "h1": "Notes from the team building CoconutOS.",
     "lead": "Running client work, getting paid on time, and what we are shipping next.",
-    "empty": "No posts yet. The first ones are on their way.",
+    "empty": "The first posts are on their way. Leave your email and we will tell you when they are up.",
     "readMore": "Read",
     "by": "By",
     "published": "Published",
     "back": "All posts",
     "minutes": "{count} min read",
-    "closing": "Start with your next client."
+    "notify": {
+      "h2": "Get the first posts by email",
+      "email": "Your email",
+      "submit": "Get notified",
+      "success": "Thank you. We will email you when the first post is up."
+    }
   },
   "ComingSoon": {
     "eyebrow": "COMING SOON",
@@ -1853,6 +1859,193 @@
     "meta": {
       "title": "Pricing",
       "description": "CoconutOS pricing: per person on your team, clients never pay. Free, Starter, Pro and Business plans. Try Pro free for 14 days, no card needed."
+    },
+    "closingLead": "No card needed. When the trial ends, pick a plan or drop to Free; nothing is deleted."
+  },
+  "Legal": {
+    "draft": "Draft – pending legal review",
+    "draftNote": "This is a plain-language draft for the private beta. It has not been reviewed by a lawyer yet, and it may change before public launch.",
+    "updated": "Last updated 3 December 2026",
+    "contents": "On this page",
+    "todo": "To do",
+    "privacy": {
+      "meta": {
+        "title": "Privacy policy",
+        "description": "What CoconutOS collects through coconutos.com and the private beta, why, who processes it, how long we keep it, and your rights."
+      },
+      "h1": "Privacy policy",
+      "lead": "What we collect, why, who helps us process it, how long we keep it, and what you can ask us to do with it. In plain words.",
+      "sections": [
+        {
+          "h": "Who we are",
+          "p": [
+            "CoconutOS is software for agencies, studios and consultancies to run client work, from the first message to the final payment. It is built by the team behind Coconut Studio. In this policy, “we” and “us” means CoconutOS.",
+            "For anything about your personal data, email privacy@coconutos.com. A person reads every message."
+          ]
+        },
+        {
+          "h": "What this policy covers",
+          "p": [
+            "This policy covers coconutos.com and the CoconutOS private beta. When you use CoconutOS for your own clients, you decide what you store about them, and we process it on your behalf, only to run the service for you."
+          ]
+        },
+        {
+          "h": "What we collect",
+          "list": [
+            "Contact form: your name, email address, the topic you choose and your message.",
+            "Design-partner form: your name, work email, company, team size, the tools you use today, and, if you give them, your WhatsApp number and what you would like us to fix.",
+            "Blog updates: your email address, if you ask to be told about new posts.",
+            "Analytics, only if you agree: which pages you visit, how you got here, your device and browser type, and an approximate location. We do this with Google Analytics 4.",
+            "A necessary cookie that remembers your cookie choice, so we do not ask again. It lasts 180 days.",
+            "Technical logs: our host keeps short-lived request logs (such as IP address and browser) to keep the site running and secure."
+          ],
+          "p2": [
+            "We do not ask for, and ask you not to send, sensitive data such as health or payment card details through our forms."
+          ]
+        },
+        {
+          "h": "Why we use it",
+          "list": [
+            "To reply to you and help you, because you asked us to.",
+            "To review design-partner applications and set up your workspace if you join.",
+            "To send the updates you signed up for. Every email has an unsubscribe link.",
+            "To understand which pages help people, only with your consent. You can change your mind at any time with “Cookie settings” at the bottom of every page.",
+            "To keep the site and service secure and working."
+          ],
+          "p2": [
+            "Where data protection law asks for a legal basis: consent for analytics and blog updates; taking steps at your request before a contract for forms and applications; and our legitimate interest in keeping the site secure."
+          ]
+        },
+        {
+          "h": "Who processes it for us",
+          "p": [
+            "We use a small number of service providers. They may only use your data to provide their service to us."
+          ],
+          "list": [
+            "Resend delivers the messages you send through our forms to our inbox.",
+            "Vercel hosts coconutos.com and keeps short-lived request logs.",
+            "Google Analytics measures visits, only if you accept analytics cookies.",
+            "Sanity stores our blog content. It does not receive what you type into our forms."
+          ],
+          "p2": [
+            "We never sell your data and we do not use it for advertising. Some of these providers process data outside your country, including in the United States; we rely on their standard contractual protections for these transfers."
+          ]
+        },
+        {
+          "h": "How long we keep it",
+          "list": [
+            "Messages and applications: up to 24 months after our last conversation with you, then deleted.",
+            "Blog update sign-ups: until you unsubscribe.",
+            "Analytics: Google Analytics keeps event data for 14 months.",
+            "Cookie choice: 180 days, or until you clear it.",
+            "Request logs: kept by our host for a short time for security, then deleted."
+          ]
+        },
+        {
+          "h": "Your rights",
+          "p": [
+            "You can ask us to show you the data we hold about you, correct it, delete it, or stop using it, and you can withdraw your consent at any time. Email privacy@coconutos.com and we will reply within 30 days. If you are not happy with our answer, you can complain to the data protection authority where you live."
+          ]
+        },
+        {
+          "h": "Children",
+          "p": [
+            "CoconutOS is for businesses. It is not meant for anyone under 16, and we do not knowingly collect their data."
+          ]
+        },
+        {
+          "h": "Changes",
+          "p": [
+            "If we change this policy, we will update this page and the date at the top. If a change is significant, we will tell design partners and customers by email first."
+          ]
+        },
+        {
+          "h": "Contact",
+          "p": [
+            "Email privacy@coconutos.com for anything about your data, or hello@coconutos.com for everything else."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "meta": {
+        "title": "Terms",
+        "description": "The terms for using coconutos.com and the CoconutOS private beta: what the beta is, acceptable use, fees, ending your account, and how to reach us."
+      },
+      "h1": "Terms",
+      "lead": "The rules for using CoconutOS during the private beta, written to be read. If anything is unclear, ask us.",
+      "sections": [
+        {
+          "h": "About these terms",
+          "p": [
+            "These terms apply when you use coconutos.com or the CoconutOS service during the private beta. By creating a workspace or using the service you agree to them. If you use CoconutOS for a company, you confirm you may agree on its behalf."
+          ]
+        },
+        {
+          "h": "The private beta",
+          "p": [
+            "CoconutOS is in private beta until public launch, planned for April 2027. During the beta, features will change, some things will not work as they should, and the service may sometimes be unavailable. Please keep your own copies of anything you cannot afford to lose; you can export your data at any time."
+          ]
+        },
+        {
+          "h": "Provided as is",
+          "p": [
+            "During the beta we provide CoconutOS as it is, without promises that it will be error-free or always available, to the extent the law allows. We are not responsible for indirect losses, such as lost profit or lost business. Nothing in these terms limits rights you have by law that cannot be limited."
+          ]
+        },
+        {
+          "h": "Your data",
+          "p": [
+            "What you put into CoconutOS stays yours. We process it only to run the service for you, as described in our privacy policy. You can export everything as CSV or JSON at any time, on every plan."
+          ]
+        },
+        {
+          "h": "Acceptable use",
+          "p": [
+            "Use CoconutOS for lawful client work. In particular, do not:"
+          ],
+          "list": [
+            "send messages to people who do not expect to hear from you, or break WhatsApp's business messaging rules;",
+            "upload content that is illegal, or that you do not have the right to share;",
+            "try to get into other workspaces, test our security without permission, or disrupt the service;",
+            "resell or rebrand CoconutOS without our written agreement."
+          ],
+          "p2": [
+            "If something breaks these rules, we may remove it or suspend the account involved. We will tell you why, unless the law stops us."
+          ]
+        },
+        {
+          "h": "Fees",
+          "p": [
+            "Plans and prices are on our pricing page, per person on your team, before tax. Clients never pay. Design partners get the offer agreed with them in writing. If we change prices, we will tell you at least 30 days before the change applies to you."
+          ]
+        },
+        {
+          "h": "Ending your account",
+          "p": [
+            "You can stop using CoconutOS and close your workspace at any time. We may close a workspace that seriously or repeatedly breaks these terms, or end the beta, with reasonable notice where we can. After closing, you have 30 days to export your data; then we delete it."
+          ]
+        },
+        {
+          "h": "Changes to these terms",
+          "p": [
+            "We may update these terms as the product grows. We will update this page and the date at the top, and tell you by email before a significant change takes effect."
+          ]
+        },
+        {
+          "h": "Governing law",
+          "p": [
+            "Which country's law applies, and where disputes are heard, will be added here after legal review."
+          ],
+          "todo": "For the founders: choose the governing law and courts with legal advice before launch."
+        },
+        {
+          "h": "Contact",
+          "p": [
+            "Questions about these terms: hello@coconutos.com."
+          ]
+        }
+      ]
     }
   }
 }

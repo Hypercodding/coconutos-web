@@ -31,7 +31,11 @@ export default async function HomePage({ params }: LocaleParams) {
   const plans = t.raw('pricing.plans') as TeaserPlan[];
 
   return (
-    <PageShell locale={locale} contentLang={cl} closing={t('closing')}>
+    <PageShell
+      locale={locale}
+      contentLang={cl}
+      closing={{ title: t('closing'), lead: t('closingLead'), founders: true }}
+    >
       <HomeHero locale={cl} />
       <HomeMoments locale={cl} />
 

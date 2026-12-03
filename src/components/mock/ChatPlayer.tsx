@@ -1,7 +1,15 @@
 'use client';
 
 import { m, useInView, useReducedMotion } from 'motion/react';
-import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from 'react';
+import {
+  createContext,
+  useContext,
+  useEffect,
+  useLayoutEffect,
+  useRef,
+  useState,
+  type ReactNode,
+} from 'react';
 import { cn } from '@/lib/cn';
 
 type Side = 'day' | 'in' | 'out';
@@ -16,10 +24,10 @@ const PlayContext = createContext<Play | null>(null);
 
 /**
  * Plays a chat once, message by message, when it scrolls into view: typing dots (0.6 s), then the
- * bubble pops in (scale 0.96 → 1, 8 px up, 300 ms). Day separators just fade in. Every bubble is in
- * the DOM from the start and only hidden visually, so the text is always there for search engines
- * and assistive tech; the layout never shifts because each bubble keeps its space.
- * Reduced motion: the whole chat shows at once.
+ * bubble pops in (scale 0.96 → 1, 8 px up, 300 ms). Day separators just fade in. The thread sits at
+ * the bottom of the phone (see PhoneFrame), so like a real chat each new message appears above the
+ * composer and pushes older ones up. Messages that have not arrived yet are in the DOM but collapsed
+ * ([data-pending], see globals.css); with reduced motion or without JS the whole chat shows at once.
  */
 export function ChatPlayer({
   sides,
@@ -31,7 +39,12 @@ export function ChatPlayer({
   children: ReactNode;
 }) {
   const ref = useRef<HTMLDivElement>(null);
-  const inView = useInView(ref, { once: true, amount: 0.4 });
+  // The list starts collapsed (nothing has arrived yet), so watch the phone screen around it.
+  const screen = useRef<Element | null>(null);
+  useLayoutEffect(() => {
+    screen.current = ref.current?.parentElement ?? ref.current;
+  }, []);
+  const inView = useInView(screen, { once: true, amount: 0.4 });
   const reduce = useReducedMotion();
   // shown: how many items are visible; typing: index of the item whose dots are showing, or -1.
   const [play, setPlay] = useState<Play>({ shown: 0, typing: -1 });
@@ -65,7 +78,7 @@ export function ChatPlayer({
   );
 }
 
-/** One chat item. Keeps its space; fades/pops in when its turn comes. */
+/** One chat item. Collapsed until its turn, then typing dots, then the bubble pops in. */
 export function ChatStep({
   index,
   side,
@@ -79,25 +92,25 @@ export function ChatStep({
   const on = !play || index < play.shown;
   const typing = !!play && play.typing === index;
   const origin = side === 'out' ? 1 : side === 'in' ? 0 : 0.5;
+  const before =
+    side === 'day' ? { opacity: 0, scale: 1, y: 0 } : { opacity: 0, scale: 0.96, y: 8 };
   return (
-    <div className="relative flex flex-col">
-      <m.div
-        data-reveal=""
-        className="flex flex-col"
-        style={{ originX: origin, originY: 1 }}
-        initial={false}
-        animate={
-          on
-            ? { opacity: 1, scale: 1, y: 0 }
-            : side === 'day'
-              ? { opacity: 0, scale: 1, y: 0 }
-              : { opacity: 0, scale: 0.96, y: 8 }
-        }
-        transition={{ duration: POP_MS / 1000, ease: [0.22, 1, 0.36, 1] }}
-      >
-        {children}
-      </m.div>
-      {typing ? <TypingDots side={side} /> : null}
+    <div className="relative flex flex-col" {...(on || typing ? {} : { 'data-pending': '' })}>
+      {typing ? (
+        <TypingDots side={side} />
+      ) : (
+        <m.div
+          data-reveal=""
+          className="flex flex-col"
+          style={{ originX: origin, originY: 1 }}
+          // Remounts after the typing dots, so it pops in from `before`.
+          initial={play ? before : false}
+          animate={on ? { opacity: 1, scale: 1, y: 0 } : before}
+          transition={{ duration: POP_MS / 1000, ease: [0.22, 1, 0.36, 1] }}
+        >
+          {children}
+        </m.div>
+      )}
     </div>
   );
 }
@@ -109,10 +122,10 @@ export function TypingDots({ side, className }: { side: Side; className?: string
       aria-hidden="true"
       data-transient=""
       className={cn(
-        'absolute top-0 flex h-[26px] items-center gap-[3px] px-2.5',
+        'flex h-[26px] items-center gap-[3px] px-2.5',
         side === 'out'
-          ? 'end-0 rounded-[9px_2px_9px_9px] bg-wa-out'
-          : 'start-0 rounded-[2px_9px_9px_9px] bg-white',
+          ? 'self-end rounded-[9px_2px_9px_9px] bg-wa-out'
+          : 'self-start rounded-[2px_9px_9px_9px] bg-white',
         className,
       )}
       initial={{ opacity: 0, scale: 0.9 }}

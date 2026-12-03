@@ -19,6 +19,7 @@ import {
 import { AnimatePresence, m, useReducedMotion, type Variants } from 'motion/react';
 import { useEffect, useState } from 'react';
 import { Link, usePathname } from '@/i18n/navigation';
+import { menuLocales } from '@/i18n/pages';
 import { dirFor } from '@/i18n/routing';
 import { cn } from '@/lib/cn';
 import { buttonClass } from '@/components/ui/Button';
@@ -38,6 +39,7 @@ export type HeaderStrings = {
   openMenu: string;
   closeMenu: string;
   language: string;
+  languageSoon: string;
   mainNav: string;
   product_items: {
     key: string;
@@ -132,7 +134,8 @@ export function HeaderClient({
   locale: string;
   strings: HeaderStrings;
   signUp: string;
-  signIn: string;
+  /** Null while the app is not live: Sign in is hidden everywhere. */
+  signIn: string | null;
 }) {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -143,6 +146,10 @@ export function HeaderClient({
   const productActive = s.product_items.some((p) => isActive(pathname, p.href));
   const dir = dirFor(locale);
   const current = s.languages.find((l) => l.code === locale);
+  // Only the languages this page is actually translated into (plus the current one).
+  const offered = menuLocales(pathname, locale);
+  const languages = s.languages.filter((l) => (offered as string[]).includes(l.code));
+  const partial = languages.length < s.languages.length;
 
   const setOpen = (o: boolean) => {
     if (!o && mobileOpen) setCloses((c) => c + 1);
@@ -254,19 +261,27 @@ export function HeaderClient({
           </ul>
           <span className="flex-1" />
           <DM.Root modal={false} dir={dir}>
-            <DM.Trigger className="flex h-11 min-w-11 cursor-pointer items-center justify-center gap-1.5 rounded-full bg-transparent px-3 font-mono text-sm font-semibold text-ink transition-colors duration-[120ms] hover:bg-sand-2 data-[state=open]:bg-sand">
-              <Globe aria-hidden="true" size={18} strokeWidth={1.8} />
+            {/* Same shape and hover pill as the Product menu, so it reads as a control. */}
+            <DM.Trigger className="group flex h-11 min-w-11 cursor-pointer items-center justify-center gap-1.5 rounded-full bg-transparent ps-3 pe-2.5 text-[15px] font-medium text-ink-2 transition-colors duration-[120ms] hover:bg-sand-2 hover:text-ink data-[state=open]:bg-sand data-[state=open]:text-ink">
+              <Globe aria-hidden="true" size={17} strokeWidth={1.8} />
               {/* Visible code stays in the accessible name (WCAG 2.5.3 label in name). */}
               <span>{locale.toUpperCase()}</span>
               <span className="sr-only">{`, ${s.language}: ${current?.name ?? ''}`}</span>
+              <ChevronDown
+                aria-hidden="true"
+                size={15}
+                strokeWidth={2.2}
+                className="transition-transform duration-200 ease-out group-data-[state=open]:rotate-180"
+              />
             </DM.Trigger>
             <DM.Portal>
               <DM.Content
                 align="end"
                 sideOffset={12}
-                className={cn(popover, 'w-[220px] p-1.5 data-[state=open]:animate-drop-in')}
+                aria-label={s.language}
+                className={cn(popover, 'w-[240px] p-1.5 data-[state=open]:animate-drop-in')}
               >
-                {s.languages.map((l) => (
+                {languages.map((l) => (
                   <DM.Item key={l.code} asChild>
                     <Link
                       href={pathname}
@@ -291,15 +306,22 @@ export function HeaderClient({
                     </Link>
                   </DM.Item>
                 ))}
+                {partial ? (
+                  <p className="m-0 px-3 pt-2 pb-1.5 text-[13px] leading-snug text-muted">
+                    {s.languageSoon}
+                  </p>
+                ) : null}
               </DM.Content>
             </DM.Portal>
           </DM.Root>
-          <SmartLink
-            href={signIn}
-            className="flex h-11 items-center rounded-full px-3 text-[15px] font-medium whitespace-nowrap text-ink no-underline transition-colors duration-[120ms] hover:bg-sand-2 xl:px-4"
-          >
-            {s.signin}
-          </SmartLink>
+          {signIn ? (
+            <SmartLink
+              href={signIn}
+              className="flex h-11 items-center rounded-full px-3 text-[15px] font-medium whitespace-nowrap text-ink no-underline transition-colors duration-[120ms] hover:bg-sand-2 xl:px-4"
+            >
+              {s.signin}
+            </SmartLink>
+          ) : null}
           <SmartLink
             href={signUp}
             className={buttonClass({
@@ -336,9 +358,11 @@ export function HeaderClient({
               <Wordmark size={30} text={17} textClassName="max-[359px]:hidden" />
             </Link>
             <span className="flex-1" />
-            <SmartLink href={signIn} aria-label={s.signin} title={s.signin} className={iconBtn}>
-              <CircleUserRound aria-hidden="true" size={23} strokeWidth={1.8} />
-            </SmartLink>
+            {signIn ? (
+              <SmartLink href={signIn} aria-label={s.signin} title={s.signin} className={iconBtn}>
+                <CircleUserRound aria-hidden="true" size={23} strokeWidth={1.8} />
+              </SmartLink>
+            ) : null}
             <SmartLink
               href={signUp}
               className="group flex min-h-11 flex-none items-center px-1 text-ink no-underline"
@@ -481,7 +505,7 @@ export function HeaderClient({
                             aria-label={s.language}
                             className="m-0 flex list-none flex-wrap gap-2 p-0"
                           >
-                            {s.languages.map((l) => (
+                            {languages.map((l) => (
                               <li key={l.code}>
                                 <Link
                                   href={pathname}
@@ -509,30 +533,38 @@ export function HeaderClient({
                               </li>
                             ))}
                           </ul>
+                          {partial ? (
+                            <p className="m-0 text-sm text-muted">{s.languageSoon}</p>
+                          ) : null}
                         </m.div>
                       </m.div>
                       <m.div
-                        className="grid flex-none grid-cols-2 gap-2.5 border-t border-line bg-paper px-5 pt-4 pb-[max(env(safe-area-inset-bottom),16px)] sm:px-7"
+                        className={cn(
+                          'grid flex-none gap-2.5 border-t border-line bg-paper px-5 pt-4 pb-[max(env(safe-area-inset-bottom),16px)] sm:px-7',
+                          signIn ? 'grid-cols-2' : 'grid-cols-1',
+                        )}
                         initial={{ opacity: 0, y: 16 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.35, ease: EASE_OUT, delay: 0.2 }}
                       >
-                        <SmartLink
-                          href={signIn}
-                          className={buttonClass({
-                            variant: 'line',
-                            size: 'lg',
-                            className: 'rounded-full! px-3',
-                          })}
-                        >
-                          <LogIn
-                            aria-hidden="true"
-                            size={18}
-                            strokeWidth={2}
-                            className={mirrorRtl}
-                          />
-                          {s.signin}
-                        </SmartLink>
+                        {signIn ? (
+                          <SmartLink
+                            href={signIn}
+                            className={buttonClass({
+                              variant: 'line',
+                              size: 'lg',
+                              className: 'rounded-full! px-3',
+                            })}
+                          >
+                            <LogIn
+                              aria-hidden="true"
+                              size={18}
+                              strokeWidth={2}
+                              className={mirrorRtl}
+                            />
+                            {s.signin}
+                          </SmartLink>
+                        ) : null}
                         <SmartLink
                           href={signUp}
                           className={buttonClass({

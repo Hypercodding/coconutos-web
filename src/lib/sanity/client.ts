@@ -34,3 +34,9 @@ export async function sanityFetch<T>(
     return fallback;
   }
 }
+
+/** True once at least one post is published (Blog is hidden from the navigation until then). */
+export async function hasPosts(): Promise<boolean> {
+  const { postCountQuery } = await import('./queries');
+  return (await sanityFetch<number>(postCountQuery, {}, 0)) > 0;
+}

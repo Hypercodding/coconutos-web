@@ -19,6 +19,7 @@ export async function SiteHeader() {
     openMenu: t('openMenu'),
     closeMenu: t('closeMenu'),
     language: t('language'),
+    languageSoon: t('languageSoon'),
     mainNav: t('mainNav'),
     product_items: productNav.map((p) => ({
       key: p.key,

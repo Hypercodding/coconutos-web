@@ -16,7 +16,11 @@ export default async function SecurityPage({ params }: LocaleParams) {
   const { locale, cl } = await initPage(params, 'security');
   const t = await getTranslations({ locale: cl, namespace: 'Security' });
   return (
-    <PageShell locale={locale} contentLang={cl} closing={t('closing')}>
+    <PageShell
+      locale={locale}
+      contentLang={cl}
+      closing={{ title: t('closing'), lead: t('closingLead'), founders: true }}
+    >
       <Breadcrumbs locale={locale} trail={[{ name: t('meta.title'), path: '/security' }]} />
       <PageHero eyebrow={t('eyebrow')} title={t('h1')} lead={t('lead')} />
       <Section labelledBy="s-how" inner="flex flex-col gap-8 lg:gap-14">

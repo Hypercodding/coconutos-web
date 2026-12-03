@@ -74,7 +74,11 @@ export default async function PricingPage({ params }: LocaleParams) {
   const url = absoluteUrl(localePath(cl === locale ? locale : 'en', '/pricing'));
 
   return (
-    <PageShell locale={locale} contentLang={cl} closing={t('close')}>
+    <PageShell
+      locale={locale}
+      contentLang={cl}
+      closing={{ title: t('close'), lead: t('closingLead') }}
+    >
       <Breadcrumbs locale={locale} trail={[{ name: t('meta.title'), path: '/pricing' }]} />
       <JsonLd
         data={[

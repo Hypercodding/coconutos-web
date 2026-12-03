@@ -177,7 +177,13 @@ export function PhoneFrame({
             <span className="text-xs text-muted">{company}</span>
           </span>
         </div>
-        <div className="min-h-0 flex-1 overflow-hidden px-2.5 pt-2.5">{children}</div>
+        {/*
+          The thread is anchored to the bottom: the newest message always sits fully above the
+          composer, and older ones slide up and fade out under the contact header.
+        */}
+        <div className="flex min-h-0 flex-1 flex-col justify-end overflow-hidden [mask-image:linear-gradient(to_bottom,transparent_0,#000_44px)] px-2.5 pt-2.5 pb-2">
+          {children}
+        </div>
         {message ? (
           <div className="flex flex-none items-center gap-1.5 px-2.5 pt-2 pb-1">
             <span className="flex h-[30px] flex-1 items-center rounded-full bg-white px-3 text-xs text-muted-2">

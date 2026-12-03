@@ -32,11 +32,12 @@ export function ApprovalCount({ labels }: { labels: string[] }) {
   const match = /^(.*?)(\d+)(.*)$/.exec(label);
   return (
     <>
-      <span aria-hidden="true" className="inline-flex items-baseline">
+      {/* Plain inline wrapper: a flex wrapper would drop the space around the number ("2approvals"). */}
+      <span aria-hidden="true" data-approvals="">
         {match ? (
           <>
             {match[1]}
-            <span className="relative inline-flex overflow-hidden tabular-nums">
+            <span className="relative inline-flex overflow-hidden align-bottom tabular-nums">
               <AnimatePresence mode="popLayout" initial={false}>
                 <m.span
                   key={count}

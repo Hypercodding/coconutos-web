@@ -22,7 +22,11 @@ export default async function WhatsAppPage({ params }: LocaleParams) {
   const { locale, cl } = await initPage(params, 'whatsapp');
   const t = await getTranslations({ locale: cl, namespace: 'WhatsApp' });
   return (
-    <PageShell locale={locale} contentLang={cl} closing={t('closing')}>
+    <PageShell
+      locale={locale}
+      contentLang={cl}
+      closing={{ title: t('closing'), lead: t('closingLead') }}
+    >
       <Breadcrumbs locale={locale} trail={[{ name: t('meta.title'), path: '/whatsapp' }]} />
       <section aria-labelledby="h1" className="pt-[clamp(2rem,1.25rem+3.333vw,4.5rem)]">
         <Container className="grid grid-cols-1 items-center gap-8 md:grid-cols-[minmax(0,1fr)_340px] lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-14">

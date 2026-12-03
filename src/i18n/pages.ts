@@ -22,15 +22,11 @@ export const pages = {
 
 export type PageKey = keyof typeof pages;
 
-/** Placeholder routes linked from the footer. Always noindex, never in the sitemap. */
-export const comingSoon = [
-  'privacy',
-  'terms',
-  'data-processing',
-  'careers',
-  'help',
-  'status',
-] as const;
+/**
+ * Placeholder routes for pages that are not written yet. Always noindex, never in the sitemap, and
+ * not linked from anywhere until they exist.
+ */
+export const comingSoon = ['data-processing', 'careers', 'help', 'status'] as const;
 export type ComingSoonKey = (typeof comingSoon)[number];
 
 export function isTranslated(page: PageKey, locale: string): boolean {
@@ -40,6 +36,23 @@ export function isTranslated(page: PageKey, locale: string): boolean {
 /** Locale used for a page's body copy: the request locale if translated, else English. */
 export function contentLocale(page: PageKey, locale: string): Locale {
   return isTranslated(page, locale) ? (locale as Locale) : 'en';
+}
+
+/**
+ * Locales a path's body is translated into, for the language menus. Blog posts count as the blog;
+ * anything not in the map (legal pages, 404, placeholders) is English only.
+ */
+export function localesForPath(pathname: string): readonly Locale[] {
+  const page = Object.values(pages).find(
+    (p) => p.path === pathname || (p.path !== '/' && pathname.startsWith(`${p.path}/`)),
+  );
+  return page ? page.translated : ['en'];
+}
+
+/** The language menu for a path: its translated locales, plus the current one (always shown). */
+export function menuLocales(pathname: string, current: string): Locale[] {
+  const avail = localesForPath(pathname) as readonly string[];
+  return locales.filter((l) => l === current || avail.includes(l));
 }
 
 export const allLocales = locales;

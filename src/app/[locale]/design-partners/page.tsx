@@ -37,7 +37,11 @@ export default async function PartnersPage({ params }: LocaleParams) {
     success: t('form.success'),
   };
   return (
-    <PageShell locale={locale} contentLang={cl} closing={t('closing')}>
+    <PageShell
+      locale={locale}
+      contentLang={cl}
+      closing={{ title: t('closing'), lead: t('closingLead'), founders: true }}
+    >
       <Breadcrumbs locale={locale} trail={[{ name: t('meta.title'), path: '/design-partners' }]} />
       <PageHero eyebrow={t('eyebrow')} title={t('h1')} lead={t('lead')}>
         <CtaRow>

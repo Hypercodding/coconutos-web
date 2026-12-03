@@ -1,25 +1,38 @@
 import { getLocale, getTranslations } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import { locales } from '@/i18n/routing';
+import { hasPosts } from '@/lib/sanity/client';
 import { links } from '@/lib/site';
 import { Button } from '@/components/ui/Button';
 import { Container } from '@/components/ui/Container';
 import { Wordmark } from '@/components/ui/Logo';
 import { CookieSettingsButton } from '@/components/consent/CookieSettingsButton';
 import { FooterLanguageLinks } from './FooterLanguageLinks';
+import { FounderRow } from './FounderRow';
 
-type Founder = { name: string; initials: string; role: string };
+export type Closing = {
+  /** Page-specific headline and one line under it (from the page's messages). */
+  title: string;
+  lead: string;
+  /** The founders row: only on Home, Contact, Security and Design partners. */
+  founders?: boolean;
+};
 
-/** Dark closing band (page-specific title) followed by the site footer. */
-export async function SiteFooter({ title }: { title?: string }) {
+/**
+ * Dark closing band (per page; left out when `closing` is not given, e.g. 404 and Blog) followed
+ * by the site footer. `contentLang` marks the band when the page body is shown in English.
+ */
+export async function SiteFooter({
+  closing,
+  contentLang,
+}: {
+  closing?: Closing | null;
+  contentLang?: string;
+}) {
   const locale = await getLocale();
   const t = await getTranslations('Footer');
   const names = await getTranslations('Languages');
-  const founders: Founder[] = [
-    { name: 'Tahir Bhatti', initials: 'TB', role: t('r1') },
-    { name: 'Muhammad Hammad', initials: 'MH', role: t('r2') },
-    { name: 'Khaleeq Marth', initials: 'KM', role: t('r3') },
-  ];
+  const blog = await hasPosts();
   const cols = [
     {
       t: t('product'),
@@ -35,8 +48,7 @@ export async function SiteFooter({ title }: { title?: string }) {
       l: [
         [t('partners'), '/design-partners'],
         [t('contact'), '/contact'],
-        [t('blog'), '/blog'],
-        [t('careers'), '/careers'],
+        ...(blog ? [[t('blog'), '/blog']] : []),
       ],
     },
     {
@@ -44,73 +56,46 @@ export async function SiteFooter({ title }: { title?: string }) {
       l: [
         [t('security'), '/security'],
         [t('privacy'), '/privacy'],
-        [t('dpa'), '/data-processing'],
+        [t('terms'), '/terms'],
         [t('a11y'), '/accessibility'],
-      ],
-    },
-    {
-      t: t('help'),
-      l: [
-        [t('helpc'), '/help'],
-        [t('getting'), '/help'],
-        [t('excel'), '/help'],
       ],
     },
   ];
   const legal = [
     [t('privacy'), '/privacy'],
     [t('terms'), '/terms'],
-    [t('status'), '/status'],
   ];
+  // Untranslated page: the band uses the generic closing, which exists in every language.
+  const band: Closing | null | undefined =
+    closing && contentLang && contentLang !== locale
+      ? { title: t('close'), lead: t('lead'), founders: closing.founders }
+      : closing;
 
   return (
     <>
-      <section
-        data-dark=""
-        aria-labelledby="f-close"
-        className="bg-ink py-section-roomy text-white"
-      >
-        <Container className="flex flex-col gap-6">
-          <h2 id="f-close" className="t-h1 m-0 max-w-[960px] text-h1">
-            {title ?? t('close')}
-          </h2>
-          <p className="t-body m-0 max-w-[620px] text-lead text-on-dark">{t('lead')}</p>
-          <ul
-            role="list"
-            aria-label={t('founders')}
-            className="m-0 flex list-none flex-col gap-4 p-0 sm:flex-row sm:flex-wrap sm:gap-x-8"
-          >
-            {founders.map((p) => (
-              <li key={p.name} className="flex items-center gap-3">
-                <span
-                  aria-hidden="true"
-                  className="flex size-10 flex-none items-center justify-center rounded-full bg-lime text-sm font-bold text-ink"
-                >
-                  {p.initials}
-                </span>
-                <span className="flex flex-col gap-0.5">
-                  <strong
-                    lang="en"
-                    dir="ltr"
-                    className="text-start text-[15px] font-semibold text-white"
-                  >
-                    {p.name}
-                  </strong>
-                  <span className="text-[13px] text-on-dark">{p.role}</span>
-                </span>
-              </li>
-            ))}
-          </ul>
-          <div className="flex flex-wrap gap-2.5">
-            <Button href={links.signUp} variant="lime" block>
-              {t('start')}
-            </Button>
-            <Button href={links.whatsapp} variant="line-dark" block>
-              {t('chat')}
-            </Button>
-          </div>
-        </Container>
-      </section>
+      {band ? (
+        <section
+          data-dark=""
+          aria-labelledby="f-close"
+          className="bg-ink py-section-roomy text-white"
+        >
+          <Container className="flex flex-col gap-6">
+            <h2 id="f-close" className="t-h1 m-0 max-w-[960px] text-h1">
+              {band.title}
+            </h2>
+            <p className="t-body m-0 max-w-[620px] text-lead text-on-dark">{band.lead}</p>
+            {band.founders ? <FounderRow tone="dark" /> : null}
+            <div className="flex flex-wrap gap-2.5">
+              <Button href={links.signUp} variant="lime" block>
+                {t('start')}
+              </Button>
+              <Button href={links.whatsapp} variant="line-dark" block>
+                {t('chat')}
+              </Button>
+            </div>
+          </Container>
+        </section>
+      ) : null}
       <footer className="border-t border-line pt-10 pb-8 lg:pt-14 lg:pb-10">
         <Container className="flex flex-col gap-8">
           <div className="flex flex-wrap justify-between gap-8">
@@ -124,7 +109,7 @@ export async function SiteFooter({ title }: { title?: string }) {
               </Link>
               <p className="t-body m-0 text-sm text-muted-2">{t('tag')}</p>
             </div>
-            <div className="grid flex-[2_1_520px] grid-cols-2 gap-6 lg:grid-cols-4">
+            <div className="grid flex-[2_1_520px] grid-cols-2 gap-6 md:grid-cols-3">
               {cols.map((c, ci) => (
                 <nav
                   key={c.t}
@@ -164,7 +149,7 @@ export async function SiteFooter({ title }: { title?: string }) {
                 <Link
                   key={label}
                   href={href!}
-                  className="flex min-h-11 items-center text-muted-2 underline"
+                  className="flex min-h-11 min-w-11 items-center justify-center text-muted-2 underline"
                 >
                   {label}
                 </Link>

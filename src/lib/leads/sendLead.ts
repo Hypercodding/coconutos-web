@@ -2,7 +2,7 @@ import 'server-only';
 import { Resend } from 'resend';
 
 export type Lead = {
-  kind: 'contact' | 'design-partner';
+  kind: 'contact' | 'design-partner' | 'newsletter';
   name: string;
   email: string;
   locale: string;
@@ -47,7 +47,9 @@ export async function sendLead(lead: Lead): Promise<void> {
   const subject =
     lead.kind === 'contact'
       ? `Website enquiry from ${lead.name}`
-      : `Design partner application: ${lead.fields.Company ?? lead.name}`;
+      : lead.kind === 'newsletter'
+        ? `Blog sign-up: ${lead.email}`
+        : `Design partner application: ${lead.fields.Company ?? lead.name}`;
   const { text, html } = render(lead);
 
   if (!key) {

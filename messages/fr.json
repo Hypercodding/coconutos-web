@@ -20,7 +20,9 @@
     "closeMenu": "Fermer le menu",
     "language": "Langue",
     "blog": "Blog",
-    "mainNav": "Principale"
+    "mainNav": "Principale",
+    "languageSoon": "D’autres langues arrivent bientôt pour cette page.",
+    "englishOnly": "Pour l’instant, cette page est en anglais."
   },
   "Footer": {
     "lead": "Conçu par l’équipe de Coconut Studio, qui gère son propre travail client sur CoconutOS. Bêta privée de février à mars 2027, lancement public en avril 2027.",
@@ -80,7 +82,8 @@
     "ads": "Publicité",
     "adsD": "Permet aux plateformes publicitaires de mesurer nos campagnes. Désactivé sauf si vous l’activez.",
     "alwaysOn": "Toujours actifs",
-    "close": "Fermer"
+    "close": "Fermer",
+    "privacy": "Politique de confidentialité"
   },
   "NotFound": {
     "title": "Page introuvable",

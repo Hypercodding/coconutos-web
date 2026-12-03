@@ -273,6 +273,12 @@ html:lang(ur) {
  * start of a sequence (a "Sent" chip, typing dots) carry [data-transient]. With reduced motion, and
  * without JS (the same rules sit in a <noscript> in the layout), every sequence shows its final state.
  */
+/* Chat messages that have not "arrived" yet take no space while the chat plays. */
+@media (prefers-reduced-motion: no-preference) {
+  [data-pending] {
+    display: none;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   [data-reveal] {
     opacity: 1 !important;

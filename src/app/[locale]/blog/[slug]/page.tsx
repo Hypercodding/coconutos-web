@@ -62,7 +62,7 @@ export default async function PostPage({ params }: Params) {
   }).format(new Date(post.publishedAt));
 
   return (
-    <PageShell locale={locale} contentLang={cl} closing={t('closing')}>
+    <PageShell locale={locale} contentLang={cl}>
       <Breadcrumbs
         locale={locale}
         trail={[

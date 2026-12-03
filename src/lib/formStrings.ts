@@ -13,5 +13,7 @@ export async function getFormStrings(locale: string): Promise<FormStrings> {
     sending: t('sending'),
     optional: t('optional'),
     honeypot: t('honeypot'),
+    privacy: t.raw('privacy') as string,
+    privacyLink: t('privacyLink'),
   };
 }

@@ -20,7 +20,9 @@
     "closeMenu": "Cerrar menú",
     "language": "Idioma",
     "blog": "Blog",
-    "mainNav": "Principal"
+    "mainNav": "Principal",
+    "languageSoon": "Pronto, esta página en otros idiomas.",
+    "englishOnly": "Por ahora, esta página está en inglés."
   },
   "Footer": {
     "lead": "Creado por el equipo de Coconut Studio, que gestiona su propio trabajo con clientes en CoconutOS. Beta privada de febrero a marzo de 2027; lanzamiento público en abril de 2027.",
@@ -80,7 +82,8 @@
     "ads": "Publicidad",
     "adsD": "Permite a las plataformas publicitarias medir nuestras campañas. Desactivada salvo que la actives.",
     "alwaysOn": "Siempre activas",
-    "close": "Cerrar"
+    "close": "Cerrar",
+    "privacy": "Política de privacidad"
   },
   "NotFound": {
     "title": "Página no encontrada",
@@ -272,6 +275,7 @@
     "meta": {
       "title": "Precios",
       "description": "Precios de CoconutOS: por persona de tu equipo, tus clientes nunca pagan. Planes Free, Starter, Pro y Business. Prueba Pro gratis durante 14 días, sin tarjeta."
-    }
+    },
+    "closingLead": "Sin tarjeta. Cuando acabe la prueba, elige un plan o pasa a Free; no se borra nada."
   }
 }

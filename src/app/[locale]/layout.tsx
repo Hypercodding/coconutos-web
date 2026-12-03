@@ -78,6 +78,7 @@ export default async function LocaleLayout({
     adsD: tc('adsD'),
     alwaysOn: tc('alwaysOn'),
     close: tc('close'),
+    privacy: tc('privacy'),
   };
   const founders = [
     { name: 'Tahir Bhatti', role: 'Founder and CEO' },
@@ -97,7 +98,7 @@ export default async function LocaleLayout({
         <noscript>
           <style>
             {
-              '[data-reveal]{opacity:1!important;transform:none!important}[data-transient]{opacity:0!important}'
+              '[data-reveal]{opacity:1!important;transform:none!important}[data-transient]{opacity:0!important}[data-pending]{display:flex!important}'
             }
           </style>
         </noscript>

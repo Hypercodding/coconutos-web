@@ -12,6 +12,8 @@ const ROUTES = [
   '/contact',
   '/accessibility',
   '/blog',
+  '/privacy',
+  '/terms',
 ];
 const LOCALES = ['en', 'ar'] as const;
 const url = (locale: string, path: string) =>
@@ -158,6 +160,85 @@ test('unknown paths render the branded 404', async ({ page }) => {
 });
 
 test('coming-soon placeholders are noindex', async ({ page }) => {
-  await page.goto('/privacy');
+  await page.goto('/careers');
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
+});
+
+test('portal mock reads "2 approvals" with a space', async ({ page }) => {
+  await page.goto('/client-portal');
+  const count = page.locator('[data-approvals]').first();
+  await expect(count).toBeVisible();
+  expect((await count.innerText()).replace(/\s+/g, ' ').trim()).toBe('2 approvals');
+});
+
+test.describe('language menus offer only translated pages', () => {
+  test('desktop menu on an English-only page lists English (and the current language)', async ({
+    page,
+  }) => {
+    await page.goto('/ar/security');
+    await page.getByRole('button', { name: /AR/ }).click();
+    const menu = page.getByRole('menu');
+    await expect(menu.getByRole('menuitem')).toHaveCount(2);
+    await expect(menu.getByRole('menuitem', { name: 'English' })).toBeVisible();
+    await expect(menu.getByRole('menuitem', { name: 'Français' })).toHaveCount(0);
+  });
+
+  test('pricing offers its translations only', async ({ page }) => {
+    await page.goto('/pricing');
+    await page.getByRole('button', { name: /^EN/ }).click();
+    const names = await page.getByRole('menu').getByRole('menuitem').allInnerTexts();
+    expect(names.map((n) => n.trim())).toEqual(['English', 'العربية', 'Español']);
+    const footer = page.locator('footer').getByRole('list', { name: 'Language' });
+    await expect(footer.getByRole('link')).toHaveCount(3);
+  });
+
+  test('an untranslated locale URL shows the English body with a note', async ({ page }) => {
+    await page.goto('/ar/how-it-works');
+    const main = page.locator('main#main');
+    await expect(main).toHaveAttribute('lang', 'en');
+    await expect(main).toHaveAttribute('dir', 'ltr');
+    const note = page.locator('[data-english-note]');
+    await expect(note).toBeVisible();
+    await expect(note).toHaveAttribute('lang', 'ar');
+    await expect(note).toHaveText('هذه الصفحة متاحة بالإنجليزية حاليًا.');
+  });
+});
+
+test('privacy and terms are real, draft-marked and noindex', async ({ page }) => {
+  for (const [path, h1] of [
+    ['/privacy', 'Privacy policy'],
+    ['/terms', 'Terms'],
+  ] as const) {
+    await page.goto('/');
+    await page
+      .locator('footer')
+      .getByRole('link', { name: h1 === 'Terms' ? 'Terms' : 'Privacy' })
+      .first()
+      .click();
+    await expect(page).toHaveURL(new RegExp(`${path}$`));
+    await expect(page.locator('h1')).toHaveText(h1);
+    await expect(page.locator('[data-legal-draft]')).toContainText('Draft – pending legal review');
+    await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
+  }
+  await page.goto('/contact');
+  await expect(page.locator('form').getByRole('link', { name: 'privacy policy' })).toHaveAttribute(
+    'href',
+    '/privacy',
+  );
+});
+
+test('the footer never links to a coming-soon page', async ({ page }) => {
+  await page.goto('/');
+  const hrefs = await page
+    .locator('footer a[href]')
+    .evaluateAll((as) => as.map((a) => new URL((a as HTMLAnchorElement).href).pathname));
+  for (const dead of ['/careers', '/help', '/status', '/data-processing'])
+    expect(hrefs).not.toContain(dead);
+  // No posts yet, so no Blog link either.
+  expect(hrefs).not.toContain('/blog');
+});
+
+test('Sign in is hidden while NEXT_PUBLIC_APP_URL is unset', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.getByRole('link', { name: 'Sign in' })).toHaveCount(0);
 });

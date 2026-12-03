@@ -12,6 +12,7 @@ import {
 import type { z } from 'zod';
 import type { ActionResult } from '@/lib/leads/schemas';
 import { track } from '@/lib/analytics/track';
+import { Link } from '@/i18n/navigation';
 import { Icon } from '@/components/ui/Icon';
 
 export type FormStrings = {
@@ -24,6 +25,9 @@ export type FormStrings = {
   sending: string;
   optional: string;
   honeypot: string;
+  /** "… See our {link}." */
+  privacy: string;
+  privacyLink: string;
 };
 
 type Status = 'idle' | 'success' | 'failed' | 'rateLimited';
@@ -215,5 +219,19 @@ export function Honeypot({
         <input type="text" tabIndex={-1} autoComplete="off" {...inputProps} />
       </label>
     </div>
+  );
+}
+
+/** One line under each form: what we do with the details, with a link to the privacy policy. */
+export function PrivacyNote({ strings }: { strings: FormStrings }) {
+  const [pre, post = ''] = strings.privacy.split('{link}');
+  return (
+    <p className="m-0 text-sm text-ink-2">
+      {pre}
+      <Link href="/privacy" className="font-medium text-ink underline underline-offset-4">
+        {strings.privacyLink}
+      </Link>
+      {post}
+    </p>
   );
 }

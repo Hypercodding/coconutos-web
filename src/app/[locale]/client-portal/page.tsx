@@ -21,7 +21,11 @@ export default async function PortalPage({ params }: LocaleParams) {
   const t = await getTranslations({ locale: cl, namespace: 'Portal' });
   const nav = await getTranslations({ locale: cl, namespace: 'Footer' });
   return (
-    <PageShell locale={locale} contentLang={cl} closing={t('closing')}>
+    <PageShell
+      locale={locale}
+      contentLang={cl}
+      closing={{ title: t('closing'), lead: t('closingLead') }}
+    >
       <Breadcrumbs locale={locale} trail={[{ name: t('meta.title'), path: '/client-portal' }]} />
       <PageHero eyebrow={t('eyebrow')} title={t('h1')} lead={t('lead')}>
         <CtaRow>

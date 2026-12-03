@@ -22,7 +22,11 @@ export default async function AccessibilityPage({ params }: LocaleParams) {
   const t = await getTranslations({ locale: cl, namespace: 'A11y' });
   const reach = t.raw('tell.reach') as Reach[];
   return (
-    <PageShell locale={locale} contentLang={cl} closing={t('closing')}>
+    <PageShell
+      locale={locale}
+      contentLang={cl}
+      closing={{ title: t('closing'), lead: t('closingLead') }}
+    >
       <Breadcrumbs locale={locale} trail={[{ name: t('meta.title'), path: '/accessibility' }]} />
       <PageHero eyebrow={t('eyebrow')} title={t('h1')} lead={t('lead')} />
       <Section labelledBy="a-std">

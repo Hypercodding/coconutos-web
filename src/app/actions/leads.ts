@@ -2,7 +2,12 @@
 
 import { headers } from 'next/headers';
 import type { z } from 'zod';
-import { applicationSchema, contactSchema, type ActionResult } from '@/lib/leads/schemas';
+import {
+  applicationSchema,
+  contactSchema,
+  newsletterSchema,
+  type ActionResult,
+} from '@/lib/leads/schemas';
 import { rateLimit } from '@/lib/leads/rateLimit';
 import { sendLead, type Lead } from '@/lib/leads/sendLead';
 
@@ -20,7 +25,9 @@ function firstErrors(error: z.ZodError) {
   return out;
 }
 
-async function handle<S extends typeof contactSchema | typeof applicationSchema>(
+async function handle<
+  S extends typeof contactSchema | typeof applicationSchema | typeof newsletterSchema,
+>(
   schema: S,
   input: unknown,
   locale: string,
@@ -66,5 +73,15 @@ export async function submitApplication(input: unknown, locale: string): Promise
       WhatsApp: d.whatsapp,
       'Wants fixed': d.why,
     },
+  }));
+}
+
+/** Blog "Get notified": the same lead pipeline, type "newsletter". */
+export async function submitNewsletter(input: unknown, locale: string): Promise<ActionResult> {
+  return handle(newsletterSchema, input, locale, (d) => ({
+    kind: 'newsletter',
+    name: d.email,
+    email: d.email,
+    fields: { Wants: 'Email when the first blog posts are published' },
   }));
 }

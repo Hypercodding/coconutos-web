@@ -29,6 +29,10 @@ export const applicationSchema = z.object({
 });
 export type ApplicationInput = z.infer<typeof applicationSchema>;
 
+/** "Get notified" on the empty blog: just an email. */
+export const newsletterSchema = z.object({ email, website: z.string().optional() });
+export type NewsletterInput = z.infer<typeof newsletterSchema>;
+
 export type ActionResult =
   | { ok: true }
   | {

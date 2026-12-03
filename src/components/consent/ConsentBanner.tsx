@@ -9,6 +9,7 @@ import {
   writeConsentCookie,
   type Consent,
 } from '@/lib/analytics/consent';
+import { Link } from '@/i18n/navigation';
 import { buttonClass } from '@/components/ui/Button';
 
 export type ConsentStrings = {
@@ -26,6 +27,7 @@ export type ConsentStrings = {
   adsD: string;
   alwaysOn: string;
   close: string;
+  privacy: string;
 };
 
 type Gtag = (...args: unknown[]) => void;
@@ -133,7 +135,10 @@ export function ConsentBanner({
             {s.title}
           </h2>
           <p id={`${id}-d`} className="t-body m-0 text-sm text-ink-2">
-            {s.body}
+            {s.body}{' '}
+            <Link href="/privacy" className="font-medium text-ink underline underline-offset-4">
+              {s.privacy}
+            </Link>
           </p>
           {view === 'settings' ? (
             <fieldset className="m-0 flex flex-col gap-2 border-0 p-0">

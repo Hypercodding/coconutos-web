@@ -6,7 +6,9 @@ import { Breadcrumbs } from '@/lib/breadcrumbs';
 import { sanityFetch } from '@/lib/sanity/client';
 import { postsQuery, type PostCard } from '@/lib/sanity/queries';
 import { imageSize, urlFor } from '@/lib/sanity/image';
+import { getFormStrings } from '@/lib/formStrings';
 import { PageShell } from '@/components/layout/PageShell';
+import { NewsletterForm } from '@/components/forms/NewsletterForm';
 import { PageHero } from '@/components/sections/PageHero';
 import { Section } from '@/components/ui/Section';
 
@@ -24,17 +26,35 @@ export default async function BlogIndex({ params }: LocaleParams) {
   const t = await getTranslations({ locale: cl, namespace: 'Blog' });
   const posts = await sanityFetch<PostCard[]>(postsQuery, {}, []);
   return (
-    <PageShell locale={locale} contentLang={cl} closing={t('closing')}>
+    <PageShell locale={locale} contentLang={cl}>
       <Breadcrumbs locale={locale} trail={[{ name: t('meta.title'), path: '/blog' }]} />
       <PageHero eyebrow={t('eyebrow')} title={t('h1')} lead={t('lead')} />
-      <Section labelledBy="b-list" inner="flex flex-col gap-8">
+      <Section
+        space="top-none"
+        labelledBy="b-list"
+        inner="flex flex-col gap-8"
+        className="pt-10 lg:pt-14"
+      >
         <h2 id="b-list" className="sr-only">
           {t('meta.title')}
         </h2>
         {posts.length === 0 ? (
-          <p className="t-body m-0 rounded-2xl border border-dashed border-line-3 bg-sand p-8 text-[17px] text-ink-2">
-            {t('empty')}
-          </p>
+          <div className="flex max-w-[640px] flex-col gap-5">
+            <h3 id="b-notify" className="t-h3 m-0 text-h3">
+              {t('notify.h2')}
+            </h3>
+            <p className="t-body m-0 text-body text-ink-2">{t('empty')}</p>
+            <NewsletterForm
+              locale={cl}
+              labelledBy="b-notify"
+              strings={{
+                ...(await getFormStrings(cl)),
+                email: t('notify.email'),
+                submit: t('notify.submit'),
+                success: t('notify.success'),
+              }}
+            />
+          </div>
         ) : (
           <ul
             role="list"

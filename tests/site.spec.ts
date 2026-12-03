@@ -291,3 +291,38 @@ test.describe('home on a phone', () => {
     await expect(carousel.getByRole('button', { name: 'Previous' })).toBeEnabled();
   });
 });
+
+test.describe('pricing compare table', () => {
+  test('desktop: the plan row sticks under the header, with prices', async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await page.goto('/pricing#compare');
+    const head = page.locator('table[data-compare] thead th').nth(3);
+    await expect(head).toContainText('Pro');
+    await expect(head).toContainText('$35');
+    await expect(head).toHaveCSS('position', 'sticky');
+    // Scroll well into the table: the header cell stays just under the site header.
+    await page.locator('table[data-compare] tbody').last().scrollIntoViewIfNeeded();
+    const top = await head.evaluate((el) => el.getBoundingClientRect().top);
+    expect(top).toBeGreaterThanOrEqual(70);
+    expect(top).toBeLessThanOrEqual(100);
+    // "Not included" is a visible dash with screen-reader text.
+    await expect(page.locator('[data-cell="no"]').first()).toContainText('Not included');
+  });
+
+  test('phone: plan tabs above one column of features', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto('/pricing#compare');
+    await expect(page.locator('table[data-compare]')).toBeHidden();
+    const tabs = page.getByRole('tablist', { name: 'Choose a plan to see its features' });
+    await expect(tabs).toBeVisible();
+    await expect(tabs.getByRole('tab')).toHaveCount(4);
+    await tabs.getByRole('tab', { name: /Free/ }).click();
+    await expect(page.getByRole('tabpanel')).toContainText('Not included');
+  });
+
+  test('home teaser links to the compare table', async ({ page }) => {
+    await page.goto('/');
+    await page.getByRole('link', { name: 'Compare all features' }).click();
+    await expect(page).toHaveURL(/\/pricing#compare$/);
+  });
+});

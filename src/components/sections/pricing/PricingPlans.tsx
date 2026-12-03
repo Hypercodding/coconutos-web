@@ -1,6 +1,5 @@
 'use client';
 
-import { useState } from 'react';
 import { AnimatedPrice } from '@/components/ui/AnimatedPrice';
 import { RevealItem, RevealStagger } from '@/components/ui/Reveal';
 import { Badge } from '@/components/ui/Badge';
@@ -10,7 +9,8 @@ import { Eyebrow } from '@/components/ui/Eyebrow';
 import { Icon } from '@/components/ui/Icon';
 import { Segmented } from '@/components/ui/Segmented';
 import { SmartLink } from '@/components/ui/SmartLink';
-import { CURRENCIES, formatPrice, PRICES, type Currency } from '@/content/pricing';
+import { CURRENCIES, formatPrice, planHref, PRICES, type Currency } from '@/content/pricing';
+import { perMonth, usePricing } from './PricingState';
 import { cn } from '@/lib/cn';
 
 export type Plan = { name: string; who: string; cta: string; lead: string; features: string[] };
@@ -42,8 +42,7 @@ export function PricingPlans({
   plans: Plan[];
   signUp: string;
 }) {
-  const [bill, setBill] = useState<'month' | 'year'>('month');
-  const [cur, setCur] = useState<Currency>('USD');
+  const { bill, setBill, cur, setCur } = usePricing();
   const yearly = bill === 'year';
 
   return (
@@ -95,7 +94,7 @@ export function PricingPlans({
           >
             {plans.map((p, i) => {
               const monthly = PRICES[cur][i] ?? 0;
-              const per = yearly ? (monthly * 10) / 12 : monthly;
+              const per = perMonth(monthly, bill);
               const pop = p.name === 'Pro';
               const note =
                 i === 0
@@ -110,7 +109,8 @@ export function PricingPlans({
                     className={cn(
                       'relative box-border flex w-full flex-col gap-[18px] rounded-[18px] px-6 pt-7 pb-6',
                       'transition-[transform,box-shadow] duration-150 ease-out hover:-translate-y-0.5 hover:shadow-[0_12px_28px_rgba(18,26,22,0.10)]',
-                      pop ? 'border-2 border-ink bg-lime-faint' : 'border border-line-3 bg-paper',
+                      // The page's one lime moment (#11): the recommended plan on a lime field, ink text.
+                      pop ? 'border-2 border-ink bg-lime' : 'border border-line-3 bg-paper',
                     )}
                   >
                     {pop ? (
@@ -122,7 +122,7 @@ export function PricingPlans({
                       <h2 id={`plan-${i}`} lang="en" className="m-0 text-xl font-semibold">
                         {p.name}
                       </h2>
-                      <p className="t-body m-0 text-sm text-ink-2 xl:min-h-11">{p.who}</p>
+                      <p className="t-body m-0 text-[15px] text-ink-2 xl:min-h-11">{p.who}</p>
                     </div>
                     <div className="flex flex-col gap-1">
                       <p className="m-0 flex flex-wrap items-baseline gap-x-2 gap-y-1">
@@ -131,16 +131,24 @@ export function PricingPlans({
                           value={per}
                           className="text-[44px] leading-none font-semibold tracking-[-0.03em]"
                         />
-                        <span className="text-sm text-muted">{i === 0 ? s.free : s.per}</span>
+                        <span className={cn('text-sm', pop ? 'text-ink-2' : 'text-muted')}>
+                          {i === 0 ? s.free : s.per}
+                        </span>
                       </p>
-                      <p className="m-0 min-h-[18px] text-[13px] text-muted" aria-live="polite">
+                      <p
+                        className={cn(
+                          'm-0 min-h-[18px] text-sm',
+                          pop ? 'text-ink-2' : 'text-muted',
+                        )}
+                        aria-live="polite"
+                      >
                         {note}
                       </p>
                     </div>
                     <SmartLink
-                      href={signUp}
+                      href={planHref(i, signUp)}
                       className={buttonClass({
-                        variant: pop ? 'lime' : 'line',
+                        variant: pop ? 'ink' : 'line',
                         size: 'md',
                         className: cn(
                           'min-h-[46px] rounded-[11px] py-1.5',
@@ -151,7 +159,7 @@ export function PricingPlans({
                       {p.cta}
                       <span className="sr-only"> ({p.name})</span>
                     </SmartLink>
-                    <div className="border-t border-line pt-4">
+                    <div className={cn('border-t pt-4', pop ? 'border-ink/20' : 'border-line')}>
                       <p className="t-body m-0 mb-2.5 text-sm font-semibold">{p.lead}</p>
                       <ul
                         role="list"
@@ -175,7 +183,7 @@ export function PricingPlans({
               );
             })}
           </RevealStagger>
-          <p className="t-body m-0 mt-5 text-sm text-muted">{s.foot}</p>
+          <p className="t-body m-0 mt-5 text-sm text-ink-2">{s.foot}</p>
         </Container>
       </section>
     </>

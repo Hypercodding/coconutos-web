@@ -1,21 +1,26 @@
-import { Icon } from '@/components/ui/Icon';
-import { PLAN_NAMES } from '@/content/pricing';
+'use client';
+
+import { Check, Minus } from 'lucide-react';
+import { formatPrice, PLAN_NAMES, PRICES } from '@/content/pricing';
 import { PlanTabs } from './PlanTabs';
+import { perMonth, usePricing } from './PricingState';
 
 export type Cell = { kind: 'yes' | 'no' | 'text'; text: string };
 export type CompareGroup = { title: string; rows: { t: string; cells: Cell[] }[] };
 
+/** Yes: a check. No: a dash at 55% ink. Both carry "Included" / "Not included" for screen readers. */
 function CellView({ c }: { c: Cell }) {
   if (c.kind === 'yes')
     return (
       <span className="inline-flex text-olive">
-        <Icon name="check" size={18} strokeWidth={2.4} label={c.text} />
+        <Check aria-hidden="true" size={20} strokeWidth={2.4} />
+        <span className="sr-only">{c.text}</span>
       </span>
     );
   if (c.kind === 'no')
     return (
-      <span className="text-muted">
-        <span aria-hidden="true">—</span>
+      <span data-cell="no" className="inline-flex text-ink/55">
+        <Minus aria-hidden="true" size={20} strokeWidth={2.2} />
         <span className="sr-only">{c.text}</span>
       </span>
     );
@@ -23,40 +28,53 @@ function CellView({ c }: { c: Cell }) {
 }
 
 /**
- * Feature comparison. Desktop: a real table with row and column headers. Phones: one plan at a
- * time behind tabs, so nothing scrolls sideways at 320 px (WCAG 1.4.10).
+ * Feature comparison. From 768 px: a real table whose plan row (name and price) sticks under the
+ * site header while you scroll. Phones: plan tabs (Radix Tabs) above one column of features.
  */
 export function PricingTable({
   groups,
   caption,
   featureLabel,
   chooseLabel,
+  free,
+  per,
 }: {
   groups: CompareGroup[];
   caption: string;
   featureLabel: string;
   chooseLabel: string;
+  free: string;
+  per: string;
 }) {
+  const { cur, bill } = usePricing();
+  const price = (i: number) => formatPrice(cur, perMonth(PRICES[cur][i] ?? 0, bill));
+  // Sticky cells (not the row) so it works in every engine; top = the site header's height.
+  // The upward white shadow covers the strip between the floating header and the row.
+  const stick =
+    'sticky top-[74px] z-10 bg-paper lg:top-[80px] shadow-[inset_0_-1px_0_#121a16,0_-16px_0_#fff]';
   return (
     <>
-      <table className="hidden w-full table-fixed border-collapse text-[15px] lg:table">
+      <table
+        data-compare=""
+        className="hidden w-full table-fixed border-collapse text-[15px] md:table"
+      >
         <caption className="sr-only">{caption}</caption>
         <thead>
-          <tr className="sticky top-[88px] bg-paper">
+          <tr>
             <th
               scope="col"
-              className="w-[36%] border-b border-ink py-3.5 text-start text-[13px] font-medium text-muted"
+              className={`${stick} w-[34%] py-3 text-start text-sm font-medium text-ink-2`}
             >
               {featureLabel}
             </th>
-            {PLAN_NAMES.map((n) => (
-              <th
-                key={n}
-                scope="col"
-                lang="en"
-                className="w-[16%] border-b border-ink px-3 py-3.5 text-start text-base font-semibold"
-              >
-                {n}
+            {PLAN_NAMES.map((n, i) => (
+              <th key={n} scope="col" className={`${stick} w-[16.5%] px-3 py-3 text-start`}>
+                <span lang="en" className="block text-base font-semibold">
+                  {n}
+                </span>
+                <span className="block text-sm font-normal text-ink-2 tabular-nums">
+                  {price(i)} <span className="sr-only lg:not-sr-only">{i === 0 ? free : per}</span>
+                </span>
               </th>
             ))}
           </tr>
@@ -67,7 +85,7 @@ export function PricingTable({
               <th
                 colSpan={5}
                 scope="colgroup"
-                className="t-eyebrow pt-7 pb-2.5 text-start text-xs text-olive"
+                className="pt-8 pb-2.5 text-start text-[15px] font-semibold text-olive"
               >
                 {g.title}
               </th>
@@ -76,12 +94,12 @@ export function PricingTable({
               <tr key={r.t}>
                 <th
                   scope="row"
-                  className="border-b border-line-soft py-[13px] pe-4 text-start font-medium"
+                  className="border-b border-line-soft py-3.5 pe-4 text-start font-medium"
                 >
                   {r.t}
                 </th>
                 {r.cells.map((c, i) => (
-                  <td key={i} className="border-b border-line-soft px-3 py-[13px]">
+                  <td key={i} className="border-b border-line-soft px-3 py-3.5">
                     <CellView c={c} />
                   </td>
                 ))}
@@ -90,15 +108,16 @@ export function PricingTable({
           </tbody>
         ))}
       </table>
-      <div className="lg:hidden">
+      <div className="md:hidden">
         <PlanTabs
           label={chooseLabel}
           plans={[...PLAN_NAMES]}
+          prices={PLAN_NAMES.map((_, i) => price(i))}
           panels={PLAN_NAMES.map((_, pi) => (
             <div key={pi} className="flex flex-col">
               {groups.map((g) => (
                 <div key={g.title} className="flex flex-col">
-                  <h3 className="t-eyebrow mt-3 mb-1.5 text-xs text-olive">{g.title}</h3>
+                  <h3 className="mt-5 mb-1 text-[15px] font-semibold text-olive">{g.title}</h3>
                   <dl className="m-0">
                     {g.rows.map((r) => (
                       <div

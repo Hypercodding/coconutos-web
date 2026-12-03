@@ -1462,7 +1462,7 @@
     ],
     "groups": [
       {
-        "title": "SELL",
+        "title": "Sell",
         "rows": [
           "Leads and deals",
           "Quotes with optional items",
@@ -1471,7 +1471,7 @@
         ]
       },
       {
-        "title": "DELIVER",
+        "title": "Deliver",
         "rows": [
           "Projects, tasks and milestones",
           "Client approvals in the portal",
@@ -1480,7 +1480,7 @@
         ]
       },
       {
-        "title": "GET PAID",
+        "title": "Get paid",
         "rows": [
           "Invoices and statements",
           "Automatic reminders",
@@ -1489,7 +1489,7 @@
         ]
       },
       {
-        "title": "WHATSAPP AND AI",
+        "title": "WhatsApp and AI",
         "rows": [
           "Send from your WhatsApp number",
           "Shared WhatsApp inbox",
@@ -1498,7 +1498,7 @@
         ]
       },
       {
-        "title": "CONTROL AND SUPPORT",
+        "title": "Control and support",
         "rows": [
           "Two-step sign-in and audit log",
           "Roles",

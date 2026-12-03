@@ -6,6 +6,7 @@ import { absoluteUrl, localePath } from '@/lib/seo';
 import { links } from '@/lib/site';
 import { MATRIX, PLAN_NAMES, PRICES } from '@/content/pricing';
 import { PageShell } from '@/components/layout/PageShell';
+import { PricingState } from '@/components/sections/pricing/PricingState';
 import { Split } from '@/components/sections/SectionHeader';
 import {
   PricingPlans,
@@ -95,19 +96,23 @@ export default async function PricingPage({ params }: LocaleParams) {
           faqLd(faq, cl),
         ]}
       />
-      <PricingPlans s={s} plans={plans as Plan[]} signUp={links.signUp} />
+      <PricingState>
+        <PricingPlans s={s} plans={plans as Plan[]} signUp={links.signUp} />
 
-      <Section labelledBy="p-cmp" inner="flex flex-col gap-7">
-        <Reveal>
-          <Heading id="p-cmp">{t('compare')}</Heading>
-        </Reveal>
-        <PricingTable
-          groups={groups}
-          caption={t('tableCap')}
-          featureLabel={t('feature')}
-          chooseLabel={t('choosePlan')}
-        />
-      </Section>
+        <Section id="compare" labelledBy="p-cmp" inner="flex flex-col gap-7">
+          <Reveal>
+            <Heading id="p-cmp">{t('compare')}</Heading>
+          </Reveal>
+          <PricingTable
+            groups={groups}
+            caption={t('tableCap')}
+            featureLabel={t('feature')}
+            chooseLabel={t('choosePlan')}
+            free={t('free')}
+            per={t('per')}
+          />
+        </Section>
+      </PricingState>
 
       <Section tone="sand" labelledBy="p-wa">
         <Split>

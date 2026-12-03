@@ -4,10 +4,19 @@ export type NavKey =
   'how' | 'whatsapp' | 'portal' | 'pricing' | 'security' | 'partners' | 'contact';
 
 export const productNav = [
-  { key: 'how', n: '01', href: '/how-it-works', label: 'how', desc: 'howD' },
-  { key: 'whatsapp', n: '02', href: '/whatsapp', label: 'wa', desc: 'waD' },
-  { key: 'portal', n: '03', href: '/client-portal', label: 'portal', desc: 'portalD' },
+  { key: 'how', n: '01', href: '/how-it-works', label: 'how', desc: 'howD', icon: 'how' },
+  { key: 'whatsapp', n: '02', href: '/whatsapp', label: 'wa', desc: 'waD', icon: 'whatsapp' },
+  {
+    key: 'portal',
+    n: '03',
+    href: '/client-portal',
+    label: 'portal',
+    desc: 'portalD',
+    icon: 'portal',
+  },
 ] as const;
+
+export type ProductIcon = (typeof productNav)[number]['icon'];
 
 export const topNav = [
   { key: 'pricing', href: '/pricing', label: 'pricing' },

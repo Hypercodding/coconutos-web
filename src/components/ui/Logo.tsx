@@ -18,14 +18,23 @@ export function LogoMark({ size = 30 }: { size?: number }) {
   );
 }
 
-export function Wordmark({ size = 30, text = 18 }: { size?: number; text?: number }) {
+export function Wordmark({
+  size = 30,
+  text = 18,
+  textClassName,
+}: {
+  size?: number;
+  text?: number;
+  /** Extra classes for the word, e.g. to hide it on the narrowest phones. */
+  textClassName?: string;
+}) {
   return (
     <span className="flex items-center gap-2.5">
       <LogoMark size={size} />
       <strong
         lang="en"
         dir="ltr"
-        className="font-semibold tracking-[-0.01em]"
+        className={`font-semibold tracking-[-0.01em] ${textClassName ?? ''}`}
         style={{ fontSize: text }}
       >
         CoconutOS

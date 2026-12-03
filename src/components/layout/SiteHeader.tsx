@@ -23,6 +23,7 @@ export async function SiteHeader() {
     product_items: productNav.map((p) => ({
       key: p.key,
       n: p.n,
+      icon: p.icon,
       href: p.href,
       label: t(p.label),
       desc: t(p.desc),

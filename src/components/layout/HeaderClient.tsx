@@ -2,16 +2,31 @@
 
 import * as Dialog from '@radix-ui/react-dialog';
 import * as DM from '@radix-ui/react-dropdown-menu';
-import { AnimatePresence, m } from 'motion/react';
+import {
+  ArrowRight,
+  Check,
+  ChevronDown,
+  CircleUserRound,
+  Globe,
+  LogIn,
+  Menu,
+  MessageCircle,
+  PanelsTopLeft,
+  Workflow,
+  X,
+  type LucideIcon,
+} from 'lucide-react';
+import { AnimatePresence, m, useReducedMotion, type Variants } from 'motion/react';
 import { useEffect, useState } from 'react';
 import { Link, usePathname } from '@/i18n/navigation';
 import { dirFor } from '@/i18n/routing';
 import { cn } from '@/lib/cn';
 import { buttonClass } from '@/components/ui/Button';
-import { Icon } from '@/components/ui/Icon';
+import { mirrorRtl } from '@/components/ui/Icon';
 import { Wordmark } from '@/components/ui/Logo';
+import { EASE_OUT } from '@/components/ui/Reveal';
 import { SmartLink } from '@/components/ui/SmartLink';
-import { isActive } from './nav-config';
+import { isActive, type ProductIcon } from './nav-config';
 
 export type HeaderStrings = {
   skip: string;
@@ -24,28 +39,29 @@ export type HeaderStrings = {
   closeMenu: string;
   language: string;
   mainNav: string;
-  product_items: { key: string; n: string; href: string; label: string; desc: string }[];
+  product_items: {
+    key: string;
+    n: string;
+    icon: ProductIcon;
+    href: string;
+    label: string;
+    desc: string;
+  }[];
   top_items: { key: string; href: string; label: string }[];
   languages: { code: string; name: string }[];
 };
 
-const pill = 'relative isolate border border-[rgba(18,26,22,0.09)] bg-white/80';
+const productIcons: Record<ProductIcon, LucideIcon> = {
+  how: Workflow,
+  whatsapp: MessageCircle,
+  portal: PanelsTopLeft,
+};
 
-/**
- * Glass layer behind the header pill: blur and shadow fade in (200 ms) once the page has scrolled
- * past 8 px. Only opacity animates.
- */
-function Glass({ on }: { on: boolean }) {
-  return (
-    <span
-      aria-hidden="true"
-      className={cn(
-        'pointer-events-none absolute -inset-px -z-10 rounded-[inherit] border border-[rgba(18,26,22,0.06)] bg-white/40 shadow-[0_1px_2px_rgba(18,26,22,0.04),0_10px_30px_rgba(18,26,22,0.09)] backdrop-blur-[16px] backdrop-saturate-[1.6] transition-opacity duration-200 ease-out',
-        on ? 'opacity-100' : 'opacity-0',
-      )}
-    />
-  );
-}
+/** Shared glass surface: translucent white, blur, hairline border. */
+const glass =
+  'border border-[rgba(18,26,22,0.08)] bg-white/75 backdrop-blur-xl backdrop-saturate-[1.6]';
+const shadowRest = '0 1px 2px rgba(18,26,22,0.04), 0 4px 14px rgba(18,26,22,0.05)';
+const shadowScrolled = '0 1px 2px rgba(18,26,22,0.05), 0 12px 32px rgba(18,26,22,0.12)';
 
 function useScrolled(threshold = 8) {
   const [scrolled, setScrolled] = useState(false);
@@ -57,8 +73,55 @@ function useScrolled(threshold = 8) {
   }, [threshold]);
   return scrolled;
 }
+
 const popover =
   'z-40 rounded-2xl border border-line bg-paper p-2.5 shadow-[0_18px_48px_rgba(18,26,22,0.14)] outline-none';
+
+/** Round 44 px icon button used in the phone bar and the sheet. */
+const iconBtn =
+  'flex size-11 flex-none cursor-pointer items-center justify-center rounded-full bg-transparent text-ink transition-[background-color,transform] duration-150 ease-out hover:bg-[rgba(18,26,22,0.06)] active:scale-95';
+
+/**
+ * Menu ⇄ X glyph. `to` is the icon it settles on; with `animate` it rotates and cross-fades in
+ * from the other icon. Without it, the settled icon renders still (first paint, reduced motion).
+ */
+function MenuGlyph({ to, animate }: { to: 'menu' | 'close'; animate: boolean }) {
+  const From = to === 'menu' ? X : Menu;
+  const To = to === 'menu' ? Menu : X;
+  const spin = to === 'menu' ? -90 : 90;
+  return (
+    <span aria-hidden="true" className="relative block size-[22px]">
+      {animate ? (
+        <m.span
+          className="absolute inset-0"
+          initial={{ opacity: 1, rotate: 0 }}
+          animate={{ opacity: 0, rotate: spin }}
+          transition={{ duration: 0.22, ease: EASE_OUT }}
+        >
+          <From size={22} strokeWidth={2} />
+        </m.span>
+      ) : null}
+      <m.span
+        className="absolute inset-0"
+        initial={animate ? { opacity: 0, rotate: -spin } : false}
+        animate={{ opacity: 1, rotate: 0 }}
+        transition={{ duration: 0.22, ease: EASE_OUT }}
+      >
+        <To size={22} strokeWidth={2} />
+      </m.span>
+    </span>
+  );
+}
+
+/** Staggered reveal for the sheet's rows (fade + 12 px rise; reduced motion: fade only). */
+const sheetList: Variants = {
+  hidden: {},
+  show: { transition: { staggerChildren: 0.035, delayChildren: 0.12 } },
+};
+const sheetItem: Variants = {
+  hidden: { opacity: 0, y: 12 },
+  show: { opacity: 1, y: 0, transition: { duration: 0.35, ease: EASE_OUT } },
+};
 
 export function HeaderClient({
   locale,
@@ -73,303 +136,422 @@ export function HeaderClient({
 }) {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
+  // Counts closes, so the trigger's icon animates X → menu after the sheet closes (not on first paint).
+  const [closes, setCloses] = useState(0);
   const scrolled = useScrolled();
+  const reduce = useReducedMotion();
   const productActive = s.product_items.some((p) => isActive(pathname, p.href));
   const dir = dirFor(locale);
   const current = s.languages.find((l) => l.code === locale);
 
+  const setOpen = (o: boolean) => {
+    if (!o && mobileOpen) setCloses((c) => c + 1);
+    setMobileOpen(o);
+  };
+  const close = () => setOpen(false);
+
   return (
-    <>
-      <header
-        data-scrolled={scrolled ? '' : undefined}
-        className="sticky top-0 z-30 px-3 pt-2.5 lg:px-0 lg:pt-4"
-      >
-        <div className="mx-auto w-full max-w-[1440px] lg:px-10 xl:px-[104px]">
-          {/* Desktop */}
-          <nav
-            aria-label={s.mainNav}
-            className={cn('hidden h-16 items-center gap-6 rounded-2xl ps-5 pe-3 lg:flex', pill)}
+    <header
+      data-scrolled={scrolled ? '' : undefined}
+      // Fixed height on phones: the bar shrinks inside it, so nothing below ever moves (no CLS).
+      className="sticky top-0 z-30 h-[74px] px-2.5 pt-2.5 sm:px-4 lg:h-auto lg:px-0 lg:pt-4"
+    >
+      <div className="mx-auto w-full max-w-[1440px] lg:px-10 xl:px-[104px]">
+        {/* Desktop */}
+        <nav
+          aria-label={s.mainNav}
+          className={cn(
+            'hidden h-16 items-center gap-2 rounded-full ps-5 pe-2 transition-shadow duration-200 ease-out lg:flex xl:gap-5 xl:ps-6',
+            glass,
+          )}
+          style={{ boxShadow: scrolled ? shadowScrolled : shadowRest }}
+        >
+          <Link
+            href="/"
+            aria-label={s.home}
+            className="flex min-h-11 items-center text-ink no-underline"
           >
-            <Glass on={scrolled} />
+            <Wordmark />
+          </Link>
+          <ul role="list" className="ms-1 flex list-none items-center gap-0.5 p-0 xl:ms-2">
+            <li>
+              <DM.Root modal={false} dir={dir}>
+                <DM.Trigger
+                  className={cn(
+                    'group flex h-11 cursor-pointer items-center gap-1.5 rounded-full ps-3.5 pe-3 text-[15px] font-medium transition-colors duration-[120ms]',
+                    'data-[state=open]:bg-sand data-[state=open]:text-ink',
+                    productActive
+                      ? 'bg-sand text-ink'
+                      : 'bg-transparent text-ink-2 hover:bg-sand-2 hover:text-ink',
+                  )}
+                >
+                  {s.product}
+                  <ChevronDown
+                    aria-hidden="true"
+                    size={15}
+                    strokeWidth={2.2}
+                    className="transition-transform duration-200 ease-out group-data-[state=open]:rotate-180"
+                  />
+                </DM.Trigger>
+                <DM.Portal>
+                  <DM.Content
+                    align="start"
+                    sideOffset={12}
+                    aria-label={s.productPages}
+                    className={cn(
+                      popover,
+                      'grid w-[560px] gap-0.5 data-[state=open]:animate-drop-in',
+                    )}
+                  >
+                    {s.product_items.map((p) => {
+                      const on = isActive(pathname, p.href);
+                      const Ico = productIcons[p.icon];
+                      return (
+                        <DM.Item key={p.key} asChild>
+                          <Link
+                            href={p.href}
+                            aria-current={on ? 'page' : undefined}
+                            className={cn(
+                              'flex items-start gap-3.5 rounded-xl p-3 text-ink no-underline outline-none focus-visible:outline-3 focus-visible:outline-ink data-[highlighted]:bg-sand',
+                              on && 'bg-lime-wash',
+                            )}
+                          >
+                            <span
+                              aria-hidden="true"
+                              className="flex size-10 flex-none items-center justify-center rounded-[11px] bg-lime-soft text-olive"
+                            >
+                              <Ico size={19} strokeWidth={2} />
+                            </span>
+                            <span className="flex flex-col gap-0.5">
+                              <strong className="text-[15px] font-semibold">{p.label}</strong>
+                              <span className="t-body text-sm text-ink-2">{p.desc}</span>
+                            </span>
+                          </Link>
+                        </DM.Item>
+                      );
+                    })}
+                  </DM.Content>
+                </DM.Portal>
+              </DM.Root>
+            </li>
+            {s.top_items.map((n) => {
+              const on = isActive(pathname, n.href);
+              return (
+                <li key={n.key}>
+                  <Link
+                    href={n.href}
+                    aria-current={on ? 'page' : undefined}
+                    className={cn(
+                      'flex h-11 items-center rounded-full px-3 text-[15px] font-medium whitespace-nowrap no-underline transition-colors duration-[120ms] xl:px-3.5',
+                      on ? 'bg-sand text-ink' : 'text-ink-2 hover:bg-sand-2 hover:text-ink',
+                    )}
+                  >
+                    {n.label}
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
+          <span className="flex-1" />
+          <DM.Root modal={false} dir={dir}>
+            <DM.Trigger className="flex h-11 min-w-11 cursor-pointer items-center justify-center gap-1.5 rounded-full bg-transparent px-3 font-mono text-sm font-semibold text-ink transition-colors duration-[120ms] hover:bg-sand-2 data-[state=open]:bg-sand">
+              <Globe aria-hidden="true" size={18} strokeWidth={1.8} />
+              {/* Visible code stays in the accessible name (WCAG 2.5.3 label in name). */}
+              <span>{locale.toUpperCase()}</span>
+              <span className="sr-only">{`, ${s.language}: ${current?.name ?? ''}`}</span>
+            </DM.Trigger>
+            <DM.Portal>
+              <DM.Content
+                align="end"
+                sideOffset={12}
+                className={cn(popover, 'w-[220px] p-1.5 data-[state=open]:animate-drop-in')}
+              >
+                {s.languages.map((l) => (
+                  <DM.Item key={l.code} asChild>
+                    <Link
+                      href={pathname}
+                      locale={l.code}
+                      lang={l.code}
+                      hrefLang={l.code}
+                      aria-current={l.code === locale ? 'true' : undefined}
+                      className={cn(
+                        'flex min-h-11 items-center justify-between gap-2 rounded-[10px] px-3 text-[15px] text-ink no-underline outline-none data-[highlighted]:bg-sand',
+                        l.code === locale ? 'bg-lime-wash font-semibold' : 'font-medium',
+                      )}
+                    >
+                      <span>{l.name}</span>
+                      {l.code === locale ? (
+                        <Check
+                          aria-hidden="true"
+                          size={16}
+                          strokeWidth={2.4}
+                          className="text-olive"
+                        />
+                      ) : null}
+                    </Link>
+                  </DM.Item>
+                ))}
+              </DM.Content>
+            </DM.Portal>
+          </DM.Root>
+          <SmartLink
+            href={signIn}
+            className="flex h-11 items-center rounded-full px-3 text-[15px] font-medium whitespace-nowrap text-ink no-underline transition-colors duration-[120ms] hover:bg-sand-2 xl:px-4"
+          >
+            {s.signin}
+          </SmartLink>
+          <SmartLink
+            href={signUp}
+            className={buttonClass({
+              variant: 'lime',
+              size: 'md',
+              className: 'rounded-full! px-5 whitespace-nowrap',
+            })}
+          >
+            {s.start}
+          </SmartLink>
+        </nav>
+
+        {/* Phone and tablet: a floating glass pill that tightens once the page scrolls. */}
+        <Dialog.Root open={mobileOpen} onOpenChange={setOpen}>
+          <m.nav
+            aria-label={s.mainNav}
+            className={cn(
+              'relative mx-auto flex max-w-[760px] items-center gap-0.5 rounded-[20px] ps-3 pe-1.5 lg:hidden',
+              glass,
+            )}
+            initial={false}
+            animate={{
+              height: scrolled ? 54 : 62,
+              y: scrolled ? -2 : 0,
+              boxShadow: scrolled ? shadowScrolled : shadowRest,
+            }}
+            transition={{ duration: reduce ? 0 : 0.25, ease: EASE_OUT }}
+          >
             <Link
               href="/"
               aria-label={s.home}
-              className="flex min-h-11 items-center text-ink no-underline"
+              className="flex min-h-11 min-w-0 items-center text-ink no-underline"
             >
-              <Wordmark />
+              <Wordmark size={30} text={17} textClassName="max-[359px]:hidden" />
             </Link>
-            <ul role="list" className="ms-2 flex list-none items-center gap-0.5 p-0">
-              <li>
-                <DM.Root modal={false} dir={dir}>
-                  <DM.Trigger
-                    className={cn(
-                      'group flex h-10 cursor-pointer items-center gap-1.5 rounded-lg ps-3 pe-2.5 text-[15px] font-medium transition-colors duration-[120ms]',
-                      'data-[state=open]:bg-sand data-[state=open]:text-ink',
-                      productActive
-                        ? 'bg-sand text-ink'
-                        : 'bg-transparent text-ink-2 hover:text-ink',
-                    )}
-                  >
-                    {s.product}
-                    <Icon
-                      name="chevronDown"
-                      size={14}
-                      strokeWidth={2.2}
-                      className="transition-transform duration-200 ease-out group-data-[state=open]:rotate-180"
-                    />
-                  </DM.Trigger>
-                  <DM.Portal>
-                    <DM.Content
-                      align="start"
-                      sideOffset={14}
-                      aria-label={s.productPages}
-                      className={cn(
-                        popover,
-                        'grid w-[560px] gap-0.5 data-[state=open]:animate-drop-in',
-                      )}
-                    >
-                      {s.product_items.map((p) => {
-                        const on = isActive(pathname, p.href);
-                        return (
-                          <DM.Item key={p.key} asChild>
-                            <Link
-                              href={p.href}
-                              aria-current={on ? 'page' : undefined}
-                              className={cn(
-                                'flex items-start gap-3.5 rounded-[10px] p-3 text-ink no-underline outline-none focus-visible:outline-3 focus-visible:outline-ink data-[highlighted]:bg-sand',
-                                on && 'bg-lime-wash',
-                              )}
-                            >
-                              <span
-                                aria-hidden="true"
-                                className="flex size-9 flex-none items-center justify-center rounded-[9px] bg-lime-soft font-mono text-xs font-medium text-olive"
-                              >
-                                {p.n}
-                              </span>
-                              <span className="flex flex-col gap-0.5">
-                                <strong className="text-[15px] font-semibold">{p.label}</strong>
-                                <span className="t-body text-sm text-ink-2">{p.desc}</span>
-                              </span>
-                            </Link>
-                          </DM.Item>
-                        );
-                      })}
-                    </DM.Content>
-                  </DM.Portal>
-                </DM.Root>
-              </li>
-              {s.top_items.map((n) => {
-                const on = isActive(pathname, n.href);
-                return (
-                  <li key={n.key}>
-                    <Link
-                      href={n.href}
-                      aria-current={on ? 'page' : undefined}
-                      className={cn(
-                        'flex h-10 items-center rounded-lg px-3 text-[15px] font-medium whitespace-nowrap no-underline transition-colors duration-[120ms] hover:bg-sand-2',
-                        on ? 'bg-sand text-ink' : 'text-ink-2 hover:text-ink',
-                      )}
-                    >
-                      {n.label}
-                    </Link>
-                  </li>
-                );
-              })}
-            </ul>
             <span className="flex-1" />
-            <DM.Root modal={false} dir={dir}>
-              <DM.Trigger className="flex h-11 min-w-11 cursor-pointer items-center justify-center gap-1.5 rounded-[10px] bg-transparent px-2.5 font-mono text-sm font-semibold text-ink data-[state=open]:bg-sand">
-                <Icon name="globe" size={18} strokeWidth={1.8} />
-                {/* Visible code stays in the accessible name (WCAG 2.5.3 label in name). */}
-                <span>{locale.toUpperCase()}</span>
-                <span className="sr-only">{`, ${s.language}: ${current?.name ?? ''}`}</span>
-              </DM.Trigger>
-              <DM.Portal>
-                <DM.Content
-                  align="end"
-                  sideOffset={14}
-                  className={cn(popover, 'w-[220px] p-1.5 data-[state=open]:animate-drop-in')}
-                >
-                  {s.languages.map((l) => (
-                    <DM.Item key={l.code} asChild>
-                      <Link
-                        href={pathname}
-                        locale={l.code}
-                        lang={l.code}
-                        hrefLang={l.code}
-                        aria-current={l.code === locale ? 'true' : undefined}
-                        className={cn(
-                          'flex min-h-11 items-center justify-between gap-2 rounded-[9px] px-3 text-[15px] text-ink no-underline outline-none data-[highlighted]:bg-sand',
-                          l.code === locale ? 'bg-lime-wash font-semibold' : 'font-medium',
-                        )}
-                      >
-                        <span>{l.name}</span>
-                        {l.code === locale ? (
-                          <Icon name="check" size={16} strokeWidth={2.4} className="text-olive" />
-                        ) : null}
-                      </Link>
-                    </DM.Item>
-                  ))}
-                </DM.Content>
-              </DM.Portal>
-            </DM.Root>
+            <SmartLink href={signIn} aria-label={s.signin} title={s.signin} className={iconBtn}>
+              <CircleUserRound aria-hidden="true" size={23} strokeWidth={1.8} />
+            </SmartLink>
             <SmartLink
-              href={signIn}
-              className="flex h-11 items-center px-3 text-[15px] font-medium whitespace-nowrap text-ink no-underline"
+              href={signUp}
+              className="group flex min-h-11 flex-none items-center px-1 text-ink no-underline"
             >
-              {s.signin}
+              <span className="flex h-9 items-center rounded-full bg-lime px-3.5 text-sm font-semibold whitespace-nowrap transition-[background-color,transform] duration-[120ms] ease-out group-hover:bg-[#bde33c] group-active:scale-[0.97]">
+                {s.start}
+              </span>
             </SmartLink>
-            <SmartLink href={signUp} className={buttonClass({ variant: 'lime', size: 'md' })}>
-              {s.start}
-            </SmartLink>
-          </nav>
-
-          {/* Phone and tablet */}
-          <Dialog.Root open={mobileOpen} onOpenChange={setMobileOpen}>
-            <nav
-              aria-label={s.mainNav}
-              className={cn('rounded-[14px] ps-3.5 pe-1.5 lg:hidden', pill)}
-            >
-              <Glass on={scrolled} />
-              <div className="flex h-14 items-center gap-1.5">
-                <Link
-                  href="/"
-                  aria-label={s.home}
-                  className="flex min-h-11 min-w-0 items-center text-ink no-underline"
-                >
-                  <Wordmark size={28} text={17} />
-                </Link>
-                <span className="flex-1" />
-                <SmartLink
-                  href={signUp}
-                  className={buttonClass({
-                    variant: 'lime',
-                    size: 'md',
-                    className: 'px-3 text-sm',
-                  })}
-                >
-                  {s.start}
-                </SmartLink>
-                <Dialog.Trigger
-                  aria-label={s.openMenu}
-                  className="flex size-11 flex-none cursor-pointer items-center justify-center rounded-[10px] bg-transparent text-ink"
-                >
-                  <Icon name="menu" size={22} />
-                </Dialog.Trigger>
-              </div>
-            </nav>
-            <AnimatePresence>
-              {mobileOpen ? (
-                <Dialog.Portal forceMount>
-                  <Dialog.Overlay asChild forceMount>
-                    <m.div
-                      className="fixed inset-0 z-40 bg-[rgba(18,26,22,0.25)] lg:hidden"
-                      initial={{ opacity: 0 }}
-                      animate={{ opacity: 1 }}
-                      exit={{ opacity: 0 }}
-                      transition={{ duration: 0.15 }}
-                    />
-                  </Dialog.Overlay>
-                  <Dialog.Content asChild forceMount aria-describedby={undefined}>
-                    <m.div
-                      lang={locale}
-                      className="fixed inset-x-3 top-2.5 z-50 max-h-[calc(100dvh-20px)] overflow-y-auto rounded-[14px] border border-[rgba(18,26,22,0.09)] bg-paper ps-3.5 pe-1.5 shadow-[0_8px_24px_rgba(18,26,22,0.12)] outline-none lg:hidden"
-                      initial={{ opacity: 0, y: -24 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      exit={{ opacity: 0, y: -16 }}
-                      transition={{ duration: 0.24, ease: [0.22, 1, 0.36, 1] }}
-                    >
-                      <Dialog.Title className="sr-only">{s.mainNav}</Dialog.Title>
-                      <div className="flex h-14 items-center gap-1.5">
+            <Dialog.Trigger aria-label={s.openMenu} className={iconBtn}>
+              <MenuGlyph key={closes} to="menu" animate={closes > 0 && !reduce} />
+            </Dialog.Trigger>
+          </m.nav>
+          <AnimatePresence>
+            {mobileOpen ? (
+              <Dialog.Portal forceMount>
+                <Dialog.Overlay asChild forceMount>
+                  <m.div
+                    className="fixed inset-0 z-40 bg-[rgba(18,26,22,0.3)] lg:hidden"
+                    initial={{ opacity: 0 }}
+                    animate={{ opacity: 1 }}
+                    exit={{ opacity: 0 }}
+                    transition={{ duration: 0.2 }}
+                  />
+                </Dialog.Overlay>
+                <Dialog.Content asChild forceMount aria-describedby={undefined}>
+                  <m.div
+                    lang={locale}
+                    dir={dir}
+                    className="fixed inset-x-0 top-0 z-50 flex h-dvh flex-col bg-paper outline-none lg:hidden"
+                    initial={{ y: '-100%' }}
+                    animate={{ y: 0 }}
+                    exit={{ y: '-100%' }}
+                    transition={{ duration: reduce ? 0 : 0.38, ease: EASE_OUT }}
+                  >
+                    <Dialog.Title className="sr-only">{s.mainNav}</Dialog.Title>
+                    {/* Same place and shape as the bar, so the menu button becomes the close button. */}
+                    <div className="flex-none px-2.5 pt-2.5 sm:px-4">
+                      <div className="mx-auto flex h-[62px] max-w-[760px] items-center gap-0.5 rounded-[20px] border border-transparent ps-3 pe-1.5">
                         <Link
                           href="/"
                           aria-label={s.home}
-                          onClick={() => setMobileOpen(false)}
+                          onClick={close}
                           className="flex min-h-11 min-w-0 items-center text-ink no-underline"
                         >
-                          <Wordmark size={28} text={17} />
+                          <Wordmark size={30} text={17} textClassName="max-[359px]:hidden" />
                         </Link>
                         <span className="flex-1" />
-                        <Dialog.Close
-                          aria-label={s.closeMenu}
-                          className="flex size-11 flex-none cursor-pointer items-center justify-center rounded-[10px] bg-transparent text-ink"
-                        >
-                          <Icon name="close" size={22} />
+                        <Dialog.Close aria-label={s.closeMenu} className={cn(iconBtn, 'bg-sand')}>
+                          <MenuGlyph to="close" animate={!reduce} />
                         </Dialog.Close>
                       </div>
-                      <nav
-                        aria-label={s.mainNav}
-                        className="flex flex-col border-t border-line pe-2 pt-1 pb-3.5"
+                    </div>
+
+                    <nav
+                      aria-label={s.mainNav}
+                      className="mx-auto flex min-h-0 w-full max-w-[760px] flex-1 flex-col"
+                    >
+                      <m.div
+                        className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-5 pt-3 pb-6 sm:px-7"
+                        variants={sheetList}
+                        initial="hidden"
+                        animate="show"
                       >
-                        <ul role="list" className="m-0 list-none p-0">
-                          {[...s.product_items, ...s.top_items].map((n) => {
-                            const on = isActive(pathname, n.href);
+                        <m.p variants={sheetItem} className="t-eyebrow m-0 mb-1.5">
+                          {s.product}
+                        </m.p>
+                        <ul role="list" className="m-0 flex list-none flex-col gap-1 p-0">
+                          {s.product_items.map((p) => {
+                            const on = isActive(pathname, p.href);
+                            const Ico = productIcons[p.icon];
                             return (
-                              <li key={n.key}>
+                              <m.li key={p.key} variants={sheetItem}>
                                 <Link
-                                  href={n.href}
+                                  href={p.href}
                                   aria-current={on ? 'page' : undefined}
-                                  onClick={() => setMobileOpen(false)}
+                                  onClick={close}
                                   className={cn(
-                                    'flex min-h-12 items-center justify-between border-b border-[#f0f1ee] text-[17px] text-ink no-underline',
-                                    on ? 'font-semibold' : 'font-medium',
+                                    '-mx-2.5 flex min-h-14 items-center gap-3.5 rounded-2xl px-2.5 py-2 text-ink no-underline transition-colors duration-[120ms] active:bg-sand',
+                                    on && 'bg-lime-wash',
                                   )}
                                 >
-                                  {n.label}
-                                  <Icon
-                                    name="arrow"
-                                    size={16}
-                                    className="text-muted rtl:-scale-x-100"
-                                  />
+                                  <span
+                                    aria-hidden="true"
+                                    className="flex size-11 flex-none items-center justify-center rounded-xl bg-lime-soft text-olive"
+                                  >
+                                    <Ico size={20} strokeWidth={2} />
+                                  </span>
+                                  <span className="flex min-w-0 flex-col gap-0.5">
+                                    <strong className="text-lg leading-snug font-semibold">
+                                      {p.label}
+                                    </strong>
+                                    <span className="t-body text-sm text-ink-2">{p.desc}</span>
+                                  </span>
                                 </Link>
-                              </li>
+                              </m.li>
                             );
                           })}
                         </ul>
-                        <ul
-                          role="list"
-                          aria-label={s.language}
-                          className="m-0 mt-3.5 flex list-none flex-wrap gap-1.5 p-0"
-                        >
-                          {s.languages.map((l) => (
-                            <li key={l.code}>
-                              <Link
-                                href={pathname}
-                                locale={l.code}
-                                lang={l.code}
-                                hrefLang={l.code}
-                                aria-current={l.code === locale ? 'true' : undefined}
-                                className={cn(
-                                  'flex min-h-11 items-center rounded-full border px-3.5 text-[15px] text-ink no-underline',
-                                  l.code === locale
-                                    ? 'border-ink bg-lime-wash font-semibold'
-                                    : 'border-line-3 font-medium',
-                                )}
-                              >
-                                {l.name}
-                              </Link>
-                            </li>
-                          ))}
+                        <ul role="list" className="m-0 mt-4 list-none border-t border-line p-0">
+                          {s.top_items.map((n) => {
+                            const on = isActive(pathname, n.href);
+                            return (
+                              <m.li key={n.key} variants={sheetItem}>
+                                <Link
+                                  href={n.href}
+                                  aria-current={on ? 'page' : undefined}
+                                  onClick={close}
+                                  className={cn(
+                                    'flex min-h-14 items-center justify-between gap-3 border-b border-line-soft text-[22px] tracking-[-0.01em] text-ink no-underline',
+                                    on ? 'font-semibold' : 'font-medium',
+                                  )}
+                                >
+                                  <span className="flex items-center gap-2.5">
+                                    {n.label}
+                                    {on ? (
+                                      <span
+                                        aria-hidden="true"
+                                        className="size-2 rounded-full bg-olive"
+                                      />
+                                    ) : null}
+                                  </span>
+                                  <ArrowRight
+                                    aria-hidden="true"
+                                    size={20}
+                                    strokeWidth={1.8}
+                                    className={cn('flex-none text-muted', mirrorRtl)}
+                                  />
+                                </Link>
+                              </m.li>
+                            );
+                          })}
                         </ul>
+                        <m.div variants={sheetItem} className="mt-6 flex flex-col gap-2.5">
+                          <p className="t-eyebrow m-0 flex items-center gap-1.5">
+                            <Globe aria-hidden="true" size={14} strokeWidth={2} />
+                            {s.language}
+                          </p>
+                          <ul
+                            role="list"
+                            aria-label={s.language}
+                            className="m-0 flex list-none flex-wrap gap-2 p-0"
+                          >
+                            {s.languages.map((l) => (
+                              <li key={l.code}>
+                                <Link
+                                  href={pathname}
+                                  locale={l.code}
+                                  lang={l.code}
+                                  hrefLang={l.code}
+                                  aria-current={l.code === locale ? 'true' : undefined}
+                                  className={cn(
+                                    'flex min-h-11 items-center gap-1.5 rounded-full border px-4 text-[15px] text-ink no-underline',
+                                    l.code === locale
+                                      ? 'border-ink bg-lime-wash font-semibold'
+                                      : 'border-line-3 font-medium',
+                                  )}
+                                >
+                                  {l.code === locale ? (
+                                    <Check
+                                      aria-hidden="true"
+                                      size={15}
+                                      strokeWidth={2.6}
+                                      className="text-olive"
+                                    />
+                                  ) : null}
+                                  {l.name}
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
+                        </m.div>
+                      </m.div>
+                      <m.div
+                        className="grid flex-none grid-cols-2 gap-2.5 border-t border-line bg-paper px-5 pt-4 pb-[max(env(safe-area-inset-bottom),16px)] sm:px-7"
+                        initial={{ opacity: 0, y: 16 }}
+                        animate={{ opacity: 1, y: 0 }}
+                        transition={{ duration: 0.35, ease: EASE_OUT, delay: 0.2 }}
+                      >
                         <SmartLink
                           href={signIn}
                           className={buttonClass({
                             variant: 'line',
-                            size: 'md',
-                            className: 'mt-3 min-h-12 w-full',
+                            size: 'lg',
+                            className: 'rounded-full! px-3',
                           })}
                         >
+                          <LogIn
+                            aria-hidden="true"
+                            size={18}
+                            strokeWidth={2}
+                            className={mirrorRtl}
+                          />
                           {s.signin}
                         </SmartLink>
-                      </nav>
-                    </m.div>
-                  </Dialog.Content>
-                </Dialog.Portal>
-              ) : null}
-            </AnimatePresence>
-          </Dialog.Root>
-        </div>
-      </header>
-    </>
+                        <SmartLink
+                          href={signUp}
+                          className={buttonClass({
+                            variant: 'lime',
+                            size: 'lg',
+                            className: 'rounded-full! px-3',
+                          })}
+                        >
+                          {s.start}
+                        </SmartLink>
+                      </m.div>
+                    </nav>
+                  </m.div>
+                </Dialog.Content>
+              </Dialog.Portal>
+            ) : null}
+          </AnimatePresence>
+        </Dialog.Root>
+      </div>
+    </header>
   );
 }

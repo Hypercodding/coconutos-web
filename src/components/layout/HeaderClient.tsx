@@ -139,11 +139,12 @@ export function HeaderClient({
             <span className="flex-1" />
             <DM.Root modal={false} dir={dir}>
               <DM.Trigger
-                aria-label={`${s.language}: ${current?.name ?? ''}`}
                 className="flex h-11 min-w-11 cursor-pointer items-center justify-center gap-1.5 rounded-[10px] bg-transparent px-2.5 font-mono text-sm font-semibold text-ink data-[state=open]:bg-sand"
               >
                 <Icon name="globe" size={18} strokeWidth={1.8} />
-                <span aria-hidden="true">{locale.toUpperCase()}</span>
+                {/* Visible code stays in the accessible name (WCAG 2.5.3 label in name). */}
+                <span>{locale.toUpperCase()}</span>
+                <span className="sr-only">{`, ${s.language}: ${current?.name ?? ''}`}</span>
               </DM.Trigger>
               <DM.Portal>
                 <DM.Content

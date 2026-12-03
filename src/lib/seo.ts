@@ -54,6 +54,8 @@ export function buildMetadata({
     languages['x-default'] = absoluteUrl(localePath(defaultLocale, path));
   }
   const robotsIndex = isLocalized && !noindex;
+  // Page-level openGraph replaces the file-based image, so point at the generated one explicitly.
+  const ogImages = images ?? [absoluteUrl(localePath(locale, '/opengraph-image'))];
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description,
@@ -66,9 +68,9 @@ export function buildMetadata({
       description,
       url: ownUrl,
       locale: OG_LOCALE[(isLocalized ? locale : defaultLocale) as Locale],
-      ...(images ? { images } : {}),
+      images: ogImages,
     },
-    twitter: { card: 'summary_large_image', title, description, ...(images ? { images } : {}) },
+    twitter: { card: 'summary_large_image', title, description, images: ogImages },
   };
 }
 

@@ -1,0 +1,277 @@
+{
+  "Nav": {
+    "skip": "Saltar al contenido principal",
+    "home": "Inicio de CoconutOS",
+    "product": "Producto",
+    "productPages": "Páginas del producto",
+    "pricing": "Precios",
+    "security": "Seguridad",
+    "partners": "Socios de diseño",
+    "contact": "Contacto",
+    "signin": "Iniciar sesión",
+    "start": "Empieza gratis",
+    "how": "Cómo funciona",
+    "howD": "Del primer contacto a la factura pagada, paso a paso.",
+    "wa": "WhatsApp",
+    "waD": "Envía presupuestos, facturas y novedades donde tus clientes ya responden.",
+    "portal": "Portal de clientes",
+    "portalD": "Un enlace por cliente: aprobaciones, archivos y facturas, sin contraseña.",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "language": "Idioma",
+    "blog": "Blog",
+    "mainNav": "Principal"
+  },
+  "Footer": {
+    "lead": "Creado por el equipo de Coconut Studio, que gestiona su propio trabajo con clientes en CoconutOS. Beta privada de febrero a marzo de 2027; lanzamiento público en abril de 2027.",
+    "founders": "Fundadores",
+    "r1": "Fundador y CEO",
+    "r2": "Cofundador y CTO",
+    "r3": "Cofundador",
+    "chat": "Escríbenos por WhatsApp",
+    "tag": "El trabajo con clientes, del primer mensaje al último pago.",
+    "company": "Empresa",
+    "trust": "Confianza",
+    "help": "Ayuda",
+    "careers": "Empleo",
+    "privacy": "Privacidad",
+    "dpa": "Tratamiento de datos",
+    "a11y": "Accesibilidad",
+    "helpc": "Centro de ayuda",
+    "getting": "Primeros pasos",
+    "excel": "Importar desde Excel",
+    "terms": "Términos",
+    "status": "Estado del sistema",
+    "close": "Empieza con tu próximo cliente.",
+    "legal": "Legal",
+    "blog": "Blog",
+    "cookieSettings": "Configuración de cookies",
+    "contact": "Contacto",
+    "product": "Producto",
+    "how": "Cómo funciona",
+    "wa": "WhatsApp",
+    "portal": "Portal de clientes",
+    "pricing": "Precios",
+    "partners": "Socios de diseño",
+    "security": "Seguridad",
+    "start": "Empieza gratis",
+    "home": "Inicio de CoconutOS",
+    "language": "Idioma",
+    "footerLabel": "Pie de página"
+  },
+  "Languages": {
+    "en": "English",
+    "ar": "العربية",
+    "ur": "اردو",
+    "es": "Español",
+    "fr": "Français"
+  },
+  "Consent": {
+    "title": "Cookies en coconutos.com",
+    "body": "Usamos cookies de analítica para saber qué páginas ayudan a la gente, solo si aceptas. El sitio funciona igual en ambos casos.",
+    "accept": "Aceptar todas",
+    "reject": "Rechazar todas",
+    "settings": "Configuración",
+    "save": "Guardar selección",
+    "necessary": "Necesarias",
+    "necessaryD": "Mantienen el sitio en funcionamiento y recuerdan esta elección. Siempre activas.",
+    "analytics": "Analítica",
+    "analyticsD": "Google Analytics cuenta visitas y páginas, sin publicidad.",
+    "ads": "Publicidad",
+    "adsD": "Permite a las plataformas publicitarias medir nuestras campañas. Desactivada salvo que la actives.",
+    "alwaysOn": "Siempre activas",
+    "close": "Cerrar"
+  },
+  "NotFound": {
+    "title": "Página no encontrada",
+    "h1": "Esta página no está aquí.",
+    "lead": "Puede que el enlace sea antiguo o que la dirección tenga una errata. Prueba una de estas páginas.",
+    "home": "Ir a la página de inicio"
+  },
+  "Pricing": {
+    "eyebrow": "PRECIOS",
+    "h1": "Por persona de tu equipo. Tus clientes nunca pagan.",
+    "lead": "Todos los planes incluyen el portal de clientes, clientes ilimitados en los planes de pago e inicio de sesión en dos pasos. Prueba Pro gratis durante 14 días, sin tarjeta.",
+    "billing": "Facturación",
+    "monthly": "Mensual",
+    "yearly": "Anual",
+    "save": "2 meses gratis",
+    "currency": "Moneda",
+    "popular": "El que elige la mayoría",
+    "free": "gratis para siempre",
+    "per": "por persona / mes",
+    "noCard": "Sin tarjeta",
+    "billedM": "Facturación mensual",
+    "billedY": "Facturación anual: {p} por persona",
+    "foot": "Precios por persona de tu equipo y por mes, sin impuestos. Una persona es cualquier miembro de tu equipo que inicia sesión. Los clientes, y cualquiera a quien solo envíes enlaces, son gratis.",
+    "compare": "Compara todos los planes",
+    "feature": "Función",
+    "included": "Incluido",
+    "notIncluded": "No incluido",
+    "choosePlan": "Elige un plan para ver sus funciones",
+    "tableCap": "Funciones de cada plan",
+    "vals": {
+      "Basic": "Básico",
+      "Standard": "Estándar",
+      "Extended": "Ampliado",
+      "Fixed": "Fijos",
+      "Custom": "Personalizados",
+      "Help centre": "Centro de ayuda",
+      "Email and WhatsApp": "Correo y WhatsApp",
+      "Priority": "Prioritario, contacto asignado"
+    },
+    "xEyebrow": "SIN SORPRESAS",
+    "xTitle": "Qué más podrías pagar",
+    "xLead": "Preferimos contártelo ahora que en tu primera factura.",
+    "faqTitle": "Preguntas sobre precios",
+    "faqPre": "¿Otra duda? ",
+    "faqLink": "Pregúntanos por WhatsApp",
+    "faqPost": ". Respondemos en menos de 2 horas laborables.",
+    "close": "Prueba Pro gratis durante 14 días.",
+    "plans": [
+      {
+        "name": "Free",
+        "who": "Dos personas probándolo con algunos clientes.",
+        "cta": "Empieza gratis",
+        "lead": "Incluye",
+        "features": [
+          "Hasta 2 personas y 10 clientes activos",
+          "Presupuestos y facturas",
+          "Portal de clientes",
+          "Borradores básicos con IA"
+        ]
+      },
+      {
+        "name": "Starter",
+        "who": "Un equipo pequeño que quiere organizarse.",
+        "cta": "Elegir Starter",
+        "lead": "Todo lo de Free, y además",
+        "features": [
+          "Clientes ilimitados",
+          "Contactos, oportunidades y proyectos",
+          "Contratos con firma electrónica",
+          "Envíos por WhatsApp y recordatorios"
+        ]
+      },
+      {
+        "name": "Pro",
+        "who": "Equipos que quieren olvidarse del trabajo repetitivo.",
+        "cta": "Prueba gratis 14 días",
+        "lead": "Todo lo de Starter, y además",
+        "features": [
+          "Automatizaciones y enlaces de pago",
+          "Embudos y campos personalizados",
+          "Solicitudes de cambio y cierre mensual",
+          "Más borradores con IA y acceso a la API"
+        ]
+      },
+      {
+        "name": "Business",
+        "who": "Equipos grandes que necesitan más control.",
+        "cta": "Elegir Business",
+        "lead": "Todo lo de Pro, y además",
+        "features": [
+          "Roles y equipos personalizados",
+          "Informes avanzados",
+          "Soporte prioritario con contacto asignado",
+          "Ayuda para migrar desde otras herramientas"
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "title": "VENDER",
+        "rows": [
+          "Contactos y oportunidades",
+          "Presupuestos con opciones",
+          "Contratos y firma electrónica",
+          "Embudos y campos personalizados"
+        ]
+      },
+      {
+        "title": "ENTREGAR",
+        "rows": [
+          "Proyectos, tareas e hitos",
+          "Aprobaciones del cliente en el portal",
+          "Control de horas y presupuestos",
+          "Solicitudes de cambio"
+        ]
+      },
+      {
+        "title": "COBRAR",
+        "rows": [
+          "Facturas y extractos",
+          "Recordatorios automáticos",
+          "Enlaces de pago",
+          "Cierre mensual para tu contable"
+        ]
+      },
+      {
+        "title": "WHATSAPP E IA",
+        "rows": [
+          "Envíos desde tu número de WhatsApp",
+          "Bandeja de WhatsApp compartida",
+          "Borradores con IA",
+          "Automatizaciones"
+        ]
+      },
+      {
+        "title": "CONTROL Y SOPORTE",
+        "rows": [
+          "Inicio de sesión en dos pasos y registro de auditoría",
+          "Roles",
+          "Acceso a la API",
+          "Soporte"
+        ]
+      }
+    ],
+    "extras": [
+      {
+        "t": "Tarifas de mensajes de WhatsApp",
+        "d": "Meta cobra una pequeña tarifa por algunos mensajes de empresa. Te la trasladamos a precio de coste, sin margen, y te mostramos el importe antes de enviar."
+      },
+      {
+        "t": "Comisiones por pago con tarjeta",
+        "d": "Tu proveedor de pagos cobra su comisión habitual cuando un cliente paga con tarjeta. Las transferencias no tienen comisión de CoconutOS."
+      },
+      {
+        "t": "Impuestos",
+        "d": "Los precios no incluyen impuestos. Añadimos el IVA o impuesto sobre ventas cuando la ley lo exige."
+      },
+      {
+        "t": "Nada más",
+        "d": "Sin cuota de alta, sin cargo por cliente, sin coste de almacenamiento en un uso normal y sin permanencia. Cancela cuando quieras."
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Mis clientes tienen que pagar o registrarse?",
+        "a": "No. Tus clientes abren los enlaces y usan el portal gratis, siempre. Inician sesión con un código de un solo uso que reciben por WhatsApp o correo."
+      },
+      {
+        "q": "¿Quién cuenta como persona?",
+        "a": "Cualquier miembro de tu equipo que inicie sesión en CoconutOS. Los freelancers que añadas a un proyecto solo cuentan mientras tengan acceso."
+      },
+      {
+        "q": "¿Qué pasa cuando termina la prueba?",
+        "a": "Elige un plan y sigue, o no hagas nada y pasarás a Free. No se borra nada; lo que supere los límites de Free queda en solo lectura."
+      },
+      {
+        "q": "¿Puedo cambiar de plan o cancelar?",
+        "a": "Sí, cuando quieras desde Ajustes. Las mejoras se aplican al momento; las bajadas de plan y cancelaciones, al final del periodo pagado."
+      },
+      {
+        "q": "¿Cómo pago?",
+        "a": "Con tarjeta, cada mes o cada año. Los equipos Business también pueden pagar el año por transferencia contra factura."
+      },
+      {
+        "q": "¿Puedo llevarme mis datos?",
+        "a": "Sí. Exporta todo a CSV o JSON cuando quieras, también en el plan Free. Si cierras tu cuenta, borramos tus datos en un plazo de 30 días."
+      }
+    ],
+    "meta": {
+      "title": "Precios",
+      "description": "Precios de CoconutOS: por persona de tu equipo, tus clientes nunca pagan. Planes Free, Starter, Pro y Business. Prueba Pro gratis durante 14 días, sin tarjeta."
+    }
+  }
+}

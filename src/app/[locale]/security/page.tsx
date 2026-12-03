@@ -1,0 +1,57 @@
+import { getTranslations } from 'next-intl/server';
+import { initPage, metadataFor, type LocaleParams } from '@/lib/page';
+import { Breadcrumbs } from '@/lib/breadcrumbs';
+import { PageShell } from '@/components/layout/PageShell';
+import { PageHero } from '@/components/sections/PageHero';
+import { SectionHeader, Split } from '@/components/sections/SectionHeader';
+import { FeatureGrid, type Feature } from '@/components/sections/FeatureGrid';
+import { Panel } from '@/components/ui/Card';
+import { Heading } from '@/components/ui/Heading';
+import { Section } from '@/components/ui/Section';
+
+export const generateMetadata = metadataFor('security', 'Security');
+
+export default async function SecurityPage({ params }: LocaleParams) {
+  const { locale, cl } = await initPage(params, 'security');
+  const t = await getTranslations({ locale: cl, namespace: 'Security' });
+  return (
+    <PageShell locale={locale} contentLang={cl} closing={t('closing')}>
+      <Breadcrumbs locale={locale} trail={[{ name: t('meta.title'), path: '/security' }]} />
+      <PageHero eyebrow={t('eyebrow')} title={t('h1')} lead={t('lead')} />
+      <Section labelledBy="s-how" inner="flex flex-col gap-8 lg:gap-14">
+        <SectionHeader id="s-how" eyebrow={t('practice.eyebrow')} title={t('practice.h2')} />
+        <FeatureGrid items={t.raw('practice.items') as Feature[]} cols={3} />
+      </Section>
+      <Section tone="sand" labelledBy="s-ai">
+        <Split>
+          <SectionHeader id="s-ai" eyebrow={t('ai.eyebrow')} title={t('ai.h2')} lead={t('ai.lead')} />
+          <FeatureGrid items={t.raw('ai.items') as Feature[]} cols={2} />
+        </Split>
+      </Section>
+      <Section labelledBy="s-yours">
+        <Split>
+          <SectionHeader id="s-yours" eyebrow={t('yours.eyebrow')} title={t('yours.h2')} />
+          <FeatureGrid items={t.raw('yours.items') as Feature[]} cols={2} numbered={false} />
+        </Split>
+      </Section>
+      <Section space="top-none" labelledBy="s-not" inner="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:gap-6">
+        <Panel>
+          <Heading id="s-not" size="h3">
+            {t('notClaimed.h2')}
+          </Heading>
+          <p className="t-body m-0 text-base text-ink-2">{t('notClaimed.body')}</p>
+        </Panel>
+        <Panel tone="dark">
+          <Heading size="h3">{t('report.h2')}</Heading>
+          <p className="t-body m-0 text-base text-on-dark">
+            {t('report.pre')}
+            <a href={`mailto:${t('report.email')}`} className="font-semibold text-lime">
+              {t('report.email')}
+            </a>
+            {t('report.post')}
+          </p>
+        </Panel>
+      </Section>
+    </PageShell>
+  );
+}

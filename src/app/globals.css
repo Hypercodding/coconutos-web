@@ -1,0 +1,251 @@
+@import 'tailwindcss';
+
+/* Design tokens (from the design's common.py and component files). */
+@theme {
+  --color-lime: #c8f04a;
+  --color-lime-soft: #eef6dc;
+  --color-lime-faint: #fafcf3;
+  --color-lime-wash: #f6faeb;
+  --color-lime-line: #d6e6b5;
+  --color-lime-mid: #b5d27a;
+  --color-ink: #121a16;
+  --color-ink-2: #3b4541;
+  --color-muted: #5a645f;
+  --color-muted-2: #5b6660;
+  --color-olive: #3f6212;
+  --color-error: #b42318;
+  --color-error-soft: #fef3f2;
+  --color-warn: #b45309;
+  --color-warn-ink: #92400e;
+  --color-warn-soft: #fef3e2;
+  --color-info: #1d4ed8;
+  --color-info-soft: #e8effd;
+  --color-ai: #6d28d9;
+  --color-ai-soft: #fbf9ff;
+  --color-ai-line: #e2d6fb;
+  --color-paper: #ffffff;
+  --color-sand: #f3f4f2;
+  --color-sand-2: #f6f7f5;
+  --color-line: #e6e8e4;
+  --color-line-2: #daddd7;
+  --color-line-3: #cdd2cc;
+  --color-line-soft: #eef0ec;
+  --color-on-dark: #c9d1cc;
+  --color-wa-bg: #efeae2;
+  --color-wa-out: #d9fdd3;
+
+  --font-sans: var(--font-plex), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), ui-monospace, monospace;
+  --font-ui: var(--font-inter), var(--font-plex), ui-sans-serif, system-ui, sans-serif;
+
+  --breakpoint-xl: 1280px;
+
+  --text-eyebrow: 13px;
+  --text-display: 84px;
+  --text-h1: 72px;
+  --text-h2: 44px;
+
+  --animate-fade-in: fade-in 200ms ease-out both;
+  --container-page: 1440px;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 104px;
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  body {
+    @apply bg-paper text-ink font-sans antialiased;
+  }
+  /* Arabic: IBM Plex Sans Arabic, letter spacing 0, taller lines. */
+  html[lang='ar'] body {
+    font-family: var(--font-plex-arabic), var(--font-plex), ui-sans-serif, system-ui, sans-serif;
+  }
+  /* Urdu: Noto Nastaliq Urdu is tall, so lines get more room. */
+  html[lang='ur'] body {
+    font-family: var(--font-nastaliq), var(--font-plex-arabic), serif;
+  }
+  /* English content inside an rtl page (untranslated pages) goes back to Plex Sans. */
+  [lang='en'] {
+    font-family: var(--font-plex), ui-sans-serif, system-ui, sans-serif;
+  }
+  a {
+    color: inherit;
+  }
+  /* 3 px focus ring with a 3 px gap; lime on dark sections. Only on keyboard focus. */
+  :focus-visible {
+    outline: 3px solid var(--color-ink);
+    outline-offset: 3px;
+  }
+  [data-dark] :focus-visible {
+    outline-color: var(--color-lime);
+  }
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline-offset: 0;
+    border-color: var(--color-ink);
+  }
+  [id] {
+    scroll-margin-top: 104px;
+  }
+}
+
+@layer components {
+  /* Headline rhythm switches with the script: tight for Latin, 0 tracking and taller for Arabic/Urdu. */
+  .t-display,
+  .t-h1,
+  .t-h2 {
+    font-weight: 600;
+    letter-spacing: -0.04em;
+    line-height: 1.02;
+  }
+  .t-h2 {
+    letter-spacing: -0.03em;
+    line-height: 1.08;
+  }
+  :lang(ar) .t-display,
+  :lang(ar) .t-h1,
+  :lang(ar) .t-h2,
+  :lang(ur) .t-display,
+  :lang(ur) .t-h1,
+  :lang(ur) .t-h2 {
+    letter-spacing: 0;
+    line-height: 1.35;
+  }
+  :lang(ur) .t-display,
+  :lang(ur) .t-h1,
+  :lang(ur) .t-h2 {
+    line-height: 1.9;
+  }
+  .t-body {
+    line-height: 1.55;
+  }
+  :lang(ar) .t-body {
+    line-height: 1.75;
+  }
+  :lang(ur) .t-body {
+    line-height: 2.1;
+  }
+  .t-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    color: var(--color-muted);
+  }
+  :lang(ar) .t-eyebrow,
+  :lang(ur) .t-eyebrow {
+    font-family: inherit;
+    letter-spacing: 0;
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Home hero "three moments": the quote moves sent → viewed → accepted, the invoice due → paid. */
+@keyframes s-out {
+  0%,
+  96% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes s-mid {
+  0%,
+  48% {
+    opacity: 0;
+  }
+  52%,
+  96% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes s-in {
+  0%,
+  96% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes s-rise {
+  0%,
+  94% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-anim='q-sent'] {
+    animation: s-out 1.6s linear both;
+  }
+  [data-anim='q-viewed'] {
+    animation: s-mid 3.2s linear both;
+  }
+  [data-anim='q-acc'] {
+    animation: s-in 3.2s linear both;
+  }
+  [data-anim='i-due'] {
+    animation: s-out 4.6s linear both;
+  }
+  [data-anim='i-paid'] {
+    animation: s-in 4.6s linear both;
+  }
+  [data-anim='i-rcpt'] {
+    animation: s-rise 4.9s ease-out both;
+  }
+}
+/* Without motion (or before the animation), transient states stay hidden and final states show. */
+[data-anim='q-sent'],
+[data-anim='q-viewed'],
+[data-anim='i-due'] {
+  opacity: 0;
+}

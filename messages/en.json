@@ -1,0 +1,1857 @@
+{
+  "Nav": {
+    "skip": "Skip to main content",
+    "home": "CoconutOS home",
+    "product": "Product",
+    "productPages": "Product pages",
+    "pricing": "Pricing",
+    "security": "Security",
+    "partners": "Design partners",
+    "contact": "Contact",
+    "signin": "Sign in",
+    "start": "Start free",
+    "how": "How it works",
+    "howD": "Lead to paid invoice, step by step.",
+    "wa": "WhatsApp",
+    "waD": "Send quotes, invoices and updates where clients already reply.",
+    "portal": "Client portal",
+    "portalD": "One link per client. Approvals, files and invoices, no password.",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "blog": "Blog",
+    "mainNav": "Main"
+  },
+  "Footer": {
+    "lead": "Built by the team behind Coconut Studio, who run their own client work on CoconutOS. Private beta February to March 2027, public launch April 2027.",
+    "founders": "Founders",
+    "r1": "Founder and CEO",
+    "r2": "Co-founder and CTO",
+    "r3": "Co-founder",
+    "chat": "Chat with us on WhatsApp",
+    "tag": "Client work, from the first message to the final payment.",
+    "company": "Company",
+    "trust": "Trust",
+    "help": "Help",
+    "careers": "Careers",
+    "privacy": "Privacy",
+    "dpa": "Data processing",
+    "a11y": "Accessibility",
+    "helpc": "Help centre",
+    "getting": "Getting started",
+    "excel": "Import from Excel",
+    "terms": "Terms",
+    "status": "System status",
+    "close": "Start with your next client.",
+    "legal": "Legal",
+    "blog": "Blog",
+    "cookieSettings": "Cookie settings",
+    "contact": "Contact",
+    "product": "Product",
+    "how": "How it works",
+    "wa": "WhatsApp",
+    "portal": "Client portal",
+    "pricing": "Pricing",
+    "partners": "Design partners",
+    "security": "Security",
+    "start": "Start free",
+    "home": "CoconutOS home",
+    "language": "Language",
+    "footerLabel": "Footer"
+  },
+  "Languages": {
+    "en": "English",
+    "ar": "العربية",
+    "ur": "اردو",
+    "es": "Español",
+    "fr": "Français"
+  },
+  "Consent": {
+    "title": "Cookies on coconutos.com",
+    "body": "We use analytics cookies to see which pages help people, only if you agree. The site works the same either way.",
+    "accept": "Accept all",
+    "reject": "Reject all",
+    "settings": "Settings",
+    "save": "Save choices",
+    "necessary": "Necessary",
+    "necessaryD": "Keep the site working and remember this choice. Always on.",
+    "analytics": "Analytics",
+    "analyticsD": "Google Analytics counts visits and pages, without ads.",
+    "ads": "Advertising",
+    "adsD": "Lets ad platforms measure our campaigns. Off unless you turn it on.",
+    "alwaysOn": "Always on",
+    "close": "Close"
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "h1": "This page is not here.",
+    "lead": "The link may be old, or the address may have a typo. Try one of these instead.",
+    "home": "Go to the home page"
+  },
+  "Site": {
+    "name": "CoconutOS",
+    "tagline": "Client work, from the first message to the final payment.",
+    "description": "CoconutOS keeps every lead, quote, contract, project and invoice in one place, and sends them to clients as one-tap WhatsApp links. Clients never need an account.",
+    "founders": [
+      {
+        "name": "Tahir Bhatti",
+        "initials": "TB",
+        "role": "Founder and CEO"
+      },
+      {
+        "name": "Muhammad Hammad",
+        "initials": "MH",
+        "role": "Co-founder and CTO"
+      },
+      {
+        "name": "Khaleeq Marth",
+        "initials": "KM",
+        "role": "Co-founder"
+      }
+    ],
+    "breadcrumbHome": "Home",
+    "skipLabel": "Skip to main content",
+    "productScreenNote": "Sample data from Coconut Studio, who run their own client work on CoconutOS."
+  },
+  "Home": {
+    "meta": {
+      "title": "CoconutOS: send the quote on WhatsApp, get paid on time",
+      "description": "CoconutOS keeps every lead, quote, contract, project and invoice in one place, and sends them to clients as one-tap WhatsApp links. Clients never need an account."
+    },
+    "hero": {
+      "audience": "For agencies, studios and consultancies of 2 to 50 people",
+      "h1a": "Send the quote on WhatsApp.",
+      "h1b": "Get paid on time.",
+      "lead": "CoconutOS keeps every lead, quote, contract, project and invoice in one place, and sends them to clients as one-tap WhatsApp links. Clients never need an account.",
+      "start": "Start free",
+      "chat": "Chat with us on WhatsApp",
+      "note": "14-day Pro trial · no card · we reply within 2 working hours"
+    },
+    "moments": {
+      "label": "One deal, three moments",
+      "sample": "Sample data from Coconut Studio, who run their own client work on CoconutOS.",
+      "m1": {
+        "meta": "1 · MON 10:12 → WED 17:05",
+        "title": "The enquiry and the quote, in WhatsApp",
+        "phoneLabel": "WhatsApp chat between Faisal Qureshi of Margalla Properties and Ayesha at Coconut Studio: an enquiry, a quote sent as a link, and the quote accepted.",
+        "contact": "Faisal Qureshi",
+        "company": "Margalla Properties",
+        "time": "9:41",
+        "message": "Message",
+        "chat": [
+          {
+            "type": "day",
+            "text": "Monday"
+          },
+          {
+            "type": "in",
+            "text": "Hi. Can you redesign our property website? Around 140 listings.",
+            "time": "10:12"
+          },
+          {
+            "type": "out",
+            "text": "Hi Faisal, Ayesha here. Could we talk for 20 minutes tomorrow at 3?",
+            "time": "10:20 ✓✓"
+          },
+          {
+            "type": "day",
+            "text": "Wednesday"
+          },
+          {
+            "type": "quote",
+            "title": "Your quote is ready",
+            "pre": "Website redesign, version 2: ",
+            "amount": "PKR 2,146,000",
+            "post": " including sales tax. Valid until 15 Dec.",
+            "time": "17:05 ✓✓",
+            "cta": "View quote"
+          },
+          {
+            "type": "day",
+            "text": "Thursday"
+          },
+          {
+            "type": "in",
+            "text": "All clear with the team. Accepting now.",
+            "time": "10:42"
+          },
+          {
+            "type": "accepted",
+            "title": "Quote accepted, thank you",
+            "text": "Deposit invoice INV-0161: PKR 858,400.",
+            "time": "10:44 ✓✓"
+          }
+        ]
+      },
+      "m2": {
+        "meta": "2 · THU 10:44",
+        "title": "Accepted on his phone, no account needed",
+        "docLabel": "Quote Q-0087",
+        "studio": "Coconut Studio",
+        "quoteNo": "Quote Q-0087 · v2",
+        "valid": "valid until 15 Dec 2026",
+        "forA": "For Margalla Properties (Pvt) Ltd",
+        "forB": "Attn. Faisal Qureshi, Director",
+        "lines": [
+          {
+            "n": "UX research and sitemap",
+            "a": "250,000"
+          },
+          {
+            "n": "UI design, 12 page templates",
+            "a": "420,000"
+          },
+          {
+            "n": "Next.js build and editor",
+            "a": "900,000"
+          },
+          {
+            "n": "Search set-up",
+            "a": "130,000"
+          },
+          {
+            "n": "Content migration",
+            "a": "150,000"
+          }
+        ],
+        "tax": "Sales tax 16%",
+        "taxAmt": "296,000",
+        "total": "Total",
+        "totalAmt": "PKR 2,146,000",
+        "schedule": "40% deposit on acceptance · 30% after design · 30% at launch",
+        "accepted": "Accepted · Thu 10:44",
+        "acceptedBy": "Faisal Qureshi, Director · confirmed with a code sent to his WhatsApp",
+        "mobileHead": "Quote Q-0087 · v2 · Margalla Properties",
+        "mobileBy": "Faisal Qureshi, confirmed with a WhatsApp code",
+        "sentState": "Sent on WhatsApp · Wed 17:05",
+        "viewedA": "Viewed 3 times",
+        "viewedB": " · last Thu 10:41"
+      },
+      "m3": {
+        "meta": "3 · FRI 09:20",
+        "title": "Deposit paid, matched by itself",
+        "docLabel": "Invoice INV-0161",
+        "kind": "Sales tax invoice",
+        "no": "INV-0161 · NTN 1234567-8",
+        "paid": "Paid",
+        "billA": "Bill to Margalla Properties (Pvt) Ltd",
+        "billB": "Deposit for quote Q-0087 · contract C-0036",
+        "line": "Deposit, 40% of PKR 1,850,000",
+        "lineAmt": "740,000",
+        "tax": "Sales tax 16%",
+        "taxAmt": "118,400",
+        "total": "Total",
+        "totalAmt": "PKR 858,400",
+        "howPay": "How to pay",
+        "payWays": "Card · bank transfer · local payment apps",
+        "rcptHead": "BANK TRANSFER · RECEIVED",
+        "rcptTime": "FRI 09:20",
+        "rcptAmt": "PKR 858,400",
+        "rcptFrom": "From Margalla Properties to Coconut Studio",
+        "matched": "Matched to INV-0161 · reminders stopped",
+        "due": "Due 18 Dec"
+      }
+    },
+    "life": {
+      "h2": "Every client, from the first message to the final payment, in one record.",
+      "lead": "No copying between WhatsApp, Excel and Word. Each step starts from the one before it, so nothing is typed twice and nothing gets lost.",
+      "tabsLabel": "Stages",
+      "stages": [
+        {
+          "key": "lead",
+          "n": "01",
+          "t": "Lead",
+          "d": "A WhatsApp message or website form becomes a lead by itself, with the details filled in for you to check.",
+          "note": "Faisal's first message on Monday became lead L-0418 in seconds."
+        },
+        {
+          "key": "quote",
+          "n": "02",
+          "t": "Quote",
+          "d": "Price from your own list, add optional items, and tax is worked out. Send it as a link; see each time it is opened.",
+          "note": "Version 2 added content migration after Faisal asked on WhatsApp."
+        },
+        {
+          "key": "contract",
+          "n": "03",
+          "t": "Contract",
+          "d": "Drafted from the accepted quote with your own template. The client signs on their phone with a code.",
+          "note": "Faisal signed 8 minutes after accepting. Ayesha countersigns from Today."
+        },
+        {
+          "key": "project",
+          "n": "04",
+          "t": "Project",
+          "d": "Milestones and tasks come from the quote. The client approves designs in their portal.",
+          "note": "Seven of twelve page designs are already approved."
+        },
+        {
+          "key": "invoice",
+          "n": "05",
+          "t": "Invoice and payment",
+          "d": "Invoices follow the payment schedule, with polite reminders that stop the moment the client pays.",
+          "note": "The 40% deposit arrived the next morning and matched itself."
+        },
+        {
+          "key": "support",
+          "n": "06",
+          "t": "Support",
+          "d": "Requests come in from the portal or WhatsApp, with a reply-time target that respects your working hours.",
+          "note": "An extra Urdu page became a paid change request, not free work."
+        }
+      ]
+    },
+    "local": {
+      "h2": "Built for how client work actually happens.",
+      "lead": "Clients reply on WhatsApp. Money arrives by card, bank transfer or local payment apps. Tax lines differ by country. CoconutOS handles all of it from day one.",
+      "facts": [
+        {
+          "k": "WHATSAPP",
+          "v": "Your own business number"
+        },
+        {
+          "k": "LANGUAGES",
+          "v": "Drafts in your client's language"
+        },
+        {
+          "k": "CURRENCIES",
+          "v": "Any currency, tax set per country"
+        },
+        {
+          "k": "WORKING HOURS",
+          "v": "Your hours and holidays respected"
+        }
+      ],
+      "send": {
+        "label": "Sending a quote on WhatsApp",
+        "title": "Send Q-0087 to Faisal on WhatsApp",
+        "from": "From +92 51 111 262 668, Coconut Studio's own business number",
+        "langLabel": "Language",
+        "english": "English",
+        "other": "Other languages",
+        "draftLabel": "AI draft · read it, then send",
+        "draft": "Hi Faisal, the updated quote for your website redesign is ready: PKR 2,146,000 including sales tax, with content migration added. It is valid until 15 December.",
+        "send": "Send on WhatsApp",
+        "edit": "Edit",
+        "receivesTitle": "What Faisal receives",
+        "receives": [
+          "A message from Meta-approved template \"quote_ready\", so it arrives even outside the 24-hour chat window.",
+          "One button, \"View quote\", opens Q-0087 on his phone. No app, no password.",
+          "Every open and reply is saved on the deal."
+        ]
+      },
+      "ledger": {
+        "label": "Tax and payments by country",
+        "hCur": "CURRENCY",
+        "hTax": "TAX ON INVOICE",
+        "hPay": "CLIENTS PAY BY",
+        "payPrefix": "Clients pay by",
+        "rows": [
+          {
+            "flag": "US",
+            "cur": "USD",
+            "tax": "Sales tax as set",
+            "ids": "Tax ID printed",
+            "pay": "Card through Stripe, or bank transfer"
+          },
+          {
+            "flag": "GB",
+            "cur": "GBP",
+            "tax": "VAT 20%",
+            "ids": "VAT number printed",
+            "pay": "Card, or bank transfer"
+          },
+          {
+            "flag": "AE",
+            "cur": "AED",
+            "tax": "VAT 5%",
+            "ids": "TRN printed",
+            "pay": "Card, or bank transfer"
+          },
+          {
+            "flag": "PK",
+            "cur": "PKR",
+            "tax": "Sales tax 16%",
+            "ids": "NTN and STRN printed",
+            "pay": "Raast, bank transfer or local wallets"
+          }
+        ]
+      },
+      "matched": {
+        "label": "Payment matched",
+        "title": "Payment receipt matched to INV-0161",
+        "sub": "PKR 858,400 from Margalla Properties · Fri 09:20 · confirmed by Nadia, Finance"
+      }
+    },
+    "tiles": {
+      "h2": "One workspace instead of six tools and a spreadsheet.",
+      "lead": "Each part does one job well and shares the same client record. Open any tile to see what it does.",
+      "close": "Close",
+      "more": "More about",
+      "items": [
+        {
+          "key": "quote",
+          "title": "Quotes and contracts",
+          "line": "Price from your own list, send a link, get it accepted and signed on a phone.",
+          "ui": [
+            [
+              "Q-0087 · Website redesign",
+              "PKR 2,146,000",
+              ""
+            ],
+            [
+              "Viewed",
+              "3 times",
+              "info"
+            ],
+            [
+              "Contract C-0036",
+              "Signed",
+              "ok"
+            ]
+          ],
+          "points": [
+            "Optional items the client can tick, with tax worked out for each country.",
+            "Versions kept: see exactly what changed between v1 and v2.",
+            "E-signature with a one-time code; contract drafted from the accepted quote."
+          ],
+          "span": 2
+        },
+        {
+          "key": "portal",
+          "title": "Client portal",
+          "line": "One link per client: approvals, files, invoices and requests.",
+          "ui": [
+            [
+              "Needs you",
+              "2 approvals",
+              "warn"
+            ],
+            [
+              "Invoices",
+              "Nothing due",
+              ""
+            ],
+            [
+              "Sign-in",
+              "Code, no password",
+              ""
+            ]
+          ],
+          "points": [
+            "Clients never create an account; a code by WhatsApp or email signs them in.",
+            "Approve designs, ask for changes, pay invoices, raise a request.",
+            "Your logo and colours; free for every client."
+          ],
+          "span": 1
+        },
+        {
+          "key": "projects",
+          "title": "Projects and tasks",
+          "line": "Milestones and tasks come straight from the accepted quote.",
+          "ui": [
+            [
+              "Design, 12 templates",
+              "7 approved",
+              ""
+            ],
+            [
+              "Build",
+              "Starts 4 Jan",
+              ""
+            ],
+            [
+              "Health",
+              "On track",
+              "ok"
+            ]
+          ],
+          "points": [
+            "Board, list and calendar views, with client approvals built in.",
+            "Change requests priced and approved before work starts.",
+            "Workload view warns when someone is over 100%."
+          ],
+          "span": 1
+        },
+        {
+          "key": "invoices",
+          "title": "Invoices and reminders",
+          "line": "Invoices follow the payment schedule and chase themselves, politely.",
+          "ui": [
+            [
+              "Reminders",
+              "−3, 0, +3, +7, +14 days",
+              ""
+            ],
+            [
+              "INV-0161",
+              "Paid",
+              "ok"
+            ],
+            [
+              "Next",
+              "INV-0172 after design",
+              ""
+            ]
+          ],
+          "points": [
+            "Card, bank transfer and local payment apps, with receipt matching.",
+            "Reminders stop the moment the client pays.",
+            "Statements, receivables by age, and month close for your accountant."
+          ],
+          "span": 1
+        },
+        {
+          "key": "time",
+          "title": "Time and budgets",
+          "line": "Know which projects make money while there is still time to act.",
+          "ui": [
+            [
+              "Crescent website",
+              "186 of 320 h",
+              ""
+            ],
+            [
+              "Budget used",
+              "58%",
+              ""
+            ],
+            [
+              "Margin so far",
+              "31%",
+              "warn"
+            ]
+          ],
+          "points": [
+            "Log time from the task, the timer or the phone.",
+            "Budget warnings at 75% and 100%.",
+            "Unbilled hours turn into an invoice in two clicks."
+          ],
+          "span": 1
+        },
+        {
+          "key": "support",
+          "title": "Support",
+          "line": "Client requests from the portal or WhatsApp, with reply-time targets.",
+          "ui": [
+            [
+              "First reply",
+              "1 h 12 min",
+              ""
+            ],
+            [
+              "Target",
+              "4 working hours",
+              ""
+            ],
+            [
+              "Open",
+              "7 tickets",
+              ""
+            ]
+          ],
+          "points": [
+            "Targets count only your working hours and holidays.",
+            "A request can become a priced change request.",
+            "Every ticket sits on the client's record."
+          ],
+          "span": 3
+        }
+      ]
+    },
+    "ai": {
+      "h2": "AI writes the first draft. A person always presses Send.",
+      "lead": "Follow-ups, quote descriptions, payment reminders and a 07:30 summary of your day, drafted from your own records.",
+      "rules": [
+        {
+          "n": "01",
+          "t": "Nothing reaches a client until someone on your team presses Send."
+        },
+        {
+          "n": "02",
+          "t": "AI only sees what the signed-in person is allowed to see."
+        },
+        {
+          "n": "03",
+          "t": "Every drafted message is marked, with who sent it and when."
+        }
+      ],
+      "card": {
+        "label": "An AI-drafted follow-up",
+        "title": "Annual SEO retainer · Crescent Clinics",
+        "sub": "Quote sent 9 days ago · no reply · owner Sara Javed",
+        "badge": "Quiet 9 days",
+        "draftLabel": "AI draft · check before sending",
+        "draft": "Hi Dr. Sana, just checking the SEO proposal reached you. Happy to walk through the monthly plan in a short call this week, or adjust the scope if the timing isn't right.",
+        "source": "Written from: the quote, your last two messages, Sara's notes",
+        "send": "Send on WhatsApp",
+        "edit": "Edit",
+        "rewrite": "Rewrite shorter"
+      }
+    },
+    "security": {
+      "h2": "Your clients' data, handled plainly.",
+      "lead": "What we do today, in plain words. No badges we haven't earned yet.",
+      "items": [
+        {
+          "n": "01",
+          "t": "Each workspace kept apart",
+          "d": "Your data is separated from every other company's at the database level."
+        },
+        {
+          "n": "02",
+          "t": "Encrypted",
+          "d": "In transit and at rest, including files and backups."
+        },
+        {
+          "n": "03",
+          "t": "Two-step sign-in",
+          "d": "Required for owners and finance; available to everyone."
+        },
+        {
+          "n": "04",
+          "t": "Roles and an audit log",
+          "d": "Decide who sees money and margins; every change is recorded."
+        },
+        {
+          "n": "05",
+          "t": "Daily backups",
+          "d": "Point-in-time recovery, with a restore tested every month."
+        },
+        {
+          "n": "06",
+          "t": "Our staff stay out",
+          "d": "We can only look inside your workspace if you allow it, for a set time, and it is logged."
+        }
+      ],
+      "note": "Not claimed yet: security certifications. We will say so here when we have them."
+    },
+    "pricing": {
+      "h2": "Per person on your team. Clients never pay.",
+      "currency": "Currency",
+      "trial": "14-day trial",
+      "free": "free for ever",
+      "per": "per person / month",
+      "plans": [
+        {
+          "name": "Free",
+          "who": "Two people trying it out.",
+          "features": [
+            "2 people, 10 active clients",
+            "Quotes, invoices, portal",
+            "Basic AI drafts"
+          ]
+        },
+        {
+          "name": "Starter",
+          "who": "A small team getting organised.",
+          "features": [
+            "Leads, deals and projects",
+            "WhatsApp sending",
+            "Reminders"
+          ]
+        },
+        {
+          "name": "Pro",
+          "who": "Most teams. Everything above, plus:",
+          "features": [
+            "Automations and payment links",
+            "Custom pipelines and fields",
+            "More AI, API access"
+          ]
+        },
+        {
+          "name": "Business",
+          "who": "Larger teams with more control.",
+          "features": [
+            "Custom roles and teams",
+            "Advanced reports",
+            "Priority support"
+          ]
+        }
+      ],
+      "foot": "Prices per person on your team, per month. Clients use the portal free, always. Pay yearly and get two months free. No card needed to start.",
+      "seeAll": "See full pricing"
+    },
+    "closing": "Start with your next client."
+  },
+  "Stage": {
+    "crumbBase": "coconutstudio.coconutos.com / ",
+    "crumbs": {
+      "lead": "Leads / L-0418 Faisal Qureshi",
+      "quote": "Deals / Margalla Properties / Q-0087",
+      "contract": "Deals / Margalla Properties / C-0036",
+      "project": "Projects / P-0058 Margalla Properties website",
+      "invoice": "Invoices / INV-0161",
+      "support": "Tickets / T-0318"
+    },
+    "screenLabel": "Example CoconutOS screen: {stage}",
+    "lead": {
+      "name": "Faisal Qureshi",
+      "role": "Director · Margalla Properties",
+      "msg": "Hi. Can you redesign our property website? Around 140 listings.",
+      "msgMeta": "WhatsApp · Mon 10:12",
+      "auto": "Became lead L-0418 automatically · first reply in 8 min",
+      "filled": "Filled from the message · check and edit",
+      "fields": [
+        {
+          "k": "Need",
+          "v": "Website redesign"
+        },
+        {
+          "k": "Size",
+          "v": "About 140 listings"
+        },
+        {
+          "k": "Budget",
+          "v": "Not said yet"
+        },
+        {
+          "k": "Owner",
+          "v": "Ayesha Khan"
+        }
+      ],
+      "convert": "Convert to deal"
+    },
+    "quote": {
+      "title": "Website redesign · version 2",
+      "sub": "Q-0087 · Margalla Properties · valid until 15 Dec",
+      "viewed": "Viewed 3 times",
+      "lines": [
+        {
+          "n": "UX research and sitemap",
+          "a": "250,000"
+        },
+        {
+          "n": "UI design, 12 page templates",
+          "a": "420,000"
+        },
+        {
+          "n": "Next.js build and editor",
+          "a": "900,000"
+        },
+        {
+          "n": "Search set-up",
+          "a": "130,000"
+        },
+        {
+          "n": "Content migration · added in v2",
+          "a": "150,000"
+        }
+      ],
+      "tax": "Sales tax 16%",
+      "taxAmt": "296,000",
+      "total": "Total",
+      "totalAmt": "PKR 2,146,000",
+      "schedule": "Deposit 40% on acceptance · 30% after design · 30% at launch",
+      "send": "Send on WhatsApp"
+    },
+    "contract": {
+      "title": "C-0036 · Website redesign agreement",
+      "sub": "Drafted from Q-0087 v2 · your template, filled in",
+      "signers": [
+        {
+          "who": "Faisal Qureshi, Margalla Properties",
+          "how": "Signed on his phone with a code sent to WhatsApp · Thu 10:52",
+          "state": "Signed",
+          "done": true
+        },
+        {
+          "who": "Ayesha Khan, Coconut Studio",
+          "how": "Countersign from Today or the WhatsApp alert",
+          "state": "Your turn",
+          "done": false
+        }
+      ],
+      "after": "When both have signed: project P-0058 is created and deposit invoice INV-0161 goes out."
+    },
+    "project": {
+      "title": "P-0058 · Margalla Properties website",
+      "sub": "Sara Javed (PM) · Hamza Ali · launch 12 Feb 2027",
+      "badge": "On track",
+      "milestones": [
+        {
+          "name": "Discovery and sitemap",
+          "note": "Done · approved by Faisal",
+          "pct": 100
+        },
+        {
+          "name": "Design, 12 templates",
+          "note": "7 of 12 approved",
+          "pct": 58
+        },
+        {
+          "name": "Build and content migration",
+          "note": "Starts 4 Jan",
+          "pct": 0
+        },
+        {
+          "name": "Launch",
+          "note": "12 Feb 2027",
+          "pct": 0
+        }
+      ]
+    },
+    "invoice": {
+      "title": "INV-0161 · Deposit 40%",
+      "sub": "Margalla Properties · sales tax invoice",
+      "badge": "Paid",
+      "line": "40% of PKR 1,850,000",
+      "lineAmt": "740,000",
+      "tax": "Sales tax 16%",
+      "taxAmt": "118,400",
+      "total": "Total",
+      "totalAmt": "PKR 858,400",
+      "paidTitle": "Paid by bank transfer · Fri 09:20",
+      "paidSub": "Receipt matched to this invoice; Nadia confirmed at 09:31.",
+      "remTitle": "Reminders",
+      "reminders": [
+        {
+          "d": "−3 days",
+          "s": "Cancelled"
+        },
+        {
+          "d": "Due date",
+          "s": "Cancelled"
+        },
+        {
+          "d": "+3 days",
+          "s": "Cancelled"
+        },
+        {
+          "d": "+7 days",
+          "s": "Cancelled"
+        },
+        {
+          "d": "+14 days",
+          "s": "Cancelled"
+        }
+      ],
+      "stopped": "Stopped the moment it was paid."
+    },
+    "support": {
+      "title": "T-0318 · Can we add an Urdu page?",
+      "sub": "From Faisal in the client portal · linked to P-0058",
+      "badge": "Replied in 1 h 12 min",
+      "target": "First reply within 4 working hours",
+      "targetNote": "Counts only your working hours",
+      "who": "Sara Javed:",
+      "reply": "Yes. It's a change to the agreed scope, so I've sent change request CR-014 for PKR 95,000 to approve in your portal."
+    }
+  },
+  "How": {
+    "meta": {
+      "title": "How it works",
+      "description": "Six steps every client goes through, in one place: lead, quote, contract, project, invoice and support. Each step hands its details to the next."
+    },
+    "eyebrow": "HOW IT WORKS",
+    "h1": "From the first message to the final payment.",
+    "lead": "Six steps every client goes through, in one place. Each step hands its details to the next, so nobody types the same thing twice and clients only ever get a link.",
+    "jump": "Jump to a step",
+    "of": "/ 06",
+    "clientSees": "The client sees:",
+    "stages": [
+      {
+        "key": "lead",
+        "n": "01",
+        "short": "Lead",
+        "t": "Every enquiry lands in one list.",
+        "d": "WhatsApp messages, website forms and ad leads arrive in the same place, with the source recorded. AI scores each one and suggests who should reply.",
+        "points": [
+          "Reply-time targets, so nobody waits a day for an answer.",
+          "Duplicates spotted and merged.",
+          "Turn a lead into a client and a deal in one step."
+        ],
+        "client": "A quick reply on WhatsApp, from a person, not a bot."
+      },
+      {
+        "key": "quote",
+        "n": "02",
+        "short": "Quote",
+        "t": "Quotes priced from your own list.",
+        "d": "Pick services from your catalogue, add optional items, and let tax work itself out. Send it as a link the client can open on any phone.",
+        "points": [
+          "See when the client opens it, and how often.",
+          "Versions kept, so you can see what changed.",
+          "Discounts above your limit go to a manager first."
+        ],
+        "client": "A clean quote they can accept with one tap."
+      },
+      {
+        "key": "contract",
+        "n": "03",
+        "short": "Contract",
+        "t": "The contract writes itself from the accepted quote.",
+        "d": "Your template, filled in with the scope, price and payment schedule from the quote. The client signs on their phone with a one-time code.",
+        "points": [
+          "Both sides get a signed PDF.",
+          "Reminders if it is not signed in three days.",
+          "Change the template once, use it everywhere."
+        ],
+        "client": "One link to read and sign. No printing, no scanning."
+      },
+      {
+        "key": "project",
+        "n": "04",
+        "short": "Project",
+        "t": "The project is planned before work starts.",
+        "d": "Milestones and tasks come straight from the quote. Clients approve work in the portal, and changes are priced before anyone does them.",
+        "points": [
+          "Board, list and calendar views.",
+          "Workload warns when someone is over 100%.",
+          "Budgets in hours, with a warning at 75%."
+        ],
+        "client": "Progress updates and approvals in their portal."
+      },
+      {
+        "key": "invoice",
+        "n": "05",
+        "short": "Invoice",
+        "t": "Invoices go out on time and chase themselves.",
+        "d": "Invoices follow the payment schedule from the contract. Polite reminders go out before and after the due date, and stop the moment the client pays.",
+        "points": [
+          "Card, bank transfer and local payment apps.",
+          "Payments matched to the right invoice.",
+          "Month close and statements for your accountant."
+        ],
+        "client": "An invoice they can pay in under a minute."
+      },
+      {
+        "key": "support",
+        "n": "06",
+        "short": "Support",
+        "t": "After the project, clients still get answers.",
+        "d": "Requests from the portal or WhatsApp become tickets with reply-time targets that count only your working hours.",
+        "points": [
+          "A request can become a priced change.",
+          "Every ticket sits on the client record.",
+          "See who is waiting longest at a glance."
+        ],
+        "client": "A reply they can track, not a message lost in a group chat."
+      }
+    ],
+    "setup": {
+      "eyebrow": "GETTING STARTED",
+      "h2": "Set up in an afternoon.",
+      "lead": "No consultant, no training course. Most teams send their first quote on day one.",
+      "items": [
+        {
+          "n": "1",
+          "t": "Create your workspace",
+          "d": "Your name, logo and currencies. About two minutes."
+        },
+        {
+          "n": "2",
+          "t": "Bring your clients",
+          "d": "Upload a spreadsheet; AI matches the columns and you check them."
+        },
+        {
+          "n": "3",
+          "t": "Connect WhatsApp",
+          "d": "Use your existing business number or a new one."
+        },
+        {
+          "n": "4",
+          "t": "Invite your team",
+          "d": "Choose who sees money and margins. Then send your first quote."
+        }
+      ]
+    },
+    "closing": "See it with your next client."
+  },
+  "WhatsApp": {
+    "meta": {
+      "title": "WhatsApp",
+      "description": "Send quotes, contracts, invoices and updates from your business number as one-tap links. Replies land in a shared inbox, on the right client, for the whole team."
+    },
+    "eyebrow": "WHATSAPP",
+    "h1": "Your clients already reply on WhatsApp. Now your quotes and invoices can too.",
+    "lead": "Send quotes, contracts, invoices and updates from your business number as one-tap links. Replies land in a shared inbox, on the right client, for the whole team.",
+    "start": "Start free",
+    "pricing": "See pricing",
+    "note": "Official WhatsApp Business Platform · your own number",
+    "mock": {
+      "label": "Example chat on the studio’s WhatsApp: a quote and an invoice sent to a client, who accepts and pays",
+      "contact": "Nadia Rahman",
+      "company": "Harbour Properties",
+      "time": "9:41",
+      "chat": [
+        {
+          "type": "day",
+          "text": "Tuesday"
+        },
+        {
+          "type": "in",
+          "text": "Hi! Can you quote for a new website with a booking form?",
+          "time": "10:04"
+        },
+        {
+          "type": "doc",
+          "text": "Hi Nadia, here is the quote we discussed.",
+          "time": "15:31",
+          "kind": "QUOTE · Q-0092",
+          "title": "Website redesign",
+          "sub": "$8,400 · 3 optional items",
+          "cta": "View and accept"
+        },
+        {
+          "type": "in",
+          "text": "Looks good. Added the booking form and accepted ✅",
+          "time": "16:02"
+        },
+        {
+          "type": "day",
+          "text": "Friday"
+        },
+        {
+          "type": "doc",
+          "text": "First invoice, for the 40% deposit.",
+          "time": "09:12",
+          "kind": "INVOICE · INV-0170",
+          "title": "Deposit, 40%",
+          "sub": "$3,360 · due in 7 days",
+          "cta": "Pay now"
+        },
+        {
+          "type": "in",
+          "text": "Paid by card just now 👍",
+          "time": "09:40"
+        }
+      ]
+    },
+    "send": {
+      "eyebrow": "WHAT YOU CAN SEND",
+      "h2": "Everything a client needs, as a link they can open with one tap.",
+      "lead": "Each message carries a secure link to the real document, so nothing gets lost as a blurry screenshot.",
+      "items": [
+        {
+          "t": "Quotes",
+          "d": "Clients see the price, tick optional items and accept."
+        },
+        {
+          "t": "Contracts",
+          "d": "Read and sign with a one-time code."
+        },
+        {
+          "t": "Invoices and receipts",
+          "d": "Pay by card, bank transfer or local payment apps."
+        },
+        {
+          "t": "Payment reminders",
+          "d": "Polite, on a schedule you set, and they stop when the client pays."
+        },
+        {
+          "t": "Updates and approvals",
+          "d": "Designs and drafts to approve, with comments kept on the work."
+        },
+        {
+          "t": "Bookings",
+          "d": "Confirmations and reminders, so fewer calls are missed."
+        }
+      ]
+    },
+    "inbox": {
+      "eyebrow": "SHARED INBOX",
+      "h2": "One number, the whole team.",
+      "lead": "Every conversation is linked to the client, so anyone can pick it up without scrolling back through someone else's phone.",
+      "points": [
+        "Assign a chat to a person, or let it rotate across the sales team.",
+        "Private notes your client never sees.",
+        "AI drafts a reply from the client's history. A person always presses Send.",
+        "Reply-time targets, so nobody waits a day."
+      ],
+      "mock": {
+        "label": "Example shared WhatsApp inbox",
+        "title": "WhatsApp inbox",
+        "counts": "3 unassigned · 2 mine",
+        "rows": [
+          {
+            "i": "NA",
+            "n": "Nadia Rahman · Harbour Properties",
+            "m": "Paid by card just now 👍",
+            "time": "09:40",
+            "tag": "Paid",
+            "tone": "ok"
+          },
+          {
+            "i": "OK",
+            "n": "Omar Khalil · Lumen Clinic",
+            "m": "Will the homepage be ready this week?",
+            "time": "09:22",
+            "tag": "Ayesha",
+            "tone": "neutral"
+          },
+          {
+            "i": "JL",
+            "n": "Julia Lane",
+            "m": "Can we move Thursday’s call to 4pm?",
+            "time": "Yesterday",
+            "tag": "New",
+            "tone": "warn"
+          },
+          {
+            "i": "SB",
+            "n": "Samir B. · Northfield Foods",
+            "m": "Sent: Invoice INV-0168",
+            "time": "Yesterday",
+            "tag": "Sara",
+            "tone": "neutral"
+          },
+          {
+            "i": "TK",
+            "n": "Tom Keller",
+            "m": "Thanks, signed.",
+            "time": "Mon",
+            "tag": "Bilal",
+            "tone": "neutral"
+          }
+        ],
+        "draftLabel": "DRAFTED BY AI · CHECK BEFORE SENDING",
+        "draft": "Hi Omar, yes, the homepage designs will be in your portal by Thursday. I will message you here as soon as they are ready.",
+        "send": "Send",
+        "edit": "Edit"
+      }
+    },
+    "rules": {
+      "eyebrow": "DONE PROPERLY",
+      "h2": "We follow WhatsApp's rules, so your number stays safe.",
+      "items": [
+        {
+          "n": "01",
+          "t": "Official WhatsApp Business Platform",
+          "d": "We use Meta’s official platform, not a workaround that can get your number banned."
+        },
+        {
+          "n": "02",
+          "t": "Clients choose to hear from you",
+          "d": "Messages go only to clients who gave you their number for this. Anyone can reply STOP."
+        },
+        {
+          "n": "03",
+          "t": "Approved message templates",
+          "d": "Messages sent more than 24 hours after a client’s last reply use templates Meta has approved."
+        },
+        {
+          "n": "04",
+          "t": "Keep your number",
+          "d": "Move your existing business number across, or start with a new one."
+        },
+        {
+          "n": "05",
+          "t": "Email when they prefer it",
+          "d": "Each client can choose WhatsApp, email or both. The links work the same."
+        },
+        {
+          "n": "06",
+          "t": "Fees shown upfront",
+          "d": "Meta charges a small fee for some messages. We pass it on at cost and show it before you send."
+        }
+      ]
+    },
+    "closing": "Send your next quote on WhatsApp."
+  },
+  "Portal": {
+    "meta": {
+      "title": "Client portal",
+      "description": "One link per client, no passwords. Work to approve, contracts to sign, invoices to pay and requests to raise, in one branded portal."
+    },
+    "eyebrow": "CLIENT PORTAL",
+    "h1": "One link per client. No passwords.",
+    "lead": "Each client gets one page for everything with you: work to approve, contracts to sign, invoices to pay and requests to raise. They sign in with a code, never an account.",
+    "mock": {
+      "label": "Example portal",
+      "url": "portal.coconutos.com/coconut-studio",
+      "studio": "Coconut Studio",
+      "for": "Portal for Harbour Properties",
+      "greeting": "Hi Nadia, 2 things need you.",
+      "tiles": [
+        {
+          "k": "Needs you",
+          "v": "2 approvals",
+          "s": "Due Thursday",
+          "tone": "warn"
+        },
+        {
+          "k": "Contract",
+          "v": "C-0041 signed",
+          "s": "Tue 16:20",
+          "tone": "ok"
+        },
+        {
+          "k": "Invoices",
+          "v": "Nothing due",
+          "s": "Last paid Fri",
+          "tone": "neutral"
+        },
+        {
+          "k": "Requests",
+          "v": "1 open",
+          "s": "Reply within 4 h",
+          "tone": "neutral"
+        }
+      ],
+      "reviewTitle": "Homepage designs, round 2",
+      "reviewSub": "Website redesign · 4 screens",
+      "review": "Review"
+    },
+    "sign": {
+      "eyebrow": "SIGNING IN",
+      "h2": "Three taps, and they are in.",
+      "items": [
+        {
+          "n": "1",
+          "t": "Open the link",
+          "d": "From WhatsApp, email or a bookmark. It works on any phone or computer."
+        },
+        {
+          "n": "2",
+          "t": "Type the code",
+          "d": "A six-digit code arrives by WhatsApp or email. No password to forget."
+        },
+        {
+          "n": "3",
+          "t": "Stay signed in",
+          "d": "For 30 days on that device, unless they sign out. They can see every device in settings."
+        }
+      ]
+    },
+    "can": {
+      "eyebrow": "WHAT CLIENTS CAN DO",
+      "h2": "Everything they used to email you about.",
+      "items": [
+        {
+          "t": "Approve work",
+          "d": "Designs, drafts and milestones, with comments on the work itself."
+        },
+        {
+          "t": "Ask for changes",
+          "d": "Changes outside the scope are priced before anyone starts."
+        },
+        {
+          "t": "Sign contracts",
+          "d": "Read and sign on a phone with a one-time code."
+        },
+        {
+          "t": "Pay invoices",
+          "d": "Card, bank transfer or local payment apps, with receipts."
+        },
+        {
+          "t": "Raise a request",
+          "d": "Support requests with a reply-time target they can see."
+        },
+        {
+          "t": "Find files",
+          "d": "Every file you have shared, in one place, always the latest version."
+        }
+      ]
+    },
+    "brand": {
+      "eyebrow": "YOUR BRAND",
+      "h2": "It looks like yours, not ours.",
+      "lead": "Your logo and colours on every page, link and PDF. Messages and emails come from your name.",
+      "points": [
+        "Free for every client, on every plan. Clients never pay.",
+        "Each client only sees their own work; you choose which projects they see.",
+        "Built for phones first, because that is where clients open links.",
+        "Available in English now; more languages will follow."
+      ]
+    },
+    "closing": "Give your next client one link."
+  },
+  "Security": {
+    "meta": {
+      "title": "Security",
+      "description": "How CoconutOS protects your clients’ data, in plain words: separated workspaces, encryption, two-step sign-in, audit logs, daily backups, and AI that never acts on its own."
+    },
+    "eyebrow": "SECURITY",
+    "h1": "Your clients’ data, handled plainly.",
+    "lead": "No jargon and no badges we have not earned. This is what we do with your data, and what we do not.",
+    "practice": {
+      "eyebrow": "HOW WE PROTECT IT",
+      "h2": "Six things we do for every workspace, on every plan.",
+      "items": [
+        {
+          "n": "01",
+          "t": "Each workspace kept apart",
+          "d": "Your data is separated from every other company’s at the database level, and every request is checked against your workspace."
+        },
+        {
+          "n": "02",
+          "t": "Encrypted",
+          "d": "In transit and at rest, including files and backups."
+        },
+        {
+          "n": "03",
+          "t": "Two-step sign-in",
+          "d": "Required for owners and finance; available to everyone. Clients sign in with one-time codes, not passwords."
+        },
+        {
+          "n": "04",
+          "t": "Roles and an audit log",
+          "d": "Decide who sees money and margins. Every change is recorded with who made it and when."
+        },
+        {
+          "n": "05",
+          "t": "Daily backups",
+          "d": "Point-in-time recovery, with a restore tested every month."
+        },
+        {
+          "n": "06",
+          "t": "Our staff stay out",
+          "d": "We can only look inside your workspace if you allow it, for a set time, and every view is logged for you to see."
+        }
+      ]
+    },
+    "ai": {
+      "eyebrow": "AI",
+      "h2": "AI drafts. People decide.",
+      "lead": "AI in CoconutOS writes first drafts and fills in details. It never acts on its own.",
+      "items": [
+        {
+          "n": "01",
+          "t": "Send is always a person",
+          "d": "Nothing reaches a client until someone on your team presses Send."
+        },
+        {
+          "n": "02",
+          "t": "Same permissions as you",
+          "d": "AI only sees what the signed-in person is allowed to see."
+        },
+        {
+          "n": "03",
+          "t": "Marked and recorded",
+          "d": "Every drafted message is marked, with who sent it and when."
+        },
+        {
+          "n": "04",
+          "t": "Not used for training",
+          "d": "We do not use your data to train AI models, and the AI providers we use are not allowed to either."
+        }
+      ]
+    },
+    "yours": {
+      "eyebrow": "YOUR DATA",
+      "h2": "It is yours, and you can take it with you.",
+      "items": [
+        {
+          "t": "Export any time",
+          "d": "Everything as CSV or JSON, from Settings, on every plan including Free."
+        },
+        {
+          "t": "Deleted when you leave",
+          "d": "Close your account and we delete your data within 30 days. Backups expire after 35 days."
+        },
+        {
+          "t": "Clients can ask too",
+          "d": "We help you answer a client’s request to see or delete what you hold about them."
+        },
+        {
+          "t": "No selling, no ads",
+          "d": "We make money from subscriptions. We never sell your data or use it for advertising."
+        }
+      ]
+    },
+    "notClaimed": {
+      "h2": "Not claimed yet",
+      "body": "We do not hold security certifications such as SOC 2 or ISO 27001 yet. We will say so here when we have them, and not before."
+    },
+    "report": {
+      "h2": "Found a problem?",
+      "pre": "Email ",
+      "email": "security@coconutos.com",
+      "post": ". A person replies within one working day, and we will tell you what we fixed."
+    },
+    "closing": "Questions about security? Ask the founders."
+  },
+  "Partners": {
+    "meta": {
+      "title": "Design partners",
+      "description": "We are choosing 20 agencies, studios and consultancies to use CoconutOS with real clients during the private beta, February to March 2027."
+    },
+    "eyebrow": "DESIGN PARTNERS",
+    "h1": "Run your client work on CoconutOS before anyone else.",
+    "lead": "We are choosing 20 agencies, studios and consultancies to use CoconutOS with real clients during the private beta, and to shape what we build next.",
+    "apply": "Apply to join",
+    "ask": "Ask a question first",
+    "note": "20 places · private beta February to March 2027",
+    "dealLabel": "What you get and what we ask",
+    "get": {
+      "h2": "What you get",
+      "points": [
+        "Pro free until public launch, then half price for your first year.",
+        "We move your clients, open quotes and projects in for you.",
+        "A WhatsApp group with the three founders, for anything, any time.",
+        "Your requests go to the top of the list, and you see them shipped."
+      ]
+    },
+    "askUs": {
+      "h2": "What we ask",
+      "points": [
+        "Use CoconutOS for at least one real client during the beta.",
+        "A 30-minute call with us every two weeks.",
+        "Tell us plainly what is broken or slow.",
+        "If you are happy, let us share your story at launch. Optional."
+      ]
+    },
+    "timeline": {
+      "eyebrow": "TIMELINE",
+      "h2": "What happens after you apply.",
+      "items": [
+        {
+          "when": "Now",
+          "t": "Applications open",
+          "d": "Tell us about your team below."
+        },
+        {
+          "when": "January 2027",
+          "t": "We choose 20 teams",
+          "d": "A call to understand how you work, then we set up your workspace."
+        },
+        {
+          "when": "February to March 2027",
+          "t": "Private beta",
+          "d": "You run real client work; we fix things fast."
+        },
+        {
+          "when": "April 2027",
+          "t": "Public launch",
+          "d": "You keep your founding price and your seat at the table."
+        }
+      ]
+    },
+    "fit": {
+      "eyebrow": "IS IT FOR YOU",
+      "h2": "A good fit if most of these are true.",
+      "points": [
+        "You are an agency, studio or consultancy of 2 to 50 people.",
+        "You send quotes and invoices most weeks.",
+        "Your clients message you on WhatsApp.",
+        "You are tired of copying the same details between tools and spreadsheets."
+      ]
+    },
+    "form": {
+      "eyebrow": "APPLY",
+      "h2": "Tell us about your team.",
+      "lead": "Takes about two minutes. If it is not a fit for the beta, we will tell you, and keep you posted for launch.",
+      "name": "Your name",
+      "email": "Work email",
+      "company": "Company",
+      "size": "Team size",
+      "sizeOptions": [
+        "2 to 5 people",
+        "6 to 15 people",
+        "16 to 50 people",
+        "More than 50"
+      ],
+      "choose": "Choose…",
+      "tools": "What do you use today?",
+      "toolsHint": "For example: spreadsheets, a CRM, an invoicing tool, WhatsApp groups.",
+      "wa": "WhatsApp number",
+      "waHint": "So we can reply where you already are.",
+      "why": "What would you most like CoconutOS to fix?",
+      "submit": "Apply to join",
+      "reply": "We reply to every application within a week.",
+      "success": "Thank you. Your application is in, and we will reply within a week."
+    },
+    "closing": "Help us build the tool you want to use."
+  },
+  "Contact": {
+    "meta": {
+      "title": "Contact",
+      "description": "Talk to the people building CoconutOS. Chat on WhatsApp, book a 20-minute call, or write to us. You will hear back from a person, usually one of the founders."
+    },
+    "eyebrow": "CONTACT",
+    "h1": "Talk to the people building it.",
+    "lead": "Questions before you sign up, help with your workspace, or an idea for us. You will hear back from a person, usually one of the founders.",
+    "ways": [
+      {
+        "k": "FASTEST",
+        "t": "Chat on WhatsApp",
+        "d": "Ask anything. We reply within 2 working hours, Monday to Friday.",
+        "cta": "Open WhatsApp",
+        "href": "whatsapp",
+        "primary": true
+      },
+      {
+        "k": "SEE IT WORKING",
+        "t": "Book a 20-minute call",
+        "d": "We show you CoconutOS with an example from your own kind of work.",
+        "cta": "Pick a time",
+        "href": "call",
+        "primary": false
+      },
+      {
+        "k": "ALREADY A CUSTOMER",
+        "t": "Get help",
+        "d": "Search the help centre, or message us from inside your workspace.",
+        "cta": "Open the help centre",
+        "href": "help",
+        "primary": false
+      }
+    ],
+    "write": {
+      "eyebrow": "WRITE TO US",
+      "h2": "Prefer to write it down?",
+      "mails": [
+        {
+          "t": "General",
+          "e": "hello@coconutos.com"
+        },
+        {
+          "t": "Support",
+          "e": "support@coconutos.com"
+        },
+        {
+          "t": "Security",
+          "e": "security@coconutos.com"
+        },
+        {
+          "t": "Press",
+          "e": "press@coconutos.com"
+        }
+      ]
+    },
+    "closing": "Start with your next client."
+  },
+  "Form": {
+    "name": "Your name",
+    "email": "Email",
+    "topic": "What is it about?",
+    "topics": [
+      "Questions before signing up",
+      "Help with my workspace",
+      "Design partners",
+      "Press",
+      "Something else"
+    ],
+    "message": "Message",
+    "optional": "(optional)",
+    "submit": "Send message",
+    "sending": "Sending…",
+    "reply": "We reply within 2 working hours.",
+    "honeypot": "Leave this field empty",
+    "summaryOne": "Please fix 1 thing",
+    "summaryMany": "Please fix {count} things",
+    "errors": {
+      "nameRequired": "Add your name",
+      "emailRequired": "Add your email address",
+      "emailInvalid": "Add an @ and a domain, like nadia@harbour.com",
+      "topicRequired": "Choose one",
+      "messageRequired": "Write a short message",
+      "messageShort": "Write at least 10 characters",
+      "tooLong": "Make this shorter",
+      "sizeRequired": "Choose one",
+      "companyRequired": "Add your company name",
+      "toolsRequired": "Tell us what you use today"
+    },
+    "success": "Thank you. Your message is on its way, and a person will reply within 2 working hours.",
+    "failed": "Sorry, we could not send that. Please try again, or write to hello@coconutos.com.",
+    "rateLimited": "You have sent a few messages in a short time. Please wait a minute and try again."
+  },
+  "A11y": {
+    "meta": {
+      "title": "Accessibility statement",
+      "description": "CoconutOS aims for WCAG 2.2 level AA and EN 301 549 on coconutos.com, the app and the client portal. How we check, known gaps, and how to tell us when something does not work."
+    },
+    "eyebrow": "ACCESSIBILITY",
+    "h1": "CoconutOS should work for everyone who uses it.",
+    "lead": "This covers coconutos.com, the CoconutOS app and the client portal. Clients who open your quotes and invoices are included: they did not choose our software, so it has to work for them first.",
+    "std": {
+      "eyebrow": "OUR STANDARD",
+      "h2": "What we aim for",
+      "items": [
+        {
+          "t": "WCAG 2.2, level AA",
+          "d": "The international standard for accessible websites and apps, and the basis of most laws."
+        },
+        {
+          "t": "EN 301 549",
+          "d": "The European standard used by the European Accessibility Act."
+        },
+        {
+          "t": "Works with assistive technology",
+          "d": "Screen readers (VoiceOver, TalkBack, NVDA, JAWS), voice control, switch access and screen magnifiers."
+        },
+        {
+          "t": "In every language we offer",
+          "d": "Right-to-left languages and larger text sizes are tested, not just English at default size."
+        }
+      ]
+    },
+    "how": {
+      "eyebrow": "HOW WE CHECK",
+      "h2": "Every release, before it ships.",
+      "items": [
+        {
+          "n": "01",
+          "t": "Automated checks",
+          "d": "Every change is scanned for contrast, labels, headings and structure before it can be released."
+        },
+        {
+          "n": "02",
+          "t": "Keyboard only",
+          "d": "We complete the main tasks with no mouse: sign up, send a quote, approve work, pay an invoice."
+        },
+        {
+          "n": "03",
+          "t": "Screen readers and zoom",
+          "d": "We test with VoiceOver and TalkBack on phones, NVDA on Windows, and at 200% and 400% zoom."
+        }
+      ]
+    },
+    "gaps": {
+      "eyebrow": "KNOWN GAPS",
+      "h2": "Where we are not there yet",
+      "lead": "We list problems here as soon as we know about them, with a date to fix them.",
+      "items": [
+        {
+          "t": "Nothing listed yet",
+          "d": "CoconutOS is in private beta until April 2027. Any problem we find in testing will be listed here, with a date to fix it."
+        },
+        {
+          "t": "Never PDF only",
+          "d": "Every quote, contract and invoice is a web page first. The PDF is a copy, so nobody has to rely on it."
+        }
+      ]
+    },
+    "tell": {
+      "h2": "Something not working for you?",
+      "body": "Tell us what you were trying to do and what got in the way. A person replies within 2 working days. If you need a document in another format, such as large print or plain text, ask and we will send it.",
+      "reach": [
+        {
+          "t": "Email",
+          "v": "accessibility@coconutos.com",
+          "href": "mailto:accessibility@coconutos.com"
+        },
+        {
+          "t": "WhatsApp",
+          "v": "Chat with us",
+          "href": "whatsapp"
+        },
+        {
+          "t": "Post",
+          "v": "Ask us for our postal address",
+          "href": "contact"
+        }
+      ]
+    },
+    "written": "Statement written 3 December 2026. We review it every six months and with every major release.",
+    "closing": "Start with your next client."
+  },
+  "Blog": {
+    "meta": {
+      "title": "Blog",
+      "description": "Notes from the team building CoconutOS: running client work, getting paid on time, and what we are shipping."
+    },
+    "eyebrow": "BLOG",
+    "h1": "Notes from the team building CoconutOS.",
+    "lead": "Running client work, getting paid on time, and what we are shipping next.",
+    "empty": "No posts yet. The first ones are on their way.",
+    "readMore": "Read",
+    "by": "By",
+    "published": "Published",
+    "back": "All posts",
+    "minutes": "{count} min read",
+    "closing": "Start with your next client."
+  },
+  "ComingSoon": {
+    "eyebrow": "COMING SOON",
+    "lead": "We are writing this page now. If you need it before it is ready, ask us and a person will reply within 2 working hours.",
+    "cta": "Contact us",
+    "home": "Back to the home page",
+    "pages": {
+      "privacy": "Privacy",
+      "terms": "Terms",
+      "data-processing": "Data processing",
+      "careers": "Careers",
+      "help": "Help centre",
+      "status": "System status"
+    }
+  },
+  "Pricing": {
+    "eyebrow": "PRICING",
+    "h1": "Per person on your team. Clients never pay.",
+    "lead": "Every plan includes the client portal, unlimited clients on paid plans and two-step sign-in. Try Pro free for 14 days, no card needed.",
+    "billing": "Billing",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "save": "2 months free",
+    "currency": "Currency",
+    "popular": "Most teams pick this",
+    "free": "free for ever",
+    "per": "per person / month",
+    "noCard": "No card needed",
+    "billedM": "Billed monthly",
+    "billedY": "Billed yearly: {p} per person",
+    "foot": "Prices per person on your team, per month, before tax. A person is anyone on your team who signs in. Clients, and anyone you only send links to, are free.",
+    "compare": "Compare every plan",
+    "feature": "Feature",
+    "included": "Included",
+    "notIncluded": "Not included",
+    "choosePlan": "Choose a plan to see its features",
+    "tableCap": "Features in each plan",
+    "vals": {
+      "Basic": "Basic",
+      "Standard": "Standard",
+      "Extended": "Extended",
+      "Fixed": "Fixed",
+      "Custom": "Custom",
+      "Help centre": "Help centre",
+      "Email and WhatsApp": "Email and WhatsApp",
+      "Priority": "Priority, named contact"
+    },
+    "xEyebrow": "NO SURPRISES",
+    "xTitle": "What else you might pay for",
+    "xLead": "We would rather tell you now than on your first invoice.",
+    "faqTitle": "Questions about pricing",
+    "faqPre": "Something else? ",
+    "faqLink": "Ask us on WhatsApp",
+    "faqPost": ". We reply within 2 working hours.",
+    "close": "Try Pro free for 14 days.",
+    "plans": [
+      {
+        "name": "Free",
+        "who": "Two people trying it out with a few clients.",
+        "cta": "Start free",
+        "lead": "Includes",
+        "features": [
+          "Up to 2 people and 10 active clients",
+          "Quotes and invoices",
+          "Client portal",
+          "Basic AI drafts"
+        ]
+      },
+      {
+        "name": "Starter",
+        "who": "A small team getting organised.",
+        "cta": "Choose Starter",
+        "lead": "Everything in Free, plus",
+        "features": [
+          "Unlimited clients",
+          "Leads, deals and projects",
+          "Contracts with e-signature",
+          "WhatsApp sending and reminders"
+        ]
+      },
+      {
+        "name": "Pro",
+        "who": "Teams that want the busywork done for them.",
+        "cta": "Start 14-day free trial",
+        "lead": "Everything in Starter, plus",
+        "features": [
+          "Automations and payment links",
+          "Custom pipelines and fields",
+          "Change requests and month close",
+          "More AI drafts, API access"
+        ]
+      },
+      {
+        "name": "Business",
+        "who": "Larger teams that need more control.",
+        "cta": "Choose Business",
+        "lead": "Everything in Pro, plus",
+        "features": [
+          "Custom roles and teams",
+          "Advanced reports",
+          "Priority support, named contact",
+          "Help moving from other tools"
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "title": "SELL",
+        "rows": [
+          "Leads and deals",
+          "Quotes with optional items",
+          "Contracts and e-signature",
+          "Custom pipelines and fields"
+        ]
+      },
+      {
+        "title": "DELIVER",
+        "rows": [
+          "Projects, tasks and milestones",
+          "Client approvals in the portal",
+          "Time tracking and budgets",
+          "Change requests"
+        ]
+      },
+      {
+        "title": "GET PAID",
+        "rows": [
+          "Invoices and statements",
+          "Automatic reminders",
+          "Payment links",
+          "Month close for your accountant"
+        ]
+      },
+      {
+        "title": "WHATSAPP AND AI",
+        "rows": [
+          "Send from your WhatsApp number",
+          "Shared WhatsApp inbox",
+          "AI drafts",
+          "Automations"
+        ]
+      },
+      {
+        "title": "CONTROL AND SUPPORT",
+        "rows": [
+          "Two-step sign-in and audit log",
+          "Roles",
+          "API access",
+          "Support"
+        ]
+      }
+    ],
+    "extras": [
+      {
+        "t": "WhatsApp message fees",
+        "d": "Meta charges a small fee for some business messages. We pass it on at cost, with no mark-up, and show the amount before you send."
+      },
+      {
+        "t": "Card payment fees",
+        "d": "Your payment provider charges its usual fee when a client pays by card. Bank transfers have no CoconutOS fee."
+      },
+      {
+        "t": "Tax",
+        "d": "Prices are before tax. We add sales tax or VAT where the law says we must."
+      },
+      {
+        "t": "Nothing else",
+        "d": "No set-up fee, no fee per client, no charge for storage under normal use, and no contract. Cancel any time."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do my clients need to pay or sign up?",
+        "a": "No. Clients open links and use the portal free, always. They sign in with a one-time code sent by WhatsApp or email."
+      },
+      {
+        "q": "Who counts as a person?",
+        "a": "Anyone on your team who signs in to CoconutOS. Freelancers you add to a project count only while they have access."
+      },
+      {
+        "q": "What happens when the trial ends?",
+        "a": "Pick a plan and carry on, or do nothing and drop to Free. Nothing is deleted; anything over the Free limits becomes read-only."
+      },
+      {
+        "q": "Can I change plan or cancel?",
+        "a": "Yes, at any time from Settings. Upgrades start straight away; downgrades and cancellations take effect at the end of the period you paid for."
+      },
+      {
+        "q": "How do I pay?",
+        "a": "By card, every month or every year. Business teams can also pay yearly by bank transfer against an invoice."
+      },
+      {
+        "q": "Can I take my data with me?",
+        "a": "Yes. Export everything to CSV or JSON whenever you like, including on the Free plan. If you close your account we delete your data within 30 days."
+      }
+    ],
+    "meta": {
+      "title": "Pricing",
+      "description": "CoconutOS pricing: per person on your team, clients never pay. Free, Starter, Pro and Business plans. Try Pro free for 14 days, no card needed."
+    }
+  }
+}

@@ -128,13 +128,14 @@
       "lead": "CoconutOS keeps every lead, quote, contract, project and invoice in one place, and sends them to clients as one-tap WhatsApp links. Clients never need an account.",
       "start": "Start free",
       "chat": "Chat with us on WhatsApp",
-      "note": "14-day Pro trial · no card · we reply within 2 working hours"
+      "note": "14-day Pro trial, no card needed",
+      "leadShort": "Every quote and invoice goes out as a one-tap WhatsApp link. Clients never need an account."
     },
     "moments": {
       "label": "One deal, three moments",
       "sample": "Sample data from Coconut Studio, who run their own client work on CoconutOS.",
       "m1": {
-        "meta": "1 · MON 10:12 → WED 17:05",
+        "meta": "1 · Monday to Wednesday",
         "title": "The enquiry and the quote, in WhatsApp",
         "phoneLabel": "WhatsApp chat between Faisal Qureshi of Margalla Properties and Ayesha at Coconut Studio: an enquiry, a quote sent as a link, and the quote accepted.",
         "contact": "Faisal Qureshi",
@@ -187,7 +188,7 @@
         ]
       },
       "m2": {
-        "meta": "2 · THU 10:44",
+        "meta": "2 · Thursday 10:44",
         "title": "Accepted on his phone, no account needed",
         "docLabel": "Quote Q-0087",
         "studio": "Coconut Studio",
@@ -228,10 +229,12 @@
         "mobileBy": "Faisal Qureshi, confirmed with a WhatsApp code",
         "sentState": "Sent on WhatsApp · Wed 17:05",
         "viewedA": "Viewed 3 times",
-        "viewedB": " · last Thu 10:41"
+        "viewedB": " · last Thu 10:41",
+        "more": "2 more items",
+        "moreAmt": "280,000"
       },
       "m3": {
-        "meta": "3 · FRI 09:20",
+        "meta": "3 · Friday 09:20",
         "title": "Deposit paid, matched by itself",
         "docLabel": "Invoice INV-0161",
         "kind": "Sales tax invoice",
@@ -247,12 +250,18 @@
         "totalAmt": "PKR 858,400",
         "howPay": "How to pay",
         "payWays": "Card · bank transfer · local payment apps",
-        "rcptHead": "BANK TRANSFER · RECEIVED",
+        "rcptHead": "Bank transfer received",
         "rcptTime": "FRI 09:20",
         "rcptAmt": "PKR 858,400",
         "rcptFrom": "From Margalla Properties to Coconut Studio",
         "matched": "Matched to INV-0161 · reminders stopped",
         "due": "Due 18 Dec"
+      },
+      "carousel": {
+        "label": "The quote and the payment",
+        "prev": "Previous",
+        "next": "Next",
+        "slide": "{n} of {total}"
       }
     },
     "life": {
@@ -304,380 +313,64 @@
         }
       ]
     },
-    "local": {
-      "h2": "Built for how client work actually happens.",
-      "lead": "Clients reply on WhatsApp. Money arrives by card, bank transfer or local payment apps. Tax lines differ by country. CoconutOS handles all of it from day one.",
-      "facts": [
-        {
-          "k": "WHATSAPP",
-          "v": "Your own business number"
-        },
-        {
-          "k": "LANGUAGES",
-          "v": "Drafts in your client's language"
-        },
-        {
-          "k": "CURRENCIES",
-          "v": "Any currency, tax set per country"
-        },
-        {
-          "k": "WORKING HOURS",
-          "v": "Your hours and holidays respected"
-        }
-      ],
-      "send": {
-        "label": "Sending a quote on WhatsApp",
-        "title": "Send Q-0087 to Faisal on WhatsApp",
-        "from": "From +92 51 111 262 668, Coconut Studio's own business number",
-        "langLabel": "Language",
-        "english": "English",
-        "other": "Other languages",
-        "draftLabel": "AI draft · read it, then send",
-        "draft": "Hi Faisal, the updated quote for your website redesign is ready: PKR 2,146,000 including sales tax, with content migration added. It is valid until 15 December.",
-        "send": "Send on WhatsApp",
-        "edit": "Edit",
-        "receivesTitle": "What Faisal receives",
-        "receives": [
-          "A message from Meta-approved template \"quote_ready\", so it arrives even outside the 24-hour chat window.",
-          "One button, \"View quote\", opens Q-0087 on his phone. No app, no password.",
-          "Every open and reply is saved on the deal."
-        ]
-      },
-      "ledger": {
-        "label": "Tax and payments by country",
-        "hCur": "CURRENCY",
-        "hTax": "TAX ON INVOICE",
-        "hPay": "CLIENTS PAY BY",
-        "payPrefix": "Clients pay by",
-        "rows": [
-          {
-            "flag": "US",
-            "cur": "USD",
-            "tax": "Sales tax as set",
-            "ids": "Tax ID printed",
-            "pay": "Card through Stripe, or bank transfer"
-          },
-          {
-            "flag": "GB",
-            "cur": "GBP",
-            "tax": "VAT 20%",
-            "ids": "VAT number printed",
-            "pay": "Card, or bank transfer"
-          },
-          {
-            "flag": "AE",
-            "cur": "AED",
-            "tax": "VAT 5%",
-            "ids": "TRN printed",
-            "pay": "Card, or bank transfer"
-          },
-          {
-            "flag": "PK",
-            "cur": "PKR",
-            "tax": "Sales tax 16%",
-            "ids": "NTN and STRN printed",
-            "pay": "Raast, bank transfer or local wallets"
-          }
-        ]
-      },
-      "matched": {
-        "label": "Payment matched",
-        "title": "Payment receipt matched to INV-0161",
-        "sub": "PKR 858,400 from Margalla Properties · Fri 09:20 · confirmed by Nadia, Finance"
-      }
-    },
-    "tiles": {
-      "h2": "One workspace instead of six tools and a spreadsheet.",
-      "lead": "Each part does one job well and shares the same client record. Open any tile to see what it does.",
-      "close": "Close",
-      "more": "More about",
-      "items": [
-        {
-          "key": "quote",
-          "title": "Quotes and contracts",
-          "line": "Price from your own list, send a link, get it accepted and signed on a phone.",
-          "ui": [
-            [
-              "Q-0087 · Website redesign",
-              "PKR 2,146,000",
-              ""
-            ],
-            [
-              "Viewed",
-              "3 times",
-              "info"
-            ],
-            [
-              "Contract C-0036",
-              "Signed",
-              "ok"
-            ]
-          ],
-          "points": [
-            "Optional items the client can tick, with tax worked out for each country.",
-            "Versions kept: see exactly what changed between v1 and v2.",
-            "E-signature with a one-time code; contract drafted from the accepted quote."
-          ],
-          "span": 2
-        },
-        {
-          "key": "portal",
-          "title": "Client portal",
-          "line": "One link per client: approvals, files, invoices and requests.",
-          "ui": [
-            [
-              "Needs you",
-              "2 approvals",
-              "warn"
-            ],
-            [
-              "Invoices",
-              "Nothing due",
-              ""
-            ],
-            [
-              "Sign-in",
-              "Code, no password",
-              ""
-            ]
-          ],
-          "points": [
-            "Clients never create an account; a code by WhatsApp or email signs them in.",
-            "Approve designs, ask for changes, pay invoices, raise a request.",
-            "Your logo and colours; free for every client."
-          ],
-          "span": 1
-        },
-        {
-          "key": "projects",
-          "title": "Projects and tasks",
-          "line": "Milestones and tasks come straight from the accepted quote.",
-          "ui": [
-            [
-              "Design, 12 templates",
-              "7 approved",
-              ""
-            ],
-            [
-              "Build",
-              "Starts 4 Jan",
-              ""
-            ],
-            [
-              "Health",
-              "On track",
-              "ok"
-            ]
-          ],
-          "points": [
-            "Board, list and calendar views, with client approvals built in.",
-            "Change requests priced and approved before work starts.",
-            "Workload view warns when someone is over 100%."
-          ],
-          "span": 1
-        },
-        {
-          "key": "invoices",
-          "title": "Invoices and reminders",
-          "line": "Invoices follow the payment schedule and chase themselves, politely.",
-          "ui": [
-            [
-              "Reminders",
-              "−3, 0, +3, +7, +14 days",
-              ""
-            ],
-            [
-              "INV-0161",
-              "Paid",
-              "ok"
-            ],
-            [
-              "Next",
-              "INV-0172 after design",
-              ""
-            ]
-          ],
-          "points": [
-            "Card, bank transfer and local payment apps, with receipt matching.",
-            "Reminders stop the moment the client pays.",
-            "Statements, receivables by age, and month close for your accountant."
-          ],
-          "span": 1
-        },
-        {
-          "key": "time",
-          "title": "Time and budgets",
-          "line": "Know which projects make money while there is still time to act.",
-          "ui": [
-            [
-              "Crescent website",
-              "186 of 320 h",
-              ""
-            ],
-            [
-              "Budget used",
-              "58%",
-              ""
-            ],
-            [
-              "Margin so far",
-              "31%",
-              "warn"
-            ]
-          ],
-          "points": [
-            "Log time from the task, the timer or the phone.",
-            "Budget warnings at 75% and 100%.",
-            "Unbilled hours turn into an invoice in two clicks."
-          ],
-          "span": 1
-        },
-        {
-          "key": "support",
-          "title": "Support",
-          "line": "Client requests from the portal or WhatsApp, with reply-time targets.",
-          "ui": [
-            [
-              "First reply",
-              "1 h 12 min",
-              ""
-            ],
-            [
-              "Target",
-              "4 working hours",
-              ""
-            ],
-            [
-              "Open",
-              "7 tickets",
-              ""
-            ]
-          ],
-          "points": [
-            "Targets count only your working hours and holidays.",
-            "A request can become a priced change request.",
-            "Every ticket sits on the client's record."
-          ],
-          "span": 3
-        }
-      ]
-    },
-    "ai": {
-      "h2": "AI writes the first draft. A person always presses Send.",
-      "lead": "Follow-ups, quote descriptions, payment reminders and a 07:30 summary of your day, drafted from your own records.",
-      "rules": [
-        {
-          "n": "01",
-          "t": "Nothing reaches a client until someone on your team presses Send."
-        },
-        {
-          "n": "02",
-          "t": "AI only sees what the signed-in person is allowed to see."
-        },
-        {
-          "n": "03",
-          "t": "Every drafted message is marked, with who sent it and when."
-        }
-      ],
-      "card": {
-        "label": "An AI-drafted follow-up",
-        "title": "Annual SEO retainer · Crescent Clinics",
-        "sub": "Quote sent 9 days ago · no reply · owner Sara Javed",
-        "badge": "Quiet 9 days",
-        "draftLabel": "AI draft · check before sending",
-        "draft": "Hi Dr. Sana, just checking the SEO proposal reached you. Happy to walk through the monthly plan in a short call this week, or adjust the scope if the timing isn't right.",
-        "source": "Written from: the quote, your last two messages, Sara's notes",
-        "send": "Send on WhatsApp",
-        "edit": "Edit",
-        "rewrite": "Rewrite shorter"
-      }
-    },
-    "security": {
-      "h2": "Your clients' data, handled plainly.",
-      "lead": "What we do today, in plain words. No badges we haven't earned yet.",
-      "items": [
-        {
-          "n": "01",
-          "t": "Each workspace kept apart",
-          "d": "Your data is separated from every other company's at the database level."
-        },
-        {
-          "n": "02",
-          "t": "Encrypted",
-          "d": "In transit and at rest, including files and backups."
-        },
-        {
-          "n": "03",
-          "t": "Two-step sign-in",
-          "d": "Required for owners and finance; available to everyone."
-        },
-        {
-          "n": "04",
-          "t": "Roles and an audit log",
-          "d": "Decide who sees money and margins; every change is recorded."
-        },
-        {
-          "n": "05",
-          "t": "Daily backups",
-          "d": "Point-in-time recovery, with a restore tested every month."
-        },
-        {
-          "n": "06",
-          "t": "Our staff stay out",
-          "d": "We can only look inside your workspace if you allow it, for a set time, and it is logged."
-        }
-      ],
-      "note": "Not claimed yet: security certifications. We will say so here when we have them."
-    },
     "pricing": {
       "h2": "Per person on your team. Clients never pay.",
       "currency": "Currency",
       "trial": "14-day trial",
       "free": "free for ever",
       "per": "per person / month",
-      "plans": [
-        {
-          "name": "Free",
-          "who": "Two people trying it out.",
-          "features": [
-            "2 people, 10 active clients",
-            "Quotes, invoices, portal",
-            "Basic AI drafts"
-          ]
-        },
-        {
-          "name": "Starter",
-          "who": "A small team getting organised.",
-          "features": [
-            "Leads, deals and projects",
-            "WhatsApp sending",
-            "Reminders"
-          ]
-        },
-        {
-          "name": "Pro",
-          "who": "Most teams. Everything above, plus:",
-          "features": [
-            "Automations and payment links",
-            "Custom pipelines and fields",
-            "More AI, API access"
-          ]
-        },
-        {
-          "name": "Business",
-          "who": "Larger teams with more control.",
-          "features": [
-            "Custom roles and teams",
-            "Advanced reports",
-            "Priority support"
-          ]
-        }
-      ],
-      "foot": "Prices per person on your team, per month. Clients use the portal free, always. Pay yearly and get two months free. No card needed to start.",
-      "seeAll": "See full pricing"
+      "compare": "Compare all features"
     },
     "closing": "Start with your next client.",
-    "closingLead": "Built by the team behind Coconut Studio, who run their own client work on CoconutOS. Private beta February to March 2027, public launch April 2027."
+    "closingLead": "Built by the team behind Coconut Studio, who run their own client work on CoconutOS. Private beta February to March 2027, public launch April 2027.",
+    "more": {
+      "h2": "Everything else you need to run client work.",
+      "lead": "Each part shares the same client record.",
+      "items": [
+        {
+          "key": "quote",
+          "title": "Quotes and contracts",
+          "line": "Price from your own list, send a link, get it accepted and signed on a phone.",
+          "href": "/how-it-works#step-quote",
+          "icon": "quote"
+        },
+        {
+          "key": "whatsapp",
+          "title": "WhatsApp",
+          "line": "Send from your own business number, in your client's language.",
+          "href": "/whatsapp",
+          "icon": "whatsapp"
+        },
+        {
+          "key": "portal",
+          "title": "Client portal",
+          "line": "One link per client for approvals, files, invoices and requests.",
+          "href": "/client-portal",
+          "icon": "portal"
+        },
+        {
+          "key": "projects",
+          "title": "Projects and tasks",
+          "line": "Milestones and tasks come straight from the accepted quote.",
+          "href": "/how-it-works#step-project",
+          "icon": "projects"
+        },
+        {
+          "key": "invoices",
+          "title": "Invoices and reminders",
+          "line": "Invoices follow the payment schedule and chase themselves, politely.",
+          "href": "/how-it-works#step-invoice",
+          "icon": "invoices"
+        },
+        {
+          "key": "security",
+          "title": "Security and AI",
+          "line": "Workspaces kept apart and encrypted. AI drafts; a person always presses Send.",
+          "href": "/security",
+          "icon": "security"
+        }
+      ]
+    }
   },
   "Stage": {
     "crumbBase": "coconutstudio.coconutos.com / ",
@@ -748,7 +441,9 @@
       "total": "Total",
       "totalAmt": "PKR 2,146,000",
       "schedule": "Deposit 40% on acceptance · 30% after design · 30% at launch",
-      "send": "Send on WhatsApp"
+      "send": "Send on WhatsApp",
+      "more": "3 more items",
+      "moreAmt": "800,000"
     },
     "contract": {
       "title": "C-0036 · Website redesign agreement",
@@ -1743,7 +1438,7 @@
       {
         "name": "Pro",
         "who": "Teams that want the busywork done for them.",
-        "cta": "Start 14-day free trial",
+        "cta": "Start free",
         "lead": "Everything in Starter, plus",
         "features": [
           "Automations and payment links",
@@ -1755,7 +1450,7 @@
       {
         "name": "Business",
         "who": "Larger teams that need more control.",
-        "cta": "Choose Business",
+        "cta": "Talk to us",
         "lead": "Everything in Pro, plus",
         "features": [
           "Custom roles and teams",

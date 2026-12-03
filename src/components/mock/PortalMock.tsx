@@ -47,7 +47,7 @@ export function PortalMock({
         <span className="size-2.5 rounded-full bg-[#d5d9d3]" />
         <span className="size-2.5 rounded-full bg-[#d5d9d3]" />
         <span className="size-2.5 rounded-full bg-[#d5d9d3]" />
-        <span className="mx-auto flex h-6 max-w-[320px] flex-1 items-center justify-center rounded-md border border-line bg-paper font-mono text-xs text-muted">
+        <span className="mx-auto flex h-6 max-w-[320px] flex-1 items-center justify-center rounded-md border border-line bg-paper font-mono text-[13px] text-muted">
           {url}
         </span>
       </div>
@@ -62,7 +62,7 @@ export function PortalMock({
             </span>
             <span className="flex flex-col">
               <strong className="text-[15px]">{studio}</strong>
-              <span className="text-xs text-muted">{forLine}</span>
+              <span className="text-[13px] text-muted">{forLine}</span>
             </span>
           </div>
           <strong className="text-[22px] tracking-[-0.02em]">{greeting}</strong>
@@ -72,7 +72,7 @@ export function PortalMock({
                 key={t.k}
                 className={cn('flex flex-col gap-1.5 rounded-xl border p-3.5', tileTone[t.tone])}
               >
-                <span className="text-xs font-semibold text-muted">{t.k}</span>
+                <span className="text-[13px] font-semibold text-muted">{t.k}</span>
                 <strong className="text-[15px]">
                   {i === 0 ? <ApprovalCount labels={approvals} /> : t.v}
                 </strong>

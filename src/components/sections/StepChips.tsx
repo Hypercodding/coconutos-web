@@ -48,7 +48,7 @@ export function StepChips({ label, steps }: { label: string; steps: Chip[] }) {
               >
                 <span
                   aria-hidden="true"
-                  className="flex size-6 items-center justify-center rounded-full bg-lime-soft font-mono text-[11px] font-medium text-olive transition-colors duration-150 group-data-[active]:bg-olive group-data-[active]:text-white"
+                  className="flex size-7 items-center justify-center rounded-full bg-lime-soft text-[13px] font-medium text-olive transition-colors duration-150 group-data-[active]:bg-olive group-data-[active]:text-white"
                 >
                   {s.n}
                 </span>

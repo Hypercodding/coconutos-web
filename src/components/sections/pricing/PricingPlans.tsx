@@ -67,7 +67,9 @@ export function PricingPlans({
                   label: (
                     <>
                       {s.yearly}
-                      <span className="rounded-full bg-lime px-[7px] py-0.5 text-xs">{s.save}</span>
+                      <span className="rounded-full bg-lime px-[7px] py-0.5 text-[13px]">
+                        {s.save}
+                      </span>
                     </>
                   ),
                 },

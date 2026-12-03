@@ -29,7 +29,7 @@ const inB = 'self-start rounded-[2px_9px_9px_9px] bg-white';
 const outB = 'self-end rounded-[9px_2px_9px_9px] bg-wa-out';
 
 function Time({ children }: { children: string }) {
-  return <span className="block text-end text-xs text-muted-2">{children}</span>;
+  return <span className="block text-end text-[13px] text-muted-2">{children}</span>;
 }
 
 const sideOf = (it: ChatItem) => (it.type === 'day' ? 'day' : it.type === 'in' ? 'in' : 'out');
@@ -72,7 +72,7 @@ function renderItem(it: ChatItem, i: number) {
     return (
       <span
         key={i}
-        className="self-center rounded-[7px] bg-white px-2.5 py-[3px] text-xs text-muted"
+        className="self-center rounded-[7px] bg-white px-2.5 py-[3px] text-[13px] text-muted"
       >
         {it.text}
       </span>
@@ -117,11 +117,11 @@ function renderItem(it: ChatItem, i: number) {
     <div key={i} className={cn('max-w-[84%] px-2.5 pt-[7px] pb-[5px]', outB)}>
       <span className="-mx-1 -mt-0.5 mb-1.5 block overflow-hidden rounded-[7px] border border-[#e3e7e0] bg-[#f4f6f2]">
         <span className="block px-2.5 py-2">
-          <span className="block font-mono text-xs font-medium text-olive">{it.kind}</span>
+          <span className="block font-mono text-[13px] font-medium text-olive">{it.kind}</span>
           <strong className="block text-[13px]">{it.title}</strong>
-          <span className="block text-xs text-muted">{it.sub}</span>
+          <span className="block text-[13px] text-muted">{it.sub}</span>
         </span>
-        <span className="block border-t border-[#e3e7e0] bg-white p-[7px] text-center text-xs font-semibold text-[#026c9c]">
+        <span className="block border-t border-[#e3e7e0] bg-white p-[7px] text-center text-[13px] font-semibold text-[#026c9c]">
           {it.cta}
         </span>
       </span>
@@ -168,25 +168,31 @@ export function PhoneFrame({
           <Icon name="back" size={16} strokeWidth={2.2} mirror={false} className="text-[#14201b]" />
           <span
             aria-hidden="true"
-            className="flex size-[30px] items-center justify-center rounded-full bg-[#dce3de] text-xs font-bold text-ink-2"
+            className="flex size-[30px] items-center justify-center rounded-full bg-[#dce3de] text-[13px] font-bold text-ink-2"
           >
             {initials}
           </span>
           <span className="flex flex-col">
             <strong className="text-[13px]">{contact}</strong>
-            <span className="text-xs text-muted">{company}</span>
+            <span className="text-[13px] text-muted">{company}</span>
           </span>
         </div>
         {/*
           The thread is anchored to the bottom: the newest message always sits fully above the
           composer, and older ones slide up and fade out under the contact header.
         */}
-        <div className="flex min-h-0 flex-1 flex-col justify-end overflow-hidden [mask-image:linear-gradient(to_bottom,transparent_0,#000_44px)] px-2.5 pt-2.5 pb-2">
+        <div
+          data-phone-screen=""
+          className="flex min-h-0 flex-1 flex-col justify-end overflow-hidden [mask-image:linear-gradient(to_bottom,transparent_0,#000_44px)] px-2.5 pt-2.5 pb-2"
+        >
           {children}
         </div>
         {message ? (
-          <div className="flex flex-none items-center gap-1.5 px-2.5 pt-2 pb-1">
-            <span className="flex h-[30px] flex-1 items-center rounded-full bg-white px-3 text-xs text-muted-2">
+          <div
+            data-phone-composer=""
+            className="flex flex-none items-center gap-1.5 px-2.5 pt-2 pb-1"
+          >
+            <span className="flex h-[30px] flex-1 items-center rounded-full bg-white px-3 text-[13px] text-muted-2">
               {message}
             </span>
             <span aria-hidden="true" className="size-[30px] rounded-full bg-olive" />

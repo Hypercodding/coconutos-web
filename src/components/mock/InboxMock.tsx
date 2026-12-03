@@ -34,7 +34,7 @@ export function InboxMock({
       <InboxPlayer>
         <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-0.5 border-b border-line px-3 py-3 sm:px-4">
           <strong className="text-sm">{title}</strong>
-          <span className="text-xs text-muted">{counts}</span>
+          <span className="text-[13px] text-muted">{counts}</span>
         </div>
         <ul role="list" className="relative m-0 list-none overflow-hidden p-0">
           {rows.map((r, i) => (
@@ -48,14 +48,14 @@ export function InboxMock({
             >
               <span
                 aria-hidden="true"
-                className="hidden size-[34px] flex-none items-center justify-center rounded-full bg-line-soft text-xs font-bold text-ink-2 min-[360px]:flex"
+                className="hidden size-[34px] flex-none items-center justify-center rounded-full bg-line-soft text-[13px] font-bold text-ink-2 min-[360px]:flex"
               >
                 {r.i}
               </span>
               <span className="flex min-w-0 flex-1 flex-col gap-0.5">
                 <span className="flex justify-between gap-2">
                   <strong className="truncate text-sm">{r.n}</strong>
-                  <span className="flex-none text-xs text-muted">{r.time}</span>
+                  <span className="flex-none text-[13px] text-muted">{r.time}</span>
                 </span>
                 <span className="truncate text-[13px] text-ink-2">{r.m}</span>
               </span>
@@ -66,7 +66,7 @@ export function InboxMock({
           ))}
         </ul>
         <div className="flex flex-col gap-2 border-t border-line bg-lime-faint px-3 py-3.5 sm:px-4">
-          <span className="font-mono text-xs font-medium text-olive">{draftLabel}</span>
+          <span className="font-mono text-[13px] font-medium text-olive">{draftLabel}</span>
           <TypedText text={draft} className="text-sm leading-normal" />
           <span className="flex flex-wrap gap-2">
             <span className="flex h-[34px] items-center rounded-lg bg-ink px-3.5 text-[13px] font-semibold text-white">

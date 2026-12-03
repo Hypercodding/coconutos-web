@@ -14,14 +14,14 @@ const Num = ({ children }: { children: React.ReactNode }) => (
   <span className="flex-none whitespace-nowrap tabular-nums">{children}</span>
 );
 const Dark = ({ children }: { children: React.ReactNode }) => (
-  <span className="flex min-h-[34px] items-center self-start rounded-lg bg-ink px-3.5 py-1.5 text-[13px] leading-tight font-semibold text-white">
+  <span className="flex min-h-[34px] items-center self-start rounded-lg bg-ink px-3.5 py-1.5 text-sm leading-tight font-semibold text-white">
     {children}
   </span>
 );
 const Title = ({ t, s }: { t: string; s: string }) => (
   <span className="flex flex-col gap-0.5">
     <strong className="text-base">{t}</strong>
-    <span className="text-xs text-[#55605a]">{s}</span>
+    <span className="text-[13px] text-[#55605a]">{s}</span>
   </span>
 );
 
@@ -50,7 +50,7 @@ export async function StageScreen({
           <div className="flex items-center gap-2.5">
             <span
               aria-hidden="true"
-              className="flex size-9 flex-none items-center justify-center rounded-full bg-info-soft text-[13px] font-bold text-info"
+              className="flex size-9 flex-none items-center justify-center rounded-full bg-info-soft text-sm font-bold text-info"
             >
               FQ
             </span>
@@ -58,14 +58,14 @@ export async function StageScreen({
           </div>
           <div className="max-w-[340px] self-start rounded-[4px_12px_12px_12px] bg-[#f1f3f0] px-3 py-2.5 text-sm leading-[1.45]">
             {t('lead.msg')}
-            <span className="mt-1 block text-xs text-[#55605a]">{t('lead.msgMeta')}</span>
+            <span className="mt-1 block text-[13px] text-[#55605a]">{t('lead.msgMeta')}</span>
           </div>
-          <span className="text-xs text-[#55605a]">{t('lead.auto')}</span>
+          <span className="text-[13px] text-[#55605a]">{t('lead.auto')}</span>
         </div>
         <div className="flex min-w-0 flex-[1_1_220px] flex-col gap-2 rounded-[10px] border border-[#e8eae6] p-3 sm:p-3.5">
-          <span className="text-xs font-semibold text-ai">{t('lead.filled')}</span>
+          <span className="text-[13px] font-semibold text-ai">{t('lead.filled')}</span>
           {fields.map((f) => (
-            <Row key={f.k} className="border-t border-[#f1f3f0] py-[5px] text-[13px]">
+            <Row key={f.k} className="border-t border-[#f1f3f0] py-[5px] text-sm">
               <span className="text-[#55605a]">{f.k}</span>
               <strong className="text-end font-semibold">{f.v}</strong>
             </Row>
@@ -86,31 +86,36 @@ export async function StageScreen({
           <Title t={t('quote.title')} s={t('quote.sub')} />
           <Badge tone="info">{t('quote.viewed')}</Badge>
         </div>
-        <div className="overflow-hidden rounded-[10px] border border-[#e8eae6] text-[13px]">
-          {lines.map((l, i) => (
+        {/* Fewer, larger rows: the biggest line, the v2 addition, and the rest summed. */}
+        <div className="overflow-hidden rounded-[10px] border border-[#e8eae6] text-sm">
+          {[lines[2], lines[4]].filter(Boolean).map((l, i) => (
             <Row
-              key={l.n}
+              key={l!.n}
               className={cn(
-                'px-2.5 py-2 sm:px-3',
+                'px-3 py-2.5',
                 i > 0 && 'border-t border-[#f1f3f0]',
-                i === 4 && 'bg-lime-wash text-olive',
+                i === 1 && 'bg-lime-wash font-medium text-olive',
               )}
             >
-              <span>{l.n}</span>
-              <Num>{l.a}</Num>
+              <span>{l!.n}</span>
+              <Num>{l!.a}</Num>
             </Row>
           ))}
+          <Row className="border-t border-[#f1f3f0] px-3 py-2.5 text-[#55605a]">
+            <span>{t('quote.more')}</span>
+            <Num>{t('quote.moreAmt')}</Num>
+          </Row>
           <Row className="border-t border-[#e8eae6] px-3 py-2 text-[#55605a]">
             <span>{t('quote.tax')}</span>
             <Num>{t('quote.taxAmt')}</Num>
           </Row>
-          <Row className="border-t border-[#e8eae6] px-3 py-2.5 text-[15px] font-bold">
+          <Row className="border-t border-[#e8eae6] px-3 py-3 text-base font-bold">
             <span>{t('quote.total')}</span>
             <Num>{t('quote.totalAmt')}</Num>
           </Row>
         </div>
         <div className="flex flex-wrap items-center justify-between gap-2.5">
-          <span className="text-xs text-[#55605a]">{t('quote.schedule')}</span>
+          <span className="text-[13px] text-[#55605a]">{t('quote.schedule')}</span>
           <Dark>{t('quote.send')}</Dark>
         </div>
       </div>
@@ -143,16 +148,19 @@ export async function StageScreen({
             </span>
             <span className="flex min-w-0 flex-1 flex-col gap-px">
               <strong className="text-sm">{s.who}</strong>
-              <span className="text-xs text-[#55605a]">{s.how}</span>
+              <span className="text-[13px] text-[#55605a]">{s.how}</span>
             </span>
             <span
-              className={cn('flex-none text-xs font-semibold', s.done ? 'text-olive' : 'text-warn')}
+              className={cn(
+                'flex-none text-[13px] font-semibold',
+                s.done ? 'text-olive' : 'text-warn',
+              )}
             >
               {s.state}
             </span>
           </div>
         ))}
-        <span className="text-xs text-[#55605a]">{t('contract.after')}</span>
+        <span className="text-[13px] text-[#55605a]">{t('contract.after')}</span>
       </div>
     );
   }
@@ -169,7 +177,7 @@ export async function StageScreen({
         </div>
         {ms.map((m) => (
           <div key={m.name} className="flex flex-col gap-[5px] border-t border-[#f1f3f0] py-2">
-            <Row className="gap-2.5 text-[13px]">
+            <Row className="gap-2.5 text-sm">
               <strong className="font-semibold">{m.name}</strong>
               <span className="text-[#55605a]">{m.note}</span>
             </Row>
@@ -196,7 +204,7 @@ export async function StageScreen({
               {t('invoice.badge')}
             </Badge>
           </div>
-          <div className="flex flex-col text-[13px]">
+          <div className="flex flex-col text-sm">
             <Row className="py-1.5">
               <span className="text-[#55605a]">{t('invoice.line')}</span>
               <Num>{t('invoice.lineAmt')}</Num>
@@ -205,25 +213,29 @@ export async function StageScreen({
               <span className="text-[#55605a]">{t('invoice.tax')}</span>
               <Num>{t('invoice.taxAmt')}</Num>
             </Row>
-            <Row className="border-t border-[#e8eae6] py-2 text-[15px] font-bold">
+            <Row className="border-t border-[#e8eae6] py-2 text-base font-bold">
               <span>{t('invoice.total')}</span>
               <Num>{t('invoice.totalAmt')}</Num>
             </Row>
           </div>
-          <div className="rounded-[10px] border border-lime-line bg-lime-wash px-3 py-2.5 text-[13px] leading-[1.45]">
+          <div className="rounded-[10px] border border-lime-line bg-lime-wash px-3 py-2.5 text-sm leading-[1.45]">
             <strong className="text-olive">{t('invoice.paidTitle')}</strong>
             <span className="block text-[#3f4b45]">{t('invoice.paidSub')}</span>
           </div>
         </div>
         <div className="flex min-w-0 flex-[1_1_200px] flex-col gap-2">
-          <span className="text-xs font-semibold text-[#55605a]">{t('invoice.remTitle')}</span>
-          {rem.map((r) => (
-            <Row key={r.d} className="gap-2 py-1 text-[13px]">
-              <span className="font-mono text-xs font-medium">{r.d}</span>
-              <span className="text-[#55605a] line-through">{r.s}</span>
-            </Row>
-          ))}
-          <span className="text-xs text-[#55605a]">{t('invoice.stopped')}</span>
+          <span className="text-[13px] font-semibold text-[#55605a]">{t('invoice.remTitle')}</span>
+          <ul role="list" className="m-0 flex list-none flex-wrap gap-1.5 p-0">
+            {rem.map((r) => (
+              <li
+                key={r.d}
+                className="rounded-full bg-sand px-2.5 py-1 text-[13px] text-[#55605a] line-through"
+              >
+                {r.d}
+              </li>
+            ))}
+          </ul>
+          <span className="text-[13px] text-[#55605a]">{t('invoice.stopped')}</span>
         </div>
       </div>
     );
@@ -239,7 +251,7 @@ export async function StageScreen({
           </Badge>
         </div>
         <div className="flex flex-col gap-[5px]">
-          <Row className="text-xs text-[#55605a]">
+          <Row className="text-[13px] text-[#55605a]">
             <span>{t('support.target')}</span>
             <span>{t('support.targetNote')}</span>
           </Row>
@@ -247,7 +259,7 @@ export async function StageScreen({
             <div className="h-1.5 w-[30%] rounded-full bg-olive" />
           </div>
         </div>
-        <div className="rounded-[10px] border border-[#e8eae6] px-3 py-2.5 text-[13px] leading-normal">
+        <div className="rounded-[10px] border border-[#e8eae6] px-3 py-2.5 text-sm leading-normal">
           <strong>{t('support.who')}</strong> {t('support.reply')}
         </div>
       </div>
@@ -259,11 +271,11 @@ export async function StageScreen({
       <div className="flex h-10 items-center gap-2.5 border-b border-[#e8eae6] bg-[#fafaf9] px-3.5">
         <span
           aria-hidden="true"
-          className="flex size-5 flex-none items-center justify-center rounded-md bg-ink text-[11px] font-bold text-white"
+          className="flex size-5 flex-none items-center justify-center rounded-md bg-ink text-[13px] font-bold text-white"
         >
           C
         </span>
-        <span className="min-w-0 truncate font-mono text-xs text-[#55605a]">
+        <span className="min-w-0 truncate font-mono text-[13px] text-[#55605a]">
           {t('crumbBase')}
           {t(`crumbs.${stage}`)}
         </span>

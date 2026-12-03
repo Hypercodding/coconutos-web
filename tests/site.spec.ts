@@ -242,3 +242,52 @@ test('Sign in is hidden while NEXT_PUBLIC_APP_URL is unset', async ({ page }) =>
   await page.goto('/');
   await expect(page.getByRole('link', { name: 'Sign in' })).toHaveCount(0);
 });
+
+test.describe('phone chat: the newest message is fully visible', () => {
+  for (const width of [390, 768, 1024, 1440]) {
+    test(`at ${width} px`, async ({ page }) => {
+      await page.setViewportSize({ width, height: 900 });
+      for (const path of ['/', '/whatsapp']) {
+        await page.goto(path);
+        const screens = page.locator('[data-phone-screen]');
+        const n = await screens.count();
+        let checked = 0;
+        for (let i = 0; i < n; i++) {
+          const screen = screens.nth(i);
+          if (!(await screen.isVisible())) continue;
+          await screen.scrollIntoViewIfNeeded();
+          const box = await screen.evaluate((el) => {
+            const s = el.getBoundingClientRect();
+            const items = el.firstElementChild!.children;
+            const last = items[items.length - 1]!.getBoundingClientRect();
+            return { top: s.top, bottom: s.bottom, lastTop: last.top, lastBottom: last.bottom };
+          });
+          expect(box.lastBottom).toBeLessThanOrEqual(box.bottom + 0.5);
+          expect(box.lastTop).toBeGreaterThanOrEqual(box.top);
+          checked++;
+        }
+        if (path === '/whatsapp') expect(checked).toBeGreaterThan(0);
+      }
+    });
+  }
+});
+
+test.describe('home on a phone', () => {
+  test.use({ viewport: { width: 390, height: 844 }, hasTouch: true });
+
+  test('the phone mock peeks above the fold and the moments carousel moves', async ({ page }) => {
+    await page.goto('/');
+    const top = await page
+      .locator('[data-phone-screen]')
+      .first()
+      .evaluate((el) => {
+        return el.closest('[dir="ltr"]')!.getBoundingClientRect().top;
+      });
+    expect(top).toBeLessThan(844 - 666 * 0.35);
+    const carousel = page.getByRole('region', { name: 'The quote and the payment' });
+    const next = carousel.getByRole('button', { name: 'Next' });
+    await expect(carousel.getByRole('button', { name: 'Previous' })).toBeDisabled();
+    await next.click();
+    await expect(carousel.getByRole('button', { name: 'Previous' })).toBeEnabled();
+  });
+});

@@ -9,6 +9,11 @@ export type Currency = keyof typeof PRICES;
 export const CURRENCIES = Object.keys(PRICES) as Currency[];
 export const PLAN_NAMES = ['Free', 'Starter', 'Pro', 'Business'] as const;
 
+/** Where each plan's button goes: the top plan is "Talk to us" (contact); the rest start free. */
+export function planHref(index: number, signUp: string) {
+  return index === PLAN_NAMES.length - 1 ? '/contact' : signUp;
+}
+
 /** Numbers stay in Western digits in every language (spec), so formatting uses en-US. */
 export function formatPrice(cur: Currency, n: number) {
   return `${pricePrefix(cur)}${Math.round(n).toLocaleString('en-US')}`;

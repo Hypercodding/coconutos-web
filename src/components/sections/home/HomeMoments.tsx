@@ -1,8 +1,10 @@
 import { getTranslations } from 'next-intl/server';
 import { Container } from '@/components/ui/Container';
 import { Icon } from '@/components/ui/Icon';
+import { RevealItem, RevealStagger } from '@/components/ui/Reveal';
 import { ChatThread, PhoneFrame, type ChatItem } from '@/components/mock/PhoneChat';
 import { cn } from '@/lib/cn';
+import { MomentState, MomentsPlayer } from './MomentsPlayer';
 
 const doc =
   'box-border border border-line-2 bg-paper shadow-[0_1px_2px_rgba(18,26,22,0.05)] font-ui';
@@ -35,8 +37,8 @@ export async function HomeMoments({ locale }: { locale: string }) {
       className="mt-10 border-y border-line bg-sand pt-8 pb-10 lg:mt-14 lg:pt-11 lg:pb-[52px]"
     >
       <Container>
-        {/* Desktop: the full three-up composition */}
-        <div className="hidden gap-6 xl:grid xl:grid-cols-[314px_minmax(0,452px)_minmax(0,418px)] xl:items-start xl:justify-between">
+        {/* Desktop: the full three-up composition. The quote and invoice play once when in view. */}
+        <MomentsPlayer className="hidden gap-6 xl:grid xl:grid-cols-[314px_minmax(0,452px)_minmax(0,418px)] xl:items-start xl:justify-between">
           <figure className="m-0 flex flex-col gap-3.5">
             <Caption meta={t('m1.meta')} title={t('m1.title')} />
             <div role="img" aria-label={t('m1.phoneLabel')}>
@@ -101,23 +103,25 @@ export async function HomeMoments({ locale }: { locale: string }) {
               </div>
               <span className="text-xs text-muted">{t('m2.schedule')}</span>
               <div className="relative mt-1.5 h-[74px]">
-                <div
-                  data-anim="q-sent"
-                  aria-hidden="true"
+                <MomentState
+                  from={0}
+                  until={1}
+                  hidden
                   className="absolute inset-0 flex items-center rounded-[10px] border border-dashed border-line-3 px-3.5 text-[13px] text-muted"
                 >
                   {t('m2.sentState')}
-                </div>
-                <div
-                  data-anim="q-viewed"
-                  aria-hidden="true"
+                </MomentState>
+                <MomentState
+                  from={1}
+                  until={2}
+                  hidden
                   className="absolute inset-0 flex items-center gap-1 rounded-[10px] border border-[#c9d7f8] bg-[#f3f6fe] px-3.5 text-[13px] text-info"
                 >
                   <strong>{t('m2.viewedA')}</strong>
                   {t('m2.viewedB')}
-                </div>
-                <div
-                  data-anim="q-acc"
+                </MomentState>
+                <MomentState
+                  from={2}
                   className="absolute inset-0 flex items-center gap-3 rounded-[10px] border-[1.5px] border-olive bg-lime-wash px-3.5"
                 >
                   <span
@@ -130,7 +134,7 @@ export async function HomeMoments({ locale }: { locale: string }) {
                     <strong className="text-sm text-olive">{t('m2.accepted')}</strong>
                     <span className="text-xs text-ink-2">{t('m2.acceptedBy')}</span>
                   </span>
-                </div>
+                </MomentState>
               </div>
             </article>
           </figure>
@@ -147,22 +151,23 @@ export async function HomeMoments({ locale }: { locale: string }) {
                     <strong className="text-sm">{t('m3.kind')}</strong>
                     <span className="font-mono text-[11px] text-muted">{t('m3.no')}</span>
                   </span>
-                  <span className="relative h-7 w-28">
-                    <span
-                      data-anim="i-due"
-                      aria-hidden="true"
+                  <div className="relative h-7 w-28">
+                    <MomentState
+                      from={0}
+                      until={3}
+                      hidden
                       className="absolute inset-0 flex items-center justify-center rounded-full bg-warn-soft text-xs font-semibold text-warn"
                     >
                       {t('m3.due')}
-                    </span>
-                    <span
-                      data-anim="i-paid"
+                    </MomentState>
+                    <MomentState
+                      from={3}
                       className="absolute inset-0 flex items-center justify-center gap-1.5 rounded-full bg-olive text-xs font-semibold text-white"
                     >
                       <Tick size={12} />
                       {t('m3.paid')}
-                    </span>
-                  </span>
+                    </MomentState>
+                  </div>
                 </div>
                 <span className="text-xs leading-normal text-muted">
                   {t('m3.billA')}
@@ -188,8 +193,9 @@ export async function HomeMoments({ locale }: { locale: string }) {
                   <span>{t('m3.payWays')}</span>
                 </div>
               </article>
-              <div
-                data-anim="i-rcpt"
+              <MomentState
+                from={4}
+                kind="slide"
                 className="relative ms-[34px] -me-1.5 -mt-7 flex flex-col gap-2 rounded-[10px] border border-line-2 bg-paper px-[18px] py-4 font-ui shadow-[0_12px_28px_rgba(18,26,22,0.12)]"
               >
                 <div className="flex justify-between gap-2 font-mono text-[11px] text-muted">
@@ -204,14 +210,14 @@ export async function HomeMoments({ locale }: { locale: string }) {
                   <Tick size={12} />
                   {t('m3.matched')}
                 </span>
-              </div>
+              </MomentState>
             </div>
           </figure>
-        </div>
+        </MomentsPlayer>
 
         {/* Phones and tablets: the compact composition from the 390 px design */}
-        <div className="flex flex-col gap-6 xl:hidden">
-          <figure className="m-0 flex flex-col gap-3">
+        <RevealStagger className="flex flex-col gap-6 xl:hidden">
+          <RevealItem as="figure" className="m-0 flex flex-col gap-3">
             <Caption meta={t('m1.meta')} title={t('m1.title')} />
             <div className="overflow-hidden rounded-[14px] border border-line-2 bg-wa-bg font-ui">
               <div className="flex items-center gap-2 border-b border-[#e8e4dc] bg-paper px-3 py-2.5">
@@ -230,8 +236,8 @@ export async function HomeMoments({ locale }: { locale: string }) {
                 <ChatThread items={mobileChat} className="text-sm" />
               </div>
             </div>
-          </figure>
-          <figure className="m-0 flex flex-col gap-3">
+          </RevealItem>
+          <RevealItem as="figure" className="m-0 flex flex-col gap-3">
             <Caption meta={t('m2.meta')} title={t('m2.title')} />
             <div className="flex flex-col gap-3 rounded-[14px] border border-line-2 bg-paper p-4 font-ui">
               <span className="text-[13px] text-muted">{t('m2.mobileHead')}</span>
@@ -252,8 +258,8 @@ export async function HomeMoments({ locale }: { locale: string }) {
                 </span>
               </div>
             </div>
-          </figure>
-          <figure className="m-0 flex flex-col gap-3">
+          </RevealItem>
+          <RevealItem as="figure" className="m-0 flex flex-col gap-3">
             <Caption meta={t('m3.meta')} title={t('m3.title')} />
             <div className="flex flex-col gap-2 rounded-[14px] border border-line-2 bg-paper p-4 font-ui">
               <div className="flex justify-between gap-2 font-mono text-[11px] text-muted">
@@ -265,8 +271,8 @@ export async function HomeMoments({ locale }: { locale: string }) {
                 {t('m3.matched')}
               </span>
             </div>
-          </figure>
-        </div>
+          </RevealItem>
+        </RevealStagger>
         <p className="m-0 mt-7 font-mono text-xs text-muted-2">{t('sample')}</p>
       </Container>
     </section>

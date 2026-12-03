@@ -32,9 +32,9 @@ function useMedia(query: string) {
 }
 
 /** Where the pinned stage sticks: just under the floating header. */
-const PIN_TOP = 112;
+const PIN_TOP = 96;
 /** Scroll distance per stage while pinned, in viewport heights. */
-const PER_STAGE_VH = 55;
+const PER_STAGE_VH = 28;
 
 /**
  * Desktop scroll story. The section is a tall track; the list and screen stick under the header
@@ -154,7 +154,10 @@ export function Lifecycle({
   label,
   dir,
   initial = 'quote',
+  intro,
 }: {
+  /** Section heading; pinned with the stage on desktop so the top of the screen is never empty. */
+  intro?: ReactNode;
   stages: Stage[];
   panels: Record<string, ReactNode>;
   label: string;
@@ -202,7 +205,10 @@ export function Lifecycle({
       className="no-scrollbar relative -mx-5 flex snap-x snap-mandatory scroll-px-5 gap-2 overflow-x-auto overscroll-x-contain px-5 py-1 [--fade-to:right] md:-mx-8 md:scroll-px-8 md:px-8 lg:mx-0 lg:snap-none lg:flex-col lg:gap-0 lg:overflow-visible lg:border-t lg:border-line lg:p-0 lg:ps-4 [&:dir(rtl)]:[--fade-to:left]"
     >
       {pin ? (
-        <span aria-hidden="true" className="absolute inset-y-0 start-0 w-[3px] rounded-full bg-line">
+        <span
+          aria-hidden="true"
+          className="absolute inset-y-0 start-0 w-[3px] rounded-full bg-line"
+        >
           <m.span
             className="absolute inset-x-0 top-0 h-full origin-top rounded-full bg-lime"
             style={{ scaleY: rail }}
@@ -252,7 +258,7 @@ export function Lifecycle({
                 animate={
                   value === s.key ? { height: 'auto', opacity: 1 } : { height: 0, opacity: 0 }
                 }
-                transition={{ duration: 0.35, ease: EASE_OUT }}
+                transition={{ duration: 0.25, ease: EASE_OUT }}
                 className="t-body block overflow-hidden text-sm font-normal text-ink-2"
               >
                 {s.d}
@@ -277,73 +283,75 @@ export function Lifecycle({
         ref={track}
         style={pin ? { height: `calc(100vh - ${PIN_TOP}px + ${n * PER_STAGE_VH}vh)` } : undefined}
       >
-        <Tabs.Root
-          dir={dir}
-          value={value}
-          onValueChange={(v) => {
-            setTouched(true);
-            if (pin) scrollToStage(stages.findIndex((s) => s.key === v));
-            else setValue(v);
-          }}
-          orientation={desk ? 'vertical' : 'horizontal'}
-          activationMode="automatic"
-          style={pin ? { top: PIN_TOP, minHeight: `calc(100vh - ${PIN_TOP + 32}px)` } : undefined}
-          className={cn(
-            'grid grid-cols-1 gap-4 lg:grid-cols-[360px_minmax(0,1fr)] lg:items-start lg:gap-10',
-            pin && 'sticky content-center',
-          )}
+        <div
+          style={pin ? { top: PIN_TOP, minHeight: `calc(100vh - ${PIN_TOP + 24}px)` } : undefined}
+          className={cn('flex flex-col gap-6 lg:gap-10', pin && 'sticky justify-center')}
         >
-          {list}
-          {pin ? (
-            <m.div className="grid" style={{ y: drift }}>
-              {stages.map((s, i) => {
-                const on = i === active;
-                const dirY = i < active ? -48 : 48;
-                return (
+          {intro}
+          <Tabs.Root
+            dir={dir}
+            value={value}
+            onValueChange={(v) => {
+              setTouched(true);
+              if (pin) scrollToStage(stages.findIndex((s) => s.key === v));
+              else setValue(v);
+            }}
+            orientation={desk ? 'vertical' : 'horizontal'}
+            activationMode="automatic"
+            className="grid grid-cols-1 gap-4 lg:grid-cols-[360px_minmax(0,1fr)] lg:items-start lg:gap-10"
+          >
+            {list}
+            {pin ? (
+              <m.div className="grid" style={{ y: drift }}>
+                {stages.map((s, i) => {
+                  const on = i === active;
+                  const dirY = i < active ? -32 : 32;
+                  return (
+                    <m.div
+                      key={s.key}
+                      id={`life-panel-${s.key}`}
+                      role="tabpanel"
+                      aria-labelledby={`life-tab-${s.key}`}
+                      aria-hidden={!on}
+                      inert={!on}
+                      className="flex flex-col gap-3.5 [grid-area:1/1]"
+                      initial={false}
+                      animate={
+                        on
+                          ? { opacity: 1, y: 0, scale: 1, zIndex: 1 }
+                          : { opacity: 0, y: dirY, scale: 0.97, zIndex: 0 }
+                      }
+                      transition={{ duration: 0.35, ease: EASE_OUT }}
+                    >
+                      <p className="sr-only">{s.d}</p>
+                      {panels[s.key]}
+                      <p className="m-0 text-sm text-muted">{s.note}</p>
+                    </m.div>
+                  );
+                })}
+              </m.div>
+            ) : (
+              stages.map((s) => (
+                <Tabs.Content
+                  key={s.key}
+                  value={s.key}
+                  className="outline-none focus-visible:outline-3 focus-visible:outline-offset-4"
+                >
                   <m.div
-                    key={s.key}
-                    id={`life-panel-${s.key}`}
-                    role="tabpanel"
-                    aria-labelledby={`life-tab-${s.key}`}
-                    aria-hidden={!on}
-                    inert={!on}
-                    className="flex flex-col gap-3.5 [grid-area:1/1]"
-                    initial={false}
-                    animate={
-                      on
-                        ? { opacity: 1, y: 0, scale: 1, zIndex: 1 }
-                        : { opacity: 0, y: dirY, scale: 0.97, zIndex: 0 }
-                    }
-                    transition={{ duration: 0.55, ease: EASE_OUT }}
+                    className="flex flex-col gap-3.5"
+                    initial={touched && !reduce ? { opacity: 0, y: 8 } : false}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.2, ease: EASE_OUT }}
                   >
-                    <p className="sr-only">{s.d}</p>
+                    <p className="t-body measure m-0 text-body text-ink-2 lg:sr-only">{s.d}</p>
                     {panels[s.key]}
                     <p className="m-0 text-sm text-muted">{s.note}</p>
                   </m.div>
-                );
-              })}
-            </m.div>
-          ) : (
-            stages.map((s) => (
-              <Tabs.Content
-                key={s.key}
-                value={s.key}
-                className="outline-none focus-visible:outline-3 focus-visible:outline-offset-4"
-              >
-                <m.div
-                  className="flex flex-col gap-3.5"
-                  initial={touched && !reduce ? { opacity: 0, y: 8 } : false}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ duration: 0.2, ease: EASE_OUT }}
-                >
-                  <p className="t-body measure m-0 text-body text-ink-2 lg:sr-only">{s.d}</p>
-                  {panels[s.key]}
-                  <p className="m-0 text-sm text-muted">{s.note}</p>
-                </m.div>
-              </Tabs.Content>
-            ))
-          )}
-        </Tabs.Root>
+                </Tabs.Content>
+              ))
+            )}
+          </Tabs.Root>
+        </div>
       </div>
     </LazyMotion>
   );

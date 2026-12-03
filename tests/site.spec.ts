@@ -338,19 +338,20 @@ test.describe('home lifecycle scroll story', () => {
       page.evaluate(
         () =>
           getComputedStyle(
-            document.querySelector('[aria-labelledby="life"] [role="tablist"]')!.parentElement!,
+            document.querySelector('[aria-labelledby="life"] [role="tablist"]')!.parentElement!
+              .parentElement!,
           ).position,
       );
     await expect.poll(rootPos).toBe('sticky');
     const track = await page.evaluate(() => {
       const list = document.querySelector('[aria-labelledby="life"] [role="tablist"]')!;
-      const root = list.parentElement!; // sticky Tabs.Root
+      const root = list.parentElement!.parentElement!; // sticky wrapper (heading + tabs)
       const t = root.parentElement!; // tall track
       return { top: t.getBoundingClientRect().top + scrollY, h: t.offsetHeight, root: root.offsetHeight };
     });
     const seen = new Set<string>();
     for (let k = 0; k <= 6; k++) {
-      await page.evaluate((y) => window.scrollTo(0, y), track.top - 112 + (k / 6) * (track.h - track.root));
+      await page.evaluate((y) => window.scrollTo(0, y), track.top - 96 + (k / 6) * (track.h - track.root));
       await page.waitForTimeout(250);
       seen.add((await active()).split('\n')[1] ?? '');
     }
@@ -367,7 +368,8 @@ test.describe('home lifecycle scroll story', () => {
     const pos = await page.evaluate(
       () =>
         getComputedStyle(
-          document.querySelector('[aria-labelledby="life"] [role="tablist"]')!.parentElement!,
+          document.querySelector('[aria-labelledby="life"] [role="tablist"]')!.parentElement!
+            .parentElement!,
         ).position,
     );
     expect(pos).not.toBe('sticky');

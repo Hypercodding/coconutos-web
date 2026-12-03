@@ -46,15 +46,22 @@ export default async function HomePage({ params }: LocaleParams) {
       <HomeHero locale={cl} />
       <HomeMoments locale={cl} />
 
-      <Section space="roomy" labelledBy="life" inner="flex flex-col gap-6 lg:gap-11">
-        <Reveal className="grid grid-cols-1 items-end gap-4 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-16">
-          <h2 id="life" className="t-h2 m-0 text-h2">
-            {t('life.h2')}
-          </h2>
-          <p className="t-body measure m-0 text-body text-ink-2">{t('life.lead')}</p>
-        </Reveal>
-        <Reveal delay={0.08}>
-          <Lifecycle stages={stages} panels={panels} label={t('life.tabsLabel')} dir={dirFor(cl)} />
+      <Section space="roomy" labelledBy="life">
+        <Reveal>
+          <Lifecycle
+            stages={stages}
+            panels={panels}
+            label={t('life.tabsLabel')}
+            dir={dirFor(cl)}
+            intro={
+              <div className="grid grid-cols-1 items-end gap-4 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-16">
+                <h2 id="life" className="t-h2 m-0 text-h2">
+                  {t('life.h2')}
+                </h2>
+                <p className="t-body measure m-0 text-body text-ink-2">{t('life.lead')}</p>
+              </div>
+            }
+          />
         </Reveal>
       </Section>
 

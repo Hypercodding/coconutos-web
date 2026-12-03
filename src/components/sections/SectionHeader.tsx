@@ -43,10 +43,10 @@ export function SectionHeaderWide({
 }) {
   return (
     <Reveal className={cn('flex flex-wrap items-end justify-between gap-x-16 gap-y-4', className)}>
-      <Heading id={id} className="flex-[1_1_560px]">
+      <Heading id={id} className="flex-[1_1_480px]">
         {title}
       </Heading>
-      {lead ? <Lead className="flex-[0_1_400px]">{lead}</Lead> : null}
+      {lead ? <Lead className="flex-[1_1_320px] lg:flex-[0_1_400px]">{lead}</Lead> : null}
     </Reveal>
   );
 }
@@ -57,16 +57,20 @@ export function Split({
   className,
   align = 'start',
   even,
+  tablet,
 }: {
   children: ReactNode;
   className?: string;
   align?: 'start' | 'center';
   even?: boolean;
+  /** Already two columns on tablets (md), e.g. copy beside a product screen. */
+  tablet?: boolean;
 }) {
   return (
     <div
       className={cn(
         'grid grid-cols-1 gap-8 lg:gap-14',
+        tablet && 'md:grid-cols-2',
         even ? 'lg:grid-cols-2' : 'lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]',
         align === 'center' ? 'items-center' : 'items-start',
         className,

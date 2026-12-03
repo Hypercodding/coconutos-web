@@ -29,7 +29,7 @@ const inB = 'self-start rounded-[2px_9px_9px_9px] bg-white';
 const outB = 'self-end rounded-[9px_2px_9px_9px] bg-wa-out';
 
 function Time({ children }: { children: string }) {
-  return <span className="block text-end text-[9.5px] text-muted-2">{children}</span>;
+  return <span className="block text-end text-xs text-muted-2">{children}</span>;
 }
 
 const sideOf = (it: ChatItem) => (it.type === 'day' ? 'day' : it.type === 'in' ? 'in' : 'out');
@@ -47,7 +47,7 @@ export function ChatThread({
   className?: string;
   play?: boolean;
 }) {
-  const list = cn('flex flex-col gap-1.5 text-[12.5px] leading-[1.4]', className);
+  const list = cn('flex flex-col gap-1.5 text-[13px] leading-[1.4]', className);
   const bubbles = items.map((it, i) => {
     const node = renderItem(it, i);
     return play ? (
@@ -72,7 +72,7 @@ function renderItem(it: ChatItem, i: number) {
     return (
       <span
         key={i}
-        className="self-center rounded-[7px] bg-white px-2.5 py-[3px] text-[10.5px] text-muted"
+        className="self-center rounded-[7px] bg-white px-2.5 py-[3px] text-xs text-muted"
       >
         {it.text}
       </span>
@@ -117,9 +117,9 @@ function renderItem(it: ChatItem, i: number) {
     <div key={i} className={cn('max-w-[84%] px-2.5 pt-[7px] pb-[5px]', outB)}>
       <span className="-mx-1 -mt-0.5 mb-1.5 block overflow-hidden rounded-[7px] border border-[#e3e7e0] bg-[#f4f6f2]">
         <span className="block px-2.5 py-2">
-          <span className="block font-mono text-[9.5px] font-medium text-olive">{it.kind}</span>
-          <strong className="block text-[12.5px]">{it.title}</strong>
-          <span className="block text-[11px] text-muted">{it.sub}</span>
+          <span className="block font-mono text-xs font-medium text-olive">{it.kind}</span>
+          <strong className="block text-[13px]">{it.title}</strong>
+          <span className="block text-xs text-muted">{it.sub}</span>
         </span>
         <span className="block border-t border-[#e3e7e0] bg-white p-[7px] text-center text-xs font-semibold text-[#026c9c]">
           {it.cta}
@@ -165,16 +165,16 @@ export function PhoneFrame({
           </span>
         </div>
         <div className="flex flex-none items-center gap-2 border-b border-[#e8e4dc] bg-white px-3 pt-1.5 pb-2.5">
-          <Icon name="back" size={16} strokeWidth={2.2} className="text-[#14201b]" />
+          <Icon name="back" size={16} strokeWidth={2.2} mirror={false} className="text-[#14201b]" />
           <span
             aria-hidden="true"
-            className="flex size-[30px] items-center justify-center rounded-full bg-[#dce3de] text-[11px] font-bold text-ink-2"
+            className="flex size-[30px] items-center justify-center rounded-full bg-[#dce3de] text-xs font-bold text-ink-2"
           >
             {initials}
           </span>
           <span className="flex flex-col">
             <strong className="text-[13px]">{contact}</strong>
-            <span className="text-[10px] text-muted">{company}</span>
+            <span className="text-xs text-muted">{company}</span>
           </span>
         </div>
         <div className="min-h-0 flex-1 overflow-hidden px-2.5 pt-2.5">{children}</div>

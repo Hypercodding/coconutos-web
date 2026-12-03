@@ -32,7 +32,7 @@ export function InboxMock({
       className="m-0 overflow-hidden rounded-[14px] border border-line-2 bg-paper font-ui text-ink"
     >
       <InboxPlayer>
-        <div className="flex items-center justify-between border-b border-line px-4 py-3">
+        <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-0.5 border-b border-line px-3 py-3 sm:px-4">
           <strong className="text-sm">{title}</strong>
           <span className="text-xs text-muted">{counts}</span>
         </div>
@@ -42,13 +42,13 @@ export function InboxMock({
               key={r.i}
               first={i === 0}
               className={cn(
-                'flex items-center gap-3 border-b border-line-soft px-4 py-3',
+                'flex items-center gap-2.5 border-b border-line-soft px-3 py-3 sm:gap-3 sm:px-4',
                 i === 1 ? 'bg-lime-faint' : 'bg-paper',
               )}
             >
               <span
                 aria-hidden="true"
-                className="flex size-[34px] flex-none items-center justify-center rounded-full bg-line-soft text-xs font-bold text-ink-2"
+                className="hidden size-[34px] flex-none items-center justify-center rounded-full bg-line-soft text-xs font-bold text-ink-2 min-[360px]:flex"
               >
                 {r.i}
               </span>
@@ -65,10 +65,10 @@ export function InboxMock({
             </InboxRow>
           ))}
         </ul>
-        <div className="flex flex-col gap-2 border-t border-line bg-lime-faint px-4 py-3.5">
-          <span className="font-mono text-[11px] font-medium text-olive">{draftLabel}</span>
+        <div className="flex flex-col gap-2 border-t border-line bg-lime-faint px-3 py-3.5 sm:px-4">
+          <span className="font-mono text-xs font-medium text-olive">{draftLabel}</span>
           <TypedText text={draft} className="text-sm leading-normal" />
-          <span className="flex gap-2">
+          <span className="flex flex-wrap gap-2">
             <span className="flex h-[34px] items-center rounded-lg bg-ink px-3.5 text-[13px] font-semibold text-white">
               {send}
             </span>

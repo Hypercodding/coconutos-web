@@ -49,7 +49,7 @@ export async function LocalSection({ locale }: { locale: string }) {
         <dl className="m-0 mt-2 hidden flex-col border-t border-line-2 lg:flex">
           {facts.map((f) => (
             <div key={f.k} className="flex justify-between gap-4 border-b border-line-2 py-3">
-              <dt className="pt-[3px] font-mono text-[11px] font-medium text-muted">{f.k}</dt>
+              <dt className="pt-[3px] font-mono text-xs font-medium text-muted">{f.k}</dt>
               <dd className="m-0 text-end text-sm font-medium">{f.v}</dd>
             </div>
           ))}
@@ -61,9 +61,9 @@ export async function LocalSection({ locale }: { locale: string }) {
           aria-label={t('send.label')}
           className="flex flex-col gap-[18px] rounded-xl border border-line-2 bg-paper p-4 font-ui lg:px-7 lg:py-[26px]"
         >
-          <div className="flex items-start justify-between gap-3">
-            <span className="flex flex-col gap-[3px]">
-              <strong className="text-base">{t('send.title')}</strong>
+          <div className="flex flex-wrap items-start justify-between gap-3">
+            <span className="flex min-w-0 flex-[1_1_200px] flex-col gap-[3px]">
+              <strong className="text-base leading-snug">{t('send.title')}</strong>
               <span className="text-xs text-muted">{t('send.from')}</span>
             </span>
             <span
@@ -79,13 +79,13 @@ export async function LocalSection({ locale }: { locale: string }) {
               </span>
             </span>
           </div>
-          <div className="grid grid-cols-1 items-start gap-5 md:grid-cols-[minmax(0,1fr)_240px]">
+          <div className="grid grid-cols-1 items-start gap-5 md:grid-cols-[minmax(0,1fr)_240px] lg:grid-cols-1 xl:grid-cols-[minmax(0,1fr)_240px]">
             <div className="flex flex-col gap-2">
               <span className="text-xs font-semibold text-ai">{t('send.draftLabel')}</span>
-              <p className="m-0 rounded-[10px] border border-ai-line bg-ai-soft px-4 py-3.5 text-[15px] leading-[1.6]">
+              <p className="m-0 rounded-[10px] border border-ai-line bg-ai-soft px-3.5 py-3 text-sm leading-[1.6] sm:px-4 sm:py-3.5 sm:text-[15px]">
                 {t('send.draft')}
               </p>
-              <div className="flex gap-2">
+              <div className="flex flex-wrap gap-2">
                 <DarkBtn>{t('send.send')}</DarkBtn>
                 <LineBtn>{t('send.edit')}</LineBtn>
               </div>
@@ -105,7 +105,7 @@ export async function LocalSection({ locale }: { locale: string }) {
         >
           <table className="w-full border-collapse text-[13px] leading-[1.45]">
             <thead className="hidden bg-[#fafaf9] md:table-header-group">
-              <tr className="border-b border-[#e8eae6] font-mono text-[11px] text-muted">
+              <tr className="border-b border-[#e8eae6] font-mono text-xs text-muted">
                 <th scope="col" className="w-[110px] px-[18px] py-3 text-start font-medium">
                   {t('ledger.hCur')}
                 </th>
@@ -164,7 +164,7 @@ export async function LocalSection({ locale }: { locale: string }) {
         <dl className="m-0 flex flex-col border-t border-line-2 lg:hidden">
           {facts.map((f) => (
             <div key={f.k} className="flex justify-between gap-4 border-b border-line-2 py-3">
-              <dt className="pt-[3px] font-mono text-[11px] font-medium text-muted">{f.k}</dt>
+              <dt className="pt-[3px] font-mono text-xs font-medium text-muted">{f.k}</dt>
               <dd className="m-0 text-end text-sm font-medium">{f.v}</dd>
             </div>
           ))}
@@ -208,7 +208,7 @@ export async function AiSection({ locale }: { locale: string }) {
       <Reveal className="flex-[1_1_460px]" delay={0.1}>
         <article
           aria-label={t('card.label')}
-          className="flex flex-col gap-3.5 rounded-xl border border-line-2 bg-paper p-6 font-ui"
+          className="flex flex-col gap-3.5 rounded-xl border border-line-2 bg-paper p-4 font-ui sm:p-6"
         >
           <div className="flex flex-wrap justify-between gap-2">
             <span className="flex flex-col gap-0.5">

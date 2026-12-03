@@ -47,11 +47,11 @@ export default async function AccessibilityPage({ params }: LocaleParams) {
         </Split>
       </Section>
       <Section space="top-none" labelledBy="a-tell">
-        <Reveal className="grid grid-cols-1 gap-8 rounded-[20px] bg-ink p-6 text-white lg:grid-cols-2 lg:gap-14 lg:p-12">
+        <Reveal className="grid grid-cols-1 gap-8 rounded-[20px] bg-ink p-6 text-white md:p-10 lg:grid-cols-2 lg:gap-14 lg:p-12">
           <div data-dark="" className="contents">
             <div className="flex flex-col gap-3">
               <Heading id="a-tell">{t('tell.h2')}</Heading>
-              <p className="t-body m-0 text-[17px] text-on-dark">{t('tell.body')}</p>
+              <p className="t-body m-0 text-lead text-on-dark">{t('tell.body')}</p>
             </div>
             <dl className="m-0 flex flex-col border-t border-ink-2">
               {reach.map((r) => (

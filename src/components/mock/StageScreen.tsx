@@ -11,10 +11,10 @@ const Row = ({ children, className }: { children: React.ReactNode; className?: s
   <div className={cn('flex justify-between gap-3', className)}>{children}</div>
 );
 const Num = ({ children }: { children: React.ReactNode }) => (
-  <span className="tabular-nums">{children}</span>
+  <span className="flex-none whitespace-nowrap tabular-nums">{children}</span>
 );
 const Dark = ({ children }: { children: React.ReactNode }) => (
-  <span className="flex h-[34px] items-center self-start rounded-lg bg-ink px-3.5 text-[13px] font-semibold text-white">
+  <span className="flex min-h-[34px] items-center self-start rounded-lg bg-ink px-3.5 py-1.5 text-[13px] leading-tight font-semibold text-white">
     {children}
   </span>
 );
@@ -39,14 +39,14 @@ export async function StageScreen({
   compact?: boolean;
 }) {
   const t = await getTranslations({ locale, namespace: 'Stage' });
-  const pad = compact ? 'p-3.5' : 'px-[22px] pt-5 pb-[22px]';
+  const pad = compact ? 'p-3.5' : 'p-4 sm:px-[22px] sm:pt-5 sm:pb-[22px]';
   let body: React.ReactNode = null;
 
   if (stage === 'lead') {
     const fields = t.raw('lead.fields') as KV[];
     body = (
       <div className={cn('flex flex-wrap gap-[18px]', pad)}>
-        <div className="flex min-w-0 flex-[1_1_260px] flex-col gap-2.5">
+        <div className="flex min-w-0 flex-[1_1_240px] flex-col gap-2.5">
           <div className="flex items-center gap-2.5">
             <span
               aria-hidden="true"
@@ -58,11 +58,11 @@ export async function StageScreen({
           </div>
           <div className="max-w-[340px] self-start rounded-[4px_12px_12px_12px] bg-[#f1f3f0] px-3 py-2.5 text-sm leading-[1.45]">
             {t('lead.msg')}
-            <span className="mt-1 block text-[11px] text-[#55605a]">{t('lead.msgMeta')}</span>
+            <span className="mt-1 block text-xs text-[#55605a]">{t('lead.msgMeta')}</span>
           </div>
           <span className="text-xs text-[#55605a]">{t('lead.auto')}</span>
         </div>
-        <div className="flex min-w-0 flex-[1_1_240px] flex-col gap-2 rounded-[10px] border border-[#e8eae6] p-3.5">
+        <div className="flex min-w-0 flex-[1_1_220px] flex-col gap-2 rounded-[10px] border border-[#e8eae6] p-3 sm:p-3.5">
           <span className="text-xs font-semibold text-ai">{t('lead.filled')}</span>
           {fields.map((f) => (
             <Row key={f.k} className="border-t border-[#f1f3f0] py-[5px] text-[13px]">
@@ -91,7 +91,7 @@ export async function StageScreen({
             <Row
               key={l.n}
               className={cn(
-                'px-3 py-2',
+                'px-2.5 py-2 sm:px-3',
                 i > 0 && 'border-t border-[#f1f3f0]',
                 i === 4 && 'bg-lime-wash text-olive',
               )}
@@ -189,8 +189,8 @@ export async function StageScreen({
     const rem = t.raw('invoice.reminders') as { d: string; s: string }[];
     body = (
       <div className={cn('flex flex-wrap gap-4', pad)}>
-        <div className="flex min-w-0 flex-[1_1_260px] flex-col gap-2.5">
-          <div className="flex justify-between gap-2">
+        <div className="flex min-w-0 flex-[1_1_240px] flex-col gap-2.5">
+          <div className="flex flex-wrap justify-between gap-2">
             <Title t={t('invoice.title')} s={t('invoice.sub')} />
             <Badge tone="ok" className="self-start">
               {t('invoice.badge')}

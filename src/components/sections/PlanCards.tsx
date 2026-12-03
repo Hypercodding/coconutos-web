@@ -18,7 +18,9 @@ export function PlanCards({
   title,
   plans,
   strings,
+  dir,
 }: {
+  dir?: 'ltr' | 'rtl';
   id: string;
   title: string;
   plans: TeaserPlan[];
@@ -34,6 +36,7 @@ export function PlanCards({
         <Segmented
           label={strings.currency}
           value={cur}
+          dir={dir}
           onValueChange={(v) => setCur(v as Currency)}
           options={CURRENCIES.map((c) => ({ value: c, label: c, lang: 'en' }))}
         />
@@ -43,17 +46,18 @@ export function PlanCards({
         as="ul"
         role="list"
         stagger={0.07}
-        className="m-0 grid list-none grid-cols-1 rounded-xl border border-line-2 bg-paper p-0 lg:grid-cols-4"
+        className="m-0 grid list-none grid-cols-1 gap-3 p-0 md:grid-cols-2 lg:grid-cols-4 lg:gap-0"
       >
         {plans.map((p, i) => (
           <RevealItem
             as="li"
             key={p.name}
             className={cn(
-              'relative flex flex-col gap-3.5 px-[22px] py-6',
+              'relative flex flex-col gap-3.5 rounded-xl border border-line-2 px-5 py-5 sm:px-[22px] sm:py-6',
               'transition-[transform,box-shadow] duration-150 ease-out hover:z-10 hover:-translate-y-0.5 hover:shadow-[0_10px_24px_rgba(18,26,22,0.10)]',
-              'first:rounded-t-[11px] last:rounded-b-[11px] lg:first:rounded-none lg:first:rounded-s-[11px] lg:last:rounded-none lg:last:rounded-e-[11px]',
-              i > 0 && 'border-t border-line lg:border-s lg:border-t-0',
+              // Desktop: one strip with shared hairlines; the end cells carry the rounded corners.
+              'lg:rounded-none lg:first:rounded-s-xl lg:last:rounded-e-xl',
+              i > 0 && 'lg:-ms-px lg:border-s-line',
               p.name === 'Pro' ? 'bg-lime-faint' : 'bg-paper',
             )}
           >
@@ -61,11 +65,7 @@ export function PlanCards({
               <strong lang="en" className="text-lg font-semibold">
                 {p.name}
               </strong>
-              {p.name === 'Pro' ? (
-                <Badge tone="ok" className="text-[11px]">
-                  {strings.trial}
-                </Badge>
-              ) : null}
+              {p.name === 'Pro' ? <Badge tone="ok">{strings.trial}</Badge> : null}
             </div>
             <span className="flex items-baseline gap-1.5">
               <AnimatedPrice
@@ -78,7 +78,7 @@ export function PlanCards({
               </span>
             </span>
             <span className="t-body text-sm text-ink-2">{p.who}</span>
-            <ul role="list" className="m-0 flex list-none flex-col gap-1.5 p-0 text-sm">
+            <ul role="list" className="t-body m-0 flex list-none flex-col gap-1.5 p-0 text-sm">
               {p.features.map((x) => (
                 <li key={x} className="flex gap-2">
                   <Icon

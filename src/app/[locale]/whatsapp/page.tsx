@@ -24,11 +24,11 @@ export default async function WhatsAppPage({ params }: LocaleParams) {
   return (
     <PageShell locale={locale} contentLang={cl} closing={t('closing')}>
       <Breadcrumbs locale={locale} trail={[{ name: t('meta.title'), path: '/whatsapp' }]} />
-      <section aria-labelledby="h1" className="pt-9 lg:pt-[72px]">
-        <Container className="grid grid-cols-1 items-center gap-8 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-14">
+      <section aria-labelledby="h1" className="pt-[clamp(2rem,1.25rem+3.333vw,4.5rem)]">
+        <Container className="grid grid-cols-1 items-center gap-8 md:grid-cols-[minmax(0,1fr)_340px] lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-14">
           <div className="flex flex-col gap-5">
             <Eyebrow>{t('eyebrow')}</Eyebrow>
-            <h1 id="h1" className="t-h1 m-0 text-[38px] lg:text-[60px]">
+            <h1 id="h1" className="t-h1 m-0 text-h1">
               {t('h1')}
             </h1>
             <Lead size="lg" className="max-w-[560px]">
@@ -72,7 +72,7 @@ export default async function WhatsAppPage({ params }: LocaleParams) {
       </Section>
 
       <Section tone="sand" labelledBy="w-inbox">
-        <Split align="center">
+        <Split align="center" tablet>
           <div className="flex flex-col gap-5">
             <SectionHeader
               id="w-inbox"

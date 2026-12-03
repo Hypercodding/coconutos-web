@@ -48,13 +48,13 @@ export function PricingPlans({
 
   return (
     <>
-      <section aria-labelledby="h1" className="pt-9 lg:pt-[72px]">
+      <section aria-labelledby="h1" className="pt-[clamp(2rem,1.25rem+3.333vw,4.5rem)]">
         <Container className="flex flex-col gap-5">
           <Eyebrow>{s.eyebrow}</Eyebrow>
-          <h1 id="h1" className="t-h1 m-0 max-w-[980px] text-[40px] lg:text-[72px]">
+          <h1 id="h1" className="t-h1 m-0 max-w-[980px] text-h1">
             {s.h1}
           </h1>
-          <p className="t-body m-0 max-w-[640px] text-[17px] text-ink-2 lg:text-xl">{s.lead}</p>
+          <p className="t-body m-0 max-w-[640px] text-lead text-ink-2">{s.lead}</p>
           <div className="mt-2 flex flex-wrap items-center gap-3">
             <Segmented
               label={s.billing}
@@ -89,7 +89,7 @@ export function PricingPlans({
             as="ul"
             role="list"
             stagger={0.07}
-            className="m-0 grid list-none grid-cols-1 items-stretch gap-6 p-0 md:grid-cols-2 lg:grid-cols-4 lg:gap-4"
+            className="m-0 grid list-none grid-cols-1 items-stretch gap-6 p-0 md:grid-cols-2 xl:grid-cols-4 xl:gap-4"
           >
             {plans.map((p, i) => {
               const monthly = PRICES[cur][i] ?? 0;
@@ -120,7 +120,7 @@ export function PricingPlans({
                       <h2 id={`plan-${i}`} lang="en" className="m-0 text-xl font-semibold">
                         {p.name}
                       </h2>
-                      <p className="t-body m-0 text-sm text-ink-2 lg:min-h-11">{p.who}</p>
+                      <p className="t-body m-0 text-sm text-ink-2 xl:min-h-11">{p.who}</p>
                     </div>
                     <div className="flex flex-col gap-1">
                       <p className="m-0 flex flex-wrap items-baseline gap-x-2 gap-y-1">

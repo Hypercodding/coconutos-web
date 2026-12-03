@@ -40,7 +40,7 @@ export function Steps({
           tone={i % 2 ? 'sand' : 'white'}
           className={cn('border-t border-line', i % 2 ? 'border-b-0' : '')}
         >
-          <Split>
+          <Split tablet>
             <Reveal className="flex flex-col gap-4">
               <Eyebrow>
                 {s.n} {of} · {s.short}

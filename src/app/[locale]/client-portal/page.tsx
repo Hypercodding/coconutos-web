@@ -55,7 +55,7 @@ export default async function PortalPage({ params }: LocaleParams) {
         tone="sand"
         labelledBy="p-sign"
         inner="flex flex-col gap-8 lg:gap-14"
-        className="mt-14 lg:mt-[104px]"
+        className="mt-section"
       >
         <SectionHeader id="p-sign" eyebrow={t('sign.eyebrow')} title={t('sign.h2')} />
         <FeatureGrid items={t.raw('sign.items') as Feature[]} cols={3} />

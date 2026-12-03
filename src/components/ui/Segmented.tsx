@@ -17,12 +17,15 @@ export function Segmented({
   options,
   className,
   size = 'md',
+  dir,
 }: {
   label: string;
   value: string;
   onValueChange: (v: string) => void;
   options: SegmentOption[];
   className?: string;
+  /** Reading direction when it differs from the page's (English content on an RTL page). */
+  dir?: 'ltr' | 'rtl';
   size?: 'sm' | 'md';
 }) {
   return (
@@ -31,6 +34,7 @@ export function Segmented({
       value={value}
       onValueChange={onValueChange}
       orientation="horizontal"
+      dir={dir}
       className={cn('inline-flex rounded-[10px] border border-line-3 bg-sand p-[3px]', className)}
     >
       {options.map((o) => (

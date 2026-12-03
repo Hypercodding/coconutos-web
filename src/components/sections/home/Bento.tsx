@@ -51,11 +51,11 @@ export function Bento({
               type="button"
               aria-haspopup="dialog"
               onClick={() => setOpen(t.key)}
-              className="flex w-full cursor-pointer flex-col gap-3.5 rounded-xl border border-line-2 bg-paper p-[22px] text-start text-ink transition-[border-color,box-shadow,transform] duration-150 ease-out hover:-translate-y-0.5 hover:border-[#9aa39e] hover:shadow-[0_10px_24px_rgba(18,26,22,0.09)] active:translate-y-0 active:scale-[0.99] lg:min-h-[230px]"
+              className="flex w-full cursor-pointer flex-col gap-3.5 rounded-xl border border-line-2 bg-paper p-4 text-start text-ink transition-[border-color,box-shadow,transform] duration-150 ease-out hover:-translate-y-0.5 hover:border-[#9aa39e] hover:shadow-[0_10px_24px_rgba(18,26,22,0.09)] active:translate-y-0 active:scale-[0.99] sm:p-[22px] lg:min-h-[230px]"
             >
               <span className="flex w-full justify-between gap-3">
                 <span className="flex flex-col gap-1">
-                  <strong className="text-[19px] font-semibold tracking-[-0.01em]">
+                  <strong className="text-h3 font-semibold tracking-[-0.01em]">
                     <span className="sr-only">{moreLabel} </span>
                     {t.title}
                   </strong>
@@ -68,7 +68,7 @@ export function Bento({
                   <Icon name="plus" size={14} strokeWidth={2.4} />
                 </span>
               </span>
-              <span className="mt-auto flex w-full flex-col gap-1.5 rounded-lg bg-sand-2 px-3.5 py-3 font-ui text-[13px]">
+              <span className="mt-auto flex w-full flex-col gap-1.5 rounded-lg bg-sand-2 px-3 py-2.5 font-ui text-[13px] sm:px-3.5 sm:py-3">
                 {t.ui.map(([k, v, tone]) => (
                   <span key={k} className="flex justify-between gap-2.5">
                     <span className="text-ink-2">{k}</span>
@@ -103,7 +103,7 @@ export function Bento({
               <m.div
                 dir={dir}
                 lang="en"
-                className="fixed start-1/2 top-1/2 z-50 box-border flex w-[calc(100%-48px)] max-w-[520px] -translate-1/2 flex-col gap-3.5 rounded-[14px] bg-paper p-7 shadow-[0_24px_60px_rgba(18,26,22,0.25)] outline-none rtl:translate-x-1/2"
+                className="fixed start-1/2 top-1/2 z-50 box-border flex w-[calc(100%-32px)] max-w-[520px] -translate-1/2 flex-col gap-3.5 rounded-[14px] bg-paper p-5 shadow-[0_24px_60px_rgba(18,26,22,0.25)] outline-none sm:p-7 rtl:translate-x-1/2"
                 initial={{ opacity: 0, y: 8 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: 8 }}

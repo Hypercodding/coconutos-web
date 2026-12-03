@@ -49,26 +49,26 @@ export default async function ContactPage({ params }: LocaleParams) {
           as="ul"
           role="list"
           delay={0.1}
-          className="m-0 mt-4 grid list-none grid-cols-1 gap-4 p-0 lg:grid-cols-3 lg:gap-6"
+          className="m-0 mt-4 grid list-none grid-cols-1 gap-4 p-0 md:grid-cols-2 lg:grid-cols-3 lg:gap-6"
         >
           {ways.map((w) => (
             <RevealItem
               as="li"
               key={w.k}
               className={cn(
-                'flex flex-col gap-2.5 rounded-[18px] border border-line p-7',
+                'flex flex-col gap-2.5 rounded-[18px] border border-line p-5 sm:p-7',
                 w.primary ? 'bg-lime-faint' : 'bg-paper',
               )}
             >
               <span className="font-mono text-xs font-medium text-olive">{w.k}</span>
-              <h2 className="m-0 text-xl font-semibold">{w.t}</h2>
-              <p className="t-body m-0 flex-1 text-[15px] text-ink-2">{w.d}</p>
+              <h2 className="t-h3 m-0 text-h3">{w.t}</h2>
+              <p className="t-body m-0 flex-1 text-body text-ink-2">{w.d}</p>
               <SmartLink
                 href={hrefFor[w.href]}
                 className={buttonClass({
                   variant: w.primary ? 'lime' : 'line',
                   size: 'md',
-                  className: 'mt-2 min-h-[46px] w-full rounded-[11px]',
+                  className: 'mt-2 min-h-12 w-full rounded-[11px]',
                 })}
               >
                 {w.cta}
@@ -77,7 +77,7 @@ export default async function ContactPage({ params }: LocaleParams) {
           ))}
         </RevealStagger>
       </PageHero>
-      <Section id="write" tone="sand" labelledBy="c-form" className="mt-14 border-b-0">
+      <Section id="write" tone="sand" labelledBy="c-form" className="mt-section border-b-0">
         <Split>
           <div className="flex flex-col gap-7">
             <SectionHeader id="c-form" eyebrow={t('write.eyebrow')} title={t('write.h2')} />

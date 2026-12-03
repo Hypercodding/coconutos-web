@@ -34,7 +34,7 @@ export async function HomeMoments({ locale }: { locale: string }) {
   return (
     <section
       aria-label={t('label')}
-      className="mt-10 border-y border-line bg-sand pt-8 pb-10 lg:mt-14 lg:pt-11 lg:pb-[52px]"
+      className="mt-[clamp(2.5rem,1.75rem+3.333vw,3.5rem)] border-y border-line bg-sand pt-8 pb-10 lg:pt-11 lg:pb-[52px]"
     >
       <Container>
         {/* Desktop: the full three-up composition. The quote and invoice play once when in view. */}
@@ -74,7 +74,7 @@ export async function HomeMoments({ locale }: { locale: string }) {
                 </span>
                 <span className="flex flex-col gap-0.5 text-end">
                   <strong className="text-sm">{t('m2.quoteNo')}</strong>
-                  <span className="font-mono text-[11px] text-muted">{t('m2.valid')}</span>
+                  <span className="font-mono text-xs text-muted">{t('m2.valid')}</span>
                 </span>
               </div>
               <span className="text-xs leading-normal text-muted">
@@ -82,7 +82,7 @@ export async function HomeMoments({ locale }: { locale: string }) {
                 <br />
                 {t('m2.forB')}
               </span>
-              <div className="flex flex-col text-[12.5px]">
+              <div className="flex flex-col text-[13px]">
                 {lines.map((l) => (
                   <div
                     key={l.n}
@@ -149,7 +149,7 @@ export async function HomeMoments({ locale }: { locale: string }) {
                 <div className="flex items-start justify-between gap-2.5">
                   <span className="flex flex-col gap-0.5">
                     <strong className="text-sm">{t('m3.kind')}</strong>
-                    <span className="font-mono text-[11px] text-muted">{t('m3.no')}</span>
+                    <span className="font-mono text-xs text-muted">{t('m3.no')}</span>
                   </span>
                   <div className="relative h-7 w-28">
                     <MomentState
@@ -174,7 +174,7 @@ export async function HomeMoments({ locale }: { locale: string }) {
                   <br />
                   {t('m3.billB')}
                 </span>
-                <div className="flex flex-col text-[12.5px]">
+                <div className="flex flex-col text-[13px]">
                   <div className="flex justify-between border-t border-line-soft py-[7px]">
                     <span>{t('m3.line')}</span>
                     <span className="tabular-nums">{t('m3.lineAmt')}</span>
@@ -198,7 +198,7 @@ export async function HomeMoments({ locale }: { locale: string }) {
                 kind="slide"
                 className="relative ms-[34px] -me-1.5 -mt-7 flex flex-col gap-2 rounded-[10px] border border-line-2 bg-paper px-[18px] py-4 font-ui shadow-[0_12px_28px_rgba(18,26,22,0.12)]"
               >
-                <div className="flex justify-between gap-2 font-mono text-[11px] text-muted">
+                <div className="flex justify-between gap-2 font-mono text-xs text-muted">
                   <span>{t('m3.rcptHead')}</span>
                   <span>{t('m3.rcptTime')}</span>
                 </div>
@@ -215,24 +215,27 @@ export async function HomeMoments({ locale }: { locale: string }) {
           </figure>
         </MomentsPlayer>
 
-        {/* Phones and tablets: the compact composition from the 390 px design */}
-        <RevealStagger className="flex flex-col gap-6 xl:hidden">
-          <RevealItem as="figure" className="m-0 flex flex-col gap-3">
+        {/*
+          Phones: the compact composition from the 390 px design, one column.
+          Tablets: chat on the start side, quote and receipt stacked on the end side.
+        */}
+        <RevealStagger className="grid grid-cols-1 gap-6 md:grid-cols-2 md:gap-x-8 xl:hidden">
+          <RevealItem as="figure" className="m-0 flex flex-col gap-3 md:row-span-2">
             <Caption meta={t('m1.meta')} title={t('m1.title')} />
             <div className="overflow-hidden rounded-[14px] border border-line-2 bg-wa-bg font-ui">
               <div className="flex items-center gap-2 border-b border-[#e8e4dc] bg-paper px-3 py-2.5">
                 <span
                   aria-hidden="true"
-                  className="flex size-[30px] items-center justify-center rounded-full bg-[#dce3de] text-[11px] font-bold text-ink-2"
+                  className="flex size-8 items-center justify-center rounded-full bg-[#dce3de] text-xs font-bold text-ink-2"
                 >
                   FQ
                 </span>
                 <span className="flex flex-col">
-                  <strong className="text-[13px]">{t('m1.contact')}</strong>
-                  <span className="text-[10px] text-muted">{t('m1.company')}</span>
+                  <strong className="text-sm">{t('m1.contact')}</strong>
+                  <span className="text-xs text-muted">{t('m1.company')}</span>
                 </span>
               </div>
-              <div className="p-2.5 text-sm">
+              <div className="p-3 text-sm">
                 <ChatThread items={mobileChat} className="text-sm" />
               </div>
             </div>
@@ -262,7 +265,7 @@ export async function HomeMoments({ locale }: { locale: string }) {
           <RevealItem as="figure" className="m-0 flex flex-col gap-3">
             <Caption meta={t('m3.meta')} title={t('m3.title')} />
             <div className="flex flex-col gap-2 rounded-[14px] border border-line-2 bg-paper p-4 font-ui">
-              <div className="flex justify-between gap-2 font-mono text-[11px] text-muted">
+              <div className="flex flex-wrap justify-between gap-x-2 font-mono text-xs text-muted">
                 <span>{t('m3.rcptHead')}</span>
                 <span>{t('m3.rcptTime')}</span>
               </div>
@@ -273,7 +276,7 @@ export async function HomeMoments({ locale }: { locale: string }) {
             </div>
           </RevealItem>
         </RevealStagger>
-        <p className="m-0 mt-7 font-mono text-xs text-muted-2">{t('sample')}</p>
+        <p className="m-0 mt-7 font-mono text-xs leading-[1.6] text-muted-2">{t('sample')}</p>
       </Container>
     </section>
   );

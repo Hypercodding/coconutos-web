@@ -37,13 +37,13 @@ export default async function HomePage({ params }: LocaleParams) {
 
       <Section space="roomy" labelledBy="life" inner="flex flex-col gap-6 lg:gap-11">
         <Reveal className="grid grid-cols-1 items-end gap-4 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-16">
-          <h2 id="life" className="t-h2 m-0 text-[30px] lg:text-[44px]">
+          <h2 id="life" className="t-h2 m-0 text-h2">
             {t('life.h2')}
           </h2>
-          <p className="t-body m-0 text-base text-ink-2 lg:text-[17px]">{t('life.lead')}</p>
+          <p className="t-body measure m-0 text-body text-ink-2">{t('life.lead')}</p>
         </Reveal>
         <Reveal delay={0.08}>
-          <Lifecycle stages={stages} panels={panels} label={t('life.tabsLabel')} />
+          <Lifecycle stages={stages} panels={panels} label={t('life.tabsLabel')} dir={dirFor(cl)} />
         </Reveal>
       </Section>
 
@@ -70,6 +70,7 @@ export default async function HomePage({ params }: LocaleParams) {
         inner="flex flex-col gap-6 lg:gap-11"
       >
         <PlanCards
+          dir={dirFor(cl)}
           id="r-price"
           title={t('pricing.h2')}
           plans={plans}

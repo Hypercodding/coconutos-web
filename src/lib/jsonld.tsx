@@ -12,7 +12,10 @@ export function JsonLd({ data }: { data: Json | Json[] }) {
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
 
-export function organizationLd(founders: { name: string; role: string }[], description: string): Json {
+export function organizationLd(
+  founders: { name: string; role: string }[],
+  description: string,
+): Json {
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',

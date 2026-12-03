@@ -6,9 +6,22 @@ import { cn } from '@/lib/cn';
 export type AccordionItem = { q: string; a: string };
 
 /** FAQ accordion. Radix handles aria-expanded/controls, Enter/Space and arrow-key movement. */
-export function Accordion({ items, defaultOpen = 0, className }: { items: AccordionItem[]; defaultOpen?: number; className?: string }) {
+export function Accordion({
+  items,
+  defaultOpen = 0,
+  className,
+}: {
+  items: AccordionItem[];
+  defaultOpen?: number;
+  className?: string;
+}) {
   return (
-    <A.Root type="single" collapsible defaultValue={defaultOpen >= 0 ? `i${defaultOpen}` : undefined} className={cn('border-t border-ink', className)}>
+    <A.Root
+      type="single"
+      collapsible
+      defaultValue={defaultOpen >= 0 ? `i${defaultOpen}` : undefined}
+      className={cn('border-t border-ink', className)}
+    >
       {items.map((it, i) => (
         <A.Item key={it.q} value={`i${i}`} className="border-b border-line">
           <A.Header asChild>
@@ -26,7 +39,7 @@ export function Accordion({ items, defaultOpen = 0, className }: { items: Accord
             </h3>
           </A.Header>
           <A.Content className="overflow-hidden data-[state=closed]:animate-none">
-            <p className="t-body m-0 pb-5 pe-11 text-base text-ink-2">{it.a}</p>
+            <p className="t-body m-0 pe-11 pb-5 text-base text-ink-2">{it.a}</p>
           </A.Content>
         </A.Item>
       ))}

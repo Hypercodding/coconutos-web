@@ -11,10 +11,22 @@ import { SectionHeaderWide } from '@/components/sections/SectionHeader';
 type Row = { flag: string; cur: string; tax: string; ids: string; pay: string };
 
 const DarkBtn = ({ children }: { children: React.ReactNode }) => (
-  <span className="flex h-9 items-center rounded-lg bg-ink px-3.5 text-[13px] font-semibold text-white">{children}</span>
+  <span className="flex h-9 items-center rounded-lg bg-ink px-3.5 text-[13px] font-semibold text-white">
+    {children}
+  </span>
 );
-const LineBtn = ({ children, className = '' }: { children: React.ReactNode; className?: string }) => (
-  <span className={`flex h-9 items-center rounded-lg border border-line-3 px-3.5 text-[13px] font-semibold ${className}`}>{children}</span>
+const LineBtn = ({
+  children,
+  className = '',
+}: {
+  children: React.ReactNode;
+  className?: string;
+}) => (
+  <span
+    className={`flex h-9 items-center rounded-lg border border-line-3 px-3.5 text-[13px] font-semibold ${className}`}
+  >
+    {children}
+  </span>
 );
 
 /** "Built for how client work actually happens": sticky intro, WhatsApp send card, tax ledger. */
@@ -24,7 +36,13 @@ export async function LocalSection({ locale }: { locale: string }) {
   const rows = t.raw('ledger.rows') as Row[];
   const receives = t.raw('send.receives') as string[];
   return (
-    <Section tone="sand" space="roomy" labelledBy="local" className="border-b-0" inner="grid grid-cols-1 gap-8 lg:grid-cols-[384px_minmax(0,1fr)] lg:gap-16">
+    <Section
+      tone="sand"
+      space="roomy"
+      labelledBy="local"
+      className="border-b-0"
+      inner="grid grid-cols-1 gap-8 lg:grid-cols-[384px_minmax(0,1fr)] lg:gap-16"
+    >
       <div className="flex flex-col gap-5 lg:sticky lg:top-[120px] lg:self-start">
         <Heading id="local">{t('h2')}</Heading>
         <Lead>{t('lead')}</Lead>
@@ -38,21 +56,34 @@ export async function LocalSection({ locale }: { locale: string }) {
         </dl>
       </div>
       <Reveal className="flex flex-col gap-4">
-        <article aria-label={t('send.label')} className="flex flex-col gap-[18px] rounded-xl border border-line-2 bg-paper p-4 font-ui lg:px-7 lg:py-[26px]">
+        <article
+          aria-label={t('send.label')}
+          className="flex flex-col gap-[18px] rounded-xl border border-line-2 bg-paper p-4 font-ui lg:px-7 lg:py-[26px]"
+        >
           <div className="flex items-start justify-between gap-3">
             <span className="flex flex-col gap-[3px]">
               <strong className="text-base">{t('send.title')}</strong>
               <span className="text-xs text-muted">{t('send.from')}</span>
             </span>
-            <span role="group" aria-label={t('send.langLabel')} className="flex flex-none gap-0.5 rounded-[9px] bg-line-soft p-[3px]">
-              <span className="rounded-[7px] bg-paper px-2.5 py-[5px] text-xs font-semibold shadow-[0_1px_2px_rgba(18,26,22,0.12)]">{t('send.english')}</span>
-              <span className="hidden rounded-[7px] px-2.5 py-[5px] text-xs font-semibold text-ink-2 sm:inline">{t('send.other')}</span>
+            <span
+              role="group"
+              aria-label={t('send.langLabel')}
+              className="flex flex-none gap-0.5 rounded-[9px] bg-line-soft p-[3px]"
+            >
+              <span className="rounded-[7px] bg-paper px-2.5 py-[5px] text-xs font-semibold shadow-[0_1px_2px_rgba(18,26,22,0.12)]">
+                {t('send.english')}
+              </span>
+              <span className="hidden rounded-[7px] px-2.5 py-[5px] text-xs font-semibold text-ink-2 sm:inline">
+                {t('send.other')}
+              </span>
             </span>
           </div>
           <div className="grid grid-cols-1 items-start gap-5 md:grid-cols-[minmax(0,1fr)_240px]">
             <div className="flex flex-col gap-2">
               <span className="text-xs font-semibold text-ai">{t('send.draftLabel')}</span>
-              <p className="m-0 rounded-[10px] border border-ai-line bg-ai-soft px-4 py-3.5 text-[15px] leading-[1.6]">{t('send.draft')}</p>
+              <p className="m-0 rounded-[10px] border border-ai-line bg-ai-soft px-4 py-3.5 text-[15px] leading-[1.6]">
+                {t('send.draft')}
+              </p>
               <div className="flex gap-2">
                 <DarkBtn>{t('send.send')}</DarkBtn>
                 <LineBtn>{t('send.edit')}</LineBtn>
@@ -66,7 +97,10 @@ export async function LocalSection({ locale }: { locale: string }) {
             </div>
           </div>
         </article>
-        <article aria-label={t('ledger.label')} className="overflow-hidden rounded-xl border border-line-2 bg-paper font-ui">
+        <article
+          aria-label={t('ledger.label')}
+          className="overflow-hidden rounded-xl border border-line-2 bg-paper font-ui"
+        >
           <table className="w-full border-collapse text-[13px] leading-[1.45]">
             <thead className="hidden bg-[#fafaf9] md:table-header-group">
               <tr className="border-b border-[#e8eae6] font-mono text-[11px] text-muted">
@@ -83,7 +117,10 @@ export async function LocalSection({ locale }: { locale: string }) {
             </thead>
             <tbody>
               {rows.map((r, i) => (
-                <tr key={r.cur} className={`flex flex-col gap-1 px-4 py-3.5 md:table-row md:p-0 ${i > 0 ? 'border-t border-line-soft' : ''}`}>
+                <tr
+                  key={r.cur}
+                  className={`flex flex-col gap-1 px-4 py-3.5 md:table-row md:p-0 ${i > 0 ? 'border-t border-line-soft' : ''}`}
+                >
                   <th scope="row" className="p-0 text-start md:px-[18px] md:py-3.5">
                     <span className="flex items-center gap-2">
                       <Flag code={r.flag} />
@@ -106,8 +143,14 @@ export async function LocalSection({ locale }: { locale: string }) {
             </tbody>
           </table>
         </article>
-        <article aria-label={t('matched.label')} className="flex items-center gap-3.5 rounded-xl border border-line-2 bg-paper px-[18px] py-4 font-ui">
-          <span aria-hidden="true" className="flex size-9 flex-none items-center justify-center rounded-full bg-lime-soft text-olive">
+        <article
+          aria-label={t('matched.label')}
+          className="flex items-center gap-3.5 rounded-xl border border-line-2 bg-paper px-[18px] py-4 font-ui"
+        >
+          <span
+            aria-hidden="true"
+            className="flex size-9 flex-none items-center justify-center rounded-full bg-lime-soft text-olive"
+          >
             <Icon name="checkBold" size={18} strokeWidth={2.6} />
           </span>
           <span className="flex flex-1 flex-col gap-0.5">
@@ -132,14 +175,26 @@ export async function AiSection({ locale }: { locale: string }) {
   const t = await getTranslations({ locale, namespace: 'Home.ai' });
   const rules = t.raw('rules') as { n: string; t: string }[];
   return (
-    <Section tone="sand" space="roomy" labelledBy="r-ai" className="border-b-0" inner="flex flex-wrap items-start gap-x-16 gap-y-6 lg:gap-y-11">
+    <Section
+      tone="sand"
+      space="roomy"
+      labelledBy="r-ai"
+      className="border-b-0"
+      inner="flex flex-wrap items-start gap-x-16 gap-y-6 lg:gap-y-11"
+    >
       <div className="flex flex-[1_1_360px] flex-col gap-5">
         <Heading id="r-ai">{t('h2')}</Heading>
         <Lead>{t('lead')}</Lead>
         <ol className="m-0 flex list-none flex-col border-t border-line-2 p-0">
           {rules.map((r) => (
-            <li key={r.n} className="t-body grid grid-cols-[32px_minmax(0,1fr)] gap-2 border-b border-line-2 py-3.5 text-[15px]">
-              <span aria-hidden="true" className="pt-[3px] font-mono text-xs font-medium text-muted-2">
+            <li
+              key={r.n}
+              className="t-body grid grid-cols-[32px_minmax(0,1fr)] gap-2 border-b border-line-2 py-3.5 text-[15px]"
+            >
+              <span
+                aria-hidden="true"
+                className="pt-[3px] font-mono text-xs font-medium text-muted-2"
+              >
                 {r.n}
               </span>
               <span>{r.t}</span>
@@ -148,7 +203,10 @@ export async function AiSection({ locale }: { locale: string }) {
         </ol>
       </div>
       <Reveal className="flex-[1_1_460px]">
-        <article aria-label={t('card.label')} className="flex flex-col gap-3.5 rounded-xl border border-line-2 bg-paper p-6 font-ui">
+        <article
+          aria-label={t('card.label')}
+          className="flex flex-col gap-3.5 rounded-xl border border-line-2 bg-paper p-6 font-ui"
+        >
           <div className="flex flex-wrap justify-between gap-2">
             <span className="flex flex-col gap-0.5">
               <strong className="text-[15px]">{t('card.title')}</strong>

@@ -38,7 +38,14 @@ const flags: Record<string, React.ReactNode> = {
 
 export function Flag({ code, size = 18 }: { code: string; size?: number }) {
   return (
-    <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" focusable="false" className="flex-none rounded-full">
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 24 24"
+      aria-hidden="true"
+      focusable="false"
+      className="flex-none rounded-full"
+    >
       <clipPath id={`flag-${code}`}>
         <circle cx="12" cy="12" r="12" />
       </clipPath>

@@ -8,7 +8,15 @@ import type { ReactNode } from 'react';
  * Reduced motion: a CSS rule in globals.css pins [data-reveal] to its final state, so nothing moves
  * and server and client markup stay identical. Without JS, a <noscript> rule in the layout does the same.
  */
-export function Reveal({ children, delay = 0, className }: { children: ReactNode; delay?: number; className?: string }) {
+export function Reveal({
+  children,
+  delay = 0,
+  className,
+}: {
+  children: ReactNode;
+  delay?: number;
+  className?: string;
+}) {
   return (
     <m.div
       data-reveal=""

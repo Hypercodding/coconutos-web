@@ -4,10 +4,23 @@ import * as Tabs from '@radix-ui/react-tabs';
 import type { ReactNode } from 'react';
 
 /** Phone layout of the comparison: one plan per tab (Radix Tabs, arrow-key navigation). */
-export function PlanTabs({ label, plans, panels, initial = 2 }: { label: string; plans: string[]; panels: ReactNode[]; initial?: number }) {
+export function PlanTabs({
+  label,
+  plans,
+  panels,
+  initial = 2,
+}: {
+  label: string;
+  plans: string[];
+  panels: ReactNode[];
+  initial?: number;
+}) {
   return (
     <Tabs.Root defaultValue={`p${initial}`} className="flex flex-col gap-4">
-      <Tabs.List aria-label={label} className="grid grid-cols-4 rounded-[10px] border border-line-3 bg-sand p-[3px]">
+      <Tabs.List
+        aria-label={label}
+        className="grid grid-cols-4 rounded-[10px] border border-line-3 bg-sand p-[3px]"
+      >
         {plans.map((n, i) => (
           <Tabs.Trigger
             key={n}
@@ -20,7 +33,11 @@ export function PlanTabs({ label, plans, panels, initial = 2 }: { label: string;
         ))}
       </Tabs.List>
       {panels.map((p, i) => (
-        <Tabs.Content key={i} value={`p${i}`} className="outline-none focus-visible:outline-3 focus-visible:outline-offset-4">
+        <Tabs.Content
+          key={i}
+          value={`p${i}`}
+          className="outline-none focus-visible:outline-3 focus-visible:outline-offset-4"
+        >
           {p}
         </Tabs.Content>
       ))}

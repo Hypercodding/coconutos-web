@@ -12,7 +12,11 @@ export async function initPage(params: LocaleParams['params'], page: PageKey) {
 }
 
 /** generateMetadata for a page whose messages namespace has meta.title / meta.description. */
-export function metadataFor(page: PageKey, namespace: string, opts: { absoluteTitle?: boolean } = {}) {
+export function metadataFor(
+  page: PageKey,
+  namespace: string,
+  opts: { absoluteTitle?: boolean } = {},
+) {
   return async function generateMetadata({ params }: LocaleParams) {
     const { locale } = await params;
     const t = await getTranslations({ locale: contentLocale(page, locale), namespace });

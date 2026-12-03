@@ -1,4 +1,10 @@
-import { IBM_Plex_Mono, IBM_Plex_Sans, IBM_Plex_Sans_Arabic, Inter, Noto_Nastaliq_Urdu } from 'next/font/google';
+import {
+  IBM_Plex_Mono,
+  IBM_Plex_Sans,
+  IBM_Plex_Sans_Arabic,
+  Inter,
+  Noto_Nastaliq_Urdu,
+} from 'next/font/google';
 
 // All fonts are self-hosted by next/font at build time; nothing is fetched from Google at runtime.
 export const plex = IBM_Plex_Sans({

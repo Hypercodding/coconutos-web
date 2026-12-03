@@ -7,7 +7,12 @@ export const accessibleImage = defineType({
   type: 'image',
   options: { hotspot: true },
   fields: [
-    defineField({ name: 'decorative', title: 'Decorative only (no alt text needed)', type: 'boolean', initialValue: false }),
+    defineField({
+      name: 'decorative',
+      title: 'Decorative only (no alt text needed)',
+      type: 'boolean',
+      initialValue: false,
+    }),
     defineField({
       name: 'alt',
       title: 'Alternative text',
@@ -17,7 +22,9 @@ export const accessibleImage = defineType({
         r.custom((alt, ctx) => {
           const parent = ctx.parent as { decorative?: boolean } | undefined;
           if (parent?.decorative) return true;
-          return alt && alt.trim().length > 0 ? true : 'Alternative text is required unless the image is decorative';
+          return alt && alt.trim().length > 0
+            ? true
+            : 'Alternative text is required unless the image is decorative';
         }),
     }),
     defineField({ name: 'caption', title: 'Caption', type: 'string' }),

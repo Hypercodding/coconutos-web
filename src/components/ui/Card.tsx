@@ -9,23 +9,51 @@ const colClass: Record<Cols, string> = {
 };
 
 /** Hairline grid of cards (1 px gaps on a line-coloured ground), as used across the inner pages. */
-export function CardGrid({ cols = 3, children, className, as = 'ul' }: { cols?: Cols; children: ReactNode; className?: string; as?: 'ul' | 'dl' }) {
+export function CardGrid({
+  cols = 3,
+  children,
+  className,
+  as = 'ul',
+}: {
+  cols?: Cols;
+  children: ReactNode;
+  className?: string;
+  as?: 'ul' | 'dl';
+}) {
   const Tag = as;
   return (
     <Tag
       role={as === 'ul' ? 'list' : undefined}
-      className={cn('m-0 grid list-none grid-cols-1 gap-px overflow-hidden rounded-2xl border border-line bg-line p-0', colClass[cols], className)}
+      className={cn(
+        'm-0 grid list-none grid-cols-1 gap-px overflow-hidden rounded-2xl border border-line bg-line p-0',
+        colClass[cols],
+        className,
+      )}
     >
       {children}
     </Tag>
   );
 }
 
-export function Card({ n, title, children, as = 'li' }: { n?: string; title: ReactNode; children?: ReactNode; as?: 'li' | 'div' }) {
+export function Card({
+  n,
+  title,
+  children,
+  as = 'li',
+}: {
+  n?: string;
+  title: ReactNode;
+  children?: ReactNode;
+  as?: 'li' | 'div';
+}) {
   const Tag = as;
   return (
     <Tag className="flex flex-col gap-2 bg-paper p-6">
-      {n ? <span className="font-mono text-xs font-medium text-olive" aria-hidden="true">{n}</span> : null}
+      {n ? (
+        <span className="font-mono text-xs font-medium text-olive" aria-hidden="true">
+          {n}
+        </span>
+      ) : null}
       <strong className="text-[17px] font-semibold">{title}</strong>
       {children ? <span className="t-body text-[15px] text-ink-2">{children}</span> : null}
     </Tag>
@@ -33,7 +61,15 @@ export function Card({ n, title, children, as = 'li' }: { n?: string; title: Rea
 }
 
 /** Rounded bordered panel. */
-export function Panel({ children, className, tone = 'white' }: { children: ReactNode; className?: string; tone?: 'white' | 'lime' | 'dark' }) {
+export function Panel({
+  children,
+  className,
+  tone = 'white',
+}: {
+  children: ReactNode;
+  className?: string;
+  tone?: 'white' | 'lime' | 'dark';
+}) {
   return (
     <div
       data-dark={tone === 'dark' ? '' : undefined}

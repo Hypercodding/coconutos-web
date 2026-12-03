@@ -22,7 +22,17 @@ function useDesktop() {
  * Lead → Support stage picker. Radix Tabs: arrow keys move between stages (up/down on desktop,
  * left/right on phones), Home/End jump, and the panel is labelled by its tab.
  */
-export function Lifecycle({ stages, panels, label, initial = 'quote' }: { stages: Stage[]; panels: Record<string, ReactNode>; label: string; initial?: string }) {
+export function Lifecycle({
+  stages,
+  panels,
+  label,
+  initial = 'quote',
+}: {
+  stages: Stage[];
+  panels: Record<string, ReactNode>;
+  label: string;
+  initial?: string;
+}) {
   const [value, setValue] = useState(initial);
   const desk = useDesktop();
   return (
@@ -52,8 +62,13 @@ export function Lifecycle({ stages, panels, label, initial = 'quote' }: { stages
               {s.n}
             </span>
             <span className="flex flex-col gap-1">
-              <span className="text-[15px] lg:text-lg lg:font-semibold lg:text-ink-2 lg:group-data-[state=active]:text-ink">{s.t}</span>
-              <span aria-hidden="true" className="t-body hidden text-sm font-normal text-ink-2 lg:group-data-[state=active]:block">
+              <span className="text-[15px] lg:text-lg lg:font-semibold lg:text-ink-2 lg:group-data-[state=active]:text-ink">
+                {s.t}
+              </span>
+              <span
+                aria-hidden="true"
+                className="t-body hidden text-sm font-normal text-ink-2 lg:group-data-[state=active]:block"
+              >
                 {s.d}
               </span>
             </span>
@@ -61,7 +76,11 @@ export function Lifecycle({ stages, panels, label, initial = 'quote' }: { stages
         ))}
       </Tabs.List>
       {stages.map((s) => (
-        <Tabs.Content key={s.key} value={s.key} className="flex flex-col gap-3.5 outline-none focus-visible:outline-3 focus-visible:outline-offset-4">
+        <Tabs.Content
+          key={s.key}
+          value={s.key}
+          className="flex flex-col gap-3.5 outline-none focus-visible:outline-3 focus-visible:outline-offset-4"
+        >
           <p className="t-body m-0 text-[15px] text-ink-2 lg:sr-only">{s.d}</p>
           {panels[s.key]}
           <p className="m-0 text-sm text-muted">{s.note}</p>

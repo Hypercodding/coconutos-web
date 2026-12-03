@@ -9,13 +9,45 @@ export const post = defineType({
     { name: 'seo', title: 'SEO' },
   ],
   fields: [
-    defineField({ name: 'title', type: 'string', group: 'content', validation: (r) => r.required().max(120) }),
-    defineField({ name: 'slug', type: 'slug', group: 'content', options: { source: 'title', maxLength: 96 }, validation: (r) => r.required() }),
-    defineField({ name: 'excerpt', type: 'text', rows: 3, group: 'content', validation: (r) => r.max(300) }),
-    defineField({ name: 'publishedAt', type: 'datetime', group: 'content', validation: (r) => r.required() }),
+    defineField({
+      name: 'title',
+      type: 'string',
+      group: 'content',
+      validation: (r) => r.required().max(120),
+    }),
+    defineField({
+      name: 'slug',
+      type: 'slug',
+      group: 'content',
+      options: { source: 'title', maxLength: 96 },
+      validation: (r) => r.required(),
+    }),
+    defineField({
+      name: 'excerpt',
+      type: 'text',
+      rows: 3,
+      group: 'content',
+      validation: (r) => r.max(300),
+    }),
+    defineField({
+      name: 'publishedAt',
+      type: 'datetime',
+      group: 'content',
+      validation: (r) => r.required(),
+    }),
     defineField({ name: 'author', type: 'reference', to: [{ type: 'author' }], group: 'content' }),
-    defineField({ name: 'categories', type: 'array', group: 'content', of: [defineArrayMember({ type: 'reference', to: [{ type: 'category' }] })] }),
-    defineField({ name: 'mainImage', title: 'Main image', type: 'accessibleImage', group: 'content' }),
+    defineField({
+      name: 'categories',
+      type: 'array',
+      group: 'content',
+      of: [defineArrayMember({ type: 'reference', to: [{ type: 'category' }] })],
+    }),
+    defineField({
+      name: 'mainImage',
+      title: 'Main image',
+      type: 'accessibleImage',
+      group: 'content',
+    }),
     defineField({
       name: 'body',
       type: 'array',
@@ -37,7 +69,14 @@ export const post = defineType({
                 name: 'link',
                 type: 'object',
                 title: 'Link',
-                fields: [defineField({ name: 'href', type: 'url', validation: (r) => r.uri({ scheme: ['http', 'https', 'mailto'], allowRelative: true }) })],
+                fields: [
+                  defineField({
+                    name: 'href',
+                    type: 'url',
+                    validation: (r) =>
+                      r.uri({ scheme: ['http', 'https', 'mailto'], allowRelative: true }),
+                  }),
+                ],
               }),
             ],
           },
@@ -47,6 +86,12 @@ export const post = defineType({
     }),
     defineField({ name: 'seo', type: 'seo', group: 'seo' }),
   ],
-  orderings: [{ title: 'Newest first', name: 'publishedDesc', by: [{ field: 'publishedAt', direction: 'desc' }] }],
+  orderings: [
+    {
+      title: 'Newest first',
+      name: 'publishedDesc',
+      by: [{ field: 'publishedAt', direction: 'desc' }],
+    },
+  ],
   preview: { select: { title: 'title', subtitle: 'publishedAt', media: 'mainImage' } },
 });

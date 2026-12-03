@@ -55,11 +55,21 @@ export default async function PostPage({ params }: Params) {
   if (!post) notFound();
   const t = await getTranslations({ locale: cl, namespace: 'Blog' });
   const url = absoluteUrl(localePath('en', `/blog/${slug}`));
-  const date = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(post.publishedAt));
+  const date = new Intl.DateTimeFormat('en-GB', {
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric',
+  }).format(new Date(post.publishedAt));
 
   return (
     <PageShell locale={locale} contentLang={cl} closing={t('closing')}>
-      <Breadcrumbs locale={locale} trail={[{ name: t('meta.title'), path: '/blog' }, { name: post.title, path: `/blog/${slug}` }]} />
+      <Breadcrumbs
+        locale={locale}
+        trail={[
+          { name: t('meta.title'), path: '/blog' },
+          { name: post.title, path: `/blog/${slug}` },
+        ]}
+      />
       <JsonLd
         data={articleLd({
           title: post.title,
@@ -73,7 +83,10 @@ export default async function PostPage({ params }: Params) {
       />
       <article aria-labelledby="h1" className="pt-9 pb-14 lg:pt-[72px] lg:pb-[104px]">
         <Container className="max-w-[860px]">
-          <Link href="/blog" className="mb-6 inline-flex min-h-11 items-center gap-2 text-[15px] font-medium text-olive">
+          <Link
+            href="/blog"
+            className="mb-6 inline-flex min-h-11 items-center gap-2 text-[15px] font-medium text-olive"
+          >
             <Icon name="back" size={16} className="rtl:-scale-x-100" />
             {t('back')}
           </Link>

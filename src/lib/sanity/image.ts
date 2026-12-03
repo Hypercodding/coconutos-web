@@ -6,7 +6,10 @@ const builder = createImageUrlBuilder({ projectId: projectId || 'missing', datas
 
 /** Sanity image URL (format negotiated by Sanity); next/image then resizes it via remotePatterns. */
 export function urlFor(source: SanityImage) {
-  return builder.image(source as Parameters<typeof builder.image>[0]).auto('format').fit('max');
+  return builder
+    .image(source as Parameters<typeof builder.image>[0])
+    .auto('format')
+    .fit('max');
 }
 
 /** Intrinsic size from a Sanity asset id like image-<hash>-1200x630-jpg, to prevent layout shift. */

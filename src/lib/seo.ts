@@ -74,7 +74,13 @@ export function buildMetadata({
   };
 }
 
-export function pageMetadata(page: PageKey, locale: string, title: string, description: string, opts: Partial<BuildArgs> = {}) {
+export function pageMetadata(
+  page: PageKey,
+  locale: string,
+  title: string,
+  description: string,
+  opts: Partial<BuildArgs> = {},
+) {
   return buildMetadata({
     locale,
     title,

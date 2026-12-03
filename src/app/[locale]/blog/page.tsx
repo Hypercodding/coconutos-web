@@ -14,7 +14,10 @@ import { Section } from '@/components/ui/Section';
 export const revalidate = 3600;
 export const generateMetadata = metadataFor('blog', 'Blog');
 
-const fmtDate = (iso: string) => new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(iso));
+const fmtDate = (iso: string) =>
+  new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }).format(
+    new Date(iso),
+  );
 
 export default async function BlogIndex({ params }: LocaleParams) {
   const { locale, cl } = await initPage(params, 'blog');
@@ -29,9 +32,14 @@ export default async function BlogIndex({ params }: LocaleParams) {
           {t('meta.title')}
         </h2>
         {posts.length === 0 ? (
-          <p className="t-body m-0 rounded-2xl border border-dashed border-line-3 bg-sand p-8 text-[17px] text-ink-2">{t('empty')}</p>
+          <p className="t-body m-0 rounded-2xl border border-dashed border-line-3 bg-sand p-8 text-[17px] text-ink-2">
+            {t('empty')}
+          </p>
         ) : (
-          <ul role="list" className="m-0 grid list-none grid-cols-1 gap-6 p-0 md:grid-cols-2 lg:grid-cols-3">
+          <ul
+            role="list"
+            className="m-0 grid list-none grid-cols-1 gap-6 p-0 md:grid-cols-2 lg:grid-cols-3"
+          >
             {posts.map((p) => (
               <li key={p._id}>
                 <article className="relative flex h-full flex-col gap-3 rounded-2xl border border-line bg-paper p-5 hover:border-line-3">
@@ -45,11 +53,16 @@ export default async function BlogIndex({ params }: LocaleParams) {
                     />
                   ) : null}
                   <h3 className="m-0 text-xl font-semibold">
-                    <Link href={`/blog/${p.slug}`} className="text-ink no-underline after:absolute after:inset-0 hover:underline">
+                    <Link
+                      href={`/blog/${p.slug}`}
+                      className="text-ink no-underline after:absolute after:inset-0 hover:underline"
+                    >
                       {p.title}
                     </Link>
                   </h3>
-                  {p.excerpt ? <p className="t-body m-0 text-[15px] text-ink-2">{p.excerpt}</p> : null}
+                  {p.excerpt ? (
+                    <p className="t-body m-0 text-[15px] text-ink-2">{p.excerpt}</p>
+                  ) : null}
                   <p className="m-0 mt-auto font-mono text-[13px] text-muted">
                     <time dateTime={p.publishedAt}>{fmtDate(p.publishedAt)}</time>
                     {p.author?.name ? ` · ${p.author.name}` : ''}

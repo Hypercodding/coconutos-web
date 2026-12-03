@@ -7,8 +7,16 @@ import { links } from '@/lib/site';
 import { MATRIX, PLAN_NAMES, PRICES } from '@/content/pricing';
 import { PageShell } from '@/components/layout/PageShell';
 import { Split } from '@/components/sections/SectionHeader';
-import { PricingPlans, type Plan, type PricingStrings } from '@/components/sections/pricing/PricingPlans';
-import { PricingTable, type Cell, type CompareGroup } from '@/components/sections/pricing/PricingTable';
+import {
+  PricingPlans,
+  type Plan,
+  type PricingStrings,
+} from '@/components/sections/pricing/PricingPlans';
+import {
+  PricingTable,
+  type Cell,
+  type CompareGroup,
+} from '@/components/sections/pricing/PricingTable';
 import { Accordion } from '@/components/ui/Accordion';
 import { Eyebrow } from '@/components/ui/Eyebrow';
 import { Heading } from '@/components/ui/Heading';
@@ -22,15 +30,25 @@ export const generateMetadata = metadataFor('pricing', 'Pricing');
 export default async function PricingPage({ params }: LocaleParams) {
   const { locale, cl } = await initPage(params, 'pricing');
   const t = await getTranslations({ locale: cl, namespace: 'Pricing' });
-  const plans = t.raw('plans') as { name: string; who: string; cta: string; lead: string; features: string[] }[];
+  const plans = t.raw('plans') as {
+    name: string;
+    who: string;
+    cta: string;
+    lead: string;
+    features: string[];
+  }[];
   const vals = t.raw('vals') as Record<string, string>;
   const rawGroups = t.raw('groups') as { title: string; rows: string[] }[];
   const groups: CompareGroup[] = rawGroups.map((g, gi) => ({
     title: g.title,
     rows: g.rows.map((rt, ri) => ({
       t: rt,
-      cells: (MATRIX[gi]?.[ri] ?? []).map(
-        (x): Cell => (x === 1 ? { kind: 'yes', text: t('included') } : x === 0 ? { kind: 'no', text: t('notIncluded') } : { kind: 'text', text: vals[x] ?? x }),
+      cells: (MATRIX[gi]?.[ri] ?? []).map((x): Cell =>
+        x === 1
+          ? { kind: 'yes', text: t('included') }
+          : x === 0
+            ? { kind: 'no', text: t('notIncluded') }
+            : { kind: 'text', text: vals[x] ?? x },
       ),
     })),
   }));
@@ -63,7 +81,12 @@ export default async function PricingPage({ params }: LocaleParams) {
           softwareLd({
             description: t('lead'),
             url,
-            offers: PLAN_NAMES.map((name, i) => ({ name, price: String(PRICES.USD[i]), currency: 'USD', description: plans[i]?.who ?? '' })),
+            offers: PLAN_NAMES.map((name, i) => ({
+              name,
+              price: String(PRICES.USD[i]),
+              currency: 'USD',
+              description: plans[i]?.who ?? '',
+            })),
           }),
           faqLd(faq, cl),
         ]}
@@ -72,7 +95,12 @@ export default async function PricingPage({ params }: LocaleParams) {
 
       <Section labelledBy="p-cmp" inner="flex flex-col gap-7">
         <Heading id="p-cmp">{t('compare')}</Heading>
-        <PricingTable groups={groups} caption={t('tableCap')} featureLabel={t('feature')} chooseLabel={t('choosePlan')} />
+        <PricingTable
+          groups={groups}
+          caption={t('tableCap')}
+          featureLabel={t('feature')}
+          chooseLabel={t('choosePlan')}
+        />
       </Section>
 
       <Section tone="sand" labelledBy="p-wa">
@@ -101,7 +129,10 @@ export default async function PricingPage({ params }: LocaleParams) {
             <Heading id="p-faq">{t('faqTitle')}</Heading>
             <Lead>
               {t('faqPre')}
-              <SmartLink href={links.whatsapp} className="font-semibold text-olive">
+              <SmartLink
+                href={links.whatsapp}
+                className="font-semibold text-olive underline underline-offset-4"
+              >
                 {t('faqLink')}
               </SmartLink>
               {t('faqPost')}

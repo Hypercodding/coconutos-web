@@ -60,7 +60,11 @@ export function HeaderClient({
             aria-label={s.mainNav}
             className={cn('hidden h-16 items-center gap-6 rounded-2xl ps-5 pe-3 lg:flex', pill)}
           >
-            <Link href="/" aria-label={s.home} className="flex min-h-11 items-center text-ink no-underline">
+            <Link
+              href="/"
+              aria-label={s.home}
+              className="flex min-h-11 items-center text-ink no-underline"
+            >
               <Wordmark />
             </Link>
             <ul role="list" className="ms-2 flex list-none items-center gap-0.5 p-0">
@@ -70,7 +74,9 @@ export function HeaderClient({
                     className={cn(
                       'group flex h-10 cursor-pointer items-center gap-1.5 rounded-lg ps-3 pe-2.5 text-[15px] font-medium',
                       'data-[state=open]:bg-sand data-[state=open]:text-ink',
-                      productActive ? 'bg-sand text-ink' : 'bg-transparent text-ink-2 hover:text-ink',
+                      productActive
+                        ? 'bg-sand text-ink'
+                        : 'bg-transparent text-ink-2 hover:text-ink',
                     )}
                   >
                     {s.product}
@@ -86,7 +92,10 @@ export function HeaderClient({
                       align="start"
                       sideOffset={14}
                       aria-label={s.productPages}
-                      className={cn(popover, 'grid w-[560px] gap-0.5 data-[state=open]:animate-fade-in')}
+                      className={cn(
+                        popover,
+                        'grid w-[560px] gap-0.5 data-[state=open]:animate-fade-in',
+                      )}
                     >
                       {s.product_items.map((p) => {
                         const on = isActive(pathname, p.href);
@@ -96,7 +105,7 @@ export function HeaderClient({
                               href={p.href}
                               aria-current={on ? 'page' : undefined}
                               className={cn(
-                                'flex items-start gap-3.5 rounded-[10px] p-3 text-ink no-underline outline-none data-[highlighted]:bg-sand focus-visible:outline-3 focus-visible:outline-ink',
+                                'flex items-start gap-3.5 rounded-[10px] p-3 text-ink no-underline outline-none focus-visible:outline-3 focus-visible:outline-ink data-[highlighted]:bg-sand',
                                 on && 'bg-lime-wash',
                               )}
                             >
@@ -126,7 +135,7 @@ export function HeaderClient({
                       href={n.href}
                       aria-current={on ? 'page' : undefined}
                       className={cn(
-                        'flex h-10 items-center whitespace-nowrap rounded-lg px-3 text-[15px] font-medium no-underline',
+                        'flex h-10 items-center rounded-lg px-3 text-[15px] font-medium whitespace-nowrap no-underline',
                         on ? 'bg-sand text-ink' : 'text-ink-2 hover:text-ink',
                       )}
                     >
@@ -138,9 +147,7 @@ export function HeaderClient({
             </ul>
             <span className="flex-1" />
             <DM.Root modal={false} dir={dir}>
-              <DM.Trigger
-                className="flex h-11 min-w-11 cursor-pointer items-center justify-center gap-1.5 rounded-[10px] bg-transparent px-2.5 font-mono text-sm font-semibold text-ink data-[state=open]:bg-sand"
-              >
+              <DM.Trigger className="flex h-11 min-w-11 cursor-pointer items-center justify-center gap-1.5 rounded-[10px] bg-transparent px-2.5 font-mono text-sm font-semibold text-ink data-[state=open]:bg-sand">
                 <Icon name="globe" size={18} strokeWidth={1.8} />
                 {/* Visible code stays in the accessible name (WCAG 2.5.3 label in name). */}
                 <span>{locale.toUpperCase()}</span>
@@ -177,7 +184,7 @@ export function HeaderClient({
             </DM.Root>
             <SmartLink
               href={signIn}
-              className="flex h-11 items-center whitespace-nowrap px-3 text-[15px] font-medium text-ink no-underline"
+              className="flex h-11 items-center px-3 text-[15px] font-medium whitespace-nowrap text-ink no-underline"
             >
               {s.signin}
             </SmartLink>
@@ -188,15 +195,26 @@ export function HeaderClient({
 
           {/* Phone and tablet */}
           <Dialog.Root open={mobileOpen} onOpenChange={setMobileOpen}>
-            <nav aria-label={s.mainNav} className={cn('rounded-[14px] ps-3.5 pe-1.5 lg:hidden', pill)}>
+            <nav
+              aria-label={s.mainNav}
+              className={cn('rounded-[14px] ps-3.5 pe-1.5 lg:hidden', pill)}
+            >
               <div className="flex h-14 items-center gap-1.5">
-                <Link href="/" aria-label={s.home} className="flex min-h-11 min-w-0 items-center text-ink no-underline">
+                <Link
+                  href="/"
+                  aria-label={s.home}
+                  className="flex min-h-11 min-w-0 items-center text-ink no-underline"
+                >
                   <Wordmark size={28} text={17} />
                 </Link>
                 <span className="flex-1" />
                 <SmartLink
                   href={signUp}
-                  className={buttonClass({ variant: 'lime', size: 'md', className: 'px-3 text-sm' })}
+                  className={buttonClass({
+                    variant: 'lime',
+                    size: 'md',
+                    className: 'px-3 text-sm',
+                  })}
                 >
                   {s.start}
                 </SmartLink>
@@ -247,7 +265,10 @@ export function HeaderClient({
                           <Icon name="close" size={22} />
                         </Dialog.Close>
                       </div>
-                      <nav aria-label={s.mainNav} className="flex flex-col border-t border-line pt-1 pb-3.5 pe-2">
+                      <nav
+                        aria-label={s.mainNav}
+                        className="flex flex-col border-t border-line pe-2 pt-1 pb-3.5"
+                      >
                         <ul role="list" className="m-0 list-none p-0">
                           {[...s.product_items, ...s.top_items].map((n) => {
                             const on = isActive(pathname, n.href);
@@ -263,13 +284,21 @@ export function HeaderClient({
                                   )}
                                 >
                                   {n.label}
-                                  <Icon name="arrow" size={16} className="text-muted rtl:-scale-x-100" />
+                                  <Icon
+                                    name="arrow"
+                                    size={16}
+                                    className="text-muted rtl:-scale-x-100"
+                                  />
                                 </Link>
                               </li>
                             );
                           })}
                         </ul>
-                        <ul role="list" aria-label={s.language} className="m-0 mt-3.5 flex list-none flex-wrap gap-1.5 p-0">
+                        <ul
+                          role="list"
+                          aria-label={s.language}
+                          className="m-0 mt-3.5 flex list-none flex-wrap gap-1.5 p-0"
+                        >
                           {s.languages.map((l) => (
                             <li key={l.code}>
                               <Link
@@ -280,7 +309,9 @@ export function HeaderClient({
                                 aria-current={l.code === locale ? 'true' : undefined}
                                 className={cn(
                                   'flex min-h-11 items-center rounded-full border px-3.5 text-[15px] text-ink no-underline',
-                                  l.code === locale ? 'border-ink bg-lime-wash font-semibold' : 'border-line-3 font-medium',
+                                  l.code === locale
+                                    ? 'border-ink bg-lime-wash font-semibold'
+                                    : 'border-line-3 font-medium',
                                 )}
                               >
                                 {l.name}
@@ -290,7 +321,11 @@ export function HeaderClient({
                         </ul>
                         <SmartLink
                           href={signIn}
-                          className={buttonClass({ variant: 'line', size: 'md', className: 'mt-3 min-h-12 w-full' })}
+                          className={buttonClass({
+                            variant: 'line',
+                            size: 'md',
+                            className: 'mt-3 min-h-12 w-full',
+                          })}
                         >
                           {s.signin}
                         </SmartLink>

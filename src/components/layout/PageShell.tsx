@@ -20,7 +20,12 @@ export function PageShell({
   const fallback = contentLang !== locale;
   return (
     <>
-      <main id="main" tabIndex={-1} className="outline-none" {...(fallback ? { lang: contentLang, dir: dirFor(contentLang) } : {})}>
+      <main
+        id="main"
+        tabIndex={-1}
+        className="outline-none"
+        {...(fallback ? { lang: contentLang, dir: dirFor(contentLang) } : {})}
+      >
         {children}
       </main>
       <SiteFooter title={fallback ? undefined : closing} />

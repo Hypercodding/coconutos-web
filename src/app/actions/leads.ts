@@ -28,7 +28,8 @@ async function handle<S extends typeof contactSchema | typeof applicationSchema>
 ): Promise<ActionResult> {
   // Validate on the server too: never trust the browser.
   const parsed = schema.safeParse(input);
-  if (!parsed.success) return { ok: false, error: 'invalid', fieldErrors: firstErrors(parsed.error) };
+  if (!parsed.success)
+    return { ok: false, error: 'invalid', fieldErrors: firstErrors(parsed.error) };
   // Honeypot filled: answer like a success so bots learn nothing, and send nothing.
   if (parsed.data.website) return { ok: true };
 
@@ -58,6 +59,12 @@ export async function submitApplication(input: unknown, locale: string): Promise
     kind: 'design-partner',
     name: d.name,
     email: d.email,
-    fields: { Company: d.company, 'Team size': d.size, 'Uses today': d.tools, WhatsApp: d.whatsapp, 'Wants fixed': d.why },
+    fields: {
+      Company: d.company,
+      'Team size': d.size,
+      'Uses today': d.tools,
+      WhatsApp: d.whatsapp,
+      'Wants fixed': d.why,
+    },
   }));
 }

@@ -11,7 +11,11 @@ const WINDOW_MS = 10 * 60 * 1000;
 const MAX_HITS = 5;
 const hits = new Map<string, number[]>();
 
-export function rateLimit(key: string, max = MAX_HITS, windowMs = WINDOW_MS): { ok: boolean; retryAfterMs: number } {
+export function rateLimit(
+  key: string,
+  max = MAX_HITS,
+  windowMs = WINDOW_MS,
+): { ok: boolean; retryAfterMs: number } {
   const now = Date.now();
   const recent = (hits.get(key) ?? []).filter((t) => now - t < windowMs);
   if (recent.length >= max) {

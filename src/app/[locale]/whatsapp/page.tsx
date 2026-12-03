@@ -47,7 +47,12 @@ export default async function WhatsAppPage({ params }: LocaleParams) {
           <figure className="m-0 overflow-hidden rounded-3xl border border-line bg-sand py-5 lg:py-8">
             <div role="img" aria-label={t('mock.label')} className="flex justify-center">
               <div aria-hidden="true" className="max-[360px]:[zoom:0.84]">
-                <PhoneFrame contact={t('mock.contact')} company={t('mock.company')} initials="NR" time={t('mock.time')}>
+                <PhoneFrame
+                  contact={t('mock.contact')}
+                  company={t('mock.company')}
+                  initials="NR"
+                  time={t('mock.time')}
+                >
                   <ChatThread items={t.raw('mock.chat') as ChatItem[]} />
                 </PhoneFrame>
               </div>
@@ -57,14 +62,24 @@ export default async function WhatsAppPage({ params }: LocaleParams) {
       </section>
 
       <Section labelledBy="w-send" inner="flex flex-col gap-8 lg:gap-14">
-        <SectionHeader id="w-send" eyebrow={t('send.eyebrow')} title={t('send.h2')} lead={t('send.lead')} />
+        <SectionHeader
+          id="w-send"
+          eyebrow={t('send.eyebrow')}
+          title={t('send.h2')}
+          lead={t('send.lead')}
+        />
         <FeatureGrid items={t.raw('send.items') as Feature[]} cols={3} numbered={false} />
       </Section>
 
       <Section tone="sand" labelledBy="w-inbox">
         <Split align="center">
           <div className="flex flex-col gap-5">
-            <SectionHeader id="w-inbox" eyebrow={t('inbox.eyebrow')} title={t('inbox.h2')} lead={t('inbox.lead')} />
+            <SectionHeader
+              id="w-inbox"
+              eyebrow={t('inbox.eyebrow')}
+              title={t('inbox.h2')}
+              lead={t('inbox.lead')}
+            />
             <CheckList items={t.raw('inbox.points') as string[]} />
           </div>
           <Reveal>

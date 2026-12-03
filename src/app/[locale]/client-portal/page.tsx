@@ -47,7 +47,12 @@ export default async function PortalPage({ params }: LocaleParams) {
           />
         </Container>
       </section>
-      <Section tone="sand" labelledBy="p-sign" inner="flex flex-col gap-8 lg:gap-14" className="mt-14 lg:mt-[104px]">
+      <Section
+        tone="sand"
+        labelledBy="p-sign"
+        inner="flex flex-col gap-8 lg:gap-14"
+        className="mt-14 lg:mt-[104px]"
+      >
         <SectionHeader id="p-sign" eyebrow={t('sign.eyebrow')} title={t('sign.h2')} />
         <FeatureGrid items={t.raw('sign.items') as Feature[]} cols={3} />
       </Section>
@@ -57,7 +62,12 @@ export default async function PortalPage({ params }: LocaleParams) {
       </Section>
       <Section tone="sand" labelledBy="p-brand">
         <Split even>
-          <SectionHeader id="p-brand" eyebrow={t('brand.eyebrow')} title={t('brand.h2')} lead={t('brand.lead')} />
+          <SectionHeader
+            id="p-brand"
+            eyebrow={t('brand.eyebrow')}
+            title={t('brand.h2')}
+            lead={t('brand.lead')}
+          />
           <CheckList items={t.raw('brand.points') as string[]} />
         </Split>
       </Section>

@@ -14,7 +14,14 @@ import { cn } from '@/lib/cn';
 
 export const generateMetadata = metadataFor('contact', 'Contact');
 
-type Way = { k: string; t: string; d: string; cta: string; href: 'whatsapp' | 'call' | 'help'; primary: boolean };
+type Way = {
+  k: string;
+  t: string;
+  d: string;
+  cta: string;
+  href: 'whatsapp' | 'call' | 'help';
+  primary: boolean;
+};
 const hrefFor = { whatsapp: links.whatsapp, call: links.booking, help: links.help };
 
 export default async function ContactPage({ params }: LocaleParams) {
@@ -37,18 +44,28 @@ export default async function ContactPage({ params }: LocaleParams) {
     <PageShell locale={locale} contentLang={cl} closing={t('closing')}>
       <Breadcrumbs locale={locale} trail={[{ name: t('meta.title'), path: '/contact' }]} />
       <PageHero eyebrow={t('eyebrow')} title={t('h1')} lead={t('lead')}>
-        <ul role="list" className="m-0 mt-4 grid list-none grid-cols-1 gap-4 p-0 lg:grid-cols-3 lg:gap-6">
+        <ul
+          role="list"
+          className="m-0 mt-4 grid list-none grid-cols-1 gap-4 p-0 lg:grid-cols-3 lg:gap-6"
+        >
           {ways.map((w) => (
             <li
               key={w.k}
-              className={cn('flex flex-col gap-2.5 rounded-[18px] border border-line p-7', w.primary ? 'bg-lime-faint' : 'bg-paper')}
+              className={cn(
+                'flex flex-col gap-2.5 rounded-[18px] border border-line p-7',
+                w.primary ? 'bg-lime-faint' : 'bg-paper',
+              )}
             >
               <span className="font-mono text-xs font-medium text-olive">{w.k}</span>
               <h2 className="m-0 text-xl font-semibold">{w.t}</h2>
               <p className="t-body m-0 flex-1 text-[15px] text-ink-2">{w.d}</p>
               <SmartLink
                 href={hrefFor[w.href]}
-                className={buttonClass({ variant: w.primary ? 'lime' : 'line', size: 'md', className: 'mt-2 min-h-[46px] w-full rounded-[11px]' })}
+                className={buttonClass({
+                  variant: w.primary ? 'lime' : 'line',
+                  size: 'md',
+                  className: 'mt-2 min-h-[46px] w-full rounded-[11px]',
+                })}
               >
                 {w.cta}
               </SmartLink>
@@ -62,10 +79,16 @@ export default async function ContactPage({ params }: LocaleParams) {
             <SectionHeader id="c-form" eyebrow={t('write.eyebrow')} title={t('write.h2')} />
             <dl className="m-0 flex flex-col border-t border-ink">
               {mails.map((m) => (
-                <div key={m.e} className="flex flex-wrap justify-between gap-x-4 gap-y-1 border-b border-line py-3.5">
+                <div
+                  key={m.e}
+                  className="flex flex-wrap justify-between gap-x-4 gap-y-1 border-b border-line py-3.5"
+                >
                   <dt className="text-[15px] text-ink-2">{m.t}</dt>
                   <dd className="m-0">
-                    <a href={`mailto:${m.e}`} className="font-mono text-[15px] font-medium text-olive">
+                    <a
+                      href={`mailto:${m.e}`}
+                      className="font-mono text-[15px] font-medium text-olive underline underline-offset-4"
+                    >
                       {m.e}
                     </a>
                   </dd>

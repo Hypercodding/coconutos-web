@@ -51,8 +51,17 @@ export default async function PartnersPage({ params }: LocaleParams) {
         </CtaRow>
         <MonoNote>{t('note')}</MonoNote>
       </PageHero>
-      <Section aria-label={t('dealLabel')} space="bottom-none" inner="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:gap-6">
-        <ChecksPanel id="d-get" title={t('get.h2')} items={t.raw('get.points') as string[]} tone="lime" />
+      <Section
+        aria-label={t('dealLabel')}
+        space="bottom-none"
+        inner="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:gap-6"
+      >
+        <ChecksPanel
+          id="d-get"
+          title={t('get.h2')}
+          items={t.raw('get.points') as string[]}
+          tone="lime"
+        />
         <ChecksPanel id="d-ask" title={t('askUs.h2')} items={t.raw('askUs.points') as string[]} />
       </Section>
       <Section labelledBy="d-time" inner="flex flex-col gap-8 lg:gap-14">
@@ -67,7 +76,12 @@ export default async function PartnersPage({ params }: LocaleParams) {
       </Section>
       <Section labelledBy="d-apply">
         <Split>
-          <SectionHeader id="d-apply" eyebrow={t('form.eyebrow')} title={t('form.h2')} lead={t('form.lead')} />
+          <SectionHeader
+            id="d-apply"
+            eyebrow={t('form.eyebrow')}
+            title={t('form.h2')}
+            lead={t('form.lead')}
+          />
           <PartnerForm strings={strings} locale={cl} labelledBy="d-apply" />
         </Split>
       </Section>

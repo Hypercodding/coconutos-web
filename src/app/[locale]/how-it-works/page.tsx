@@ -17,7 +17,12 @@ export default async function HowPage({ params }: LocaleParams) {
   return (
     <PageShell locale={locale} contentLang={cl} closing={t('closing')}>
       <Breadcrumbs locale={locale} trail={[{ name: t('meta.title'), path: '/how-it-works' }]} />
-      <PageHero eyebrow={t('eyebrow')} title={t('h1')} lead={t('lead')} className="pb-14 lg:pb-[104px]">
+      <PageHero
+        eyebrow={t('eyebrow')}
+        title={t('h1')}
+        lead={t('lead')}
+        className="pb-14 lg:pb-[104px]"
+      >
         <nav aria-label={t('jump')} className="mt-2">
           <ul role="list" className="m-0 flex list-none flex-wrap gap-2 p-0">
             {stages.map((s) => (
@@ -26,7 +31,10 @@ export default async function HowPage({ params }: LocaleParams) {
                   href={`#step-${s.key}`}
                   className="flex min-h-11 items-center gap-2 rounded-full border border-line bg-paper ps-1.5 pe-3.5 text-sm font-medium text-ink no-underline hover:border-line-3"
                 >
-                  <span aria-hidden="true" className="flex size-6 items-center justify-center rounded-full bg-lime-soft font-mono text-[11px] font-medium text-olive">
+                  <span
+                    aria-hidden="true"
+                    className="flex size-6 items-center justify-center rounded-full bg-lime-soft font-mono text-[11px] font-medium text-olive"
+                  >
                     {s.n}
                   </span>
                   {s.short}
@@ -38,7 +46,12 @@ export default async function HowPage({ params }: LocaleParams) {
       </PageHero>
       <Steps steps={stages} locale={cl} of={t('of')} clientSees={t('clientSees')} />
       <Section tone="sand" labelledBy="h-setup" inner="flex flex-col gap-8 lg:gap-14">
-        <SectionHeader id="h-setup" eyebrow={t('setup.eyebrow')} title={t('setup.h2')} lead={t('setup.lead')} />
+        <SectionHeader
+          id="h-setup"
+          eyebrow={t('setup.eyebrow')}
+          title={t('setup.h2')}
+          lead={t('setup.lead')}
+        />
         <FeatureGrid items={t.raw('setup.items') as Feature[]} cols={4} />
       </Section>
     </PageShell>

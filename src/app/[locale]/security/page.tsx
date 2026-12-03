@@ -24,7 +24,12 @@ export default async function SecurityPage({ params }: LocaleParams) {
       </Section>
       <Section tone="sand" labelledBy="s-ai">
         <Split>
-          <SectionHeader id="s-ai" eyebrow={t('ai.eyebrow')} title={t('ai.h2')} lead={t('ai.lead')} />
+          <SectionHeader
+            id="s-ai"
+            eyebrow={t('ai.eyebrow')}
+            title={t('ai.h2')}
+            lead={t('ai.lead')}
+          />
           <FeatureGrid items={t.raw('ai.items') as Feature[]} cols={2} />
         </Split>
       </Section>
@@ -34,7 +39,11 @@ export default async function SecurityPage({ params }: LocaleParams) {
           <FeatureGrid items={t.raw('yours.items') as Feature[]} cols={2} numbered={false} />
         </Split>
       </Section>
-      <Section space="top-none" labelledBy="s-not" inner="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:gap-6">
+      <Section
+        space="top-none"
+        labelledBy="s-not"
+        inner="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:gap-6"
+      >
         <Panel>
           <Heading id="s-not" size="h3">
             {t('notClaimed.h2')}

@@ -11,7 +11,9 @@ type Params = { params: Promise<{ locale: string; placeholder: string }> };
 
 /** Footer destinations that are not written yet (privacy, terms, ...). Always noindex. */
 export function generateStaticParams() {
-  return routing.locales.flatMap((locale) => comingSoon.map((placeholder) => ({ locale, placeholder })));
+  return routing.locales.flatMap((locale) =>
+    comingSoon.map((placeholder) => ({ locale, placeholder })),
+  );
 }
 
 const isKnown = (s: string): s is ComingSoonKey => (comingSoon as readonly string[]).includes(s);
@@ -30,7 +32,12 @@ export default async function ComingSoonPage({ params }: Params) {
   const t = await getTranslations({ locale: 'en', namespace: 'ComingSoon' });
   return (
     <PageShell locale={locale} contentLang="en">
-      <PageHero eyebrow={t('eyebrow')} title={t(`pages.${placeholder}`)} lead={t('lead')} className="pb-20 lg:pb-32">
+      <PageHero
+        eyebrow={t('eyebrow')}
+        title={t(`pages.${placeholder}`)}
+        lead={t('lead')}
+        className="pb-20 lg:pb-32"
+      >
         <CtaRow>
           <Button href="/contact" block>
             {t('cta')}

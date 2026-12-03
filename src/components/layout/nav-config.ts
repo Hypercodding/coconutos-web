@@ -1,6 +1,7 @@
 import { links } from '@/lib/site';
 
-export type NavKey = 'how' | 'whatsapp' | 'portal' | 'pricing' | 'security' | 'partners' | 'contact';
+export type NavKey =
+  'how' | 'whatsapp' | 'portal' | 'pricing' | 'security' | 'partners' | 'contact';
 
 export const productNav = [
   { key: 'how', n: '01', href: '/how-it-works', label: 'how', desc: 'howD' },

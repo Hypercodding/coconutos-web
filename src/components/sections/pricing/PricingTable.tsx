@@ -26,18 +26,36 @@ function CellView({ c }: { c: Cell }) {
  * Feature comparison. Desktop: a real table with row and column headers. Phones: one plan at a
  * time behind tabs, so nothing scrolls sideways at 320 px (WCAG 1.4.10).
  */
-export function PricingTable({ groups, caption, featureLabel, chooseLabel }: { groups: CompareGroup[]; caption: string; featureLabel: string; chooseLabel: string }) {
+export function PricingTable({
+  groups,
+  caption,
+  featureLabel,
+  chooseLabel,
+}: {
+  groups: CompareGroup[];
+  caption: string;
+  featureLabel: string;
+  chooseLabel: string;
+}) {
   return (
     <>
       <table className="hidden w-full table-fixed border-collapse text-[15px] lg:table">
         <caption className="sr-only">{caption}</caption>
         <thead>
           <tr className="sticky top-[88px] bg-paper">
-            <th scope="col" className="w-[36%] border-b border-ink py-3.5 text-start text-[13px] font-medium text-muted">
+            <th
+              scope="col"
+              className="w-[36%] border-b border-ink py-3.5 text-start text-[13px] font-medium text-muted"
+            >
               {featureLabel}
             </th>
             {PLAN_NAMES.map((n) => (
-              <th key={n} scope="col" lang="en" className="w-[16%] border-b border-ink px-3 py-3.5 text-start text-base font-semibold">
+              <th
+                key={n}
+                scope="col"
+                lang="en"
+                className="w-[16%] border-b border-ink px-3 py-3.5 text-start text-base font-semibold"
+              >
                 {n}
               </th>
             ))}
@@ -46,13 +64,20 @@ export function PricingTable({ groups, caption, featureLabel, chooseLabel }: { g
         {groups.map((g) => (
           <tbody key={g.title}>
             <tr>
-              <th colSpan={5} scope="colgroup" className="t-eyebrow pt-7 pb-2.5 text-start text-xs text-olive">
+              <th
+                colSpan={5}
+                scope="colgroup"
+                className="t-eyebrow pt-7 pb-2.5 text-start text-xs text-olive"
+              >
                 {g.title}
               </th>
             </tr>
             {g.rows.map((r) => (
               <tr key={r.t}>
-                <th scope="row" className="border-b border-line-soft py-[13px] pe-4 text-start font-medium">
+                <th
+                  scope="row"
+                  className="border-b border-line-soft py-[13px] pe-4 text-start font-medium"
+                >
                   {r.t}
                 </th>
                 {r.cells.map((c, i) => (
@@ -76,7 +101,10 @@ export function PricingTable({ groups, caption, featureLabel, chooseLabel }: { g
                   <h3 className="t-eyebrow mt-3 mb-1.5 text-xs text-olive">{g.title}</h3>
                   <dl className="m-0">
                     {g.rows.map((r) => (
-                      <div key={r.t} className="flex justify-between gap-4 border-b border-line-soft py-3 text-[15px]">
+                      <div
+                        key={r.t}
+                        className="flex justify-between gap-4 border-b border-line-soft py-3 text-[15px]"
+                      >
                         <dt className="font-medium">{r.t}</dt>
                         <dd className="m-0 text-end">
                           <CellView c={r.cells[pi]!} />

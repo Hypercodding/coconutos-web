@@ -11,7 +11,12 @@ type FieldProps = {
   hint?: ReactNode;
   error?: string;
   optionalLabel?: string;
-  children: (a11y: { id: string; 'aria-describedby'?: string; 'aria-invalid'?: true; 'aria-errormessage'?: string }) => ReactNode;
+  children: (a11y: {
+    id: string;
+    'aria-describedby'?: string;
+    'aria-invalid'?: true;
+    'aria-errormessage'?: string;
+  }) => ReactNode;
   className?: string;
 };
 
@@ -26,7 +31,11 @@ export function Field({ id, label, hint, error, optionalLabel, children, classNa
         {label}
         {optionalLabel ? <span className="font-normal text-muted"> {optionalLabel}</span> : null}
       </label>
-      {children({ id, 'aria-describedby': describedBy, ...(error ? { 'aria-invalid': true, 'aria-errormessage': errId } : {}) })}
+      {children({
+        id,
+        'aria-describedby': describedBy,
+        ...(error ? { 'aria-invalid': true, 'aria-errormessage': errId } : {}),
+      })}
       {error ? (
         <span id={errId} className="flex items-start gap-1.5 text-sm font-medium text-error">
           <Icon name="alert" size={16} strokeWidth={2.2} className="mt-0.5 flex-none" />
@@ -47,7 +56,13 @@ export function Input({ className, ...rest }: ComponentPropsWithRef<'input'>) {
 }
 
 export function Textarea({ className, rows = 5, ...rest }: ComponentPropsWithRef<'textarea'>) {
-  return <textarea rows={rows} className={cn(control, 'min-h-32 resize-y border-line-3 py-3', className)} {...rest} />;
+  return (
+    <textarea
+      rows={rows}
+      className={cn(control, 'min-h-32 resize-y border-line-3 py-3', className)}
+      {...rest}
+    />
+  );
 }
 
 export function Select({ className, children, ...rest }: ComponentPropsWithRef<'select'>) {

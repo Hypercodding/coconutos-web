@@ -2,7 +2,13 @@
 
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useRef, useState, useTransition } from 'react';
-import { useForm, type DefaultValues, type FieldValues, type Path, type UseFormRegisterReturn } from 'react-hook-form';
+import {
+  useForm,
+  type DefaultValues,
+  type FieldValues,
+  type Path,
+  type UseFormRegisterReturn,
+} from 'react-hook-form';
 import type { z } from 'zod';
 import type { ActionResult } from '@/lib/leads/schemas';
 import { track } from '@/lib/analytics/track';
@@ -42,7 +48,13 @@ export function useLeadForm<T extends FieldValues>({
   order: Path<T>[];
   leadType: string;
 }) {
-  const form = useForm<T>({ resolver: zodResolver(schema), defaultValues: defaults, mode: 'onSubmit', reValidateMode: 'onChange', shouldFocusError: false });
+  const form = useForm<T>({
+    resolver: zodResolver(schema),
+    defaultValues: defaults,
+    mode: 'onSubmit',
+    reValidateMode: 'onChange',
+    shouldFocusError: false,
+  });
   const [status, setStatus] = useState<Status>('idle');
   const [pending, start] = useTransition();
   const summaryRef = useRef<HTMLDivElement>(null);
@@ -66,7 +78,8 @@ export function useLeadForm<T extends FieldValues>({
         return;
       }
       if (res.error === 'invalid' && res.fieldErrors) {
-        for (const [k, v] of Object.entries(res.fieldErrors)) form.setError(k as Path<T>, { type: 'server', message: v });
+        for (const [k, v] of Object.entries(res.fieldErrors))
+          form.setError(k as Path<T>, { type: 'server', message: v });
         focusSummary();
         return;
       }
@@ -78,7 +91,15 @@ export function useLeadForm<T extends FieldValues>({
     .map((name) => ({ name, key: form.formState.errors[name]?.message as string | undefined }))
     .filter((e): e is { name: Path<T>; key: string } => Boolean(e.key));
 
-  return { form, status, pending, summaryRef, statusRef, errorList, onSubmit: form.handleSubmit(onValid, onInvalid) };
+  return {
+    form,
+    status,
+    pending,
+    summaryRef,
+    statusRef,
+    errorList,
+    onSubmit: form.handleSubmit(onValid, onInvalid),
+  };
 }
 
 export function ErrorSummary({
@@ -95,7 +116,10 @@ export function ErrorSummary({
   idPrefix: string;
 }) {
   if (!items.length) return null;
-  const title = items.length === 1 ? strings.summaryOne : strings.summaryMany.replace('{count}', String(items.length));
+  const title =
+    items.length === 1
+      ? strings.summaryOne
+      : strings.summaryMany.replace('{count}', String(items.length));
   return (
     <div
       ref={innerRef}
@@ -104,7 +128,10 @@ export function ErrorSummary({
       aria-labelledby={`${idPrefix}-summary`}
       className="flex flex-col gap-2 rounded-xl border-2 border-error bg-error-soft p-4 outline-none focus-visible:outline-3 focus-visible:outline-offset-3 focus-visible:outline-ink"
     >
-      <h3 id={`${idPrefix}-summary`} className="m-0 flex items-center gap-2 text-base font-semibold text-error">
+      <h3
+        id={`${idPrefix}-summary`}
+        className="m-0 flex items-center gap-2 text-base font-semibold text-error"
+      >
         <Icon name="alert" size={18} strokeWidth={2.2} />
         {title}
       </h3>
@@ -130,9 +157,23 @@ export function ErrorSummary({
   );
 }
 
-export function FormStatus({ innerRef, status, strings }: { innerRef: React.RefObject<HTMLDivElement | null>; status: Status; strings: FormStrings }) {
+export function FormStatus({
+  innerRef,
+  status,
+  strings,
+}: {
+  innerRef: React.RefObject<HTMLDivElement | null>;
+  status: Status;
+  strings: FormStrings;
+}) {
   const ok = status === 'success';
-  const msg = ok ? strings.success : status === 'failed' ? strings.failed : status === 'rateLimited' ? strings.rateLimited : '';
+  const msg = ok
+    ? strings.success
+    : status === 'failed'
+      ? strings.failed
+      : status === 'rateLimited'
+        ? strings.rateLimited
+        : '';
   return (
     <div ref={innerRef} tabIndex={-1} role="status" aria-live="polite" className="outline-none">
       {msg ? (
@@ -143,7 +184,12 @@ export function FormStatus({ innerRef, status, strings }: { innerRef: React.RefO
               : 'm-0 flex items-start gap-2 rounded-xl border-2 border-error bg-error-soft p-4 text-[15px] font-medium text-error'
           }
         >
-          <Icon name={ok ? 'checkBold' : 'alert'} size={18} strokeWidth={2.4} className="mt-0.5 flex-none" />
+          <Icon
+            name={ok ? 'checkBold' : 'alert'}
+            size={18}
+            strokeWidth={2.4}
+            className="mt-0.5 flex-none"
+          />
           {msg}
         </p>
       ) : null}
@@ -152,9 +198,18 @@ export function FormStatus({ innerRef, status, strings }: { innerRef: React.RefO
 }
 
 /** Hidden honeypot. Off-screen, out of the tab order and hidden from assistive technology. */
-export function Honeypot({ inputProps, label }: { inputProps: UseFormRegisterReturn; label: string }) {
+export function Honeypot({
+  inputProps,
+  label,
+}: {
+  inputProps: UseFormRegisterReturn;
+  label: string;
+}) {
   return (
-    <div aria-hidden="true" className="absolute -start-[10000px] top-auto h-px w-px overflow-hidden">
+    <div
+      aria-hidden="true"
+      className="absolute -start-[10000px] top-auto h-px w-px overflow-hidden"
+    >
       <label>
         {label}
         <input type="text" tabIndex={-1} autoComplete="off" {...inputProps} />

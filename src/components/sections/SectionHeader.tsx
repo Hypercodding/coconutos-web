@@ -29,7 +29,17 @@ export function SectionHeader({
 }
 
 /** Heading on the start side and a short lead on the end side (home page pattern). */
-export function SectionHeaderWide({ id, title, lead, className }: { id: string; title: ReactNode; lead?: ReactNode; className?: string }) {
+export function SectionHeaderWide({
+  id,
+  title,
+  lead,
+  className,
+}: {
+  id: string;
+  title: ReactNode;
+  lead?: ReactNode;
+  className?: string;
+}) {
   return (
     <div className={cn('flex flex-wrap items-end justify-between gap-x-16 gap-y-4', className)}>
       <Heading id={id} className="flex-[1_1_560px]">
@@ -41,7 +51,17 @@ export function SectionHeaderWide({ id, title, lead, className }: { id: string; 
 }
 
 /** 5fr / 7fr split used across inner pages; stacks on phones. */
-export function Split({ children, className, align = 'start', even }: { children: ReactNode; className?: string; align?: 'start' | 'center'; even?: boolean }) {
+export function Split({
+  children,
+  className,
+  align = 'start',
+  even,
+}: {
+  children: ReactNode;
+  className?: string;
+  align?: 'start' | 'center';
+  even?: boolean;
+}) {
   return (
     <div
       className={cn(

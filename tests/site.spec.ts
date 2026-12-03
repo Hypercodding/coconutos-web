@@ -1,21 +1,42 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
 
-const ROUTES = ['/', '/how-it-works', '/whatsapp', '/client-portal', '/pricing', '/security', '/design-partners', '/contact', '/accessibility', '/blog'];
+const ROUTES = [
+  '/',
+  '/how-it-works',
+  '/whatsapp',
+  '/client-portal',
+  '/pricing',
+  '/security',
+  '/design-partners',
+  '/contact',
+  '/accessibility',
+  '/blog',
+];
 const LOCALES = ['en', 'ar'] as const;
-const url = (locale: string, path: string) => (locale === 'en' ? path : path === '/' ? `/${locale}` : `/${locale}${path}`);
+const url = (locale: string, path: string) =>
+  locale === 'en' ? path : path === '/' ? `/${locale}` : `/${locale}${path}`;
 
 async function seriousViolations(page: Page) {
-  const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice']).analyze();
+  const results = await new AxeBuilder({ page })
+    .withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa', 'best-practice'])
+    .analyze();
   return results.violations
     .filter((v) => v.impact === 'serious' || v.impact === 'critical')
-    .map((v) => ({ id: v.id, impact: v.impact, help: v.help, targets: v.nodes.slice(0, 5).map((n) => n.target.join(' ')) }));
+    .map((v) => ({
+      id: v.id,
+      impact: v.impact,
+      help: v.help,
+      targets: v.nodes.slice(0, 5).map((n) => n.target.join(' ')),
+    }));
 }
 
 for (const locale of LOCALES) {
   test.describe(`${locale} pages`, () => {
     for (const path of ROUTES) {
-      test(`${url(locale, path)} loads, has one h1 and no serious axe violations`, async ({ page }) => {
+      test(`${url(locale, path)} loads, has one h1 and no serious axe violations`, async ({
+        page,
+      }) => {
         const res = await page.goto(url(locale, path));
         expect(res?.status()).toBe(200);
         await expect(page.locator('html')).toHaveAttribute('lang', locale);
@@ -64,7 +85,9 @@ test.describe('mobile', () => {
       await page.keyboard.press('Enter');
       const dialog = page.getByRole('dialog');
       await expect(dialog).toBeVisible();
-      await expect(dialog.getByRole('link', { name: locale === 'ar' ? /الأسعار/ : 'Pricing' }).first()).toBeVisible();
+      await expect(
+        dialog.getByRole('link', { name: locale === 'ar' ? /الأسعار/ : 'Pricing' }).first(),
+      ).toBeVisible();
       await page.keyboard.press('Escape');
       await expect(dialog).toBeHidden();
       await expect(trigger).toBeFocused();
@@ -93,7 +116,9 @@ test.describe('contact form', () => {
     // Errors are announced next to the field and the field describes itself with them.
     await page.getByLabel('Email').fill('not-an-email');
     await page.getByRole('button', { name: 'Send message' }).click();
-    await expect(page.getByText('Add an @ and a domain, like nadia@harbour.com').first()).toBeVisible();
+    await expect(
+      page.getByText('Add an @ and a domain, like nadia@harbour.com').first(),
+    ).toBeVisible();
   });
 
   test('sends a valid message (dry run)', async ({ page }) => {
@@ -103,16 +128,22 @@ test.describe('contact form', () => {
     await page.getByLabel('What is it about?').selectOption({ index: 1 });
     await page.getByLabel('Message').fill('Hello, this is an automated test message.');
     await page.getByRole('button', { name: 'Send message' }).click();
-    await expect(page.getByText(/Thank you\. Your message is on its way/)).toBeVisible({ timeout: 15_000 });
+    await expect(page.getByText(/Thank you\. Your message is on its way/)).toBeVisible({
+      timeout: 15_000,
+    });
   });
 });
 
-test('cookie settings reopen the consent dialog and remember the choice', async ({ page, context }) => {
+test('cookie settings reopen the consent dialog and remember the choice', async ({
+  page,
+  context,
+}) => {
   await page.goto('/');
   await page.getByRole('button', { name: 'Cookie settings' }).click();
   const dialog = page.getByRole('dialog', { name: 'Cookies on coconutos.com' });
   await expect(dialog).toBeVisible();
-  for (const name of ['Accept all', 'Reject all', 'Settings']) await expect(dialog.getByRole('button', { name })).toBeVisible();
+  for (const name of ['Accept all', 'Reject all', 'Settings'])
+    await expect(dialog.getByRole('button', { name })).toBeVisible();
   await dialog.getByRole('button', { name: 'Reject all' }).click();
   await expect(dialog).toBeHidden();
   const cookie = (await context.cookies()).find((c) => c.name === 'coconut_consent');

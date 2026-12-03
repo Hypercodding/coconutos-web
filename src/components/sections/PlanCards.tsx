@@ -37,13 +37,16 @@ export function PlanCards({
           options={CURRENCIES.map((c) => ({ value: c, label: c, lang: 'en' }))}
         />
       </div>
-      <ul role="list" className="m-0 grid list-none grid-cols-1 overflow-hidden rounded-xl border border-line-2 bg-paper p-0 lg:grid-cols-4">
+      <ul
+        role="list"
+        className="m-0 grid list-none grid-cols-1 overflow-hidden rounded-xl border border-line-2 bg-paper p-0 lg:grid-cols-4"
+      >
         {plans.map((p, i) => (
           <li
             key={p.name}
             className={cn(
               'flex flex-col gap-3.5 px-[22px] py-6',
-              i > 0 && 'border-t border-line lg:border-t-0 lg:border-s',
+              i > 0 && 'border-t border-line lg:border-s lg:border-t-0',
               p.name === 'Pro' ? 'bg-lime-faint' : 'bg-paper',
             )}
           >
@@ -71,13 +74,20 @@ export function PlanCards({
                   {formatPrice(cur, PRICES[cur][i] ?? 0)}
                 </m.strong>
               </AnimatePresence>
-              <span className="text-[13px] text-muted-2">{i === 0 ? strings.free : strings.per}</span>
+              <span className="text-[13px] text-muted-2">
+                {i === 0 ? strings.free : strings.per}
+              </span>
             </span>
             <span className="t-body text-sm text-ink-2">{p.who}</span>
             <ul role="list" className="m-0 flex list-none flex-col gap-1.5 p-0 text-sm">
               {p.features.map((x) => (
                 <li key={x} className="flex gap-2">
-                  <Icon name="check" size={16} strokeWidth={2.6} className="mt-0.5 flex-none text-olive" />
+                  <Icon
+                    name="check"
+                    size={16}
+                    strokeWidth={2.6}
+                    className="mt-0.5 flex-none text-olive"
+                  />
                   {x}
                 </li>
               ))}

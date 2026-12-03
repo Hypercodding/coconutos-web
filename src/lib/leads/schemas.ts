@@ -31,4 +31,8 @@ export type ApplicationInput = z.infer<typeof applicationSchema>;
 
 export type ActionResult =
   | { ok: true }
-  | { ok: false; error: 'invalid' | 'rateLimited' | 'failed'; fieldErrors?: Record<string, string> };
+  | {
+      ok: false;
+      error: 'invalid' | 'rateLimited' | 'failed';
+      fieldErrors?: Record<string, string>;
+    };

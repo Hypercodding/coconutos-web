@@ -10,9 +10,13 @@ type Line = { n: string; a: string };
 const Row = ({ children, className }: { children: React.ReactNode; className?: string }) => (
   <div className={cn('flex justify-between gap-3', className)}>{children}</div>
 );
-const Num = ({ children }: { children: React.ReactNode }) => <span className="tabular-nums">{children}</span>;
+const Num = ({ children }: { children: React.ReactNode }) => (
+  <span className="tabular-nums">{children}</span>
+);
 const Dark = ({ children }: { children: React.ReactNode }) => (
-  <span className="flex h-[34px] items-center self-start rounded-lg bg-ink px-3.5 text-[13px] font-semibold text-white">{children}</span>
+  <span className="flex h-[34px] items-center self-start rounded-lg bg-ink px-3.5 text-[13px] font-semibold text-white">
+    {children}
+  </span>
 );
 const Title = ({ t, s }: { t: string; s: string }) => (
   <span className="flex flex-col gap-0.5">
@@ -25,7 +29,15 @@ const Title = ({ t, s }: { t: string; s: string }) => (
  * One CoconutOS product screen per lifecycle stage (sample data). Rendered on the server and
  * labelled as a figure, so screen readers get a short description rather than every cell.
  */
-export async function StageScreen({ stage, locale, compact = false }: { stage: StageKey; locale: string; compact?: boolean }) {
+export async function StageScreen({
+  stage,
+  locale,
+  compact = false,
+}: {
+  stage: StageKey;
+  locale: string;
+  compact?: boolean;
+}) {
   const t = await getTranslations({ locale, namespace: 'Stage' });
   const pad = compact ? 'p-3.5' : 'px-[22px] pt-5 pb-[22px]';
   let body: React.ReactNode = null;
@@ -36,7 +48,10 @@ export async function StageScreen({ stage, locale, compact = false }: { stage: S
       <div className={cn('flex flex-wrap gap-[18px]', pad)}>
         <div className="flex min-w-0 flex-[1_1_260px] flex-col gap-2.5">
           <div className="flex items-center gap-2.5">
-            <span aria-hidden="true" className="flex size-9 flex-none items-center justify-center rounded-full bg-info-soft text-[13px] font-bold text-info">
+            <span
+              aria-hidden="true"
+              className="flex size-9 flex-none items-center justify-center rounded-full bg-info-soft text-[13px] font-bold text-info"
+            >
               FQ
             </span>
             <Title t={t('lead.name')} s={t('lead.role')} />
@@ -73,7 +88,14 @@ export async function StageScreen({ stage, locale, compact = false }: { stage: S
         </div>
         <div className="overflow-hidden rounded-[10px] border border-[#e8eae6] text-[13px]">
           {lines.map((l, i) => (
-            <Row key={l.n} className={cn('px-3 py-2', i > 0 && 'border-t border-[#f1f3f0]', i === 4 && 'bg-lime-wash text-olive')}>
+            <Row
+              key={l.n}
+              className={cn(
+                'px-3 py-2',
+                i > 0 && 'border-t border-[#f1f3f0]',
+                i === 4 && 'bg-lime-wash text-olive',
+              )}
+            >
               <span>{l.n}</span>
               <Num>{l.a}</Num>
             </Row>
@@ -96,15 +118,26 @@ export async function StageScreen({ stage, locale, compact = false }: { stage: S
   }
 
   if (stage === 'contract') {
-    const signers = t.raw('contract.signers') as { who: string; how: string; state: string; done: boolean }[];
+    const signers = t.raw('contract.signers') as {
+      who: string;
+      how: string;
+      state: string;
+      done: boolean;
+    }[];
     body = (
       <div className={cn('flex flex-col gap-3', pad)}>
         <Title t={t('contract.title')} s={t('contract.sub')} />
         {signers.map((s) => (
-          <div key={s.who} className="flex items-center gap-3 rounded-[10px] border border-[#e8eae6] p-3">
+          <div
+            key={s.who}
+            className="flex items-center gap-3 rounded-[10px] border border-[#e8eae6] p-3"
+          >
             <span
               aria-hidden="true"
-              className={cn('flex size-[26px] flex-none items-center justify-center rounded-full text-white', s.done ? 'bg-olive' : 'bg-warn')}
+              className={cn(
+                'flex size-[26px] flex-none items-center justify-center rounded-full text-white',
+                s.done ? 'bg-olive' : 'bg-warn',
+              )}
             >
               <Icon name={s.done ? 'checkBold' : 'dots'} size={13} strokeWidth={3} />
             </span>
@@ -112,7 +145,11 @@ export async function StageScreen({ stage, locale, compact = false }: { stage: S
               <strong className="text-sm">{s.who}</strong>
               <span className="text-xs text-[#55605a]">{s.how}</span>
             </span>
-            <span className={cn('flex-none text-xs font-semibold', s.done ? 'text-olive' : 'text-warn')}>{s.state}</span>
+            <span
+              className={cn('flex-none text-xs font-semibold', s.done ? 'text-olive' : 'text-warn')}
+            >
+              {s.state}
+            </span>
           </div>
         ))}
         <span className="text-xs text-[#55605a]">{t('contract.after')}</span>
@@ -137,7 +174,10 @@ export async function StageScreen({ stage, locale, compact = false }: { stage: S
               <span className="text-[#55605a]">{m.note}</span>
             </Row>
             <div aria-hidden="true" className="h-1.5 rounded-full bg-line-soft">
-              <div className={cn('h-1.5 rounded-full', m.pct > 0 ? 'bg-olive' : 'bg-[#cbd0c9]')} style={{ width: `${m.pct}%` }} />
+              <div
+                className={cn('h-1.5 rounded-full', m.pct > 0 ? 'bg-olive' : 'bg-[#cbd0c9]')}
+                style={{ width: `${m.pct}%` }}
+              />
             </div>
           </div>
         ))}
@@ -217,7 +257,10 @@ export async function StageScreen({ stage, locale, compact = false }: { stage: S
   return (
     <div className="w-full overflow-hidden rounded-xl border border-line-2 bg-paper font-ui text-[#14201b]">
       <div className="flex h-10 items-center gap-2.5 border-b border-[#e8eae6] bg-[#fafaf9] px-3.5">
-        <span aria-hidden="true" className="flex size-5 flex-none items-center justify-center rounded-md bg-ink text-[11px] font-bold text-white">
+        <span
+          aria-hidden="true"
+          className="flex size-5 flex-none items-center justify-center rounded-md bg-ink text-[11px] font-bold text-white"
+        >
           C
         </span>
         <span className="min-w-0 truncate font-mono text-xs text-[#55605a]">

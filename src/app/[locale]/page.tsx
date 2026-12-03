@@ -20,7 +20,12 @@ export default async function HomePage({ params }: LocaleParams) {
   const t = await getTranslations({ locale: cl, namespace: 'Home' });
   const stages = t.raw('life.stages') as Stage[];
   const panels = Object.fromEntries(
-    await Promise.all(stages.map(async (s) => [s.key, <StageScreen key={s.key} stage={s.key as StageKey} locale={cl} />] as const)),
+    await Promise.all(
+      stages.map(
+        async (s) =>
+          [s.key, <StageScreen key={s.key} stage={s.key as StageKey} locale={cl} />] as const,
+      ),
+    ),
   );
   const tiles = t.raw('tiles.items') as Tile[];
   const plans = t.raw('pricing.plans') as TeaserPlan[];
@@ -45,19 +50,35 @@ export default async function HomePage({ params }: LocaleParams) {
       <Section space="roomy" labelledBy="r-all" inner="flex flex-col gap-6 lg:gap-11">
         <SectionHeaderWide id="r-all" title={t('tiles.h2')} lead={t('tiles.lead')} />
         <Reveal>
-          <Bento tiles={tiles} closeLabel={t('tiles.close')} moreLabel={t('tiles.more')} dir={dirFor(cl)} />
+          <Bento
+            tiles={tiles}
+            closeLabel={t('tiles.close')}
+            moreLabel={t('tiles.more')}
+            dir={dirFor(cl)}
+          />
         </Reveal>
       </Section>
 
       <AiSection locale={cl} />
       <SecurityList locale={cl} />
 
-      <Section tone="sand" space="roomy" labelledBy="r-price" className="border-b-0" inner="flex flex-col gap-6 lg:gap-11">
+      <Section
+        tone="sand"
+        space="roomy"
+        labelledBy="r-price"
+        className="border-b-0"
+        inner="flex flex-col gap-6 lg:gap-11"
+      >
         <PlanCards
           id="r-price"
           title={t('pricing.h2')}
           plans={plans}
-          strings={{ currency: t('pricing.currency'), trial: t('pricing.trial'), free: t('pricing.free'), per: t('pricing.per') }}
+          strings={{
+            currency: t('pricing.currency'),
+            trial: t('pricing.trial'),
+            free: t('pricing.free'),
+            per: t('pricing.per'),
+          }}
         />
         <p className="t-body m-0 text-sm text-muted-2">{t('pricing.foot')}</p>
       </Section>

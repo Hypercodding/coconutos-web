@@ -25,7 +25,11 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
-export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'Footer' });
   return {
@@ -34,12 +38,24 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     description: t('tag'),
     applicationName: SITE_NAME,
     formatDetection: { telephone: false, email: false, address: false },
-    icons: { icon: [{ url: '/favicon.ico', sizes: 'any' }, { url: '/icon.svg', type: 'image/svg+xml' }], apple: '/apple-icon.png' },
+    icons: {
+      icon: [
+        { url: '/favicon.ico', sizes: 'any' },
+        { url: '/icon.svg', type: 'image/svg+xml' },
+      ],
+      apple: '/apple-icon.png',
+    },
     manifest: '/manifest.webmanifest',
   };
 }
 
-export default async function LocaleLayout({ children, params }: { children: ReactNode; params: Promise<{ locale: string }> }) {
+export default async function LocaleLayout({
+  children,
+  params,
+}: {
+  children: ReactNode;
+  params: Promise<{ locale: string }>;
+}) {
   const { locale } = await params;
   if (!hasLocale(routing.locales, locale)) notFound();
   setRequestLocale(locale);
@@ -72,7 +88,12 @@ export default async function LocaleLayout({ children, params }: { children: Rea
   return (
     <html lang={locale} dir={dirFor(locale)} className={fontVariables(locale)}>
       <head>
-        {GA_ID ? <script id="consent-default" dangerouslySetInnerHTML={{ __html: consentBootstrapScript() }} /> : null}
+        {GA_ID ? (
+          <script
+            id="consent-default"
+            dangerouslySetInnerHTML={{ __html: consentBootstrapScript() }}
+          />
+        ) : null}
         <noscript>
           <style>{'[data-reveal]{opacity:1!important;transform:none!important}'}</style>
         </noscript>

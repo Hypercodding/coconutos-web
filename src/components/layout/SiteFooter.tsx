@@ -65,13 +65,26 @@ export async function SiteFooter({ title }: { title?: string }) {
 
   return (
     <>
-      <section data-dark="" aria-labelledby="f-close" className="bg-ink py-16 text-white lg:py-[120px]">
+      <section
+        data-dark=""
+        aria-labelledby="f-close"
+        className="bg-ink py-16 text-white lg:py-[120px]"
+      >
         <Container className="flex flex-col gap-6">
-          <h2 id="f-close" className="t-display m-0 max-w-[960px] text-[40px] lg:text-[72px] lg:leading-[1.04]">
+          <h2
+            id="f-close"
+            className="t-display m-0 max-w-[960px] text-[40px] lg:text-[72px] lg:leading-[1.04]"
+          >
             {title ?? t('close')}
           </h2>
-          <p className="t-body m-0 max-w-[620px] text-base text-on-dark lg:text-[17px]">{t('lead')}</p>
-          <ul role="list" aria-label={t('founders')} className="m-0 flex list-none flex-col gap-4 p-0 sm:flex-row sm:flex-wrap sm:gap-x-8">
+          <p className="t-body m-0 max-w-[620px] text-base text-on-dark lg:text-[17px]">
+            {t('lead')}
+          </p>
+          <ul
+            role="list"
+            aria-label={t('founders')}
+            className="m-0 flex list-none flex-col gap-4 p-0 sm:flex-row sm:flex-wrap sm:gap-x-8"
+          >
             {founders.map((p) => (
               <li key={p.name} className="flex items-center gap-3">
                 <span
@@ -81,7 +94,11 @@ export async function SiteFooter({ title }: { title?: string }) {
                   {p.initials}
                 </span>
                 <span className="flex flex-col gap-0.5">
-                  <strong lang="en" dir="ltr" className="text-start text-[15px] font-semibold text-white">
+                  <strong
+                    lang="en"
+                    dir="ltr"
+                    className="text-start text-[15px] font-semibold text-white"
+                  >
                     {p.name}
                   </strong>
                   <span className="text-[13px] text-on-dark">{p.role}</span>
@@ -103,14 +120,22 @@ export async function SiteFooter({ title }: { title?: string }) {
         <Container className="flex flex-col gap-8">
           <div className="flex flex-wrap justify-between gap-8">
             <div className="flex flex-[1_1_260px] flex-col gap-2.5">
-              <Link href="/" aria-label={t('home')} className="flex min-h-11 items-center self-start text-ink no-underline">
+              <Link
+                href="/"
+                aria-label={t('home')}
+                className="flex min-h-11 items-center self-start text-ink no-underline"
+              >
                 <Wordmark size={28} text={17} />
               </Link>
               <p className="t-body m-0 text-sm text-muted-2">{t('tag')}</p>
             </div>
             <div className="grid flex-[2_1_520px] grid-cols-2 gap-6 lg:grid-cols-4">
               {cols.map((c, ci) => (
-                <nav key={c.t} aria-labelledby={`f-col-${ci}`} className="flex flex-col gap-0.5 text-sm">
+                <nav
+                  key={c.t}
+                  aria-labelledby={`f-col-${ci}`}
+                  className="flex flex-col gap-0.5 text-sm"
+                >
                   <h2 id={`f-col-${ci}`} className="m-0 mb-1.5 text-sm font-semibold">
                     {c.t}
                   </h2>
@@ -141,7 +166,11 @@ export async function SiteFooter({ title }: { title?: string }) {
             />
             <nav aria-label={t('legal')} className="flex flex-wrap gap-x-4 gap-y-1">
               {legal.map(([label, href]) => (
-                <Link key={label} href={href!} className="flex min-h-8 items-center text-muted-2 underline">
+                <Link
+                  key={label}
+                  href={href!}
+                  className="flex min-h-8 items-center text-muted-2 underline"
+                >
                   {label}
                 </Link>
               ))}

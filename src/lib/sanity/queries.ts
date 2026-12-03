@@ -1,7 +1,22 @@
 import { groq } from 'next-sanity';
 
-export type SanityImage = { asset?: { _ref: string }; alt?: string; decorative?: boolean; caption?: string; hotspot?: unknown; crop?: unknown };
-export type PostCard = { _id: string; title: string; slug: string; excerpt?: string; publishedAt: string; mainImage?: SanityImage; author?: { name: string } };
+export type SanityImage = {
+  asset?: { _ref: string };
+  alt?: string;
+  decorative?: boolean;
+  caption?: string;
+  hotspot?: unknown;
+  crop?: unknown;
+};
+export type PostCard = {
+  _id: string;
+  title: string;
+  slug: string;
+  excerpt?: string;
+  publishedAt: string;
+  mainImage?: SanityImage;
+  author?: { name: string };
+};
 export type Post = PostCard & {
   _updatedAt: string;
   body?: unknown[];

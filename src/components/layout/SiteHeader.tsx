@@ -20,9 +20,17 @@ export async function SiteHeader() {
     closeMenu: t('closeMenu'),
     language: t('language'),
     mainNav: t('mainNav'),
-    product_items: productNav.map((p) => ({ key: p.key, n: p.n, href: p.href, label: t(p.label), desc: t(p.desc) })),
+    product_items: productNav.map((p) => ({
+      key: p.key,
+      n: p.n,
+      href: p.href,
+      label: t(p.label),
+      desc: t(p.desc),
+    })),
     top_items: topNav.map((p) => ({ key: p.key, href: p.href, label: t(p.label) })),
     languages: locales.map((code) => ({ code, name: names(code) })),
   };
-  return <HeaderClient locale={locale} strings={strings} signUp={links.signUp} signIn={links.signIn} />;
+  return (
+    <HeaderClient locale={locale} strings={strings} signUp={links.signUp} signIn={links.signIn} />
+  );
 }

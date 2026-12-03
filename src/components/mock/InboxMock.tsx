@@ -26,15 +26,27 @@ export function InboxMock({
   edit: string;
 }) {
   return (
-    <figure aria-label={label} className="m-0 overflow-hidden rounded-[14px] border border-line-2 bg-paper font-ui text-ink">
+    <figure
+      aria-label={label}
+      className="m-0 overflow-hidden rounded-[14px] border border-line-2 bg-paper font-ui text-ink"
+    >
       <div className="flex items-center justify-between border-b border-line px-4 py-3">
         <strong className="text-sm">{title}</strong>
         <span className="text-xs text-muted">{counts}</span>
       </div>
       <ul role="list" className="m-0 list-none p-0">
         {rows.map((r, i) => (
-          <li key={r.i} className={cn('flex items-center gap-3 border-b border-line-soft px-4 py-3', i === 1 ? 'bg-lime-faint' : 'bg-paper')}>
-            <span aria-hidden="true" className="flex size-[34px] flex-none items-center justify-center rounded-full bg-line-soft text-xs font-bold text-ink-2">
+          <li
+            key={r.i}
+            className={cn(
+              'flex items-center gap-3 border-b border-line-soft px-4 py-3',
+              i === 1 ? 'bg-lime-faint' : 'bg-paper',
+            )}
+          >
+            <span
+              aria-hidden="true"
+              className="flex size-[34px] flex-none items-center justify-center rounded-full bg-line-soft text-xs font-bold text-ink-2"
+            >
               {r.i}
             </span>
             <span className="flex min-w-0 flex-1 flex-col gap-0.5">
@@ -54,8 +66,12 @@ export function InboxMock({
         <span className="font-mono text-[11px] font-medium text-olive">{draftLabel}</span>
         <span className="text-sm leading-normal">{draft}</span>
         <span className="flex gap-2">
-          <span className="flex h-[34px] items-center rounded-lg bg-ink px-3.5 text-[13px] font-semibold text-white">{send}</span>
-          <span className="flex h-[34px] items-center rounded-lg border border-line-3 px-3.5 text-[13px] font-semibold">{edit}</span>
+          <span className="flex h-[34px] items-center rounded-lg bg-ink px-3.5 text-[13px] font-semibold text-white">
+            {send}
+          </span>
+          <span className="flex h-[34px] items-center rounded-lg border border-line-3 px-3.5 text-[13px] font-semibold">
+            {edit}
+          </span>
         </span>
       </div>
     </figure>

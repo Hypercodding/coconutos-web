@@ -28,10 +28,19 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       });
     }
   }
-  const posts = await sanityFetch<{ slug: string; _updatedAt?: string; noindex?: boolean }[]>(slugsQuery, {}, []);
+  const posts = await sanityFetch<{ slug: string; _updatedAt?: string; noindex?: boolean }[]>(
+    slugsQuery,
+    {},
+    [],
+  );
   for (const p of posts) {
     if (p.noindex) continue;
-    entries.push({ url: absoluteUrl(`/blog/${p.slug}`), lastModified: p._updatedAt, changeFrequency: 'monthly', priority: 0.5 });
+    entries.push({
+      url: absoluteUrl(`/blog/${p.slug}`),
+      lastModified: p._updatedAt,
+      changeFrequency: 'monthly',
+      priority: 0.5,
+    });
   }
   return entries;
 }

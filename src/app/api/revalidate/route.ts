@@ -9,10 +9,19 @@ import { SANITY_TAG } from '@/lib/sanity/client';
  */
 export async function POST(req: NextRequest) {
   const secret = process.env.SANITY_REVALIDATE_SECRET;
-  if (!secret) return NextResponse.json({ ok: false, message: 'SANITY_REVALIDATE_SECRET is not set' }, { status: 500 });
+  if (!secret)
+    return NextResponse.json(
+      { ok: false, message: 'SANITY_REVALIDATE_SECRET is not set' },
+      { status: 500 },
+    );
   try {
-    const { isValidSignature, body } = await parseBody<{ _type?: string; slug?: string }>(req, secret, true);
-    if (!isValidSignature) return NextResponse.json({ ok: false, message: 'Invalid signature' }, { status: 401 });
+    const { isValidSignature, body } = await parseBody<{ _type?: string; slug?: string }>(
+      req,
+      secret,
+      true,
+    );
+    if (!isValidSignature)
+      return NextResponse.json({ ok: false, message: 'Invalid signature' }, { status: 401 });
     revalidateTag(SANITY_TAG);
     revalidatePath('/[locale]/blog', 'page');
     if (body?.slug) revalidatePath(`/[locale]/blog/${body.slug}`, 'page');

@@ -26,7 +26,15 @@ type Props = Omit<ComponentPropsWithoutRef<'section'>, 'children'> & {
   children: ReactNode;
 };
 
-export function Section({ tone = 'white', space = 'default', labelledBy, className, inner, children, ...rest }: Props) {
+export function Section({
+  tone = 'white',
+  space = 'default',
+  labelledBy,
+  className,
+  inner,
+  children,
+  ...rest
+}: Props) {
   return (
     <section
       aria-labelledby={labelledBy}

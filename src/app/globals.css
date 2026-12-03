@@ -38,7 +38,13 @@
   --font-mono: var(--font-plex-mono), ui-monospace, monospace;
   --font-ui: var(--font-inter), var(--font-plex), ui-sans-serif, system-ui, sans-serif;
 
-  --breakpoint-xl: 1280px;
+  /* Size utilities keep Tailwind's Latin line-heights, scaled up for Arabic and Urdu (see --lh-scale). */
+  --text-xs--line-height: calc(1 / 0.75 * var(--lh-scale, 1));
+  --text-sm--line-height: calc(1.25 / 0.875 * var(--lh-scale, 1));
+  --text-base--line-height: calc(1.5 * var(--lh-scale, 1));
+  --text-lg--line-height: calc(1.75 / 1.125 * var(--lh-scale, 1));
+  --text-xl--line-height: calc(1.75 / 1.25 * var(--lh-scale, 1));
+  --text-2xl--line-height: calc(2 / 1.5 * var(--lh-scale, 1));
 
   --text-eyebrow: 13px;
   --text-display: 84px;
@@ -70,7 +76,7 @@
     }
   }
   body {
-    @apply bg-paper text-ink font-sans antialiased;
+    @apply bg-paper font-sans text-ink antialiased;
   }
   /* Arabic: IBM Plex Sans Arabic, letter spacing 0, taller lines. */
   html[lang='ar'] body {
@@ -119,29 +125,6 @@
     letter-spacing: -0.03em;
     line-height: 1.08;
   }
-  :lang(ar) .t-display,
-  :lang(ar) .t-h1,
-  :lang(ar) .t-h2,
-  :lang(ur) .t-display,
-  :lang(ur) .t-h1,
-  :lang(ur) .t-h2 {
-    letter-spacing: 0;
-    line-height: 1.35;
-  }
-  :lang(ur) .t-display,
-  :lang(ur) .t-h1,
-  :lang(ur) .t-h2 {
-    line-height: 1.9;
-  }
-  .t-body {
-    line-height: 1.55;
-  }
-  :lang(ar) .t-body {
-    line-height: 1.75;
-  }
-  :lang(ur) .t-body {
-    line-height: 2.1;
-  }
   .t-eyebrow {
     font-family: var(--font-mono);
     font-size: 13px;
@@ -160,6 +143,40 @@
   .no-scrollbar::-webkit-scrollbar {
     display: none;
   }
+}
+
+/*
+ * Unlayered on purpose: these must beat Tailwind utilities (text-xl, leading-*), whose line-heights
+ * are Latin-tuned. Body copy always uses the script's line-height; Arabic/Urdu headings get room.
+ */
+html:lang(ar) {
+  --lh-scale: 1.22;
+}
+html:lang(ur) {
+  --lh-scale: 1.45;
+}
+:lang(ar) .t-display,
+:lang(ar) .t-h1,
+:lang(ar) .t-h2,
+:lang(ur) .t-display,
+:lang(ur) .t-h1,
+:lang(ur) .t-h2 {
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+:lang(ur) .t-display,
+:lang(ur) .t-h1,
+:lang(ur) .t-h2 {
+  line-height: 1.9;
+}
+.t-body {
+  line-height: 1.55;
+}
+:lang(ar) .t-body {
+  line-height: 1.75;
+}
+:lang(ur) .t-body {
+  line-height: 2.1;
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -8,10 +8,28 @@ import { StageScreen, type StageKey } from '@/components/mock/StageScreen';
 import { Split } from './SectionHeader';
 import { cn } from '@/lib/cn';
 
-export type Step = { key: string; n: string; short: string; t: string; d: string; points: string[]; client: string };
+export type Step = {
+  key: string;
+  n: string;
+  short: string;
+  t: string;
+  d: string;
+  points: string[];
+  client: string;
+};
 
 /** How-it-works step sections: copy on one side, the matching product screen on the other. */
-export function Steps({ steps, locale, of, clientSees }: { steps: Step[]; locale: string; of: string; clientSees: string }) {
+export function Steps({
+  steps,
+  locale,
+  of,
+  clientSees,
+}: {
+  steps: Step[];
+  locale: string;
+  of: string;
+  clientSees: string;
+}) {
   return (
     <>
       {steps.map((s, i) => (
@@ -30,7 +48,12 @@ export function Steps({ steps, locale, of, clientSees }: { steps: Step[]; locale
               <Heading id={`h-${s.key}`}>{s.t}</Heading>
               <Lead>{s.d}</Lead>
               <CheckList items={s.points} size="sm" />
-              <p className={cn('t-body m-0 mt-1 rounded-[10px] border border-line px-3.5 py-3 text-sm text-ink-2', i % 2 ? 'bg-paper' : 'bg-lime-faint')}>
+              <p
+                className={cn(
+                  't-body m-0 mt-1 rounded-[10px] border border-line px-3.5 py-3 text-sm text-ink-2',
+                  i % 2 ? 'bg-paper' : 'bg-lime-faint',
+                )}
+              >
                 <strong className="text-ink">{clientSees}</strong> {s.client}
               </p>
             </div>

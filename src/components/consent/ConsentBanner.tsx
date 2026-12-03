@@ -40,7 +40,15 @@ function applyConsent(c: Consent) {
  * stays usable. Accept, Reject and Settings have equal visual weight. It is fixed-position, so it
  * cannot shift layout, and it only mounts after hydration, so it is never the LCP element.
  */
-export function ConsentBanner({ strings: s, autoShow, dir }: { strings: ConsentStrings; autoShow: boolean; dir: string }) {
+export function ConsentBanner({
+  strings: s,
+  autoShow,
+  dir,
+}: {
+  strings: ConsentStrings;
+  autoShow: boolean;
+  dir: string;
+}) {
   const [open, setOpen] = useState(false);
   const [view, setView] = useState<'main' | 'settings'>('main');
   const [choice, setChoice] = useState<Consent>({ analytics: false, ads: false });
@@ -94,7 +102,11 @@ export function ConsentBanner({ strings: s, autoShow, dir }: { strings: ConsentS
     }
   };
 
-  const btn = buttonClass({ variant: 'line', size: 'md', className: 'flex-1 border-ink px-3 text-sm' });
+  const btn = buttonClass({
+    variant: 'line',
+    size: 'md',
+    className: 'flex-1 border-ink px-3 text-sm',
+  });
 
   return (
     <AnimatePresence>
@@ -112,7 +124,12 @@ export function ConsentBanner({ strings: s, autoShow, dir }: { strings: ConsentS
           transition={{ duration: 0.2, ease: 'easeOut' }}
           className="fixed inset-x-3 bottom-3 z-50 flex max-h-[calc(100dvh-24px)] flex-col gap-3 overflow-y-auto rounded-2xl border border-line-2 bg-paper p-5 shadow-[0_18px_48px_rgba(18,26,22,0.18)] sm:inset-x-auto sm:start-4 sm:bottom-4 sm:w-[420px]"
         >
-          <h2 id={`${id}-t`} ref={titleRef} tabIndex={-1} className="m-0 text-base font-semibold outline-none">
+          <h2
+            id={`${id}-t`}
+            ref={titleRef}
+            tabIndex={-1}
+            className="m-0 text-base font-semibold outline-none"
+          >
             {s.title}
           </h2>
           <p id={`${id}-d`} className="t-body m-0 text-sm text-ink-2">
@@ -134,7 +151,10 @@ export function ConsentBanner({ strings: s, autoShow, dir }: { strings: ConsentS
                   ['ads', s.ads, s.adsD],
                 ] as const
               ).map(([key, label, desc]) => (
-                <label key={key} className="flex cursor-pointer items-start gap-3 rounded-[10px] border border-line p-3">
+                <label
+                  key={key}
+                  className="flex cursor-pointer items-start gap-3 rounded-[10px] border border-line p-3"
+                >
                   <input
                     type="checkbox"
                     checked={choice[key]}
@@ -153,7 +173,11 @@ export function ConsentBanner({ strings: s, autoShow, dir }: { strings: ConsentS
             </fieldset>
           ) : null}
           <div className="flex flex-wrap gap-2">
-            <button type="button" className={btn} onClick={() => decide({ analytics: false, ads: false })}>
+            <button
+              type="button"
+              className={btn}
+              onClick={() => decide({ analytics: false, ads: false })}
+            >
               {s.reject}
             </button>
             {view === 'settings' ? (
@@ -165,7 +189,11 @@ export function ConsentBanner({ strings: s, autoShow, dir }: { strings: ConsentS
                 {s.settings}
               </button>
             )}
-            <button type="button" className={btn} onClick={() => decide({ analytics: true, ads: true })}>
+            <button
+              type="button"
+              className={btn}
+              onClick={() => decide({ analytics: true, ads: true })}
+            >
               {s.accept}
             </button>
           </div>

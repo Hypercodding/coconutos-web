@@ -3,7 +3,11 @@ import { Link } from '@/i18n/navigation';
 import { isExternal } from '@/lib/site';
 
 /** Locale-aware link for internal paths; plain anchor for hashes, mailto and external URLs. */
-export function SmartLink({ href, children, ...rest }: { href: string } & Omit<ComponentPropsWithoutRef<'a'>, 'href'>) {
+export function SmartLink({
+  href,
+  children,
+  ...rest
+}: { href: string } & Omit<ComponentPropsWithoutRef<'a'>, 'href'>) {
   if (href.startsWith('#') || isExternal(href)) {
     const ext = isExternal(href) && !href.startsWith('mailto:');
     return (

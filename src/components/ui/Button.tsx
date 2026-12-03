@@ -29,10 +29,21 @@ type Common = {
   children: ReactNode;
 };
 
-type AsLink = Common & { href: string } & Omit<ComponentPropsWithoutRef<'a'>, 'href' | 'className' | 'children'>;
-type AsButton = Common & { href?: undefined } & Omit<ComponentPropsWithoutRef<'button'>, 'className' | 'children'>;
+type AsLink = Common & { href: string } & Omit<
+    ComponentPropsWithoutRef<'a'>,
+    'href' | 'className' | 'children'
+  >;
+type AsButton = Common & { href?: undefined } & Omit<
+    ComponentPropsWithoutRef<'button'>,
+    'className' | 'children'
+  >;
 
-export function buttonClass({ variant = 'lime', size = 'lg', block, className }: Omit<Common, 'children'>) {
+export function buttonClass({
+  variant = 'lime',
+  size = 'lg',
+  block,
+  className,
+}: Omit<Common, 'children'>) {
   return cn(base, variants[variant], sizes[size], block && 'w-full sm:w-auto', className);
 }
 

@@ -23,7 +23,14 @@ export const pages = {
 export type PageKey = keyof typeof pages;
 
 /** Placeholder routes linked from the footer. Always noindex, never in the sitemap. */
-export const comingSoon = ['privacy', 'terms', 'data-processing', 'careers', 'help', 'status'] as const;
+export const comingSoon = [
+  'privacy',
+  'terms',
+  'data-processing',
+  'careers',
+  'help',
+  'status',
+] as const;
 export type ComingSoonKey = (typeof comingSoon)[number];
 
 export function isTranslated(page: PageKey, locale: string): boolean {

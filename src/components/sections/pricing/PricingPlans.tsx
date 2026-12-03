@@ -32,7 +32,15 @@ export type PricingStrings = {
 };
 
 /** Pricing hero with billing and currency toggles (radio groups) and the four plan cards. */
-export function PricingPlans({ s, plans, signUp }: { s: PricingStrings; plans: Plan[]; signUp: string }) {
+export function PricingPlans({
+  s,
+  plans,
+  signUp,
+}: {
+  s: PricingStrings;
+  plans: Plan[];
+  signUp: string;
+}) {
   const [bill, setBill] = useState<'month' | 'year'>('month');
   const [cur, setCur] = useState<Currency>('USD');
   const yearly = bill === 'year';
@@ -76,12 +84,20 @@ export function PricingPlans({ s, plans, signUp }: { s: PricingStrings; plans: P
 
       <section aria-label={s.eyebrow} className="pt-10 lg:pt-14">
         <Container>
-          <ul role="list" className="m-0 grid list-none grid-cols-1 items-stretch gap-6 p-0 md:grid-cols-2 lg:grid-cols-4 lg:gap-4">
+          <ul
+            role="list"
+            className="m-0 grid list-none grid-cols-1 items-stretch gap-6 p-0 md:grid-cols-2 lg:grid-cols-4 lg:gap-4"
+          >
             {plans.map((p, i) => {
               const monthly = PRICES[cur][i] ?? 0;
               const per = yearly ? (monthly * 10) / 12 : monthly;
               const pop = p.name === 'Pro';
-              const note = i === 0 ? s.noCard : yearly ? s.billedY.replace('{p}', formatPrice(cur, monthly * 10)) : s.billedM;
+              const note =
+                i === 0
+                  ? s.noCard
+                  : yearly
+                    ? s.billedY.replace('{p}', formatPrice(cur, monthly * 10))
+                    : s.billedM;
               return (
                 <li key={p.name} className="flex">
                   <article
@@ -92,7 +108,7 @@ export function PricingPlans({ s, plans, signUp }: { s: PricingStrings; plans: P
                     )}
                   >
                     {pop ? (
-                      <Badge tone="ink" className="absolute -top-[13px] start-6">
+                      <Badge tone="ink" className="absolute start-6 -top-[13px]">
                         {s.popular}
                       </Badge>
                     ) : null}
@@ -128,7 +144,10 @@ export function PricingPlans({ s, plans, signUp }: { s: PricingStrings; plans: P
                       className={buttonClass({
                         variant: pop ? 'lime' : 'line',
                         size: 'md',
-                        className: cn('min-h-[46px] rounded-[11px] py-1.5', !pop && 'border-[#8a938e]'),
+                        className: cn(
+                          'min-h-[46px] rounded-[11px] py-1.5',
+                          !pop && 'border-[#8a938e]',
+                        ),
                       })}
                     >
                       {p.cta}
@@ -136,10 +155,18 @@ export function PricingPlans({ s, plans, signUp }: { s: PricingStrings; plans: P
                     </SmartLink>
                     <div className="border-t border-line pt-4">
                       <p className="t-body m-0 mb-2.5 text-sm font-semibold">{p.lead}</p>
-                      <ul role="list" className="t-body m-0 flex list-none flex-col gap-2.5 p-0 text-sm">
+                      <ul
+                        role="list"
+                        className="t-body m-0 flex list-none flex-col gap-2.5 p-0 text-sm"
+                      >
                         {p.features.map((x) => (
                           <li key={x} className="flex gap-2.5">
-                            <Icon name="check" size={16} strokeWidth={2.4} className="mt-[3px] flex-none text-olive" />
+                            <Icon
+                              name="check"
+                              size={16}
+                              strokeWidth={2.4}
+                              className="mt-[3px] flex-none text-olive"
+                            />
                             <span>{x}</span>
                           </li>
                         ))}

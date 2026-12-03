@@ -21,7 +21,10 @@ type Props = {
 export function Heading({ as = 'h2', size, id, className, children }: Props) {
   const Tag = as;
   return (
-    <Tag id={id} className={cn('m-0 text-balance', sizes[size ?? (as === 'h1' ? 'h1' : as)], className)}>
+    <Tag
+      id={id}
+      className={cn('m-0 text-balance', sizes[size ?? (as === 'h1' ? 'h1' : as)], className)}
+    >
       {children}
     </Tag>
   );

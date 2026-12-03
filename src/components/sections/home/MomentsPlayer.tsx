@@ -6,11 +6,11 @@ import { EASE_OUT } from '@/components/ui/Reveal';
 
 /**
  * "Three moments" timeline. Steps: 0 quote sent, 1 viewed, 2 accepted, 3 invoice paid,
- * 4 receipt in. It starts once 60% of the block is in view (the status chips are on screen), plays once (about 4.5 s) and holds
+ * 4 receipt in. It starts once 35% of the block is in view, plays once (about 2.5 s) and holds
  * the final state. With reduced motion it jumps straight to the end.
  */
 const FINAL = 4;
-const AT = [800, 2000, 3100, 3700]; // ms after entering view for steps 1..4
+const AT = [450, 1150, 1800, 2250]; // ms after entering view for steps 1..4
 
 const StepContext = createContext(0);
 
@@ -22,7 +22,7 @@ export function MomentsPlayer({
   className?: string;
 }) {
   const ref = useRef<HTMLDivElement>(null);
-  const inView = useInView(ref, { once: true, amount: 0.6 });
+  const inView = useInView(ref, { once: true, amount: 0.35 });
   const reduce = useReducedMotion();
   const [step, setStep] = useState(0);
 

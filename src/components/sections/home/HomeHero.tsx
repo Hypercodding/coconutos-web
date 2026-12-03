@@ -5,7 +5,7 @@ import { Icon } from '@/components/ui/Icon';
 import { ChatThread, PhoneFrame, type ChatItem } from '@/components/mock/PhoneChat';
 import { links } from '@/lib/site';
 
-/** Stagger index for the CSS hero entrance (globals.css, [data-hero]): 60 ms per step. */
+/** Stagger index for the CSS hero entrance (globals.css, [data-hero]): 35 ms per step. */
 const step = (i: number) => ({ '--i': i }) as React.CSSProperties;
 
 /**

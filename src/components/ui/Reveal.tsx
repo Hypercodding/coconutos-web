@@ -5,7 +5,8 @@ import type { AriaRole, ReactNode } from 'react';
 
 /** Shared reveal timing: 0.6 s, ease-out (expo-like), once, a little before the element is fully in. */
 export const EASE_OUT = [0.22, 1, 0.36, 1] as const;
-const viewport = { once: true, margin: '0px 0px -10% 0px' } as const;
+// Starts just before the block scrolls in, so it is mostly visible by the time it is on screen.
+const viewport = { once: true, margin: '0px 0px 12% 0px' } as const;
 
 type RevealTag =
   'div' | 'section' | 'ul' | 'ol' | 'dl' | 'li' | 'span' | 'article' | 'figure' | 'dt' | 'dd';
@@ -18,7 +19,7 @@ type RevealTag =
 export function Reveal({
   children,
   delay = 0,
-  y = 24,
+  y = 16,
   as = 'div',
   className,
 }: {
@@ -37,7 +38,7 @@ export function Reveal({
       initial={{ opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={viewport}
-      transition={{ duration: 0.6, ease: EASE_OUT, delay }}
+      transition={{ duration: 0.45, ease: EASE_OUT, delay }}
     >
       {children}
     </Comp>
@@ -91,7 +92,7 @@ const itemVariants = (y: number): Variants => ({
 export function RevealItem({
   children,
   as = 'div',
-  y = 24,
+  y = 16,
   className,
   'aria-label': ariaLabel,
 }: {

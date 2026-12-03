@@ -138,6 +138,15 @@ All are optional. See `.env.example` for the full annotated list. Set them on Ve
 
 `NEXT_PUBLIC_*` values are inlined at build time, so redeploy after changing them.
 
+## Content the founders supply
+
+These live in code, not in `messages/*.json`, because they are facts rather than copy.
+
+- **Founder photos.** Add square photos, at least 400×400 px, as `public/founders/tahir.jpg`, `public/founders/muhammad.jpg` and `public/founders/khaleeq.jpg`. Then set `photo: '/founders/<name>.jpg'` on each entry in `src/content/founders.ts`. Without a photo the row shows initials.
+- **Design-partner places.** `PARTNER_PLACES_LEFT` in `src/content/partners.ts` is `null`, which hides the counter. Set it to a real number (for example `12`) to show "12 of 20 places left".
+- **Legal pages.** `/privacy` and `/terms` are drafts marked "Draft – pending legal review" and stay `noindex`. The governing-law clause in Terms is a marked TODO. Have them reviewed, then remove the draft note and `noindex` in `src/app/[locale]/privacy/page.tsx` and `terms/page.tsx`.
+- **Sign in.** Set `NEXT_PUBLIC_APP_URL` once the app is live; until then Sign in is hidden.
+
 ## Integrations
 
 ### Leads

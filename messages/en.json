@@ -260,8 +260,7 @@
       "carousel": {
         "label": "The quote and the payment",
         "prev": "Previous",
-        "next": "Next",
-        "slide": "{n} of {total}"
+        "next": "Next"
       }
     },
     "life": {

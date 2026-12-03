@@ -87,11 +87,11 @@ export default async function PostPage({ params }: Params) {
             href="/blog"
             className="mb-6 inline-flex min-h-11 items-center gap-2 text-[15px] font-medium text-olive"
           >
-            <Icon name="back" size={16} className="rtl:-scale-x-100" />
+            <Icon name="back" size={16} />
             {t('back')}
           </Link>
           <Eyebrow>{t('eyebrow')}</Eyebrow>
-          <h1 id="h1" className="t-h1 mt-4 mb-5 text-[36px] lg:text-[56px]">
+          <h1 id="h1" className="t-h1 mt-4 mb-5 text-h1">
             {post.title}
           </h1>
           <p className="m-0 font-mono text-[13px] text-muted">

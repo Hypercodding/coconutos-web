@@ -1,58 +1,83 @@
-import type { SVGProps } from 'react';
+import {
+  ArrowRight,
+  Check,
+  ChevronDown,
+  ChevronLeft,
+  ChevronRight,
+  CircleAlert,
+  Ellipsis,
+  Globe,
+  Menu,
+  MessageCircle,
+  Minus,
+  Plus,
+  X,
+  type LucideIcon,
+  type LucideProps,
+} from 'lucide-react';
+import { cn } from '@/lib/cn';
 
-const paths = {
-  check: <path d="M5 12.5l4.2 4.2L19 7" />,
-  checkBold: <path d="M5 12.5l4.5 4.5L19 7.5" />,
-  whatsapp: <path d="M4 20l1.3-3.9A8 8 0 1 1 8 19.3z" />,
-  globe: (
-    <>
-      <circle cx="12" cy="12" r="9" />
-      <path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9s1.2-6.4 3.8-9z" />
-    </>
-  ),
-  chevronDown: <path d="M6 9l6 6 6-6" />,
-  chevronRight: <path d="M9 6l6 6-6 6" />,
-  back: <path d="M15 5l-7 7 7 7" />,
-  plus: <path d="M12 5v14M5 12h14" />,
-  minus: <path d="M5 12h14" />,
-  close: <path d="M6 6l12 12M18 6L6 18" />,
-  menu: <path d="M4 7h16M4 12h16M4 17h16" />,
-  arrow: <path d="M5 12h14M13 6l6 6-6 6" />,
-  alert: (
-    <>
-      <circle cx="12" cy="12" r="9" />
-      <path d="M12 7v6M12 16.5v.5" />
-    </>
-  ),
-  dots: <path d="M6 12h.01M12 12h.01M18 12h.01" />,
-} as const;
+/**
+ * UI icons from Lucide (ISC, 24 px grid, tree-shaken per icon). Brand marks (app logo, flags) stay
+ * hand-drawn in Logo.tsx and Flag.tsx. Lucide has no brand icons, so "whatsapp" is the generic chat
+ * bubble the design already used.
+ */
+const icons = {
+  check: Check,
+  checkBold: Check,
+  whatsapp: MessageCircle,
+  globe: Globe,
+  chevronDown: ChevronDown,
+  chevronRight: ChevronRight,
+  back: ChevronLeft,
+  plus: Plus,
+  minus: Minus,
+  close: X,
+  menu: Menu,
+  arrow: ArrowRight,
+  alert: CircleAlert,
+  dots: Ellipsis,
+} satisfies Record<string, LucideIcon>;
 
-export type IconName = keyof typeof paths;
+export type IconName = keyof typeof icons;
 
-type Props = Omit<SVGProps<SVGSVGElement>, 'name'> & {
+/** Icons that point along the reading direction; they flip in right-to-left text. */
+const directional = new Set<IconName>(['chevronRight', 'back', 'arrow']);
+
+/**
+ * Mirrors in RTL. Uses :dir() rather than an ancestor [dir=rtl] selector, so an icon inside an
+ * LTR island (an English mock on an Arabic page) is not flipped.
+ */
+export const mirrorRtl = '[&:dir(rtl)]:-scale-x-100';
+
+type Props = Omit<LucideProps, 'name' | 'ref'> & {
   name: IconName;
   size?: number;
   strokeWidth?: number;
   /** Give a label only when the icon carries meaning on its own; otherwise it is hidden. */
   label?: string;
+  /** Flip directional icons in RTL (default true). */
+  mirror?: boolean;
 };
 
-export function Icon({ name, size = 18, strokeWidth = 2, label, ...rest }: Props) {
+export function Icon({
+  name,
+  size = 18,
+  strokeWidth = 2,
+  label,
+  mirror = true,
+  className,
+  ...rest
+}: Props) {
+  const Cmp = icons[name];
   return (
-    <svg
-      width={size}
-      height={size}
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth={strokeWidth}
-      strokeLinecap="round"
-      strokeLinejoin="round"
+    <Cmp
+      size={size}
+      strokeWidth={name === 'checkBold' ? Math.max(strokeWidth, 3) : strokeWidth}
       focusable="false"
+      className={cn('flex-none', mirror && directional.has(name) && mirrorRtl, className)}
       {...(label ? { role: 'img', 'aria-label': label } : { 'aria-hidden': true })}
       {...rest}
-    >
-      {paths[name]}
-    </svg>
+    />
   );
 }

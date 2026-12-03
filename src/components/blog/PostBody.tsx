@@ -32,7 +32,7 @@ const components: PortableTextComponents = {
   block: {
     normal: ({ children }) => <p className="t-body my-5 text-[17px] text-ink-2">{children}</p>,
     h2: ({ children }) => (
-      <h2 className="t-h2 mt-12 mb-4 text-[26px] lg:text-[32px]">{children}</h2>
+      <h2 className="t-h2 mt-12 mb-4 text-[clamp(1.5rem,1.333rem+0.741vw,2rem)]">{children}</h2>
     ),
     h3: ({ children }) => <h3 className="mt-10 mb-3 text-[22px] font-semibold">{children}</h3>,
     h4: ({ children }) => <h4 className="mt-8 mb-2 text-lg font-semibold">{children}</h4>,

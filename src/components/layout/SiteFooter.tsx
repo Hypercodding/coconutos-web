@@ -68,18 +68,13 @@ export async function SiteFooter({ title }: { title?: string }) {
       <section
         data-dark=""
         aria-labelledby="f-close"
-        className="bg-ink py-16 text-white lg:py-[120px]"
+        className="bg-ink py-section-roomy text-white"
       >
         <Container className="flex flex-col gap-6">
-          <h2
-            id="f-close"
-            className="t-display m-0 max-w-[960px] text-[40px] lg:text-[72px] lg:leading-[1.04]"
-          >
+          <h2 id="f-close" className="t-h1 m-0 max-w-[960px] text-h1">
             {title ?? t('close')}
           </h2>
-          <p className="t-body m-0 max-w-[620px] text-base text-on-dark lg:text-[17px]">
-            {t('lead')}
-          </p>
+          <p className="t-body m-0 max-w-[620px] text-lead text-on-dark">{t('lead')}</p>
           <ul
             role="list"
             aria-label={t('founders')}
@@ -107,10 +102,10 @@ export async function SiteFooter({ title }: { title?: string }) {
             ))}
           </ul>
           <div className="flex flex-wrap gap-2.5">
-            <Button href={links.signUp} variant="lime" block className="w-full sm:w-auto">
+            <Button href={links.signUp} variant="lime" block>
               {t('start')}
             </Button>
-            <Button href={links.whatsapp} variant="line-dark" block className="w-full sm:w-auto">
+            <Button href={links.whatsapp} variant="line-dark" block>
               {t('chat')}
             </Button>
           </div>
@@ -144,7 +139,7 @@ export async function SiteFooter({ title }: { title?: string }) {
                       <li key={label}>
                         <Link
                           href={href!}
-                          className="flex min-h-8 items-center self-start text-ink-2 no-underline hover:text-ink hover:underline"
+                          className="flex min-h-11 items-center self-start text-ink-2 no-underline hover:text-ink hover:underline"
                         >
                           {label}
                         </Link>
@@ -169,7 +164,7 @@ export async function SiteFooter({ title }: { title?: string }) {
                 <Link
                   key={label}
                   href={href!}
-                  className="flex min-h-8 items-center text-muted-2 underline"
+                  className="flex min-h-11 items-center text-muted-2 underline"
                 >
                   {label}
                 </Link>

@@ -12,7 +12,7 @@ export function CookieSettingsButton({ label }: { label: string }) {
           new CustomEvent(OPEN_CONSENT_EVENT, { detail: { opener: e.currentTarget } }),
         )
       }
-      className="flex min-h-8 cursor-pointer items-center bg-transparent p-0 text-[13px] text-muted-2 underline"
+      className="flex min-h-11 cursor-pointer items-center bg-transparent p-0 text-[13px] text-muted-2 underline"
     >
       {label}
     </button>

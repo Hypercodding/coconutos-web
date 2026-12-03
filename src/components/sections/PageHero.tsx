@@ -22,7 +22,10 @@ export function PageHero({
   titleClass?: string;
 }) {
   return (
-    <section aria-labelledby="h1" className={cn('pt-9 lg:pt-[72px]', className)}>
+    <section
+      aria-labelledby="h1"
+      className={cn('pt-[clamp(2rem,1.25rem+3.333vw,4.5rem)]', className)}
+    >
       <Container className="flex flex-col gap-5">
         {eyebrow ? <Eyebrow>{eyebrow}</Eyebrow> : null}
         <Heading as="h1" id="h1" className={cn('max-w-[1040px]', titleClass)}>
@@ -40,9 +43,13 @@ export function PageHero({
 }
 
 export function CtaRow({ children, className }: { children: ReactNode; className?: string }) {
-  return <div className={cn('mt-1.5 flex flex-wrap gap-2.5', className)}>{children}</div>;
+  return <div className={cn('mt-1.5 flex flex-wrap gap-2.5 sm:gap-3', className)}>{children}</div>;
 }
 
 export function MonoNote({ children, className }: { children: ReactNode; className?: string }) {
-  return <p className={cn('m-0 font-mono text-[13px] text-muted', className)}>{children}</p>;
+  return (
+    <p className={cn('m-0 font-mono text-[13px] leading-[1.6] text-muted sm:text-sm', className)}>
+      {children}
+    </p>
+  );
 }

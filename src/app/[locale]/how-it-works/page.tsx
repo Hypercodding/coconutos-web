@@ -18,12 +18,7 @@ export default async function HowPage({ params }: LocaleParams) {
   return (
     <PageShell locale={locale} contentLang={cl} closing={t('closing')}>
       <Breadcrumbs locale={locale} trail={[{ name: t('meta.title'), path: '/how-it-works' }]} />
-      <PageHero
-        eyebrow={t('eyebrow')}
-        title={t('h1')}
-        lead={t('lead')}
-        className="pb-14 lg:pb-[104px]"
-      >
+      <PageHero eyebrow={t('eyebrow')} title={t('h1')} lead={t('lead')} className="pb-section">
         <StepChips
           label={t('jump')}
           steps={stages.map((s) => ({ key: s.key, n: s.n, short: s.short }))}

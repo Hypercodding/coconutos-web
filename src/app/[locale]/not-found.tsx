@@ -13,7 +13,7 @@ export default async function NotFound() {
       <title>{`${t('title')} · CoconutOS`}</title>
       <meta name="robots" content="noindex" />
       <main id="main" tabIndex={-1} className="outline-none">
-        <PageHero eyebrow="404" title={t('h1')} lead={t('lead')} className="pb-20 lg:pb-32">
+        <PageHero eyebrow="404" title={t('h1')} lead={t('lead')} className="pb-section-roomy">
           <CtaRow>
             <Button href="/" block>
               {t('home')}

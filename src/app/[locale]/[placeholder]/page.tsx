@@ -36,7 +36,7 @@ export default async function ComingSoonPage({ params }: Params) {
         eyebrow={t('eyebrow')}
         title={t(`pages.${placeholder}`)}
         lead={t('lead')}
-        className="pb-20 lg:pb-32"
+        className="pb-section-roomy"
       >
         <CtaRow>
           <Button href="/contact" block>

@@ -11,11 +11,11 @@ const tones: Record<Tone, string> = {
   dark: 'bg-ink text-white',
 };
 const spaces: Record<Space, string> = {
-  default: 'py-14 lg:py-[104px]',
-  roomy: 'py-14 lg:py-28',
+  default: 'py-section',
+  roomy: 'py-section-roomy',
   none: '',
-  'top-none': 'pb-14 lg:pb-[104px]',
-  'bottom-none': 'pt-14 lg:pt-[104px]',
+  'top-none': 'pb-section',
+  'bottom-none': 'pt-section',
 };
 
 type Props = Omit<ComponentPropsWithoutRef<'section'>, 'children'> & {

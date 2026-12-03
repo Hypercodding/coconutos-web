@@ -24,7 +24,7 @@ export function FooterLanguageLinks({
             hrefLang={l.code}
             aria-current={l.code === current ? 'true' : undefined}
             className={cn(
-              'flex min-h-8 items-center rounded-full px-2.5 text-[13px] text-ink-2',
+              'flex min-h-11 items-center rounded-full px-2.5 text-[13px] text-ink-2',
               l.code === current ? 'bg-lime-soft font-semibold no-underline' : 'underline',
             )}
           >

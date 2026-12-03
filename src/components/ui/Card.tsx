@@ -53,14 +53,14 @@ export function Card({
 }) {
   const Tag = as;
   return (
-    <Tag className="bg-paper p-6">
+    <Tag className="bg-paper p-5 sm:p-6">
       <RevealItem className="flex h-full flex-col gap-2">
         {n ? (
           <span className="font-mono text-xs font-medium text-olive" aria-hidden="true">
             {n}
           </span>
         ) : null}
-        <strong className="text-[17px] font-semibold">{title}</strong>
+        <strong className="text-body font-semibold">{title}</strong>
         {children ? <span className="t-body text-[15px] text-ink-2">{children}</span> : null}
       </RevealItem>
     </Tag>
@@ -81,7 +81,7 @@ export function Panel({
     <div
       data-dark={tone === 'dark' ? '' : undefined}
       className={cn(
-        'flex flex-col gap-2.5 rounded-2xl p-7',
+        'flex flex-col gap-2.5 rounded-2xl p-5 sm:p-7',
         tone === 'white' && 'border border-line bg-paper',
         tone === 'lime' && 'border border-line bg-lime-faint',
         tone === 'dark' && 'bg-ink text-white',

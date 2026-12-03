@@ -12,8 +12,8 @@ export function Lead({
   return (
     <p
       className={cn(
-        't-body m-0 text-ink-2',
-        size === 'lg' ? 'text-[17px] lg:text-xl' : 'text-base lg:text-[17px]',
+        't-body measure m-0 text-ink-2',
+        size === 'lg' ? 'text-lead' : 'text-body',
         className,
       )}
     >

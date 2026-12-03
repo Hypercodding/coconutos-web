@@ -78,7 +78,7 @@ export function ReviewButton({ children }: { children: ReactNode }) {
       type="button"
       onClick={review}
       disabled={count === 0}
-      className="flex h-[34px] flex-none cursor-pointer items-center rounded-lg bg-ink px-3.5 text-[13px] font-semibold text-white transition-[background-color,transform,opacity] duration-[120ms] ease-out hover:bg-[#26302b] active:scale-[0.98] disabled:cursor-default disabled:opacity-50 disabled:active:scale-100"
+      className="flex min-h-11 flex-none cursor-pointer items-center rounded-[10px] bg-ink px-3.5 text-[13px] font-semibold text-white transition-[background-color,transform,opacity] duration-[120ms] ease-out hover:bg-[#26302b] active:scale-[0.98] disabled:cursor-default disabled:opacity-50 disabled:active:scale-100"
     >
       {children}
     </button>

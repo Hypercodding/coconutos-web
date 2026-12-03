@@ -3,11 +3,11 @@ import { cn } from '@/lib/cn';
 
 type Size = 'display' | 'h1' | 'h2' | 'h3' | 'h4';
 const sizes: Record<Size, string> = {
-  display: 't-display text-[40px] lg:text-[84px] lg:leading-none',
-  h1: 't-h1 text-[40px] lg:text-[72px]',
-  h2: 't-h2 text-[30px] lg:text-[44px]',
-  h3: 'text-xl font-semibold lg:text-[22px]',
-  h4: 'text-[17px] font-semibold',
+  display: 't-display text-display',
+  h1: 't-h1 text-h1',
+  h2: 't-h2 text-h2',
+  h3: 't-h3 text-h3',
+  h4: 'text-body font-semibold',
 };
 
 type Props = {

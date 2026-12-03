@@ -92,7 +92,7 @@
     "home": "Ir a la página de inicio"
   },
   "Pricing": {
-    "eyebrow": "PRECIOS",
+    "eyebrow": "Precios",
     "h1": "Por persona de tu equipo. Tus clientes nunca pagan.",
     "lead": "Todos los planes incluyen el portal de clientes, clientes ilimitados en los planes de pago e inicio de sesión en dos pasos. Prueba Pro gratis durante 14 días, sin tarjeta.",
     "billing": "Facturación",
@@ -123,7 +123,6 @@
       "Email and WhatsApp": "Correo y WhatsApp",
       "Priority": "Prioritario, contacto asignado"
     },
-    "xEyebrow": "SIN SORPRESAS",
     "xTitle": "Qué más podrías pagar",
     "xLead": "Preferimos contártelo ahora que en tu primera factura.",
     "faqTitle": "Preguntas sobre precios",

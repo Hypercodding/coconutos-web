@@ -3,7 +3,7 @@ import { initPage, metadataFor, type LocaleParams } from '@/lib/page';
 import { Breadcrumbs } from '@/lib/breadcrumbs';
 import { links } from '@/lib/site';
 import { PageShell } from '@/components/layout/PageShell';
-import { CtaRow, MonoNote } from '@/components/sections/PageHero';
+import { CtaRow, HeroNote } from '@/components/sections/PageHero';
 import { SectionHeader, Split } from '@/components/sections/SectionHeader';
 import { FeatureGrid, type Feature } from '@/components/sections/FeatureGrid';
 import { Button } from '@/components/ui/Button';
@@ -46,9 +46,10 @@ export default async function WhatsAppPage({ params }: LocaleParams) {
                 {t('pricing')}
               </Button>
             </CtaRow>
-            <MonoNote>{t('note')}</MonoNote>
+            <HeroNote>{t('note')}</HeroNote>
           </div>
-          <figure className="m-0 overflow-hidden rounded-3xl border border-line bg-sand py-5 lg:py-8">
+          {/* The phone has its own frame, so no grey card behind it. */}
+          <figure className="m-0 py-2">
             <div role="img" aria-label={t('mock.label')} className="flex justify-center">
               <div aria-hidden="true" className="max-[360px]:[zoom:0.84]">
                 <PhoneFrame
@@ -66,24 +67,14 @@ export default async function WhatsAppPage({ params }: LocaleParams) {
       </section>
 
       <Section labelledBy="w-send" inner="flex flex-col gap-8 lg:gap-14">
-        <SectionHeader
-          id="w-send"
-          eyebrow={t('send.eyebrow')}
-          title={t('send.h2')}
-          lead={t('send.lead')}
-        />
-        <FeatureGrid items={t.raw('send.items') as Feature[]} cols={3} numbered={false} />
+        <SectionHeader id="w-send" title={t('send.h2')} lead={t('send.lead')} />
+        <FeatureGrid items={t.raw('send.items') as Feature[]} cols={3} />
       </Section>
 
-      <Section tone="sand" labelledBy="w-inbox">
+      <Section tone="lime" labelledBy="w-inbox">
         <Split align="center" tablet>
           <div className="flex flex-col gap-5">
-            <SectionHeader
-              id="w-inbox"
-              eyebrow={t('inbox.eyebrow')}
-              title={t('inbox.h2')}
-              lead={t('inbox.lead')}
-            />
+            <SectionHeader id="w-inbox" title={t('inbox.h2')} lead={t('inbox.lead')} />
             <CheckList items={t.raw('inbox.points') as string[]} />
           </div>
           <Reveal>
@@ -102,7 +93,7 @@ export default async function WhatsAppPage({ params }: LocaleParams) {
       </Section>
 
       <Section labelledBy="w-rules" inner="flex flex-col gap-8 lg:gap-14">
-        <SectionHeader id="w-rules" eyebrow={t('rules.eyebrow')} title={t('rules.h2')} />
+        <SectionHeader id="w-rules" title={t('rules.h2')} />
         <FeatureGrid items={t.raw('rules.items') as Feature[]} cols={3} />
       </Section>
     </PageShell>

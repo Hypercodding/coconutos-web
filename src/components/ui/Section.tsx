@@ -2,13 +2,15 @@ import type { ComponentPropsWithoutRef, ReactNode } from 'react';
 import { cn } from '@/lib/cn';
 import { Container } from './Container';
 
-type Tone = 'white' | 'sand' | 'dark';
+type Tone = 'white' | 'sand' | 'dark' | 'lime';
 type Space = 'default' | 'roomy' | 'none' | 'top-none' | 'bottom-none';
 
 const tones: Record<Tone, string> = {
   white: 'bg-paper',
   sand: 'bg-sand border-y border-line',
   dark: 'bg-ink text-white',
+  /** A page's one lime moment; text stays ink. */
+  lime: 'bg-lime text-ink',
 };
 const spaces: Record<Space, string> = {
   default: 'py-section',

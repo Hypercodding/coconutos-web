@@ -56,8 +56,11 @@ export function Card({
     <Tag className="bg-paper p-5 sm:p-6">
       <RevealItem className="flex h-full flex-col gap-2">
         {n ? (
-          <span className="font-mono text-xs font-medium text-olive" aria-hidden="true">
-            {n}
+          <span
+            className="flex size-7 items-center justify-center rounded-full bg-lime-soft text-sm font-semibold text-olive"
+            aria-hidden="true"
+          >
+            {Number(n)}
           </span>
         ) : null}
         <strong className="text-body font-semibold">{title}</strong>

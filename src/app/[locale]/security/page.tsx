@@ -24,31 +24,22 @@ export default async function SecurityPage({ params }: LocaleParams) {
       <Breadcrumbs locale={locale} trail={[{ name: t('meta.title'), path: '/security' }]} />
       <PageHero eyebrow={t('eyebrow')} title={t('h1')} lead={t('lead')} />
       <Section labelledBy="s-how" inner="flex flex-col gap-8 lg:gap-14">
-        <SectionHeader id="s-how" eyebrow={t('practice.eyebrow')} title={t('practice.h2')} />
+        <SectionHeader id="s-how" title={t('practice.h2')} />
         <FeatureGrid items={t.raw('practice.items') as Feature[]} cols={3} />
       </Section>
       <Section tone="sand" labelledBy="s-ai">
         <Split>
-          <SectionHeader
-            id="s-ai"
-            eyebrow={t('ai.eyebrow')}
-            title={t('ai.h2')}
-            lead={t('ai.lead')}
-          />
+          <SectionHeader id="s-ai" title={t('ai.h2')} lead={t('ai.lead')} />
           <FeatureGrid items={t.raw('ai.items') as Feature[]} cols={2} />
         </Split>
       </Section>
-      <Section labelledBy="s-yours">
+      <Section tone="lime" labelledBy="s-yours">
         <Split>
-          <SectionHeader id="s-yours" eyebrow={t('yours.eyebrow')} title={t('yours.h2')} />
-          <FeatureGrid items={t.raw('yours.items') as Feature[]} cols={2} numbered={false} />
+          <SectionHeader id="s-yours" title={t('yours.h2')} />
+          <FeatureGrid items={t.raw('yours.items') as Feature[]} cols={2} />
         </Split>
       </Section>
-      <Section
-        space="top-none"
-        labelledBy="s-not"
-        inner="grid grid-cols-1 gap-4 md:grid-cols-2 lg:gap-6"
-      >
+      <Section labelledBy="s-not" inner="grid grid-cols-1 gap-4 md:grid-cols-2 lg:gap-6">
         <Reveal>
           <Panel className="h-full">
             <Heading id="s-not" size="h3">

@@ -56,26 +56,21 @@ export default async function PortalPage({ params }: LocaleParams) {
         </Container>
       </section>
       <Section
-        tone="sand"
+        tone="lime"
         labelledBy="p-sign"
         inner="flex flex-col gap-8 lg:gap-14"
         className="mt-section"
       >
-        <SectionHeader id="p-sign" eyebrow={t('sign.eyebrow')} title={t('sign.h2')} />
-        <FeatureGrid items={t.raw('sign.items') as Feature[]} cols={3} />
+        <SectionHeader id="p-sign" title={t('sign.h2')} />
+        <FeatureGrid items={t.raw('sign.items') as Feature[]} cols={3} numbered />
       </Section>
       <Section labelledBy="p-do" inner="flex flex-col gap-8 lg:gap-14">
-        <SectionHeader id="p-do" eyebrow={t('can.eyebrow')} title={t('can.h2')} />
-        <FeatureGrid items={t.raw('can.items') as Feature[]} cols={3} numbered={false} />
+        <SectionHeader id="p-do" title={t('can.h2')} />
+        <FeatureGrid items={t.raw('can.items') as Feature[]} cols={3} />
       </Section>
       <Section tone="sand" labelledBy="p-brand">
         <Split even>
-          <SectionHeader
-            id="p-brand"
-            eyebrow={t('brand.eyebrow')}
-            title={t('brand.h2')}
-            lead={t('brand.lead')}
-          />
+          <SectionHeader id="p-brand" title={t('brand.h2')} lead={t('brand.lead')} />
           <CheckList items={t.raw('brand.points') as string[]} />
         </Split>
       </Section>

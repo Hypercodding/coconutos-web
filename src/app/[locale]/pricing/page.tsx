@@ -19,7 +19,6 @@ import {
   type CompareGroup,
 } from '@/components/sections/pricing/PricingTable';
 import { Accordion } from '@/components/ui/Accordion';
-import { Eyebrow } from '@/components/ui/Eyebrow';
 import { Heading } from '@/components/ui/Heading';
 import { Lead } from '@/components/ui/Lead';
 import { Reveal, RevealItem, RevealStagger } from '@/components/ui/Reveal';
@@ -117,7 +116,6 @@ export default async function PricingPage({ params }: LocaleParams) {
       <Section tone="sand" labelledBy="p-wa">
         <Split>
           <Reveal className="flex flex-col gap-3.5">
-            <Eyebrow>{t('xEyebrow')}</Eyebrow>
             <Heading id="p-wa">{t('xTitle')}</Heading>
             <Lead>{t('xLead')}</Lead>
           </Reveal>

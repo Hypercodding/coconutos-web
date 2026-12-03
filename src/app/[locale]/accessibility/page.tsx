@@ -31,23 +31,18 @@ export default async function AccessibilityPage({ params }: LocaleParams) {
       <PageHero eyebrow={t('eyebrow')} title={t('h1')} lead={t('lead')} />
       <Section labelledBy="a-std">
         <Split>
-          <SectionHeader id="a-std" eyebrow={t('std.eyebrow')} title={t('std.h2')} />
-          <FeatureGrid items={t.raw('std.items') as Feature[]} cols={2} numbered={false} />
+          <SectionHeader id="a-std" title={t('std.h2')} />
+          <FeatureGrid items={t.raw('std.items') as Feature[]} cols={2} />
         </Split>
       </Section>
       <Section tone="sand" labelledBy="a-how" inner="flex flex-col gap-8 lg:gap-14">
-        <SectionHeader id="a-how" eyebrow={t('how.eyebrow')} title={t('how.h2')} />
+        <SectionHeader id="a-how" title={t('how.h2')} />
         <FeatureGrid items={t.raw('how.items') as Feature[]} cols={3} />
       </Section>
       <Section labelledBy="a-limits">
         <Split>
-          <SectionHeader
-            id="a-limits"
-            eyebrow={t('gaps.eyebrow')}
-            title={t('gaps.h2')}
-            lead={t('gaps.lead')}
-          />
-          <FeatureGrid items={t.raw('gaps.items') as Feature[]} cols={2} numbered={false} />
+          <SectionHeader id="a-limits" title={t('gaps.h2')} lead={t('gaps.lead')} />
+          <FeatureGrid items={t.raw('gaps.items') as Feature[]} cols={2} />
         </Split>
       </Section>
       <Section space="top-none" labelledBy="a-tell">

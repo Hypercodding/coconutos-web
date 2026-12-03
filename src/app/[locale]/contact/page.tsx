@@ -81,7 +81,7 @@ export default async function ContactPage({ params }: LocaleParams) {
                   key={w.t}
                   className={cn(
                     'flex flex-col gap-2 rounded-[18px] border border-line p-5',
-                    w.primary ? 'bg-lime-faint' : 'bg-paper',
+                    w.primary ? 'border-transparent bg-lime' : 'bg-paper',
                   )}
                 >
                   <h3 className="t-h3 m-0 text-h3">{w.t}</h3>
@@ -89,7 +89,7 @@ export default async function ContactPage({ params }: LocaleParams) {
                   <SmartLink
                     href={hrefFor[w.href]}
                     className={buttonClass({
-                      variant: w.primary ? 'lime' : 'line',
+                      variant: w.primary ? 'ink' : 'line',
                       size: 'md',
                       className: 'mt-1.5 min-h-11 self-start rounded-[11px]',
                     })}

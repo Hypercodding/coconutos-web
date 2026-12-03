@@ -543,11 +543,10 @@
       "title": "How it works",
       "description": "Six steps every client goes through, in one place: lead, quote, contract, project, invoice and support. Each step hands its details to the next."
     },
-    "eyebrow": "HOW IT WORKS",
+    "eyebrow": "How it works",
     "h1": "From the first message to the final payment.",
     "lead": "Six steps every client goes through, in one place. Each step hands its details to the next, so nobody types the same thing twice and clients only ever get a link.",
     "jump": "Jump to a step",
-    "of": "/ 06",
     "clientSees": "The client sees:",
     "stages": [
       {
@@ -630,7 +629,6 @@
       }
     ],
     "setup": {
-      "eyebrow": "GETTING STARTED",
       "h2": "Set up in an afternoon.",
       "lead": "No consultant, no training course. Most teams send their first quote on day one.",
       "items": [
@@ -657,14 +655,36 @@
       ]
     },
     "closing": "See it with your next client.",
-    "closingLead": "Set up in an afternoon, then send your first quote the same day."
+    "closingLead": "Set up in an afternoon, then send your first quote the same day.",
+    "stepOf": "Step {n} of {total}",
+    "numbers": {
+      "label": "CoconutOS in numbers",
+      "items": [
+        {
+          "v": "6",
+          "t": "steps, from the first message to the final payment, in one record"
+        },
+        {
+          "v": "0",
+          "t": "accounts your clients need: a link and a one-time code are enough"
+        },
+        {
+          "v": "14",
+          "t": "days of Pro free to try it with a real client, no card needed"
+        },
+        {
+          "v": "2",
+          "t": "working hours: how fast we usually reply on WhatsApp"
+        }
+      ]
+    }
   },
   "WhatsApp": {
     "meta": {
       "title": "WhatsApp",
       "description": "Send quotes, contracts, invoices and updates from your business number as one-tap links. Replies land in a shared inbox, on the right client, for the whole team."
     },
-    "eyebrow": "WHATSAPP",
+    "eyebrow": "WhatsApp",
     "h1": "Your clients already reply on WhatsApp. Now your quotes and invoices can too.",
     "lead": "Send quotes, contracts, invoices and updates from your business number as one-tap links. Replies land in a shared inbox, on the right client, for the whole team.",
     "start": "Start free",
@@ -720,7 +740,6 @@
       ]
     },
     "send": {
-      "eyebrow": "WHAT YOU CAN SEND",
       "h2": "Everything a client needs, as a link they can open with one tap.",
       "lead": "Each message carries a secure link to the real document, so nothing gets lost as a blurry screenshot.",
       "items": [
@@ -751,7 +770,6 @@
       ]
     },
     "inbox": {
-      "eyebrow": "SHARED INBOX",
       "h2": "One number, the whole team.",
       "lead": "Every conversation is linked to the client, so anyone can pick it up without scrolling back through someone else's phone.",
       "points": [
@@ -813,7 +831,6 @@
       }
     },
     "rules": {
-      "eyebrow": "DONE PROPERLY",
       "h2": "We follow WhatsApp's rules, so your number stays safe.",
       "items": [
         {
@@ -856,7 +873,7 @@
       "title": "Client portal",
       "description": "One link per client, no passwords. Work to approve, contracts to sign, invoices to pay and requests to raise, in one branded portal."
     },
-    "eyebrow": "CLIENT PORTAL",
+    "eyebrow": "Client portal",
     "h1": "One link per client. No passwords.",
     "lead": "Each client gets one page for everything with you: work to approve, contracts to sign, invoices to pay and requests to raise. They sign in with a code, never an account.",
     "mock": {
@@ -897,7 +914,6 @@
       "approvals": "{n, plural, =0 {All approved} one {# approval} other {# approvals}}"
     },
     "sign": {
-      "eyebrow": "SIGNING IN",
       "h2": "Three taps, and they are in.",
       "items": [
         {
@@ -918,7 +934,6 @@
       ]
     },
     "can": {
-      "eyebrow": "WHAT CLIENTS CAN DO",
       "h2": "Everything they used to email you about.",
       "items": [
         {
@@ -948,14 +963,13 @@
       ]
     },
     "brand": {
-      "eyebrow": "YOUR BRAND",
       "h2": "It looks like yours, not ours.",
       "lead": "Your logo and colours on every page, link and PDF. Messages and emails come from your name.",
       "points": [
         "Free for every client, on every plan. Clients never pay.",
         "Each client only sees their own work; you choose which projects they see.",
         "Built for phones first, because that is where clients open links.",
-        "Available in English now; more languages will follow."
+        "Messages go out in your client's language. The portal itself is in English during the beta; more languages follow."
       ]
     },
     "closing": "Give your next client one link.",
@@ -966,11 +980,10 @@
       "title": "Security",
       "description": "How CoconutOS protects your clients’ data, in plain words: separated workspaces, encryption, two-step sign-in, audit logs, daily backups, and AI that never acts on its own."
     },
-    "eyebrow": "SECURITY",
+    "eyebrow": "Security",
     "h1": "Your clients’ data, handled plainly.",
     "lead": "No jargon and no badges we have not earned. This is what we do with your data, and what we do not.",
     "practice": {
-      "eyebrow": "HOW WE PROTECT IT",
       "h2": "Six things we do for every workspace, on every plan.",
       "items": [
         {
@@ -1006,7 +1019,6 @@
       ]
     },
     "ai": {
-      "eyebrow": "AI",
       "h2": "AI drafts. People decide.",
       "lead": "AI in CoconutOS writes first drafts and fills in details. It never acts on its own.",
       "items": [
@@ -1033,7 +1045,6 @@
       ]
     },
     "yours": {
-      "eyebrow": "YOUR DATA",
       "h2": "It is yours, and you can take it with you.",
       "items": [
         {
@@ -1072,7 +1083,7 @@
       "title": "Design partners",
       "description": "We are choosing 20 agencies, studios and consultancies to use CoconutOS with real clients during the private beta, February to March 2027."
     },
-    "eyebrow": "DESIGN PARTNERS",
+    "eyebrow": "Design partners",
     "h1": "Run your client work on CoconutOS before anyone else.",
     "lead": "We are choosing 20 agencies, studios and consultancies to use CoconutOS with real clients during the private beta, and to shape what we build next.",
     "apply": "Apply to join",
@@ -1082,11 +1093,11 @@
     "get": {
       "h2": "What you get",
       "points": [
-        "Pro free until public launch, then half price for your first year.",
         "We move your clients, open quotes and projects in for you.",
         "A WhatsApp group with the three founders, for anything, any time.",
         "Your requests go to the top of the list, and you see them shipped."
-      ]
+      ],
+      "offer": "Pro free until launch, then half price for a year."
     },
     "askUs": {
       "h2": "What we ask",
@@ -1098,7 +1109,6 @@
       ]
     },
     "timeline": {
-      "eyebrow": "TIMELINE",
       "h2": "What happens after you apply.",
       "items": [
         {
@@ -1124,7 +1134,6 @@
       ]
     },
     "fit": {
-      "eyebrow": "IS IT FOR YOU",
       "h2": "A good fit if most of these are true.",
       "points": [
         "You are an agency, studio or consultancy of 2 to 50 people.",
@@ -1134,7 +1143,6 @@
       ]
     },
     "form": {
-      "eyebrow": "APPLY",
       "h2": "Tell us about your team.",
       "lead": "Takes about two minutes. If it is not a fit for the beta, we will tell you, and keep you posted for launch.",
       "name": "Your name",
@@ -1158,7 +1166,9 @@
       "success": "Thank you. Your application is in, and we will reply within a week."
     },
     "closing": "Help us build the tool you want to use.",
-    "closingLead": "Private beta from February to March 2027. Applying takes about two minutes."
+    "closingLead": "Private beta from February to March 2027. Applying takes about two minutes.",
+    "placesLeft": "{left} of {total} places left",
+    "founders": "You work directly with the three founders."
   },
   "Contact": {
     "meta": {
@@ -1249,11 +1259,10 @@
       "title": "Accessibility statement",
       "description": "CoconutOS aims for WCAG 2.2 level AA and EN 301 549 on coconutos.com, the app and the client portal. How we check, known gaps, and how to tell us when something does not work."
     },
-    "eyebrow": "ACCESSIBILITY",
+    "eyebrow": "Accessibility",
     "h1": "CoconutOS should work for everyone who uses it.",
     "lead": "This covers coconutos.com, the CoconutOS app and the client portal. Clients who open your quotes and invoices are included: they did not choose our software, so it has to work for them first.",
     "std": {
-      "eyebrow": "OUR STANDARD",
       "h2": "What we aim for",
       "items": [
         {
@@ -1275,7 +1284,6 @@
       ]
     },
     "how": {
-      "eyebrow": "HOW WE CHECK",
       "h2": "Every release, before it ships.",
       "items": [
         {
@@ -1296,7 +1304,6 @@
       ]
     },
     "gaps": {
-      "eyebrow": "KNOWN GAPS",
       "h2": "Where we are not there yet",
       "lead": "We list problems here as soon as we know about them, with a date to fix them.",
       "items": [
@@ -1357,7 +1364,7 @@
     }
   },
   "ComingSoon": {
-    "eyebrow": "COMING SOON",
+    "eyebrow": "Coming soon",
     "lead": "We are writing this page now. If you need it before it is ready, ask us and a person will reply within 2 working hours.",
     "cta": "Contact us",
     "home": "Back to the home page",
@@ -1371,7 +1378,7 @@
     }
   },
   "Pricing": {
-    "eyebrow": "PRICING",
+    "eyebrow": "Pricing",
     "h1": "Per person on your team. Clients never pay.",
     "lead": "Every plan includes the client portal, unlimited clients on paid plans and two-step sign-in. Try Pro free for 14 days, no card needed.",
     "billing": "Billing",
@@ -1402,7 +1409,6 @@
       "Email and WhatsApp": "Email and WhatsApp",
       "Priority": "Priority, named contact"
     },
-    "xEyebrow": "NO SURPRISES",
     "xTitle": "What else you might pay for",
     "xLead": "We would rather tell you now than on your first invoice.",
     "faqTitle": "Questions about pricing",

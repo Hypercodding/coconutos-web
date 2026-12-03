@@ -203,17 +203,11 @@
   .measure {
     max-width: 65ch;
   }
+  /* Page-hero eyebrow: sentence case, sans, no tracking (only on page heroes). */
   .t-eyebrow {
-    font-family: var(--font-mono);
-    font-size: 13px;
-    font-weight: 500;
-    letter-spacing: 0.02em;
-    color: var(--color-muted);
-  }
-  :lang(ar) .t-eyebrow,
-  :lang(ur) .t-eyebrow {
-    font-family: inherit;
-    letter-spacing: 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--color-olive);
   }
   .no-scrollbar {
     scrollbar-width: none;

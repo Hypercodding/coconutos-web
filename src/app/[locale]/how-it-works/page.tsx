@@ -5,7 +5,7 @@ import { PageShell } from '@/components/layout/PageShell';
 import { PageHero } from '@/components/sections/PageHero';
 import { SectionHeader } from '@/components/sections/SectionHeader';
 import { FeatureGrid, type Feature } from '@/components/sections/FeatureGrid';
-import { Steps, type Step } from '@/components/sections/Steps';
+import { BigNumbers, Steps, type Step } from '@/components/sections/Steps';
 import { StepChips } from '@/components/sections/StepChips';
 import { Section } from '@/components/ui/Section';
 
@@ -28,15 +28,21 @@ export default async function HowPage({ params }: LocaleParams) {
           steps={stages.map((s) => ({ key: s.key, n: s.n, short: s.short }))}
         />
       </PageHero>
-      <Steps steps={stages} locale={cl} of={t('of')} clientSees={t('clientSees')} />
+      <Steps
+        steps={stages}
+        locale={cl}
+        stepOf={t.raw('stepOf') as string}
+        clientSees={t('clientSees')}
+        interlude={
+          <BigNumbers
+            label={t('numbers.label')}
+            items={t.raw('numbers.items') as { v: string; t: string }[]}
+          />
+        }
+      />
       <Section tone="sand" labelledBy="h-setup" inner="flex flex-col gap-8 lg:gap-14">
-        <SectionHeader
-          id="h-setup"
-          eyebrow={t('setup.eyebrow')}
-          title={t('setup.h2')}
-          lead={t('setup.lead')}
-        />
-        <FeatureGrid items={t.raw('setup.items') as Feature[]} cols={4} />
+        <SectionHeader id="h-setup" title={t('setup.h2')} lead={t('setup.lead')} />
+        <FeatureGrid items={t.raw('setup.items') as Feature[]} cols={4} numbered />
       </Section>
     </PageShell>
   );

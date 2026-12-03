@@ -46,10 +46,7 @@ export function CtaRow({ children, className }: { children: ReactNode; className
   return <div className={cn('mt-1.5 flex flex-wrap gap-2.5 sm:gap-3', className)}>{children}</div>;
 }
 
-export function MonoNote({ children, className }: { children: ReactNode; className?: string }) {
-  return (
-    <p className={cn('m-0 font-mono text-[13px] leading-[1.6] text-muted sm:text-sm', className)}>
-      {children}
-    </p>
-  );
+/** A short qualifying note under a hero's buttons: sans, 14 px, about 70% ink. */
+export function HeroNote({ children, className }: { children: ReactNode; className?: string }) {
+  return <p className={cn('m-0 text-sm leading-[1.6] text-ink-2', className)}>{children}</p>;
 }

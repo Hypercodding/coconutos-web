@@ -4,7 +4,7 @@ import { Breadcrumbs } from '@/lib/breadcrumbs';
 import { getFormStrings } from '@/lib/formStrings';
 import { links } from '@/lib/site';
 import { PageShell } from '@/components/layout/PageShell';
-import { CtaRow, MonoNote, PageHero } from '@/components/sections/PageHero';
+import { CtaRow, HeroNote, PageHero } from '@/components/sections/PageHero';
 import { SectionHeader, Split } from '@/components/sections/SectionHeader';
 import { ChecksPanel } from '@/components/sections/ChecksPanel';
 import { Timeline, type TimelineItem } from '@/components/sections/Timeline';
@@ -13,6 +13,8 @@ import { CheckList } from '@/components/ui/CheckList';
 import { Icon } from '@/components/ui/Icon';
 import { Section } from '@/components/ui/Section';
 import { PartnerForm } from '@/components/forms/PartnerForm';
+import { FounderRow } from '@/components/layout/FounderRow';
+import { PARTNER_PLACES_LEFT, PARTNER_PLACES_TOTAL } from '@/content/partners';
 
 export const generateMetadata = metadataFor('partners', 'Partners');
 
@@ -40,7 +42,7 @@ export default async function PartnersPage({ params }: LocaleParams) {
     <PageShell
       locale={locale}
       contentLang={cl}
-      closing={{ title: t('closing'), lead: t('closingLead'), founders: true }}
+      closing={{ title: t('closing'), lead: t('closingLead') }}
     >
       <Breadcrumbs locale={locale} trail={[{ name: t('meta.title'), path: '/design-partners' }]} />
       <PageHero eyebrow={t('eyebrow')} title={t('h1')} lead={t('lead')}>
@@ -53,7 +55,16 @@ export default async function PartnersPage({ params }: LocaleParams) {
             {t('ask')}
           </Button>
         </CtaRow>
-        <MonoNote>{t('note')}</MonoNote>
+        {PARTNER_PLACES_LEFT !== null ? (
+          <p data-places-left="" className="m-0 text-base font-semibold text-ink">
+            {t('placesLeft', { left: PARTNER_PLACES_LEFT, total: PARTNER_PLACES_TOTAL })}
+          </p>
+        ) : null}
+        <HeroNote>{t('note')}</HeroNote>
+        <div className="mt-4 flex flex-col gap-3 border-t border-line pt-6">
+          <p className="m-0 text-[15px] font-semibold">{t('founders')}</p>
+          <FounderRow />
+        </div>
       </PageHero>
       <Section
         aria-label={t('dealLabel')}
@@ -62,7 +73,8 @@ export default async function PartnersPage({ params }: LocaleParams) {
       >
         <ChecksPanel
           id="d-get"
-          title={t('get.h2')}
+          kicker={t('get.h2')}
+          title={t('get.offer')}
           items={t.raw('get.points') as string[]}
           tone="lime"
         />
@@ -74,23 +86,18 @@ export default async function PartnersPage({ params }: LocaleParams) {
         />
       </Section>
       <Section labelledBy="d-time" inner="flex flex-col gap-8 lg:gap-14">
-        <SectionHeader id="d-time" eyebrow={t('timeline.eyebrow')} title={t('timeline.h2')} />
+        <SectionHeader id="d-time" title={t('timeline.h2')} />
         <Timeline items={t.raw('timeline.items') as TimelineItem[]} />
       </Section>
       <Section tone="sand" labelledBy="d-fit">
         <Split even>
-          <SectionHeader id="d-fit" eyebrow={t('fit.eyebrow')} title={t('fit.h2')} />
+          <SectionHeader id="d-fit" title={t('fit.h2')} />
           <CheckList items={t.raw('fit.points') as string[]} />
         </Split>
       </Section>
       <Section labelledBy="d-apply">
         <Split>
-          <SectionHeader
-            id="d-apply"
-            eyebrow={t('form.eyebrow')}
-            title={t('form.h2')}
-            lead={t('form.lead')}
-          />
+          <SectionHeader id="d-apply" title={t('form.h2')} lead={t('form.lead')} />
           <PartnerForm strings={strings} locale={cl} labelledBy="d-apply" />
         </Split>
       </Section>

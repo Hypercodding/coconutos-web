@@ -1,7 +1,16 @@
 'use client';
 
 import * as Tabs from '@radix-ui/react-tabs';
-import { LazyMotion, m, useReducedMotion } from 'motion/react';
+import {
+  LazyMotion,
+  m,
+  useMotionValue,
+  useMotionValueEvent,
+  useReducedMotion,
+  useScroll,
+  useSpring,
+  useTransform,
+} from 'motion/react';
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import { EASE_OUT } from '@/components/ui/Reveal';
 import { cn } from '@/lib/cn';
@@ -9,6 +18,67 @@ import { cn } from '@/lib/cn';
 const loadMax = () => import('@/components/ui/motion-max').then((r) => r.default);
 
 export type Stage = { key: string; n: string; t: string; d: string; note: string };
+
+function useMedia(query: string) {
+  const [hit, setHit] = useState(false);
+  useEffect(() => {
+    const mq = window.matchMedia(query);
+    const on = () => setHit(mq.matches);
+    on();
+    mq.addEventListener('change', on);
+    return () => mq.removeEventListener('change', on);
+  }, [query]);
+  return hit;
+}
+
+/** Where the pinned stage sticks: just under the floating header. */
+const PIN_TOP = 112;
+/** Scroll distance per stage while pinned, in viewport heights. */
+const PER_STAGE_VH = 55;
+
+/**
+ * Desktop scroll story. The section is a tall track; the list and screen stick under the header
+ * while the visitor scrolls, and scroll progress through the track picks the stage. Native scroll
+ * only (no wheel hijacking); clicking or arrowing to a stage scrolls the page to its slot.
+ */
+function usePinnedProgress(enabled: boolean, count: number) {
+  const track = useRef<HTMLDivElement>(null);
+  const progress = useMotionValue(0);
+  const geo = useRef({ top: 0, span: 1 });
+  const { scrollY } = useScroll();
+  const measure = useCallback(() => {
+    const el = track.current;
+    if (!el) return;
+    const top = el.getBoundingClientRect().top + window.scrollY - PIN_TOP;
+    const span = Math.max(1, el.offsetHeight - (el.firstElementChild as HTMLElement).offsetHeight);
+    geo.current = { top, span };
+    progress.set(Math.min(1, Math.max(0, (window.scrollY - top) / span)));
+  }, [progress]);
+  useEffect(() => {
+    if (!enabled) return;
+    measure();
+    const ro = new ResizeObserver(measure);
+    if (track.current) ro.observe(track.current);
+    window.addEventListener('resize', measure);
+    return () => {
+      ro.disconnect();
+      window.removeEventListener('resize', measure);
+    };
+  }, [enabled, measure]);
+  useMotionValueEvent(scrollY, 'change', (y) => {
+    if (!enabled) return;
+    const { top, span } = geo.current;
+    progress.set(Math.min(1, Math.max(0, (y - top) / span)));
+  });
+  const scrollToStage = useCallback(
+    (i: number) => {
+      const { top, span } = geo.current;
+      window.scrollTo({ top: top + ((i + 0.5) / count) * span, behavior: 'smooth' });
+    },
+    [count],
+  );
+  return { track, progress, scrollToStage };
+}
 
 function useDesktop() {
   const [desk, setDesk] = useState(false);
@@ -71,8 +141,12 @@ function fadeMask(edges: { start: boolean; end: boolean }) {
 /**
  * Lead → Support stage picker. Radix Tabs: arrow keys move between stages (up/down on desktop,
  * left/right on phones), Home/End jump, and the panel is labelled by its tab.
- * Motion: the active-tab indicator slides between tabs (layoutId, 250 ms) and the new screen
- * cross-fades in (200 ms, 8 px up). The first panel renders without motion.
+ *
+ * Desktop with motion allowed (1024 px wide, 760 px tall): a pinned scroll story. The list and the
+ * screen stay put while the page scrolls through a tall track; a lime rail fills with progress, the
+ * active stage follows the scroll, and screens slide (up when moving forward, down when moving back)
+ * with a light parallax drift. Phones, tablets, short screens and reduced motion keep the plain
+ * tabs: a pinned section on a phone traps the thumb.
  */
 export function Lifecycle({
   stages,
@@ -88,87 +162,189 @@ export function Lifecycle({
   dir?: 'ltr' | 'rtl';
   initial?: string;
 }) {
+  const reduce = useReducedMotion();
+  const desk = useDesktop();
+  const tall = useMedia('(min-width: 1024px) and (min-height: 760px)');
+  const pin = tall && !reduce;
   const [value, setValue] = useState(initial);
   const [touched, setTouched] = useState(false);
-  const desk = useDesktop();
-  const reduce = useReducedMotion();
   const strip = useStrip(!desk, value, reduce);
+  const n = stages.length;
+  const { track, progress, scrollToStage } = usePinnedProgress(pin, n);
+  const active = Math.max(
+    0,
+    stages.findIndex((s) => s.key === value),
+  );
+
+  // Pinned: the stage follows scroll progress.
+  useMotionValueEvent(progress, 'change', (p) => {
+    if (!pin) return;
+    const i = Math.min(n - 1, Math.floor(p * n));
+    const key = stages[i]?.key;
+    if (key && key !== value) {
+      setTouched(true);
+      setValue(key);
+    }
+  });
+  // Start the pinned story on the first stage, not the deep-link default.
+  useEffect(() => {
+    if (pin) setValue(stages[Math.min(n - 1, Math.floor(progress.get() * n))]?.key ?? initial);
+  }, [pin]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const rail = useSpring(progress, { stiffness: 220, damping: 32, mass: 0.4 });
+  const drift = useTransform(progress, [0, 1], [14, -14]);
+
+  const list = (
+    <Tabs.List
+      ref={strip.ref}
+      aria-label={label}
+      style={desk ? undefined : fadeMask(strip.edges)}
+      className="no-scrollbar relative -mx-5 flex snap-x snap-mandatory scroll-px-5 gap-2 overflow-x-auto overscroll-x-contain px-5 py-1 [--fade-to:right] md:-mx-8 md:scroll-px-8 md:px-8 lg:mx-0 lg:snap-none lg:flex-col lg:gap-0 lg:overflow-visible lg:border-t lg:border-line lg:p-0 lg:ps-4 [&:dir(rtl)]:[--fade-to:left]"
+    >
+      {pin ? (
+        <span aria-hidden="true" className="absolute inset-y-0 start-0 w-[3px] rounded-full bg-line">
+          <m.span
+            className="absolute inset-x-0 top-0 h-full origin-top rounded-full bg-lime"
+            style={{ scaleY: rail }}
+          />
+        </span>
+      ) : null}
+      {stages.map((s, i) => (
+        <Tabs.Trigger
+          key={s.key}
+          value={s.key}
+          id={`life-tab-${s.key}`}
+          aria-controls={pin ? `life-panel-${s.key}` : undefined}
+          className={cn(
+            'group relative isolate flex min-h-11 flex-none cursor-pointer snap-start items-center gap-2 rounded-full border border-line-3 bg-paper px-4 py-2 text-[15px] font-semibold whitespace-nowrap text-ink',
+            'transition-[color,border-color,transform] duration-150 ease-out active:scale-[0.98] lg:active:scale-100',
+            'data-[state=active]:border-ink data-[state=active]:text-white',
+            'lg:grid lg:w-full lg:grid-cols-[36px_minmax(0,1fr)] lg:items-start lg:gap-1.5 lg:rounded-none lg:border-0 lg:border-b lg:border-line lg:bg-transparent lg:px-3 lg:py-4 lg:text-start lg:whitespace-normal',
+            'lg:hover:bg-sand-2 lg:data-[state=active]:border-line lg:data-[state=active]:text-ink',
+            'lg:focus-visible:outline-2 lg:focus-visible:-outline-offset-2',
+          )}
+        >
+          {value === s.key ? (
+            <m.span
+              aria-hidden="true"
+              layoutId="life-tab"
+              key={desk ? 'desk' : 'strip'}
+              className="absolute -inset-px -z-10 rounded-full bg-ink lg:inset-0 lg:rounded-none lg:bg-sand"
+              transition={{ duration: pin ? 0.4 : 0.25, ease: EASE_OUT }}
+            />
+          ) : null}
+          <span
+            className={cn(
+              'font-mono text-[13px] font-medium text-muted-2 group-data-[state=active]:text-[#d6e6b5] lg:pt-0.5 lg:group-data-[state=active]:text-olive',
+              pin && i < active && 'lg:text-olive',
+            )}
+          >
+            {s.n}
+          </span>
+          <span className="flex flex-col gap-1">
+            <span className="text-[15px] lg:text-lg lg:font-semibold lg:text-ink-2 lg:group-data-[state=active]:text-ink">
+              {s.t}
+            </span>
+            {pin ? (
+              <m.span
+                aria-hidden="true"
+                initial={false}
+                animate={
+                  value === s.key ? { height: 'auto', opacity: 1 } : { height: 0, opacity: 0 }
+                }
+                transition={{ duration: 0.35, ease: EASE_OUT }}
+                className="t-body block overflow-hidden text-sm font-normal text-ink-2"
+              >
+                {s.d}
+              </m.span>
+            ) : (
+              <span
+                aria-hidden="true"
+                className="t-body hidden text-sm font-normal text-ink-2 lg:group-data-[state=active]:block"
+              >
+                {s.d}
+              </span>
+            )}
+          </span>
+        </Tabs.Trigger>
+      ))}
+    </Tabs.List>
+  );
+
   return (
     <LazyMotion features={loadMax}>
-      <Tabs.Root
-        dir={dir}
-        value={value}
-        onValueChange={(v) => {
-          setTouched(true);
-          setValue(v);
-        }}
-        orientation={desk ? 'vertical' : 'horizontal'}
-        activationMode="automatic"
-        className="grid grid-cols-1 gap-4 lg:grid-cols-[360px_minmax(0,1fr)] lg:items-start lg:gap-10"
+      <div
+        ref={track}
+        style={pin ? { height: `calc(100vh - ${PIN_TOP}px + ${n * PER_STAGE_VH}vh)` } : undefined}
       >
-        <Tabs.List
-          ref={strip.ref}
-          aria-label={label}
-          style={desk ? undefined : fadeMask(strip.edges)}
-          className="no-scrollbar relative -mx-5 flex snap-x snap-mandatory scroll-px-5 gap-2 overflow-x-auto overscroll-x-contain px-5 py-1 [--fade-to:right] md:-mx-8 md:scroll-px-8 md:px-8 lg:mx-0 lg:snap-none lg:flex-col lg:gap-0 lg:overflow-visible lg:border-t lg:border-line lg:p-0 [&:dir(rtl)]:[--fade-to:left]"
+        <Tabs.Root
+          dir={dir}
+          value={value}
+          onValueChange={(v) => {
+            setTouched(true);
+            if (pin) scrollToStage(stages.findIndex((s) => s.key === v));
+            else setValue(v);
+          }}
+          orientation={desk ? 'vertical' : 'horizontal'}
+          activationMode="automatic"
+          style={pin ? { top: PIN_TOP, minHeight: `calc(100vh - ${PIN_TOP + 32}px)` } : undefined}
+          className={cn(
+            'grid grid-cols-1 gap-4 lg:grid-cols-[360px_minmax(0,1fr)] lg:items-start lg:gap-10',
+            pin && 'sticky content-center',
+          )}
         >
-          {stages.map((s) => (
-            <Tabs.Trigger
-              key={s.key}
-              value={s.key}
-              className={cn(
-                'group relative isolate flex min-h-11 flex-none cursor-pointer snap-start items-center gap-2 rounded-full border border-line-3 bg-paper px-4 py-2 text-[15px] font-semibold whitespace-nowrap text-ink',
-                'transition-[color,border-color,transform] duration-150 ease-out active:scale-[0.98] lg:active:scale-100',
-                'data-[state=active]:border-ink data-[state=active]:text-white',
-                'lg:grid lg:w-full lg:grid-cols-[36px_minmax(0,1fr)] lg:items-start lg:gap-1.5 lg:rounded-none lg:border-0 lg:border-b lg:border-line lg:bg-transparent lg:px-3 lg:py-4 lg:text-start lg:whitespace-normal',
-                'lg:hover:bg-sand-2 lg:data-[state=active]:border-line lg:data-[state=active]:text-ink',
-              )}
-            >
-              {value === s.key ? (
-                <m.span
-                  aria-hidden="true"
-                  layoutId="life-tab"
-                  key={desk ? 'desk' : 'strip'}
-                  className="absolute -inset-px -z-10 rounded-full bg-ink lg:inset-0 lg:rounded-none lg:bg-sand"
-                  transition={{ duration: 0.25, ease: EASE_OUT }}
-                />
-              ) : null}
-              <span className="font-mono text-[13px] font-medium text-muted-2 group-data-[state=active]:text-[#d6e6b5] lg:pt-0.5 lg:group-data-[state=active]:text-olive">
-                {s.n}
-              </span>
-              <span className="flex flex-col gap-1">
-                <span className="text-[15px] lg:text-lg lg:font-semibold lg:text-ink-2 lg:group-data-[state=active]:text-ink">
-                  {s.t}
-                </span>
-                <span
-                  aria-hidden="true"
-                  className="t-body hidden text-sm font-normal text-ink-2 lg:group-data-[state=active]:block"
-                >
-                  {s.d}
-                </span>
-              </span>
-            </Tabs.Trigger>
-          ))}
-        </Tabs.List>
-        {stages.map((s) => (
-          <Tabs.Content
-            key={s.key}
-            value={s.key}
-            className="outline-none focus-visible:outline-3 focus-visible:outline-offset-4"
-          >
-            <m.div
-              className="flex flex-col gap-3.5"
-              initial={touched && !reduce ? { opacity: 0, y: 8 } : false}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.2, ease: EASE_OUT }}
-            >
-              <p className="t-body measure m-0 text-body text-ink-2 lg:sr-only">{s.d}</p>
-              {panels[s.key]}
-              <p className="m-0 text-sm text-muted">{s.note}</p>
+          {list}
+          {pin ? (
+            <m.div className="grid" style={{ y: drift }}>
+              {stages.map((s, i) => {
+                const on = i === active;
+                const dirY = i < active ? -48 : 48;
+                return (
+                  <m.div
+                    key={s.key}
+                    id={`life-panel-${s.key}`}
+                    role="tabpanel"
+                    aria-labelledby={`life-tab-${s.key}`}
+                    aria-hidden={!on}
+                    inert={!on}
+                    className="flex flex-col gap-3.5 [grid-area:1/1]"
+                    initial={false}
+                    animate={
+                      on
+                        ? { opacity: 1, y: 0, scale: 1, zIndex: 1 }
+                        : { opacity: 0, y: dirY, scale: 0.97, zIndex: 0 }
+                    }
+                    transition={{ duration: 0.55, ease: EASE_OUT }}
+                  >
+                    <p className="sr-only">{s.d}</p>
+                    {panels[s.key]}
+                    <p className="m-0 text-sm text-muted">{s.note}</p>
+                  </m.div>
+                );
+              })}
             </m.div>
-          </Tabs.Content>
-        ))}
-      </Tabs.Root>
+          ) : (
+            stages.map((s) => (
+              <Tabs.Content
+                key={s.key}
+                value={s.key}
+                className="outline-none focus-visible:outline-3 focus-visible:outline-offset-4"
+              >
+                <m.div
+                  className="flex flex-col gap-3.5"
+                  initial={touched && !reduce ? { opacity: 0, y: 8 } : false}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ duration: 0.2, ease: EASE_OUT }}
+                >
+                  <p className="t-body measure m-0 text-body text-ink-2 lg:sr-only">{s.d}</p>
+                  {panels[s.key]}
+                  <p className="m-0 text-sm text-muted">{s.note}</p>
+                </m.div>
+              </Tabs.Content>
+            ))
+          )}
+        </Tabs.Root>
+      </div>
     </LazyMotion>
   );
 }

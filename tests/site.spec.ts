@@ -326,3 +326,52 @@ test.describe('pricing compare table', () => {
     await expect(page).toHaveURL(/\/pricing#compare$/);
   });
 });
+
+test.describe('home lifecycle scroll story', () => {
+  test('desktop: scrolling through the pinned section steps through the stages', async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await page.emulateMedia({ reducedMotion: 'no-preference' });
+    await page.goto('/en');
+    const active = () =>
+      page.locator('[aria-labelledby="life"] [role="tab"][data-state="active"]').innerText();
+    const rootPos = () =>
+      page.evaluate(
+        () =>
+          getComputedStyle(
+            document.querySelector('[aria-labelledby="life"] [role="tablist"]')!.parentElement!,
+          ).position,
+      );
+    await expect.poll(rootPos).toBe('sticky');
+    const track = await page.evaluate(() => {
+      const list = document.querySelector('[aria-labelledby="life"] [role="tablist"]')!;
+      const root = list.parentElement!; // sticky Tabs.Root
+      const t = root.parentElement!; // tall track
+      return { top: t.getBoundingClientRect().top + scrollY, h: t.offsetHeight, root: root.offsetHeight };
+    });
+    const seen = new Set<string>();
+    for (let k = 0; k <= 6; k++) {
+      await page.evaluate((y) => window.scrollTo(0, y), track.top - 112 + (k / 6) * (track.h - track.root));
+      await page.waitForTimeout(250);
+      seen.add((await active()).split('\n')[1] ?? '');
+    }
+    expect(seen.size).toBeGreaterThanOrEqual(5);
+    await page.getByRole('tab', { name: /Invoice/ }).click();
+    await expect.poll(active).toContain('Invoice');
+  });
+
+  test('reduced motion keeps plain tabs, no pinning', async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto('/en');
+    await page.waitForLoadState('networkidle');
+    const pos = await page.evaluate(
+      () =>
+        getComputedStyle(
+          document.querySelector('[aria-labelledby="life"] [role="tablist"]')!.parentElement!,
+        ).position,
+    );
+    expect(pos).not.toBe('sticky');
+    await page.getByRole('tab', { name: /Contract/ }).click();
+    await expect(page.getByRole('tabpanel')).toBeVisible();
+  });
+});

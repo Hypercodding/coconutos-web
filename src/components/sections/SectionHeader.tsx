@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import { Eyebrow } from '@/components/ui/Eyebrow';
 import { Heading } from '@/components/ui/Heading';
 import { Lead } from '@/components/ui/Lead';
+import { Reveal } from '@/components/ui/Reveal';
 import { cn } from '@/lib/cn';
 
 export function SectionHeader({
@@ -18,13 +19,13 @@ export function SectionHeader({
   className?: string;
 }) {
   return (
-    <div className={cn('flex flex-col gap-3.5', className)}>
+    <Reveal className={cn('flex flex-col gap-3.5', className)}>
       {eyebrow ? <Eyebrow>{eyebrow}</Eyebrow> : null}
       <Heading id={id} className="max-w-[860px]">
         {title}
       </Heading>
       {lead ? <Lead className="max-w-[620px]">{lead}</Lead> : null}
-    </div>
+    </Reveal>
   );
 }
 
@@ -41,12 +42,12 @@ export function SectionHeaderWide({
   className?: string;
 }) {
   return (
-    <div className={cn('flex flex-wrap items-end justify-between gap-x-16 gap-y-4', className)}>
+    <Reveal className={cn('flex flex-wrap items-end justify-between gap-x-16 gap-y-4', className)}>
       <Heading id={id} className="flex-[1_1_560px]">
         {title}
       </Heading>
       {lead ? <Lead className="flex-[0_1_400px]">{lead}</Lead> : null}
-    </div>
+    </Reveal>
   );
 }
 

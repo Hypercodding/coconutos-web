@@ -62,7 +62,12 @@ export default async function PartnersPage({ params }: LocaleParams) {
           items={t.raw('get.points') as string[]}
           tone="lime"
         />
-        <ChecksPanel id="d-ask" title={t('askUs.h2')} items={t.raw('askUs.points') as string[]} />
+        <ChecksPanel
+          id="d-ask"
+          title={t('askUs.h2')}
+          items={t.raw('askUs.points') as string[]}
+          delay={0.08}
+        />
       </Section>
       <Section labelledBy="d-time" inner="flex flex-col gap-8 lg:gap-14">
         <SectionHeader id="d-time" eyebrow={t('timeline.eyebrow')} title={t('timeline.h2')} />

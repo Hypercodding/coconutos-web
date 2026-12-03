@@ -52,6 +52,9 @@
   --text-h2: 44px;
 
   --animate-fade-in: fade-in 200ms ease-out both;
+  --animate-drop-in: drop-in 180ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-accordion-down: accordion-down 240ms cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-accordion-up: accordion-up 200ms cubic-bezier(0.22, 1, 0.36, 1);
   --container-page: 1440px;
 }
 
@@ -61,6 +64,36 @@
   }
   to {
     opacity: 1;
+  }
+}
+
+/* Menus: fade and drop 4 px. */
+@keyframes drop-in {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* FAQ: Radix measures the panel and exposes its height, so only the accordion animates height. */
+@keyframes accordion-down {
+  from {
+    height: 0;
+  }
+  to {
+    height: var(--radix-accordion-content-height);
+  }
+}
+@keyframes accordion-up {
+  from {
+    height: var(--radix-accordion-content-height);
+  }
+  to {
+    height: 0;
   }
 }
 
@@ -92,6 +125,9 @@
   }
   a {
     color: inherit;
+    transition:
+      color 120ms ease-out,
+      text-decoration-color 120ms ease-out;
   }
   /* 3 px focus ring with a 3 px gap; lime on dark sections. Only on keyboard focus. */
   :focus-visible {
@@ -190,79 +226,72 @@ html:lang(ur) {
   }
 }
 
+/*
+ * Motion states. Elements that animate in carry [data-reveal]; elements that are only shown at the
+ * start of a sequence (a "Sent" chip, typing dots) carry [data-transient]. With reduced motion, and
+ * without JS (the same rules sit in a <noscript> in the layout), every sequence shows its final state.
+ */
 @media (prefers-reduced-motion: reduce) {
   [data-reveal] {
     opacity: 1 !important;
     transform: none !important;
   }
+  [data-transient] {
+    opacity: 0 !important;
+  }
 }
 
-/* Home hero "three moments": the quote moves sent → viewed → accepted, the invoice due → paid. */
-@keyframes s-out {
-  0%,
-  96% {
-    opacity: 1;
+/*
+ * Home hero: a staggered fade-up on load, in CSS so it runs before hydration. The h1 only moves
+ * (opacity stays 1, so it paints at once for LCP); the lines under it also fade.
+ */
+@keyframes hero-rise {
+  from {
+    transform: translateY(12px);
   }
-  100% {
-    opacity: 0;
-  }
-}
-@keyframes s-mid {
-  0%,
-  48% {
-    opacity: 0;
-  }
-  52%,
-  96% {
-    opacity: 1;
-  }
-  100% {
-    opacity: 0;
+  to {
+    transform: none;
   }
 }
-@keyframes s-in {
-  0%,
-  96% {
+@keyframes hero-up {
+  from {
     opacity: 0;
+    transform: translateY(12px);
   }
-  100% {
-    opacity: 1;
-  }
-}
-@keyframes s-rise {
-  0%,
-  94% {
-    opacity: 0;
-    transform: translateY(10px);
-  }
-  100% {
+  to {
     opacity: 1;
     transform: none;
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  [data-anim='q-sent'] {
-    animation: s-out 1.6s linear both;
+  [data-hero] {
+    animation: hero-up 500ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: calc(var(--i, 0) * 60ms);
   }
-  [data-anim='q-viewed'] {
-    animation: s-mid 3.2s linear both;
-  }
-  [data-anim='q-acc'] {
-    animation: s-in 3.2s linear both;
-  }
-  [data-anim='i-due'] {
-    animation: s-out 4.6s linear both;
-  }
-  [data-anim='i-paid'] {
-    animation: s-in 4.6s linear both;
-  }
-  [data-anim='i-rcpt'] {
-    animation: s-rise 4.9s ease-out both;
+  [data-hero='rise'] {
+    animation-name: hero-rise;
   }
 }
-/* Without motion (or before the animation), transient states stay hidden and final states show. */
-[data-anim='q-sent'],
-[data-anim='q-viewed'],
-[data-anim='i-due'] {
-  opacity: 0;
+
+/* Typing dots in the chat and inbox mocks (shown for about 0.6 s at a time). */
+@keyframes typing-dot {
+  0%,
+  60%,
+  100% {
+    opacity: 0.35;
+    transform: none;
+  }
+  30% {
+    opacity: 1;
+    transform: translateY(-2px);
+  }
+}
+.typing-dot {
+  animation: typing-dot 900ms ease-in-out infinite;
+}
+.typing-dot:nth-child(2) {
+  animation-delay: 150ms;
+}
+.typing-dot:nth-child(3) {
+  animation-delay: 300ms;
 }

@@ -36,27 +36,27 @@ export default async function HomePage({ params }: LocaleParams) {
       <HomeMoments locale={cl} />
 
       <Section space="roomy" labelledBy="life" inner="flex flex-col gap-6 lg:gap-11">
-        <div className="grid grid-cols-1 items-end gap-4 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-16">
+        <Reveal className="grid grid-cols-1 items-end gap-4 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-16">
           <h2 id="life" className="t-h2 m-0 text-[30px] lg:text-[44px]">
             {t('life.h2')}
           </h2>
           <p className="t-body m-0 text-base text-ink-2 lg:text-[17px]">{t('life.lead')}</p>
-        </div>
-        <Lifecycle stages={stages} panels={panels} label={t('life.tabsLabel')} />
+        </Reveal>
+        <Reveal delay={0.08}>
+          <Lifecycle stages={stages} panels={panels} label={t('life.tabsLabel')} />
+        </Reveal>
       </Section>
 
       <LocalSection locale={cl} />
 
       <Section space="roomy" labelledBy="r-all" inner="flex flex-col gap-6 lg:gap-11">
         <SectionHeaderWide id="r-all" title={t('tiles.h2')} lead={t('tiles.lead')} />
-        <Reveal>
-          <Bento
-            tiles={tiles}
-            closeLabel={t('tiles.close')}
-            moreLabel={t('tiles.more')}
-            dir={dirFor(cl)}
-          />
-        </Reveal>
+        <Bento
+          tiles={tiles}
+          closeLabel={t('tiles.close')}
+          moreLabel={t('tiles.more')}
+          dir={dirFor(cl)}
+        />
       </Section>
 
       <AiSection locale={cl} />

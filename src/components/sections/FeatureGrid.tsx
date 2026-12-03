@@ -1,9 +1,8 @@
 import { Card, CardGrid } from '@/components/ui/Card';
-import { Reveal } from '@/components/ui/Reveal';
 
 export type Feature = { n?: string; t: string; d: string };
 
-/** Numbered or plain feature cards in a hairline grid. */
+/** Numbered or plain feature cards in a hairline grid; cards fade up in turn on scroll. */
 export function FeatureGrid({
   items,
   cols = 3,
@@ -14,14 +13,12 @@ export function FeatureGrid({
   numbered?: boolean;
 }) {
   return (
-    <Reveal>
-      <CardGrid cols={cols}>
-        {items.map((c) => (
-          <Card key={c.t} n={numbered ? c.n : undefined} title={c.t}>
-            {c.d}
-          </Card>
-        ))}
-      </CardGrid>
-    </Reveal>
+    <CardGrid cols={cols}>
+      {items.map((c) => (
+        <Card key={c.t} n={numbered ? c.n : undefined} title={c.t}>
+          {c.d}
+        </Card>
+      ))}
+    </CardGrid>
   );
 }

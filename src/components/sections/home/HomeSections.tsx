@@ -4,7 +4,7 @@ import { Flag } from '@/components/ui/Flag';
 import { Heading } from '@/components/ui/Heading';
 import { Icon } from '@/components/ui/Icon';
 import { Lead } from '@/components/ui/Lead';
-import { Reveal } from '@/components/ui/Reveal';
+import { Reveal, RevealItem, RevealStagger } from '@/components/ui/Reveal';
 import { Section } from '@/components/ui/Section';
 import { SectionHeaderWide } from '@/components/sections/SectionHeader';
 
@@ -43,7 +43,7 @@ export async function LocalSection({ locale }: { locale: string }) {
       className="border-b-0"
       inner="grid grid-cols-1 gap-8 lg:grid-cols-[384px_minmax(0,1fr)] lg:gap-16"
     >
-      <div className="flex flex-col gap-5 lg:sticky lg:top-[120px] lg:self-start">
+      <Reveal className="flex flex-col gap-5 lg:sticky lg:top-[120px] lg:self-start">
         <Heading id="local">{t('h2')}</Heading>
         <Lead>{t('lead')}</Lead>
         <dl className="m-0 mt-2 hidden flex-col border-t border-line-2 lg:flex">
@@ -54,9 +54,10 @@ export async function LocalSection({ locale }: { locale: string }) {
             </div>
           ))}
         </dl>
-      </div>
-      <Reveal className="flex flex-col gap-4">
-        <article
+      </Reveal>
+      <RevealStagger className="flex flex-col gap-4" stagger={0.08}>
+        <RevealItem
+          as="article"
           aria-label={t('send.label')}
           className="flex flex-col gap-[18px] rounded-xl border border-line-2 bg-paper p-4 font-ui lg:px-7 lg:py-[26px]"
         >
@@ -96,8 +97,9 @@ export async function LocalSection({ locale }: { locale: string }) {
               ))}
             </div>
           </div>
-        </article>
-        <article
+        </RevealItem>
+        <RevealItem
+          as="article"
           aria-label={t('ledger.label')}
           className="overflow-hidden rounded-xl border border-line-2 bg-paper font-ui"
         >
@@ -142,8 +144,9 @@ export async function LocalSection({ locale }: { locale: string }) {
               ))}
             </tbody>
           </table>
-        </article>
-        <article
+        </RevealItem>
+        <RevealItem
+          as="article"
           aria-label={t('matched.label')}
           className="flex items-center gap-3.5 rounded-xl border border-line-2 bg-paper px-[18px] py-4 font-ui"
         >
@@ -157,7 +160,7 @@ export async function LocalSection({ locale }: { locale: string }) {
             <strong className="text-sm">{t('matched.title')}</strong>
             <span className="text-xs text-muted">{t('matched.sub')}</span>
           </span>
-        </article>
+        </RevealItem>
         <dl className="m-0 flex flex-col border-t border-line-2 lg:hidden">
           {facts.map((f) => (
             <div key={f.k} className="flex justify-between gap-4 border-b border-line-2 py-3">
@@ -166,7 +169,7 @@ export async function LocalSection({ locale }: { locale: string }) {
             </div>
           ))}
         </dl>
-      </Reveal>
+      </RevealStagger>
     </Section>
   );
 }
@@ -182,7 +185,7 @@ export async function AiSection({ locale }: { locale: string }) {
       className="border-b-0"
       inner="flex flex-wrap items-start gap-x-16 gap-y-6 lg:gap-y-11"
     >
-      <div className="flex flex-[1_1_360px] flex-col gap-5">
+      <Reveal className="flex flex-[1_1_360px] flex-col gap-5">
         <Heading id="r-ai">{t('h2')}</Heading>
         <Lead>{t('lead')}</Lead>
         <ol className="m-0 flex list-none flex-col border-t border-line-2 p-0">
@@ -201,8 +204,8 @@ export async function AiSection({ locale }: { locale: string }) {
             </li>
           ))}
         </ol>
-      </div>
-      <Reveal className="flex-[1_1_460px]">
+      </Reveal>
+      <Reveal className="flex-[1_1_460px]" delay={0.1}>
         <article
           aria-label={t('card.label')}
           className="flex flex-col gap-3.5 rounded-xl border border-line-2 bg-paper p-6 font-ui"
@@ -238,21 +241,27 @@ export async function SecurityList({ locale }: { locale: string }) {
   return (
     <Section space="roomy" labelledBy="r-sec" inner="flex flex-col gap-6 lg:gap-11">
       <SectionHeaderWide id="r-sec" title={t('h2')} lead={t('lead')} />
-      <Reveal>
-        <dl className="m-0 grid grid-cols-1 gap-x-10 border-t border-ink md:grid-cols-2 lg:grid-cols-3">
-          {items.map((s) => (
-            <div key={s.n} className="flex flex-col gap-1.5 border-b border-line-2 pt-5 pb-[22px]">
-              <dt className="flex items-baseline gap-2.5">
-                <span aria-hidden="true" className="font-mono text-xs font-medium text-muted-2">
-                  {s.n}
-                </span>
-                <strong className="text-[17px] font-semibold">{s.t}</strong>
-              </dt>
-              <dd className="t-body m-0 text-[15px] text-ink-2">{s.d}</dd>
-            </div>
-          ))}
-        </dl>
-      </Reveal>
+      <RevealStagger
+        as="dl"
+        stagger={0.06}
+        className="m-0 grid grid-cols-1 gap-x-10 border-t border-ink md:grid-cols-2 lg:grid-cols-3"
+      >
+        {items.map((s) => (
+          <RevealItem
+            key={s.n}
+            y={16}
+            className="flex flex-col gap-1.5 border-b border-line-2 pt-5 pb-[22px]"
+          >
+            <dt className="flex items-baseline gap-2.5">
+              <span aria-hidden="true" className="font-mono text-xs font-medium text-muted-2">
+                {s.n}
+              </span>
+              <strong className="text-[17px] font-semibold">{s.t}</strong>
+            </dt>
+            <dd className="t-body m-0 text-[15px] text-ink-2">{s.d}</dd>
+          </RevealItem>
+        ))}
+      </RevealStagger>
       <p className="t-body m-0 text-sm text-muted-2">{t('note')}</p>
     </Section>
   );

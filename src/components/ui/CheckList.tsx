@@ -1,5 +1,6 @@
 import { cn } from '@/lib/cn';
 import { Icon } from './Icon';
+import { RevealItem, RevealStagger } from './Reveal';
 
 export function CheckList({
   items,
@@ -11,8 +12,10 @@ export function CheckList({
   className?: string;
 }) {
   return (
-    <ul
+    <RevealStagger
+      as="ul"
       role="list"
+      stagger={0.06}
       className={cn(
         't-body m-0 flex list-none flex-col p-0',
         size === 'md' ? 'gap-3 text-base' : 'gap-2.5 text-[15px]',
@@ -20,7 +23,7 @@ export function CheckList({
       )}
     >
       {items.map((x) => (
-        <li key={x} className="flex gap-3">
+        <RevealItem as="li" y={12} key={x} className="flex gap-3">
           <Icon
             name="check"
             size={16}
@@ -28,8 +31,8 @@ export function CheckList({
             className="mt-[5px] flex-none text-olive"
           />
           <span>{x}</span>
-        </li>
+        </RevealItem>
       ))}
-    </ul>
+    </RevealStagger>
   );
 }

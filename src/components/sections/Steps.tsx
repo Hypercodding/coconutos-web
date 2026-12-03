@@ -41,7 +41,7 @@ export function Steps({
           className={cn('border-t border-line', i % 2 ? 'border-b-0' : '')}
         >
           <Split>
-            <div className="flex flex-col gap-4">
+            <Reveal className="flex flex-col gap-4">
               <Eyebrow>
                 {s.n} {of} · {s.short}
               </Eyebrow>
@@ -56,8 +56,8 @@ export function Steps({
               >
                 <strong className="text-ink">{clientSees}</strong> {s.client}
               </p>
-            </div>
-            <Reveal>
+            </Reveal>
+            <Reveal y={12} delay={0.08}>
               <StageScreen stage={s.key as StageKey} locale={locale} />
             </Reveal>
           </Split>

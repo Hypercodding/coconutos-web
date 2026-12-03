@@ -5,6 +5,7 @@ import { AnimatePresence, m } from 'motion/react';
 import { useState } from 'react';
 import { Icon } from '@/components/ui/Icon';
 import { toneText } from '@/components/ui/Badge';
+import { RevealItem, RevealStagger } from '@/components/ui/Reveal';
 import { cn } from '@/lib/cn';
 
 export type Tile = {
@@ -38,17 +39,19 @@ export function Bento({
   const cur = tiles.find((t) => t.key === open);
   return (
     <Dialog.Root open={!!open} onOpenChange={(o) => !o && setOpen(null)}>
-      <ul
+      <RevealStagger
+        as="ul"
         role="list"
+        stagger={0.07}
         className="m-0 grid list-none grid-cols-1 gap-4 p-0 md:grid-cols-2 lg:grid-cols-3"
       >
         {tiles.map((t) => (
-          <li key={t.key} className={cn('flex', spanClass[t.span])}>
+          <RevealItem as="li" key={t.key} className={cn('flex', spanClass[t.span])}>
             <button
               type="button"
               aria-haspopup="dialog"
               onClick={() => setOpen(t.key)}
-              className="flex w-full cursor-pointer flex-col gap-3.5 rounded-xl border border-line-2 bg-paper p-[22px] text-start text-ink transition-[border-color,box-shadow] duration-150 hover:border-[#9aa39e] hover:shadow-[0_6px_18px_rgba(18,26,22,0.07)] lg:min-h-[230px]"
+              className="flex w-full cursor-pointer flex-col gap-3.5 rounded-xl border border-line-2 bg-paper p-[22px] text-start text-ink transition-[border-color,box-shadow,transform] duration-150 ease-out hover:-translate-y-0.5 hover:border-[#9aa39e] hover:shadow-[0_10px_24px_rgba(18,26,22,0.09)] active:translate-y-0 active:scale-[0.99] lg:min-h-[230px]"
             >
               <span className="flex w-full justify-between gap-3">
                 <span className="flex flex-col gap-1">
@@ -81,9 +84,9 @@ export function Bento({
                 ))}
               </span>
             </button>
-          </li>
+          </RevealItem>
         ))}
-      </ul>
+      </RevealStagger>
       <AnimatePresence>
         {cur ? (
           <Dialog.Portal forceMount>
@@ -101,10 +104,10 @@ export function Bento({
                 dir={dir}
                 lang="en"
                 className="fixed start-1/2 top-1/2 z-50 box-border flex w-[calc(100%-48px)] max-w-[520px] -translate-1/2 flex-col gap-3.5 rounded-[14px] bg-paper p-7 shadow-[0_24px_60px_rgba(18,26,22,0.25)] outline-none rtl:translate-x-1/2"
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                exit={{ opacity: 0 }}
-                transition={{ duration: 0.16 }}
+                initial={{ opacity: 0, y: 8 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0, y: 8 }}
+                transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
               >
                 <div className="flex justify-between gap-3">
                   <Dialog.Title className="m-0 text-[22px] font-semibold tracking-[-0.01em]">

@@ -7,6 +7,7 @@ import { PageShell } from '@/components/layout/PageShell';
 import { PageHero } from '@/components/sections/PageHero';
 import { SectionHeader, Split } from '@/components/sections/SectionHeader';
 import { buttonClass } from '@/components/ui/Button';
+import { RevealItem, RevealStagger } from '@/components/ui/Reveal';
 import { Section } from '@/components/ui/Section';
 import { SmartLink } from '@/components/ui/SmartLink';
 import { ContactForm } from '@/components/forms/ContactForm';
@@ -44,12 +45,15 @@ export default async function ContactPage({ params }: LocaleParams) {
     <PageShell locale={locale} contentLang={cl} closing={t('closing')}>
       <Breadcrumbs locale={locale} trail={[{ name: t('meta.title'), path: '/contact' }]} />
       <PageHero eyebrow={t('eyebrow')} title={t('h1')} lead={t('lead')}>
-        <ul
+        <RevealStagger
+          as="ul"
           role="list"
+          delay={0.1}
           className="m-0 mt-4 grid list-none grid-cols-1 gap-4 p-0 lg:grid-cols-3 lg:gap-6"
         >
           {ways.map((w) => (
-            <li
+            <RevealItem
+              as="li"
               key={w.k}
               className={cn(
                 'flex flex-col gap-2.5 rounded-[18px] border border-line p-7',
@@ -69,9 +73,9 @@ export default async function ContactPage({ params }: LocaleParams) {
               >
                 {w.cta}
               </SmartLink>
-            </li>
+            </RevealItem>
           ))}
-        </ul>
+        </RevealStagger>
       </PageHero>
       <Section id="write" tone="sand" labelledBy="c-form" className="mt-14 border-b-0">
         <Split>

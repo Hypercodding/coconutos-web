@@ -21,7 +21,7 @@ import { Accordion } from '@/components/ui/Accordion';
 import { Eyebrow } from '@/components/ui/Eyebrow';
 import { Heading } from '@/components/ui/Heading';
 import { Lead } from '@/components/ui/Lead';
-import { Reveal } from '@/components/ui/Reveal';
+import { Reveal, RevealItem, RevealStagger } from '@/components/ui/Reveal';
 import { Section } from '@/components/ui/Section';
 import { SmartLink } from '@/components/ui/SmartLink';
 
@@ -94,7 +94,9 @@ export default async function PricingPage({ params }: LocaleParams) {
       <PricingPlans s={s} plans={plans as Plan[]} signUp={links.signUp} />
 
       <Section labelledBy="p-cmp" inner="flex flex-col gap-7">
-        <Heading id="p-cmp">{t('compare')}</Heading>
+        <Reveal>
+          <Heading id="p-cmp">{t('compare')}</Heading>
+        </Reveal>
         <PricingTable
           groups={groups}
           caption={t('tableCap')}
@@ -105,27 +107,32 @@ export default async function PricingPage({ params }: LocaleParams) {
 
       <Section tone="sand" labelledBy="p-wa">
         <Split>
-          <div className="flex flex-col gap-3.5">
+          <Reveal className="flex flex-col gap-3.5">
             <Eyebrow>{t('xEyebrow')}</Eyebrow>
             <Heading id="p-wa">{t('xTitle')}</Heading>
             <Lead>{t('xLead')}</Lead>
-          </div>
-          <Reveal>
-            <dl className="m-0 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-2">
-              {extras.map((e) => (
-                <div key={e.t} className="flex flex-col gap-1.5 bg-paper p-[22px]">
-                  <dt className="text-base font-semibold">{e.t}</dt>
-                  <dd className="t-body m-0 text-[15px] text-ink-2">{e.d}</dd>
-                </div>
-              ))}
-            </dl>
           </Reveal>
+          <RevealStagger
+            as="dl"
+            className="m-0 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-line bg-line md:grid-cols-2"
+          >
+            {extras.map((e) => (
+              <div key={e.t} className="flex flex-col gap-1.5 bg-paper p-[22px]">
+                <RevealItem as="dt" y={16} className="text-base font-semibold">
+                  {e.t}
+                </RevealItem>
+                <RevealItem as="dd" y={16} className="t-body m-0 text-[15px] text-ink-2">
+                  {e.d}
+                </RevealItem>
+              </div>
+            ))}
+          </RevealStagger>
         </Split>
       </Section>
 
       <Section labelledBy="p-faq">
         <Split>
-          <div className="flex flex-col gap-3.5">
+          <Reveal className="flex flex-col gap-3.5">
             <Heading id="p-faq">{t('faqTitle')}</Heading>
             <Lead>
               {t('faqPre')}
@@ -137,8 +144,10 @@ export default async function PricingPage({ params }: LocaleParams) {
               </SmartLink>
               {t('faqPost')}
             </Lead>
-          </div>
-          <Accordion items={faq} defaultOpen={0} />
+          </Reveal>
+          <Reveal delay={0.08}>
+            <Accordion items={faq} defaultOpen={0} />
+          </Reveal>
         </Split>
       </Section>
     </PageShell>

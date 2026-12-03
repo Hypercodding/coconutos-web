@@ -1,5 +1,6 @@
 import { CheckList } from '@/components/ui/CheckList';
 import { Heading } from '@/components/ui/Heading';
+import { Reveal } from '@/components/ui/Reveal';
 import { cn } from '@/lib/cn';
 
 export function ChecksPanel({
@@ -7,14 +8,17 @@ export function ChecksPanel({
   title,
   items,
   tone = 'white',
+  delay = 0,
 }: {
   id: string;
   title: string;
   items: string[];
   tone?: 'white' | 'lime';
+  delay?: number;
 }) {
   return (
-    <div
+    <Reveal
+      delay={delay}
       className={cn(
         'flex flex-col gap-[18px] rounded-[18px] border border-line p-6 lg:p-8',
         tone === 'lime' ? 'bg-lime-faint' : 'bg-paper',
@@ -24,6 +28,6 @@ export function ChecksPanel({
         {title}
       </Heading>
       <CheckList items={items} />
-    </div>
+    </Reveal>
   );
 }

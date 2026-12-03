@@ -95,7 +95,11 @@ export default async function LocaleLayout({
           />
         ) : null}
         <noscript>
-          <style>{'[data-reveal]{opacity:1!important;transform:none!important}'}</style>
+          <style>
+            {
+              '[data-reveal]{opacity:1!important;transform:none!important}[data-transient]{opacity:0!important}'
+            }
+          </style>
         </noscript>
       </head>
       <body>

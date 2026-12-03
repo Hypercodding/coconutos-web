@@ -7,6 +7,7 @@ import { SectionHeader, Split } from '@/components/sections/SectionHeader';
 import { FeatureGrid, type Feature } from '@/components/sections/FeatureGrid';
 import { Panel } from '@/components/ui/Card';
 import { Heading } from '@/components/ui/Heading';
+import { Reveal } from '@/components/ui/Reveal';
 import { Section } from '@/components/ui/Section';
 
 export const generateMetadata = metadataFor('security', 'Security');
@@ -44,22 +45,26 @@ export default async function SecurityPage({ params }: LocaleParams) {
         labelledBy="s-not"
         inner="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:gap-6"
       >
-        <Panel>
-          <Heading id="s-not" size="h3">
-            {t('notClaimed.h2')}
-          </Heading>
-          <p className="t-body m-0 text-base text-ink-2">{t('notClaimed.body')}</p>
-        </Panel>
-        <Panel tone="dark">
-          <Heading size="h3">{t('report.h2')}</Heading>
-          <p className="t-body m-0 text-base text-on-dark">
-            {t('report.pre')}
-            <a href={`mailto:${t('report.email')}`} className="font-semibold text-lime">
-              {t('report.email')}
-            </a>
-            {t('report.post')}
-          </p>
-        </Panel>
+        <Reveal>
+          <Panel className="h-full">
+            <Heading id="s-not" size="h3">
+              {t('notClaimed.h2')}
+            </Heading>
+            <p className="t-body m-0 text-base text-ink-2">{t('notClaimed.body')}</p>
+          </Panel>
+        </Reveal>
+        <Reveal delay={0.08}>
+          <Panel tone="dark" className="h-full">
+            <Heading size="h3">{t('report.h2')}</Heading>
+            <p className="t-body m-0 text-base text-on-dark">
+              {t('report.pre')}
+              <a href={`mailto:${t('report.email')}`} className="font-semibold text-lime">
+                {t('report.email')}
+              </a>
+              {t('report.post')}
+            </p>
+          </Panel>
+        </Reveal>
       </Section>
     </PageShell>
   );

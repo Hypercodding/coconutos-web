@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { cn } from '@/lib/cn';
+import { RevealItem, RevealStagger } from './Reveal';
 
 type Cols = 2 | 3 | 4;
 const colClass: Record<Cols, string> = {
@@ -8,7 +9,11 @@ const colClass: Record<Cols, string> = {
   4: 'md:grid-cols-2 lg:grid-cols-4',
 };
 
-/** Hairline grid of cards (1 px gaps on a line-coloured ground), as used across the inner pages. */
+/**
+ * Hairline grid of cards (1 px gaps on a line-coloured ground), as used across the inner pages.
+ * The card contents fade up one after another when the grid scrolls into view; the white cards
+ * themselves stay put so the hairlines never flash.
+ */
 export function CardGrid({
   cols = 3,
   children,
@@ -20,9 +25,9 @@ export function CardGrid({
   className?: string;
   as?: 'ul' | 'dl';
 }) {
-  const Tag = as;
   return (
-    <Tag
+    <RevealStagger
+      as={as}
       role={as === 'ul' ? 'list' : undefined}
       className={cn(
         'm-0 grid list-none grid-cols-1 gap-px overflow-hidden rounded-2xl border border-line bg-line p-0',
@@ -31,7 +36,7 @@ export function CardGrid({
       )}
     >
       {children}
-    </Tag>
+    </RevealStagger>
   );
 }
 
@@ -48,14 +53,16 @@ export function Card({
 }) {
   const Tag = as;
   return (
-    <Tag className="flex flex-col gap-2 bg-paper p-6">
-      {n ? (
-        <span className="font-mono text-xs font-medium text-olive" aria-hidden="true">
-          {n}
-        </span>
-      ) : null}
-      <strong className="text-[17px] font-semibold">{title}</strong>
-      {children ? <span className="t-body text-[15px] text-ink-2">{children}</span> : null}
+    <Tag className="bg-paper p-6">
+      <RevealItem className="flex h-full flex-col gap-2">
+        {n ? (
+          <span className="font-mono text-xs font-medium text-olive" aria-hidden="true">
+            {n}
+          </span>
+        ) : null}
+        <strong className="text-[17px] font-semibold">{title}</strong>
+        {children ? <span className="t-body text-[15px] text-ink-2">{children}</span> : null}
+      </RevealItem>
     </Tag>
   );
 }

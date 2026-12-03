@@ -7,6 +7,7 @@ import { PageHero } from '@/components/sections/PageHero';
 import { SectionHeader, Split } from '@/components/sections/SectionHeader';
 import { FeatureGrid, type Feature } from '@/components/sections/FeatureGrid';
 import { Heading } from '@/components/ui/Heading';
+import { Reveal } from '@/components/ui/Reveal';
 import { Section } from '@/components/ui/Section';
 import { SmartLink } from '@/components/ui/SmartLink';
 
@@ -46,30 +47,29 @@ export default async function AccessibilityPage({ params }: LocaleParams) {
         </Split>
       </Section>
       <Section space="top-none" labelledBy="a-tell">
-        <div
-          data-dark=""
-          className="grid grid-cols-1 gap-8 rounded-[20px] bg-ink p-6 text-white lg:grid-cols-2 lg:gap-14 lg:p-12"
-        >
-          <div className="flex flex-col gap-3">
-            <Heading id="a-tell">{t('tell.h2')}</Heading>
-            <p className="t-body m-0 text-[17px] text-on-dark">{t('tell.body')}</p>
+        <Reveal className="grid grid-cols-1 gap-8 rounded-[20px] bg-ink p-6 text-white lg:grid-cols-2 lg:gap-14 lg:p-12">
+          <div data-dark="" className="contents">
+            <div className="flex flex-col gap-3">
+              <Heading id="a-tell">{t('tell.h2')}</Heading>
+              <p className="t-body m-0 text-[17px] text-on-dark">{t('tell.body')}</p>
+            </div>
+            <dl className="m-0 flex flex-col border-t border-ink-2">
+              {reach.map((r) => (
+                <div
+                  key={r.t}
+                  className="flex flex-wrap justify-between gap-x-4 gap-y-1 border-b border-ink-2 py-3.5"
+                >
+                  <dt className="text-on-dark">{r.t}</dt>
+                  <dd className="m-0">
+                    <SmartLink href={resolve(r.href)} className="font-semibold text-lime">
+                      {r.v}
+                    </SmartLink>
+                  </dd>
+                </div>
+              ))}
+            </dl>
           </div>
-          <dl className="m-0 flex flex-col border-t border-ink-2">
-            {reach.map((r) => (
-              <div
-                key={r.t}
-                className="flex flex-wrap justify-between gap-x-4 gap-y-1 border-b border-ink-2 py-3.5"
-              >
-                <dt className="text-on-dark">{r.t}</dt>
-                <dd className="m-0">
-                  <SmartLink href={resolve(r.href)} className="font-semibold text-lime">
-                    {r.v}
-                  </SmartLink>
-                </dd>
-              </div>
-            ))}
-          </dl>
-        </div>
+        </Reveal>
         <p className="m-0 mt-5 font-mono text-[13px] text-muted">{t('written')}</p>
       </Section>
     </PageShell>

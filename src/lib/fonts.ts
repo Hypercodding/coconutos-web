@@ -1,48 +1,71 @@
-import {
-  IBM_Plex_Mono,
-  IBM_Plex_Sans,
-  IBM_Plex_Sans_Arabic,
-  Inter,
-  Noto_Nastaliq_Urdu,
-} from 'next/font/google';
+import localFont from 'next/font/local';
 
-// All fonts are self-hosted by next/font at build time; nothing is fetched from Google at runtime.
-export const plex = IBM_Plex_Sans({
-  subsets: ['latin', 'latin-ext'],
-  weight: ['400', '500', '600'],
+// Fonts are committed in src/fonts (SIL Open Font License, copied from @fontsource) so the build
+// never depends on reaching Google Fonts. next/font still self-hosts and preloads them.
+export const plex = localFont({
+  src: [
+    { path: '../fonts/ibm-plex-sans-latin-400-normal.woff2', weight: '400', style: 'normal' },
+    { path: '../fonts/ibm-plex-sans-latin-500-normal.woff2', weight: '500', style: 'normal' },
+    { path: '../fonts/ibm-plex-sans-latin-600-normal.woff2', weight: '600', style: 'normal' },
+  ],
   display: 'swap',
   variable: '--font-plex',
+  fallback: ['ui-sans-serif', 'system-ui', 'sans-serif'],
 });
 
-export const plexMono = IBM_Plex_Mono({
-  subsets: ['latin'],
-  weight: ['400', '500'],
+export const plexMono = localFont({
+  src: [
+    { path: '../fonts/ibm-plex-mono-latin-400-normal.woff2', weight: '400', style: 'normal' },
+    { path: '../fonts/ibm-plex-mono-latin-500-normal.woff2', weight: '500', style: 'normal' },
+  ],
   display: 'swap',
   variable: '--font-plex-mono',
+  fallback: ['ui-monospace', 'monospace'],
 });
 
 // Inter is used only inside the product-screen mockups, as in the design.
-export const inter = Inter({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700'],
+export const inter = localFont({
+  src: [
+    { path: '../fonts/inter-latin-400-normal.woff2', weight: '400', style: 'normal' },
+    { path: '../fonts/inter-latin-500-normal.woff2', weight: '500', style: 'normal' },
+    { path: '../fonts/inter-latin-600-normal.woff2', weight: '600', style: 'normal' },
+    { path: '../fonts/inter-latin-700-normal.woff2', weight: '700', style: 'normal' },
+  ],
   display: 'swap',
   variable: '--font-inter',
   preload: false,
 });
 
-// Arabic and Urdu: not preloaded. The @font-face rules are tiny; the font files are only
-// downloaded on pages that actually use them (html[lang=ar] / html[lang=ur]).
-export const plexArabic = IBM_Plex_Sans_Arabic({
-  subsets: ['arabic'],
-  weight: ['400', '500', '600'],
+// Arabic and Urdu: not preloaded; files download only on pages that use them. Latin text inside
+// them falls back to Plex Sans through the font stack in globals.css.
+export const plexArabic = localFont({
+  src: [
+    {
+      path: '../fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2',
+      weight: '400',
+      style: 'normal',
+    },
+    {
+      path: '../fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2',
+      weight: '500',
+      style: 'normal',
+    },
+    {
+      path: '../fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2',
+      weight: '600',
+      style: 'normal',
+    },
+  ],
   display: 'swap',
   variable: '--font-plex-arabic',
   preload: false,
 });
 
-export const nastaliq = Noto_Nastaliq_Urdu({
-  subsets: ['arabic'],
-  weight: ['400', '600'],
+export const nastaliq = localFont({
+  src: [
+    { path: '../fonts/noto-nastaliq-urdu-arabic-400-normal.woff2', weight: '400', style: 'normal' },
+    { path: '../fonts/noto-nastaliq-urdu-arabic-600-normal.woff2', weight: '600', style: 'normal' },
+  ],
   display: 'swap',
   variable: '--font-nastaliq',
   preload: false,

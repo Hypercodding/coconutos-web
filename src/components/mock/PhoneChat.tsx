@@ -1,5 +1,6 @@
 import { Icon } from '@/components/ui/Icon';
 import { cn } from '@/lib/cn';
+import { ChatPlayer, ChatStep } from './ChatPlayer';
 
 export type ChatItem =
   | { type: 'day'; text: string }
@@ -31,75 +32,101 @@ function Time({ children }: { children: string }) {
   return <span className="block text-end text-[9.5px] text-muted-2">{children}</span>;
 }
 
-/** A WhatsApp-style conversation. Product illustration: the figure around it carries the description. */
-export function ChatThread({ items, className }: { items: ChatItem[]; className?: string }) {
+const sideOf = (it: ChatItem) => (it.type === 'day' ? 'day' : it.type === 'in' ? 'in' : 'out');
+
+/**
+ * A WhatsApp-style conversation. Product illustration: the figure around it carries the description.
+ * With `play`, the messages appear one by one when the chat scrolls into view (see ChatPlayer).
+ */
+export function ChatThread({
+  items,
+  className,
+  play,
+}: {
+  items: ChatItem[];
+  className?: string;
+  play?: boolean;
+}) {
+  const list = cn('flex flex-col gap-1.5 text-[12.5px] leading-[1.4]', className);
+  const bubbles = items.map((it, i) => {
+    const node = renderItem(it, i);
+    return play ? (
+      <ChatStep key={i} index={i} side={sideOf(it)}>
+        {node}
+      </ChatStep>
+    ) : (
+      node
+    );
+  });
+  return play ? (
+    <ChatPlayer sides={items.map(sideOf)} className={list}>
+      {bubbles}
+    </ChatPlayer>
+  ) : (
+    <div className={list}>{bubbles}</div>
+  );
+}
+
+function renderItem(it: ChatItem, i: number) {
+  if (it.type === 'day')
+    return (
+      <span
+        key={i}
+        className="self-center rounded-[7px] bg-white px-2.5 py-[3px] text-[10.5px] text-muted"
+      >
+        {it.text}
+      </span>
+    );
+  if (it.type === 'in' || it.type === 'out')
+    return (
+      <div
+        key={i}
+        className={cn('max-w-[82%] px-2.5 pt-[7px] pb-[5px]', it.type === 'in' ? inB : outB)}
+      >
+        {it.text}
+        <Time>{it.time}</Time>
+      </div>
+    );
+  if (it.type === 'quote')
+    return (
+      <div key={i} className={cn('w-[82%] overflow-hidden', outB)}>
+        <div className="flex flex-col gap-[3px] px-2.5 pt-2 pb-1">
+          <strong>{it.title}</strong>
+          <span>
+            {it.pre}
+            <strong>{it.amount}</strong>
+            {it.post}
+          </span>
+          <Time>{it.time}</Time>
+        </div>
+        <div className="border-t border-[rgba(18,26,22,0.08)] p-2 text-center font-semibold text-olive">
+          {it.cta}
+        </div>
+      </div>
+    );
+  if (it.type === 'accepted')
+    return (
+      <div key={i} className={cn('w-[82%] px-2.5 pt-[7px] pb-[5px]', outB)}>
+        <strong className="text-olive">{it.title}</strong>
+        <span className="block">{it.text}</span>
+        <Time>{it.time}</Time>
+      </div>
+    );
+  if (it.type !== 'doc') return null;
   return (
-    <div className={cn('flex flex-col gap-1.5 text-[12.5px] leading-[1.4]', className)}>
-      {items.map((it, i) => {
-        if (it.type === 'day')
-          return (
-            <span
-              key={i}
-              className="self-center rounded-[7px] bg-white px-2.5 py-[3px] text-[10.5px] text-muted"
-            >
-              {it.text}
-            </span>
-          );
-        if (it.type === 'in' || it.type === 'out')
-          return (
-            <div
-              key={i}
-              className={cn('max-w-[82%] px-2.5 pt-[7px] pb-[5px]', it.type === 'in' ? inB : outB)}
-            >
-              {it.text}
-              <Time>{it.time}</Time>
-            </div>
-          );
-        if (it.type === 'quote')
-          return (
-            <div key={i} className={cn('w-[82%] overflow-hidden', outB)}>
-              <div className="flex flex-col gap-[3px] px-2.5 pt-2 pb-1">
-                <strong>{it.title}</strong>
-                <span>
-                  {it.pre}
-                  <strong>{it.amount}</strong>
-                  {it.post}
-                </span>
-                <Time>{it.time}</Time>
-              </div>
-              <div className="border-t border-[rgba(18,26,22,0.08)] p-2 text-center font-semibold text-olive">
-                {it.cta}
-              </div>
-            </div>
-          );
-        if (it.type === 'accepted')
-          return (
-            <div key={i} className={cn('w-[82%] px-2.5 pt-[7px] pb-[5px]', outB)}>
-              <strong className="text-olive">{it.title}</strong>
-              <span className="block">{it.text}</span>
-              <Time>{it.time}</Time>
-            </div>
-          );
-        if (it.type !== 'doc') return null;
-        return (
-          <div key={i} className={cn('max-w-[84%] px-2.5 pt-[7px] pb-[5px]', outB)}>
-            <span className="-mx-1 -mt-0.5 mb-1.5 block overflow-hidden rounded-[7px] border border-[#e3e7e0] bg-[#f4f6f2]">
-              <span className="block px-2.5 py-2">
-                <span className="block font-mono text-[9.5px] font-medium text-olive">
-                  {it.kind}
-                </span>
-                <strong className="block text-[12.5px]">{it.title}</strong>
-                <span className="block text-[11px] text-muted">{it.sub}</span>
-              </span>
-              <span className="block border-t border-[#e3e7e0] bg-white p-[7px] text-center text-xs font-semibold text-[#026c9c]">
-                {it.cta}
-              </span>
-            </span>
-            {it.text}
-            <Time>{it.time}</Time>
-          </div>
-        );
-      })}
+    <div key={i} className={cn('max-w-[84%] px-2.5 pt-[7px] pb-[5px]', outB)}>
+      <span className="-mx-1 -mt-0.5 mb-1.5 block overflow-hidden rounded-[7px] border border-[#e3e7e0] bg-[#f4f6f2]">
+        <span className="block px-2.5 py-2">
+          <span className="block font-mono text-[9.5px] font-medium text-olive">{it.kind}</span>
+          <strong className="block text-[12.5px]">{it.title}</strong>
+          <span className="block text-[11px] text-muted">{it.sub}</span>
+        </span>
+        <span className="block border-t border-[#e3e7e0] bg-white p-[7px] text-center text-xs font-semibold text-[#026c9c]">
+          {it.cta}
+        </span>
+      </span>
+      {it.text}
+      <Time>{it.time}</Time>
     </div>
   );
 }

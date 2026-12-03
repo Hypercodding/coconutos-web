@@ -1192,7 +1192,8 @@
       ],
       "reviewTitle": "Homepage designs, round 2",
       "reviewSub": "Website redesign · 4 screens",
-      "review": "Review"
+      "review": "Review",
+      "approvals": "{n, plural, =0 {All approved} one {# approval} other {# approvals}}"
     },
     "sign": {
       "eyebrow": "SIGNING IN",

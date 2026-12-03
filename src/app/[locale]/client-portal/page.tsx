@@ -10,6 +10,7 @@ import { Button } from '@/components/ui/Button';
 import { CheckList } from '@/components/ui/CheckList';
 import { Container } from '@/components/ui/Container';
 import { Icon } from '@/components/ui/Icon';
+import { Reveal } from '@/components/ui/Reveal';
 import { Section } from '@/components/ui/Section';
 import { PortalMock, type PortalTile } from '@/components/mock/PortalMock';
 
@@ -35,16 +36,19 @@ export default async function PortalPage({ params }: LocaleParams) {
       </PageHero>
       <section aria-label={t('mock.label')} className="pt-10 pb-2 lg:pt-16 lg:pb-4">
         <Container>
-          <PortalMock
-            url={t('mock.url')}
-            studio={t('mock.studio')}
-            forLine={t('mock.for')}
-            greeting={t('mock.greeting')}
-            tiles={t.raw('mock.tiles') as PortalTile[]}
-            reviewTitle={t('mock.reviewTitle')}
-            reviewSub={t('mock.reviewSub')}
-            review={t('mock.review')}
-          />
+          <Reveal delay={0.1}>
+            <PortalMock
+              url={t('mock.url')}
+              studio={t('mock.studio')}
+              forLine={t('mock.for')}
+              greeting={t('mock.greeting')}
+              tiles={t.raw('mock.tiles') as PortalTile[]}
+              reviewTitle={t('mock.reviewTitle')}
+              reviewSub={t('mock.reviewSub')}
+              review={t('mock.review')}
+              approvals={[0, 1, 2].map((n) => t('mock.approvals', { n }))}
+            />
+          </Reveal>
         </Container>
       </section>
       <Section

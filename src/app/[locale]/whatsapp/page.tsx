@@ -53,7 +53,7 @@ export default async function WhatsAppPage({ params }: LocaleParams) {
                   initials="NR"
                   time={t('mock.time')}
                 >
-                  <ChatThread items={t.raw('mock.chat') as ChatItem[]} />
+                  <ChatThread items={t.raw('mock.chat') as ChatItem[]} play />
                 </PhoneFrame>
               </div>
             </div>

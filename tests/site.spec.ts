@@ -361,6 +361,12 @@ test.describe('home lifecycle scroll story', () => {
     expect(seen.size).toBeGreaterThanOrEqual(5);
     await page.getByRole('tab', { name: /Invoice/ }).click();
     await expect.poll(active).toContain('Invoice');
+    // Long jumps land on the clicked stage (a native smooth scroll used to stop a stage short).
+    await page.evaluate((y) => window.scrollTo({ top: y, behavior: 'instant' }), track.top - 96 + 10);
+    await page.getByRole('tab', { name: /Support/ }).click();
+    await expect.poll(active, { timeout: 3000 }).toContain('Support');
+    await page.getByRole('tab', { name: /Lead/ }).click();
+    await expect.poll(active, { timeout: 3000 }).toContain('Lead');
   });
 
   test('reduced motion keeps plain tabs, no pinning', async ({ page }) => {

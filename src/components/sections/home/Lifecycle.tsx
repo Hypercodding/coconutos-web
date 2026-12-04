@@ -3,6 +3,8 @@
 import * as Tabs from '@radix-ui/react-tabs';
 import {
   LazyMotion,
+  animate,
+  type AnimationPlaybackControls,
   m,
   useMotionValue,
   useMotionValueEvent,
@@ -35,6 +37,9 @@ function useMedia(query: string) {
 const PIN_TOP = 96;
 /** Scroll distance per stage while pinned, in viewport heights. */
 const PER_STAGE_VH = 28;
+// The glass bubble springs to the new step with a small overshoot; the colour under it trails a beat behind.
+const GLASS_SPRING = { type: 'spring', stiffness: 420, damping: 30, mass: 0.9 } as const;
+const GLOW_SPRING = { type: 'spring', stiffness: 160, damping: 22, mass: 1 } as const;
 
 /**
  * Desktop scroll story. The section is a tall track; the list and screen stick under the header
@@ -70,13 +75,32 @@ function usePinnedProgress(enabled: boolean, count: number) {
     const { top, span } = geo.current;
     progress.set(Math.min(1, Math.max(0, (y - top) / span)));
   });
+  // Our own tween with instant steps, not behavior:'smooth' (the page sets scroll-behavior:smooth):
+  // Motion briefly restores scrollY while it measures height animations, and under smooth scrolling
+  // that restore cancels a native smooth scroll part-way, so a click landed a stage short.
+  const tween = useRef<AnimationPlaybackControls | null>(null);
   const scrollToStage = useCallback(
     (i: number) => {
+      measure();
       const { top, span } = geo.current;
-      window.scrollTo({ top: top + ((i + 0.5) / count) * span, behavior: 'smooth' });
+      const to = top + ((i + 0.5) / count) * span;
+      tween.current?.stop();
+      const stop = () => tween.current?.stop();
+      window.addEventListener('wheel', stop, { once: true, passive: true });
+      window.addEventListener('touchstart', stop, { once: true, passive: true });
+      tween.current = animate(window.scrollY, to, {
+        duration: Math.min(0.9, 0.35 + Math.abs(to - window.scrollY) / 2400),
+        ease: [0.22, 1, 0.36, 1],
+        onUpdate: (y) => window.scrollTo({ top: y, behavior: 'instant' }),
+        onComplete: () => {
+          window.removeEventListener('wheel', stop);
+          window.removeEventListener('touchstart', stop);
+        },
+      });
     },
-    [count],
+    [count, measure],
   );
+  useEffect(() => () => tween.current?.stop(), []);
   return { track, progress, scrollToStage };
 }
 
@@ -200,6 +224,14 @@ export function Lifecycle({
   const list = (
     <Tabs.List
       ref={strip.ref}
+      // Chrome flags a clicked tab as :focus-visible here, so remember how the list was last used
+      // and only show the focus ring for the keyboard.
+      onPointerDown={(e) => {
+        e.currentTarget.dataset.pointer = '';
+      }}
+      onKeyDown={(e) => {
+        delete e.currentTarget.dataset.pointer;
+      }}
       aria-label={label}
       style={desk ? undefined : fadeMask(strip.edges)}
       className="no-scrollbar relative -mx-5 flex snap-x snap-mandatory scroll-px-5 gap-2 overflow-x-auto overscroll-x-contain px-5 py-1 [--fade-to:right] md:-mx-8 md:scroll-px-8 md:px-8 lg:mx-0 lg:snap-none lg:flex-col lg:gap-0 lg:overflow-visible lg:border-t lg:border-line lg:p-0 lg:ps-4 [&:dir(rtl)]:[--fade-to:left]"
@@ -227,15 +259,16 @@ export function Lifecycle({
             'data-[state=active]:border-ink data-[state=active]:text-white',
             'lg:grid lg:w-full lg:grid-cols-[36px_minmax(0,1fr)] lg:items-start lg:gap-1.5 lg:rounded-none lg:border-0 lg:border-b lg:border-line lg:bg-transparent lg:px-3 lg:py-4 lg:text-start lg:whitespace-normal',
             'lg:hover:bg-sand-2/60 lg:data-[state=active]:border-transparent lg:data-[state=active]:text-ink lg:data-[state=active]:hover:bg-transparent',
-            'lg:focus-visible:outline-2 lg:focus-visible:-outline-offset-2',
+            // the ring sits on the glass bubble instead (rounded), see the indicator below
+            'lg:focus-visible:outline-none',
           )}
         >
           {value === s.key && desk ? (
             <m.span
               aria-hidden="true"
               layoutId="life-glow"
-              className="life-glow absolute inset-1 -z-20 rounded-2xl"
-              transition={{ duration: pin ? 0.4 : 0.25, ease: EASE_OUT }}
+              className="life-glow absolute inset-1 -z-20 rounded-[22px]"
+              transition={reduce ? { duration: 0 } : GLOW_SPRING}
             />
           ) : null}
           {value === s.key ? (
@@ -243,8 +276,11 @@ export function Lifecycle({
               aria-hidden="true"
               layoutId="life-tab"
               key={desk ? 'desk' : 'strip'}
-              className="absolute -inset-px -z-10 rounded-full bg-ink lg:glass lg:inset-1 lg:rounded-2xl"
-              transition={{ duration: pin ? 0.4 : 0.25, ease: EASE_OUT }}
+              className="absolute -inset-px -z-10 rounded-full bg-ink lg:glass lg:inset-1 lg:rounded-[22px] lg:group-focus-visible:outline-2 lg:group-focus-visible:outline-offset-2 lg:group-focus-visible:outline-ink lg:in-data-pointer:outline-none!"
+              style={desk ? { borderRadius: 22 } : undefined}
+              transition={
+                desk && !reduce ? GLASS_SPRING : { duration: pin ? 0.4 : 0.25, ease: EASE_OUT }
+              }
             />
           ) : null}
           <span

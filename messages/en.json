@@ -1565,6 +1565,7 @@
   "Legal": {
     "draft": "Draft – pending legal review",
     "draftNote": "This is a plain-language draft for the private beta. It has not been reviewed by a lawyer yet, and it may change before public launch.",
+    "englishPrevails": "This is a translation. If it differs from the English version, the English version applies.",
     "updated": "Last updated 3 December 2026",
     "contents": "On this page",
     "todo": "To do",

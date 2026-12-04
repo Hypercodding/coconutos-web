@@ -1,5 +1,5 @@
 import { Fragment, type ReactNode } from 'react';
-import { getTranslations } from 'next-intl/server';
+import { getLocale, getTranslations } from 'next-intl/server';
 import { Container } from '@/components/ui/Container';
 import { Heading } from '@/components/ui/Heading';
 import { Lead } from '@/components/ui/Lead';
@@ -27,7 +27,8 @@ function withMail(text: string): ReactNode {
 
 /** Privacy and Terms: a draft banner, then numbered-free sections of short paragraphs and lists. */
 export async function LegalPage({ doc }: { doc: 'privacy' | 'terms' }) {
-  const t = await getTranslations({ locale: 'en', namespace: 'Legal' });
+  const locale = await getLocale();
+  const t = await getTranslations({ locale, namespace: 'Legal' });
   const sections = t.raw(`${doc}.sections`) as LegalSection[];
   return (
     <>
@@ -40,6 +41,7 @@ export async function LegalPage({ doc }: { doc: 'privacy' | 'terms' }) {
           >
             <strong className="font-semibold">{t('draft')}</strong>
             <span className="text-sm">{t('draftNote')}</span>
+            {locale !== 'en' ? <span className="text-sm">{t('englishPrevails')}</span> : null}
           </p>
           <Heading as="h1" id="h1">
             {t(`${doc}.h1`)}

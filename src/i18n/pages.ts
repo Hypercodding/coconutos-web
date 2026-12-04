@@ -7,17 +7,20 @@ import { locales } from './routing';
  * Untranslated page/locale pairs render English content with lang="en", are noindex,
  * and are left out of the sitemap and of hreflang alternates.
  */
+/** Every page is translated into every site language. */
+const ALL = locales;
+
 export const pages = {
-  home: { path: '/', translated: ['en'] },
-  how: { path: '/how-it-works', translated: ['en'] },
-  whatsapp: { path: '/whatsapp', translated: ['en'] },
-  portal: { path: '/client-portal', translated: ['en'] },
-  pricing: { path: '/pricing', translated: ['en', 'ar', 'es'] },
-  security: { path: '/security', translated: ['en'] },
-  partners: { path: '/design-partners', translated: ['en'] },
-  contact: { path: '/contact', translated: ['en'] },
-  a11y: { path: '/accessibility', translated: ['en'] },
-  blog: { path: '/blog', translated: ['en'] },
+  home: { path: '/', translated: ALL },
+  how: { path: '/how-it-works', translated: ALL },
+  whatsapp: { path: '/whatsapp', translated: ALL },
+  portal: { path: '/client-portal', translated: ALL },
+  pricing: { path: '/pricing', translated: ALL },
+  security: { path: '/security', translated: ALL },
+  partners: { path: '/design-partners', translated: ALL },
+  contact: { path: '/contact', translated: ALL },
+  a11y: { path: '/accessibility', translated: ALL },
+  blog: { path: '/blog', translated: ALL },
 } as const satisfies Record<string, { path: string; translated: readonly Locale[] }>;
 
 export type PageKey = keyof typeof pages;

@@ -51,11 +51,12 @@ for (const locale of LOCALES) {
   });
 }
 
-test('untranslated Arabic page marks its English body and is noindex', async ({ page }) => {
+test('Arabic security page is translated, indexable and has all hreflang alternates', async ({ page }) => {
   await page.goto('/ar/security');
-  await expect(page.locator('main#main')).toHaveAttribute('lang', 'en');
-  await expect(page.locator('main#main')).toHaveAttribute('dir', 'ltr');
-  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
+  await expect(page.locator('main#main')).not.toHaveAttribute('lang', /.+/);
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /^index/);
+  for (const l of ['en', 'ur', 'es', 'fr'])
+    await expect(page.locator(`link[rel="alternate"][hreflang="${l}"]`)).toHaveCount(1);
 });
 
 test('translated Arabic pricing is indexable with hreflang alternates', async ({ page }) => {
@@ -171,36 +172,38 @@ test('portal mock reads "2 approvals" with a space', async ({ page }) => {
   expect((await count.innerText()).replace(/\s+/g, ' ').trim()).toBe('2 approvals');
 });
 
-test.describe('language menus offer only translated pages', () => {
-  test('desktop menu on an English-only page lists English (and the current language)', async ({
-    page,
-  }) => {
-    await page.goto('/ar/security');
-    await page.getByRole('button', { name: /AR/ }).click();
-    const menu = page.getByRole('menu');
-    await expect(menu.getByRole('menuitem')).toHaveCount(2);
-    await expect(menu.getByRole('menuitem', { name: 'English' })).toBeVisible();
-    await expect(menu.getByRole('menuitem', { name: 'Français' })).toHaveCount(0);
-  });
-
-  test('pricing offers its translations only', async ({ page }) => {
-    await page.goto('/pricing');
+test.describe('every page is translated', () => {
+  test('language menus offer all five languages', async ({ page }) => {
+    await page.goto('/security');
     await page.getByRole('button', { name: /^EN/ }).click();
     const names = await page.getByRole('menu').getByRole('menuitem').allInnerTexts();
-    expect(names.map((n) => n.trim())).toEqual(['English', 'العربية', 'Español']);
+    expect(names.map((n) => n.trim())).toEqual(['English', 'العربية', 'اردو', 'Español', 'Français']);
     const footer = page.locator('footer').getByRole('list', { name: 'Language' });
-    await expect(footer.getByRole('link')).toHaveCount(3);
+    await expect(footer.getByRole('link')).toHaveCount(5);
   });
 
-  test('an untranslated locale URL shows the English body with a note', async ({ page }) => {
-    await page.goto('/ar/how-it-works');
-    const main = page.locator('main#main');
-    await expect(main).toHaveAttribute('lang', 'en');
-    await expect(main).toHaveAttribute('dir', 'ltr');
-    const note = page.locator('[data-english-note]');
-    await expect(note).toBeVisible();
-    await expect(note).toHaveAttribute('lang', 'ar');
-    await expect(note).toHaveText('هذه الصفحة متاحة بالإنجليزية حاليًا.');
+  for (const [loc, dir] of [
+    ['ar', 'rtl'],
+    ['ur', 'rtl'],
+    ['es', 'ltr'],
+    ['fr', 'ltr'],
+  ] as const) {
+    test(`/${loc}/how-it-works renders its own language, no English note`, async ({ page }) => {
+      await page.goto(`/${loc}/how-it-works`);
+      await expect(page.locator('html')).toHaveAttribute('lang', loc);
+      await expect(page.locator('html')).toHaveAttribute('dir', dir);
+      await expect(page.locator('[data-english-note]')).toHaveCount(0);
+      const h1 = await page.locator('h1').first().innerText();
+      await page.goto('/how-it-works');
+      expect(h1).not.toBe(await page.locator('h1').first().innerText());
+    });
+  }
+
+  test('translated legal pages say the English version applies', async ({ page }) => {
+    await page.goto('/ur/privacy');
+    await expect(page.locator('[data-legal-draft]')).toContainText('انگریزی ورژن لاگو ہوگا');
+    await page.goto('/privacy');
+    await expect(page.locator('[data-legal-draft]')).not.toContainText('translation');
   });
 });
 

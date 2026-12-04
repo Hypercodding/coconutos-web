@@ -6,23 +6,23 @@
     "productPages": "Pages produit",
     "pricing": "Tarifs",
     "security": "Sécurité",
-    "partners": "Partenaires de conception",
+    "partners": "Partenaires",
     "contact": "Contact",
-    "signin": "Se connecter",
-    "start": "Commencer gratuitement",
-    "how": "Comment ça marche",
-    "howD": "Du premier contact à la facture payée, étape par étape.",
+    "signin": "Connexion",
+    "start": "Essai gratuit",
+    "how": "Fonctionnement",
+    "howD": "Du prospect à la facture payée, étape par étape.",
     "wa": "WhatsApp",
     "waD": "Envoyez devis, factures et nouvelles là où vos clients répondent déjà.",
     "portal": "Portail client",
-    "portalD": "Un lien par client : validations, fichiers et factures, sans mot de passe.",
+    "portalD": "Un lien par client. Validations, fichiers et factures, sans mot de passe.",
     "openMenu": "Ouvrir le menu",
     "closeMenu": "Fermer le menu",
     "language": "Langue",
     "blog": "Blog",
     "mainNav": "Principale",
     "languageSoon": "D’autres langues arrivent bientôt pour cette page.",
-    "englishOnly": "Pour l’instant, cette page est en anglais."
+    "englishOnly": "Cette page est pour l’instant en anglais."
   },
   "Footer": {
     "lead": "Conçu par l’équipe de Coconut Studio, qui gère son propre travail client sur CoconutOS. Bêta privée de février à mars 2027, lancement public en avril 2027.",
@@ -43,20 +43,20 @@
     "getting": "Bien démarrer",
     "excel": "Importer depuis Excel",
     "terms": "Conditions",
-    "status": "État du système",
+    "status": "État du service",
     "close": "Commencez avec votre prochain client.",
     "legal": "Mentions légales",
     "blog": "Blog",
     "cookieSettings": "Paramètres des cookies",
     "contact": "Contact",
     "product": "Produit",
-    "how": "Comment ça marche",
+    "how": "Fonctionnement",
     "wa": "WhatsApp",
     "portal": "Portail client",
     "pricing": "Tarifs",
     "partners": "Partenaires de conception",
     "security": "Sécurité",
-    "start": "Commencer gratuitement",
+    "start": "Essai gratuit",
     "home": "Accueil CoconutOS",
     "language": "Langue",
     "footerLabel": "Pied de page"
@@ -70,17 +70,17 @@
   },
   "Consent": {
     "title": "Cookies sur coconutos.com",
-    "body": "Nous utilisons des cookies de mesure d’audience pour savoir quelles pages sont utiles, uniquement si vous l’acceptez. Le site fonctionne de la même façon dans les deux cas.",
+    "body": "Nous utilisons des cookies de mesure d’audience pour voir quelles pages sont utiles, uniquement si vous l’acceptez. Le site fonctionne de la même façon dans les deux cas.",
     "accept": "Tout accepter",
     "reject": "Tout refuser",
     "settings": "Paramètres",
-    "save": "Enregistrer mes choix",
+    "save": "Enregistrer",
     "necessary": "Nécessaires",
-    "necessaryD": "Assurent le fonctionnement du site et mémorisent ce choix. Toujours actifs.",
+    "necessaryD": "Font fonctionner le site et mémorisent ce choix. Toujours actifs.",
     "analytics": "Mesure d’audience",
     "analyticsD": "Google Analytics compte les visites et les pages, sans publicité.",
     "ads": "Publicité",
-    "adsD": "Permet aux plateformes publicitaires de mesurer nos campagnes. Désactivé sauf si vous l’activez.",
+    "adsD": "Permet aux régies publicitaires de mesurer nos campagnes. Désactivé sauf si vous l’activez.",
     "alwaysOn": "Toujours actifs",
     "close": "Fermer",
     "privacy": "Politique de confidentialité"
@@ -88,7 +88,1665 @@
   "NotFound": {
     "title": "Page introuvable",
     "h1": "Cette page n’existe pas.",
-    "lead": "Le lien est peut-être ancien, ou l’adresse contient une faute. Essayez plutôt l’une de ces pages.",
+    "lead": "Le lien est peut-être ancien, ou l’adresse contient une faute de frappe. Essayez plutôt l’une de ces pages.",
     "home": "Aller à l’accueil"
+  },
+  "Site": {
+    "name": "CoconutOS",
+    "tagline": "Le travail client, du premier message au dernier paiement.",
+    "description": "CoconutOS réunit prospects, devis, contrats, projets et factures au même endroit, et les envoie à vos clients sous forme de liens WhatsApp en un geste. Vos clients n’ont jamais besoin de compte.",
+    "founders": [
+      {
+        "name": "Tahir Bhatti",
+        "initials": "TB",
+        "role": "Fondateur et PDG"
+      },
+      {
+        "name": "Muhammad Hammad",
+        "initials": "MH",
+        "role": "Cofondateur et CTO"
+      },
+      {
+        "name": "Khaleeq Marth",
+        "initials": "KM",
+        "role": "Cofondateur"
+      }
+    ],
+    "breadcrumbHome": "Accueil",
+    "skipLabel": "Aller au contenu principal",
+    "productScreenNote": "Données d’exemple de Coconut Studio, qui gère son propre travail client sur CoconutOS."
+  },
+  "Home": {
+    "meta": {
+      "title": "CoconutOS : envoyez le devis sur WhatsApp, soyez payé à temps",
+      "description": "CoconutOS réunit prospects, devis, contrats, projets et factures au même endroit, et les envoie à vos clients sous forme de liens WhatsApp en un geste. Vos clients n’ont jamais besoin de compte."
+    },
+    "hero": {
+      "audience": "Pour les agences, studios et cabinets de conseil de 2 à 50 personnes",
+      "h1a": "Envoyez le devis sur WhatsApp.",
+      "h1b": "Soyez payé à temps.",
+      "lead": "CoconutOS réunit prospects, devis, contrats, projets et factures au même endroit, et les envoie à vos clients sous forme de liens WhatsApp en un geste. Vos clients n’ont jamais besoin de compte.",
+      "start": "Essai gratuit",
+      "chat": "Écrivez-nous sur WhatsApp",
+      "note": "Essai Pro de 14 jours, sans carte bancaire",
+      "leadShort": "Chaque devis et chaque facture part sous forme de lien WhatsApp, ouvert en un geste. Vos clients n’ont jamais besoin de compte."
+    },
+    "moments": {
+      "label": "Une affaire, trois moments",
+      "sample": "Données d’exemple de Coconut Studio, qui gère son propre travail client sur CoconutOS.",
+      "m1": {
+        "meta": "1 · Du lundi au mercredi",
+        "title": "La demande et le devis, dans WhatsApp",
+        "phoneLabel": "Conversation WhatsApp entre Faisal Qureshi de Margalla Properties et Ayesha de Coconut Studio : une demande, un devis envoyé sous forme de lien, puis le devis accepté.",
+        "contact": "Faisal Qureshi",
+        "company": "Margalla Properties",
+        "time": "9:41",
+        "message": "Message",
+        "chat": [
+          {
+            "type": "day",
+            "text": "Lundi"
+          },
+          {
+            "type": "in",
+            "text": "Bonjour. Pouvez-vous refaire le site de notre agence immobilière ? Environ 140 annonces.",
+            "time": "10:12"
+          },
+          {
+            "type": "out",
+            "text": "Bonjour Faisal, c’est Ayesha. Pourrions-nous en parler 20 minutes demain à 15 h ?",
+            "time": "10:20 ✓✓"
+          },
+          {
+            "type": "day",
+            "text": "Mercredi"
+          },
+          {
+            "type": "quote",
+            "title": "Votre devis est prêt",
+            "pre": "Refonte du site web, version 2 : ",
+            "amount": "PKR 2,146,000",
+            "post": " TVA comprise. Valable jusqu’au 15 déc.",
+            "time": "17:05 ✓✓",
+            "cta": "Voir le devis"
+          },
+          {
+            "type": "day",
+            "text": "Jeudi"
+          },
+          {
+            "type": "in",
+            "text": "C’est bon pour l’équipe. J’accepte maintenant.",
+            "time": "10:42"
+          },
+          {
+            "type": "accepted",
+            "title": "Devis accepté, merci",
+            "text": "Facture d’acompte INV-0161 : PKR 858,400.",
+            "time": "10:44 ✓✓"
+          }
+        ]
+      },
+      "m2": {
+        "meta": "2 · Jeudi 10:44",
+        "title": "Accepté sur son téléphone, sans compte",
+        "docLabel": "Devis Q-0087",
+        "studio": "Coconut Studio",
+        "quoteNo": "Devis Q-0087 · v2",
+        "valid": "valable jusqu’au 15 déc. 2026",
+        "forA": "Pour Margalla Properties (Pvt) Ltd",
+        "forB": "À l’att. de Faisal Qureshi, directeur",
+        "lines": [
+          {
+            "n": "Recherche UX et arborescence",
+            "a": "250,000"
+          },
+          {
+            "n": "Design UI, 12 modèles de page",
+            "a": "420,000"
+          },
+          {
+            "n": "Développement Next.js et éditeur",
+            "a": "900,000"
+          },
+          {
+            "n": "Moteur de recherche",
+            "a": "130,000"
+          },
+          {
+            "n": "Migration des contenus",
+            "a": "150,000"
+          }
+        ],
+        "tax": "TVA 16 %",
+        "taxAmt": "296,000",
+        "total": "Total",
+        "totalAmt": "PKR 2,146,000",
+        "schedule": "Acompte de 40 % à l’acceptation · 30 % après le design · 30 % au lancement",
+        "accepted": "Accepté · jeu. 10:44",
+        "acceptedBy": "Faisal Qureshi, directeur · confirmé par un code envoyé sur son WhatsApp",
+        "mobileHead": "Devis Q-0087 · v2 · Margalla Properties",
+        "mobileBy": "Faisal Qureshi, confirmé par un code WhatsApp",
+        "sentState": "Envoyé sur WhatsApp · mer. 17:05",
+        "viewedA": "Consulté 3 fois",
+        "viewedB": " · dern. jeu. 10:41",
+        "more": "2 lignes de plus",
+        "moreAmt": "280,000"
+      },
+      "m3": {
+        "meta": "3 · Vendredi 09:20",
+        "title": "Acompte payé, rapproché tout seul",
+        "docLabel": "Facture INV-0161",
+        "kind": "Facture avec TVA",
+        "no": "INV-0161 · NTN 1234567-8",
+        "paid": "Payée",
+        "billA": "Facturé à Margalla Properties (Pvt) Ltd",
+        "billB": "Acompte du devis Q-0087 · contrat C-0036",
+        "line": "Acompte, 40 % de PKR 1,850,000",
+        "lineAmt": "740,000",
+        "tax": "TVA 16 %",
+        "taxAmt": "118,400",
+        "total": "Total",
+        "totalAmt": "PKR 858,400",
+        "howPay": "Comment payer",
+        "payWays": "Carte · virement · applis de paiement locales",
+        "rcptHead": "Virement reçu",
+        "rcptTime": "VEN. 09:20",
+        "rcptAmt": "PKR 858,400",
+        "rcptFrom": "De Margalla Properties à Coconut Studio",
+        "matched": "Rapproché de INV-0161 · relances arrêtées",
+        "due": "Échéance 18 déc."
+      },
+      "carousel": {
+        "label": "Le devis et le paiement",
+        "prev": "Précédent",
+        "next": "Suivant"
+      }
+    },
+    "life": {
+      "h2": "Chaque client, du premier message au dernier paiement, dans une seule fiche.",
+      "lead": "Plus de copier-coller entre WhatsApp, Excel et Word. Chaque étape part de la précédente : rien n’est saisi deux fois, rien ne se perd.",
+      "tabsLabel": "Étapes",
+      "stages": [
+        {
+          "key": "lead",
+          "n": "01",
+          "t": "Prospect",
+          "d": "Un message WhatsApp ou un formulaire du site devient un prospect tout seul, avec les détails préremplis pour que vous les vérifiiez.",
+          "note": "Le premier message de Faisal, lundi, est devenu le prospect L-0418 en quelques secondes."
+        },
+        {
+          "key": "quote",
+          "n": "02",
+          "t": "Devis",
+          "d": "Chiffrez à partir de votre propre catalogue, ajoutez des options, la TVA se calcule seule. Envoyez-le sous forme de lien et voyez chaque ouverture.",
+          "note": "La version 2 a ajouté la migration des contenus après une demande de Faisal sur WhatsApp."
+        },
+        {
+          "key": "contract",
+          "n": "03",
+          "t": "Contrat",
+          "d": "Rédigé à partir du devis accepté, avec votre propre modèle. Le client signe sur son téléphone avec un code.",
+          "note": "Faisal a signé 8 minutes après avoir accepté. Ayesha contresigne depuis Aujourd’hui."
+        },
+        {
+          "key": "project",
+          "n": "04",
+          "t": "Projet",
+          "d": "Les jalons et les tâches viennent du devis. Le client valide les maquettes dans son portail.",
+          "note": "Sept des douze maquettes de page sont déjà validées."
+        },
+        {
+          "key": "invoice",
+          "n": "05",
+          "t": "Facture et paiement",
+          "d": "Les factures suivent l’échéancier, avec des relances courtoises qui s’arrêtent dès que le client paie.",
+          "note": "L’acompte de 40 % est arrivé le lendemain matin et s’est rapproché tout seul."
+        },
+        {
+          "key": "support",
+          "n": "06",
+          "t": "Support",
+          "d": "Les demandes arrivent par le portail ou WhatsApp, avec un délai de réponse cible qui respecte vos horaires de travail.",
+          "note": "Une page en ourdou en plus est devenue une demande de modification payante, pas du travail gratuit."
+        }
+      ]
+    },
+    "pricing": {
+      "h2": "Par personne de votre équipe. Vos clients ne paient jamais.",
+      "currency": "Devise",
+      "trial": "Essai de 14 jours",
+      "free": "gratuit pour toujours",
+      "per": "par personne / mois",
+      "compare": "Comparer les fonctionnalités"
+    },
+    "closing": "Commencez avec votre prochain client.",
+    "closingLead": "Conçu par l’équipe de Coconut Studio, qui gère son propre travail client sur CoconutOS. Bêta privée de février à mars 2027, lancement public en avril 2027.",
+    "more": {
+      "h2": "Tout le reste pour gérer votre travail client.",
+      "lead": "Chaque module partage la même fiche client.",
+      "items": [
+        {
+          "key": "quote",
+          "title": "Devis et contrats",
+          "line": "Chiffrez depuis votre catalogue, envoyez un lien, faites accepter et signer sur téléphone.",
+          "href": "/how-it-works#step-quote",
+          "icon": "quote"
+        },
+        {
+          "key": "whatsapp",
+          "title": "WhatsApp",
+          "line": "Envoyez depuis votre propre numéro professionnel, dans la langue de votre client.",
+          "href": "/whatsapp",
+          "icon": "whatsapp"
+        },
+        {
+          "key": "portal",
+          "title": "Portail client",
+          "line": "Un lien par client pour les validations, fichiers, factures et demandes.",
+          "href": "/client-portal",
+          "icon": "portal"
+        },
+        {
+          "key": "projects",
+          "title": "Projets et tâches",
+          "line": "Les jalons et les tâches viennent directement du devis accepté.",
+          "href": "/how-it-works#step-project",
+          "icon": "projects"
+        },
+        {
+          "key": "invoices",
+          "title": "Factures et relances",
+          "line": "Les factures suivent l’échéancier et se relancent toutes seules, poliment.",
+          "href": "/how-it-works#step-invoice",
+          "icon": "invoices"
+        },
+        {
+          "key": "security",
+          "title": "Sécurité et IA",
+          "line": "Espaces de travail cloisonnés et chiffrés. L’IA rédige ; c’est toujours une personne qui appuie sur Envoyer.",
+          "href": "/security",
+          "icon": "security"
+        }
+      ]
+    }
+  },
+  "Stage": {
+    "crumbBase": "coconutstudio.coconutos.com / ",
+    "crumbs": {
+      "lead": "Prospects / L-0418 Faisal Qureshi",
+      "quote": "Affaires / Margalla Properties / Q-0087",
+      "contract": "Affaires / Margalla Properties / C-0036",
+      "project": "Projets / P-0058 Site Margalla Properties",
+      "invoice": "Factures / INV-0161",
+      "support": "Tickets / T-0318"
+    },
+    "screenLabel": "Exemple d’écran CoconutOS : {stage}",
+    "lead": {
+      "name": "Faisal Qureshi",
+      "role": "Directeur · Margalla Properties",
+      "msg": "Bonjour. Pouvez-vous refaire le site de notre agence immobilière ? Environ 140 annonces.",
+      "msgMeta": "WhatsApp · lun. 10:12",
+      "auto": "Devenu le prospect L-0418 automatiquement · première réponse en 8 min",
+      "filled": "Rempli depuis le message · à vérifier",
+      "fields": [
+        {
+          "k": "Besoin",
+          "v": "Refonte du site"
+        },
+        {
+          "k": "Taille",
+          "v": "Environ 140 annonces"
+        },
+        {
+          "k": "Budget",
+          "v": "Non précisé"
+        },
+        {
+          "k": "Suivi par",
+          "v": "Ayesha Khan"
+        }
+      ],
+      "convert": "Convertir en affaire"
+    },
+    "quote": {
+      "title": "Refonte du site · version 2",
+      "sub": "Q-0087 · Margalla Properties · valable jusqu’au 15 déc.",
+      "viewed": "Consulté 3 fois",
+      "lines": [
+        {
+          "n": "Recherche UX et arborescence",
+          "a": "250,000"
+        },
+        {
+          "n": "Design UI, 12 modèles de page",
+          "a": "420,000"
+        },
+        {
+          "n": "Développement Next.js et éditeur",
+          "a": "900,000"
+        },
+        {
+          "n": "Moteur de recherche",
+          "a": "130,000"
+        },
+        {
+          "n": "Migration des contenus · ajoutée en v2",
+          "a": "150,000"
+        }
+      ],
+      "tax": "TVA 16 %",
+      "taxAmt": "296,000",
+      "total": "Total",
+      "totalAmt": "PKR 2,146,000",
+      "schedule": "Acompte de 40 % à l’acceptation · 30 % après le design · 30 % au lancement",
+      "send": "Envoyer sur WhatsApp",
+      "more": "3 lignes de plus",
+      "moreAmt": "800,000"
+    },
+    "contract": {
+      "title": "C-0036 · Contrat de refonte du site",
+      "sub": "Rédigé depuis Q-0087 v2 · votre modèle, prérempli",
+      "signers": [
+        {
+          "who": "Faisal Qureshi, Margalla Properties",
+          "how": "Signé sur son téléphone avec un code envoyé sur WhatsApp · jeu. 10:52",
+          "state": "Signé",
+          "done": true
+        },
+        {
+          "who": "Ayesha Khan, Coconut Studio",
+          "how": "Contresignez depuis Aujourd’hui ou l’alerte WhatsApp",
+          "state": "À vous",
+          "done": false
+        }
+      ],
+      "after": "Une fois signé par les deux parties : le projet P-0058 est créé et la facture d’acompte INV-0161 est envoyée."
+    },
+    "project": {
+      "title": "P-0058 · Site Margalla Properties",
+      "sub": "Sara Javed (CP) · Hamza Ali · lancement le 12 févr. 2027",
+      "badge": "À l’heure",
+      "milestones": [
+        {
+          "name": "Cadrage et arborescence",
+          "note": "Terminé · validé par Faisal",
+          "pct": 100
+        },
+        {
+          "name": "Design, 12 modèles",
+          "note": "7 sur 12 validés",
+          "pct": 58
+        },
+        {
+          "name": "Développement et migration",
+          "note": "Débute le 4 janv.",
+          "pct": 0
+        },
+        {
+          "name": "Lancement",
+          "note": "12 févr. 2027",
+          "pct": 0
+        }
+      ]
+    },
+    "invoice": {
+      "title": "INV-0161 · Acompte 40 %",
+      "sub": "Margalla Properties · facture avec TVA",
+      "badge": "Payée",
+      "line": "40 % de PKR 1,850,000",
+      "lineAmt": "740,000",
+      "tax": "TVA 16 %",
+      "taxAmt": "118,400",
+      "total": "Total",
+      "totalAmt": "PKR 858,400",
+      "paidTitle": "Payée par virement · ven. 09:20",
+      "paidSub": "Reçu rapproché de cette facture ; Nadia a confirmé à 09:31.",
+      "remTitle": "Relances",
+      "reminders": [
+        {
+          "d": "−3 jours",
+          "s": "Annulée"
+        },
+        {
+          "d": "Échéance",
+          "s": "Annulée"
+        },
+        {
+          "d": "+3 jours",
+          "s": "Annulée"
+        },
+        {
+          "d": "+7 jours",
+          "s": "Annulée"
+        },
+        {
+          "d": "+14 jours",
+          "s": "Annulée"
+        }
+      ],
+      "stopped": "Arrêtées dès le paiement."
+    },
+    "support": {
+      "title": "T-0318 · Peut-on ajouter une page en ourdou ?",
+      "sub": "De Faisal, via le portail client · lié à P-0058",
+      "badge": "Réponse en 1 h 12 min",
+      "target": "Première réponse sous 4 heures ouvrées",
+      "targetNote": "Ne compte que vos heures ouvrées",
+      "who": "Sara Javed :",
+      "reply": "Oui. C’est une modification du périmètre convenu, je vous ai donc envoyé la demande de modification CR-014 de PKR 95,000 à valider dans votre portail."
+    }
+  },
+  "How": {
+    "meta": {
+      "title": "Fonctionnement",
+      "description": "Les six étapes que traverse chaque client, au même endroit : prospect, devis, contrat, projet, facture et support. Chaque étape transmet ses informations à la suivante."
+    },
+    "eyebrow": "Fonctionnement",
+    "h1": "Du premier message au dernier paiement.",
+    "lead": "Les six étapes que traverse chaque client, au même endroit. Chaque étape transmet ses informations à la suivante : personne ne saisit deux fois la même chose, et vos clients ne reçoivent jamais qu’un lien.",
+    "jump": "Aller à une étape",
+    "clientSees": "Ce que voit le client :",
+    "stages": [
+      {
+        "key": "lead",
+        "n": "01",
+        "short": "Prospect",
+        "t": "Chaque demande arrive dans une seule liste.",
+        "d": "Messages WhatsApp, formulaires du site et prospects issus des pubs arrivent au même endroit, avec leur source. L’IA évalue chacun et suggère qui doit répondre.",
+        "points": [
+          "Des délais de réponse cibles, pour que personne n’attende une journée.",
+          "Doublons repérés et fusionnés.",
+          "Transformez un prospect en client et en affaire en une seule étape."
+        ],
+        "client": "Une réponse rapide sur WhatsApp, par une personne, pas un robot."
+      },
+      {
+        "key": "quote",
+        "n": "02",
+        "short": "Devis",
+        "t": "Des devis chiffrés depuis votre propre catalogue.",
+        "d": "Choisissez vos prestations dans votre catalogue, ajoutez des options et laissez la TVA se calculer seule. Envoyez-le sous forme de lien, lisible sur n’importe quel téléphone.",
+        "points": [
+          "Voyez quand le client l’ouvre, et combien de fois.",
+          "Versions conservées, pour voir ce qui a changé.",
+          "Les remises au-delà de votre limite passent d’abord par un responsable."
+        ],
+        "client": "Un devis clair qu’il peut accepter en un geste."
+      },
+      {
+        "key": "contract",
+        "n": "03",
+        "short": "Contrat",
+        "t": "Le contrat se rédige tout seul à partir du devis accepté.",
+        "d": "Votre modèle, rempli avec le périmètre, le prix et l’échéancier du devis. Le client signe sur son téléphone avec un code à usage unique.",
+        "points": [
+          "Chaque partie reçoit un PDF signé.",
+          "Relances s’il n’est pas signé sous trois jours.",
+          "Modifiez le modèle une fois, utilisez-le partout."
+        ],
+        "client": "Un seul lien pour lire et signer. Rien à imprimer, rien à scanner."
+      },
+      {
+        "key": "project",
+        "n": "04",
+        "short": "Projet",
+        "t": "Le projet est planifié avant que le travail commence.",
+        "d": "Les jalons et les tâches viennent directement du devis. Le client valide le travail dans le portail, et les modifications sont chiffrées avant d’être faites.",
+        "points": [
+          "Vues tableau, liste et calendrier.",
+          "Alerte de charge quand quelqu’un dépasse 100 %.",
+          "Budgets en heures, avec une alerte à 75 %."
+        ],
+        "client": "Avancement et validations dans son portail."
+      },
+      {
+        "key": "invoice",
+        "n": "05",
+        "short": "Facture",
+        "t": "Les factures partent à temps et se relancent toutes seules.",
+        "d": "Les factures suivent l’échéancier du contrat. Des relances courtoises partent avant et après l’échéance, et s’arrêtent dès que le client paie.",
+        "points": [
+          "Carte, virement et applis de paiement locales.",
+          "Paiements rapprochés de la bonne facture.",
+          "Clôture mensuelle et relevés pour votre comptable."
+        ],
+        "client": "Une facture qu’il peut régler en moins d’une minute."
+      },
+      {
+        "key": "support",
+        "n": "06",
+        "short": "Support",
+        "t": "Après le projet, vos clients obtiennent toujours des réponses.",
+        "d": "Les demandes venues du portail ou de WhatsApp deviennent des tickets, avec des délais de réponse cibles qui ne comptent que vos heures ouvrées.",
+        "points": [
+          "Une demande peut devenir une modification chiffrée.",
+          "Chaque ticket est rattaché à la fiche client.",
+          "Voyez d’un coup d’œil qui attend depuis le plus longtemps."
+        ],
+        "client": "Une réponse qu’il peut suivre, pas un message perdu dans un groupe."
+      }
+    ],
+    "setup": {
+      "h2": "Prêt en un après-midi.",
+      "lead": "Ni consultant, ni formation. La plupart des équipes envoient leur premier devis dès le premier jour.",
+      "items": [
+        {
+          "n": "1",
+          "t": "Créez votre espace",
+          "d": "Votre nom, votre logo et vos devises. Environ deux minutes."
+        },
+        {
+          "n": "2",
+          "t": "Importez vos clients",
+          "d": "Importez un tableur ; l’IA associe les colonnes et vous vérifiez."
+        },
+        {
+          "n": "3",
+          "t": "Connectez WhatsApp",
+          "d": "Utilisez votre numéro professionnel actuel ou un nouveau."
+        },
+        {
+          "n": "4",
+          "t": "Invitez votre équipe",
+          "d": "Choisissez qui voit les montants et les marges. Puis envoyez votre premier devis."
+        }
+      ]
+    },
+    "closing": "Essayez-le avec votre prochain client.",
+    "closingLead": "Prêt en un après-midi, premier devis envoyé le jour même.",
+    "stepOf": "Étape {n} sur {total}",
+    "numbers": {
+      "label": "CoconutOS en chiffres",
+      "items": [
+        {
+          "v": "6",
+          "t": "étapes, du premier message au dernier paiement, dans une seule fiche"
+        },
+        {
+          "v": "0",
+          "t": "compte nécessaire pour vos clients : un lien et un code à usage unique suffisent"
+        },
+        {
+          "v": "14",
+          "t": "jours de Pro gratuits pour l’essayer avec un vrai client, sans carte bancaire"
+        },
+        {
+          "v": "2",
+          "t": "heures ouvrées : notre délai de réponse habituel sur WhatsApp"
+        }
+      ]
+    }
+  },
+  "WhatsApp": {
+    "meta": {
+      "title": "WhatsApp",
+      "description": "Envoyez devis, contrats, factures et nouvelles depuis votre numéro professionnel, sous forme de liens ouverts en un geste. Les réponses arrivent dans une boîte partagée, sur le bon client, pour toute l’équipe."
+    },
+    "eyebrow": "WhatsApp",
+    "h1": "Vos clients répondent déjà sur WhatsApp. Vos devis et vos factures aussi, désormais.",
+    "lead": "Envoyez devis, contrats, factures et nouvelles depuis votre numéro professionnel, sous forme de liens ouverts en un geste. Les réponses arrivent dans une boîte partagée, sur le bon client, pour toute l’équipe.",
+    "start": "Essai gratuit",
+    "pricing": "Voir les tarifs",
+    "note": "Plateforme officielle WhatsApp Business · votre propre numéro",
+    "mock": {
+      "label": "Exemple de conversation sur le WhatsApp du studio : un devis et une facture envoyés à une cliente, qui accepte et paie",
+      "contact": "Nadia Rahman",
+      "company": "Harbour Properties",
+      "time": "9:41",
+      "chat": [
+        {
+          "type": "day",
+          "text": "Mardi"
+        },
+        {
+          "type": "in",
+          "text": "Bonjour ! Pouvez-vous me faire un devis pour un nouveau site avec formulaire de réservation ?",
+          "time": "10:04"
+        },
+        {
+          "type": "doc",
+          "text": "Bonjour Nadia, voici le devis dont nous avons parlé.",
+          "time": "15:31",
+          "kind": "DEVIS · Q-0092",
+          "title": "Refonte du site",
+          "sub": "$8,400 · 3 options",
+          "cta": "Voir et accepter"
+        },
+        {
+          "type": "in",
+          "text": "Parfait. J’ai ajouté le formulaire de réservation et accepté ✅",
+          "time": "16:02"
+        },
+        {
+          "type": "day",
+          "text": "Vendredi"
+        },
+        {
+          "type": "doc",
+          "text": "Première facture, pour l’acompte de 40 %.",
+          "time": "09:12",
+          "kind": "FACTURE · INV-0170",
+          "title": "Acompte, 40 %",
+          "sub": "$3,360 · à régler sous 7 jours",
+          "cta": "Payer"
+        },
+        {
+          "type": "in",
+          "text": "Payé par carte à l’instant 👍",
+          "time": "09:40"
+        }
+      ]
+    },
+    "send": {
+      "h2": "Tout ce dont un client a besoin, dans un lien qu’il ouvre en un geste.",
+      "lead": "Chaque message contient un lien sécurisé vers le vrai document : plus rien ne se perd en capture d’écran floue.",
+      "items": [
+        {
+          "t": "Devis",
+          "d": "Le client voit le prix, coche les options et accepte."
+        },
+        {
+          "t": "Contrats",
+          "d": "Lire et signer avec un code à usage unique."
+        },
+        {
+          "t": "Factures et reçus",
+          "d": "Paiement par carte, virement ou applis de paiement locales."
+        },
+        {
+          "t": "Relances de paiement",
+          "d": "Courtoises, selon le calendrier que vous fixez, et elles s’arrêtent dès que le client paie."
+        },
+        {
+          "t": "Nouvelles et validations",
+          "d": "Maquettes et brouillons à valider, avec les commentaires gardés sur le travail."
+        },
+        {
+          "t": "Rendez-vous",
+          "d": "Confirmations et rappels, pour moins de rendez-vous manqués."
+        }
+      ]
+    },
+    "inbox": {
+      "h2": "Un numéro, toute l’équipe.",
+      "lead": "Chaque conversation est liée au client : n’importe qui peut la reprendre sans fouiller dans le téléphone d’un collègue.",
+      "points": [
+        "Attribuez une conversation à une personne, ou faites-la tourner dans l’équipe commerciale.",
+        "Des notes privées que votre client ne voit jamais.",
+        "L’IA rédige une réponse à partir de l’historique du client. C’est toujours une personne qui appuie sur Envoyer.",
+        "Des délais de réponse cibles, pour que personne n’attende une journée."
+      ],
+      "mock": {
+        "label": "Exemple de boîte WhatsApp partagée",
+        "title": "Boîte WhatsApp",
+        "counts": "3 non attribuées · 2 à moi",
+        "rows": [
+          {
+            "i": "NA",
+            "n": "Nadia Rahman · Harbour Properties",
+            "m": "Payé par carte à l’instant 👍",
+            "time": "09:40",
+            "tag": "Payée",
+            "tone": "ok"
+          },
+          {
+            "i": "OK",
+            "n": "Omar Khalil · Lumen Clinic",
+            "m": "La page d’accueil sera-t-elle prête cette semaine ?",
+            "time": "09:22",
+            "tag": "Ayesha",
+            "tone": "neutral"
+          },
+          {
+            "i": "JL",
+            "n": "Julia Lane",
+            "m": "Peut-on décaler l’appel de jeudi à 16 h ?",
+            "time": "Hier",
+            "tag": "Nouveau",
+            "tone": "warn"
+          },
+          {
+            "i": "SB",
+            "n": "Samir B. · Northfield Foods",
+            "m": "Envoyé : facture INV-0168",
+            "time": "Hier",
+            "tag": "Sara",
+            "tone": "neutral"
+          },
+          {
+            "i": "TK",
+            "n": "Tom Keller",
+            "m": "Merci, c’est signé.",
+            "time": "Lun.",
+            "tag": "Bilal",
+            "tone": "neutral"
+          }
+        ],
+        "draftLabel": "RÉDIGÉ PAR L’IA · À VÉRIFIER AVANT ENVOI",
+        "draft": "Bonjour Omar, oui, les maquettes de la page d’accueil seront dans votre portail d’ici jeudi. Je vous écris ici dès qu’elles sont prêtes.",
+        "send": "Envoyer",
+        "edit": "Modifier"
+      }
+    },
+    "rules": {
+      "h2": "Nous respectons les règles de WhatsApp, pour que votre numéro reste protégé.",
+      "items": [
+        {
+          "n": "01",
+          "t": "Plateforme officielle WhatsApp Business",
+          "d": "Nous utilisons la plateforme officielle de Meta, pas une astuce qui peut faire bloquer votre numéro."
+        },
+        {
+          "n": "02",
+          "t": "Vos clients choisissent d’être contactés",
+          "d": "Les messages ne partent qu’aux clients qui vous ont donné leur numéro pour cela. Chacun peut répondre STOP."
+        },
+        {
+          "n": "03",
+          "t": "Modèles de messages approuvés",
+          "d": "Les messages envoyés plus de 24 heures après la dernière réponse d’un client utilisent des modèles approuvés par Meta."
+        },
+        {
+          "n": "04",
+          "t": "Gardez votre numéro",
+          "d": "Transférez votre numéro professionnel actuel, ou commencez avec un nouveau."
+        },
+        {
+          "n": "05",
+          "t": "L’e-mail s’ils le préfèrent",
+          "d": "Chaque client peut choisir WhatsApp, l’e-mail ou les deux. Les liens fonctionnent de la même façon."
+        },
+        {
+          "n": "06",
+          "t": "Frais affichés à l’avance",
+          "d": "Meta facture de petits frais pour certains messages. Nous les refacturons à prix coûtant et les affichons avant l’envoi."
+        }
+      ]
+    },
+    "closing": "Envoyez votre prochain devis sur WhatsApp.",
+    "closingLead": "Connectez votre numéro professionnel, envoyez le devis sous forme de lien et voyez le moment où il est ouvert."
+  },
+  "Portal": {
+    "meta": {
+      "title": "Portail client",
+      "description": "Un lien par client, sans mot de passe. Travaux à valider, contrats à signer, factures à régler et demandes à envoyer, dans un portail à vos couleurs."
+    },
+    "eyebrow": "Portail client",
+    "h1": "Un lien par client. Sans mot de passe.",
+    "lead": "Chaque client a une seule page pour tout ce qu’il fait avec vous : travaux à valider, contrats à signer, factures à régler et demandes à envoyer. Il se connecte avec un code, jamais avec un compte.",
+    "mock": {
+      "label": "Exemple de portail",
+      "url": "portal.coconutos.com/coconut-studio",
+      "studio": "Coconut Studio",
+      "for": "Portail de Harbour Properties",
+      "greeting": "Bonjour Nadia, 2 choses vous attendent.",
+      "tiles": [
+        {
+          "k": "À faire",
+          "v": "2 validations",
+          "s": "Pour jeudi",
+          "tone": "warn"
+        },
+        {
+          "k": "Contrat",
+          "v": "C-0041 signé",
+          "s": "mar. 16:20",
+          "tone": "ok"
+        },
+        {
+          "k": "Factures",
+          "v": "Rien à régler",
+          "s": "Réglée ven.",
+          "tone": "neutral"
+        },
+        {
+          "k": "Demandes",
+          "v": "1 ouverte",
+          "s": "Réponse sous 4 h",
+          "tone": "neutral"
+        }
+      ],
+      "reviewTitle": "Maquettes accueil, 2e tour",
+      "reviewSub": "Refonte du site · 4 écrans",
+      "review": "Examiner",
+      "approvals": "{n, plural, =0 {Tout est validé} one {# validation} other {# validations}}"
+    },
+    "sign": {
+      "h2": "Trois gestes, et c’est fait.",
+      "items": [
+        {
+          "n": "1",
+          "t": "Ouvrir le lien",
+          "d": "Depuis WhatsApp, un e-mail ou un favori. Fonctionne sur tout téléphone ou ordinateur."
+        },
+        {
+          "n": "2",
+          "t": "Saisir le code",
+          "d": "Un code à six chiffres arrive par WhatsApp ou e-mail. Aucun mot de passe à oublier."
+        },
+        {
+          "n": "3",
+          "t": "Rester connecté",
+          "d": "Pendant 30 jours sur cet appareil, sauf déconnexion. Tous les appareils sont visibles dans les paramètres."
+        }
+      ]
+    },
+    "can": {
+      "h2": "Tout ce pour quoi ils vous envoyaient des e-mails.",
+      "items": [
+        {
+          "t": "Valider le travail",
+          "d": "Maquettes, brouillons et jalons, avec des commentaires directement sur le travail."
+        },
+        {
+          "t": "Demander des modifications",
+          "d": "Les modifications hors périmètre sont chiffrées avant que quiconque commence."
+        },
+        {
+          "t": "Signer les contrats",
+          "d": "Lire et signer sur téléphone avec un code à usage unique."
+        },
+        {
+          "t": "Régler les factures",
+          "d": "Carte, virement ou applis de paiement locales, avec reçus."
+        },
+        {
+          "t": "Envoyer une demande",
+          "d": "Demandes de support, avec un délai de réponse cible visible."
+        },
+        {
+          "t": "Retrouver les fichiers",
+          "d": "Tous les fichiers partagés, au même endroit, toujours dans leur dernière version."
+        }
+      ]
+    },
+    "brand": {
+      "h2": "Il est à votre image, pas à la nôtre.",
+      "lead": "Votre logo et vos couleurs sur chaque page, chaque lien et chaque PDF. Les messages et les e-mails partent à votre nom.",
+      "points": [
+        "Gratuit pour tous vos clients, quelle que soit la formule. Vos clients ne paient jamais.",
+        "Chaque client ne voit que son propre travail ; vous choisissez quels projets il voit.",
+        "Pensé d’abord pour le téléphone, car c’est là que les clients ouvrent les liens.",
+        "Les messages partent dans la langue de votre client. Le portail lui-même est en anglais pendant la bêta ; d’autres langues suivront."
+      ]
+    },
+    "closing": "Donnez un seul lien à votre prochain client.",
+    "closingLead": "Gratuit pour tous vos clients, quelle que soit la formule. Ils se connectent avec un code, jamais avec un mot de passe."
+  },
+  "Security": {
+    "meta": {
+      "title": "Sécurité",
+      "description": "Comment CoconutOS protège les données de vos clients, en termes simples : espaces de travail cloisonnés, chiffrement, connexion en deux étapes, journal d’audit, sauvegardes quotidiennes et une IA qui n’agit jamais seule."
+    },
+    "eyebrow": "Sécurité",
+    "h1": "Les données de vos clients, traitées en toute clarté.",
+    "lead": "Pas de jargon, pas de badges que nous n’avons pas mérités. Voici ce que nous faisons de vos données, et ce que nous n’en faisons pas.",
+    "practice": {
+      "h2": "Six engagements pour chaque espace de travail, quelle que soit la formule.",
+      "items": [
+        {
+          "n": "01",
+          "t": "Chaque espace cloisonné",
+          "d": "Vos données sont séparées de celles de toutes les autres entreprises au niveau de la base de données, et chaque requête est vérifiée par rapport à votre espace."
+        },
+        {
+          "n": "02",
+          "t": "Chiffré",
+          "d": "En transit et au repos, fichiers et sauvegardes compris."
+        },
+        {
+          "n": "03",
+          "t": "Connexion en deux étapes",
+          "d": "Obligatoire pour les propriétaires et la comptabilité ; disponible pour tous. Les clients se connectent avec des codes à usage unique, pas des mots de passe."
+        },
+        {
+          "n": "04",
+          "t": "Rôles et journal d’audit",
+          "d": "Décidez qui voit les montants et les marges. Chaque modification est enregistrée, avec son auteur et sa date."
+        },
+        {
+          "n": "05",
+          "t": "Sauvegardes quotidiennes",
+          "d": "Restauration à un instant précis, avec un test de restauration chaque mois."
+        },
+        {
+          "n": "06",
+          "t": "Notre équipe reste dehors",
+          "d": "Nous ne pouvons consulter votre espace que si vous l’autorisez, pour une durée définie, et chaque consultation est journalisée et visible par vous."
+        }
+      ]
+    },
+    "ai": {
+      "h2": "L’IA rédige. Les personnes décident.",
+      "lead": "Dans CoconutOS, l’IA rédige des premières versions et complète des informations. Elle n’agit jamais seule.",
+      "items": [
+        {
+          "n": "01",
+          "t": "L’envoi, c’est toujours une personne",
+          "d": "Rien ne parvient à un client tant qu’un membre de votre équipe n’a pas appuyé sur Envoyer."
+        },
+        {
+          "n": "02",
+          "t": "Les mêmes droits que vous",
+          "d": "L’IA ne voit que ce que la personne connectée a le droit de voir."
+        },
+        {
+          "n": "03",
+          "t": "Signalé et enregistré",
+          "d": "Chaque message rédigé par l’IA est signalé, avec qui l’a envoyé et quand."
+        },
+        {
+          "n": "04",
+          "t": "Pas d’entraînement",
+          "d": "Nous n’utilisons pas vos données pour entraîner des modèles d’IA, et les fournisseurs d’IA que nous utilisons n’en ont pas le droit non plus."
+        }
+      ]
+    },
+    "yours": {
+      "h2": "Ce sont vos données, et vous pouvez les emporter.",
+      "items": [
+        {
+          "t": "Export à tout moment",
+          "d": "Tout en CSV ou JSON, depuis les Paramètres, avec toutes les formules, Free comprise."
+        },
+        {
+          "t": "Supprimées quand vous partez",
+          "d": "Fermez votre compte et nous supprimons vos données sous 30 jours. Les sauvegardes expirent au bout de 35 jours."
+        },
+        {
+          "t": "Vos clients aussi peuvent demander",
+          "d": "Nous vous aidons à répondre à un client qui veut consulter ou supprimer ce que vous détenez sur lui."
+        },
+        {
+          "t": "Pas de revente, pas de pub",
+          "d": "Nous gagnons de l’argent grâce aux abonnements. Nous ne vendons jamais vos données et ne les utilisons jamais pour de la publicité."
+        }
+      ]
+    },
+    "notClaimed": {
+      "h2": "Pas encore obtenu",
+      "body": "Nous ne détenons pas encore de certifications de sécurité comme SOC 2 ou ISO 27001. Nous l’indiquerons ici quand ce sera le cas, et pas avant."
+    },
+    "report": {
+      "h2": "Vous avez trouvé un problème ?",
+      "pre": "Écrivez à ",
+      "email": "security@coconutos.com",
+      "post": ". Une personne vous répond sous un jour ouvré, et nous vous dirons ce que nous avons corrigé."
+    },
+    "closing": "Des questions sur la sécurité ? Posez-les aux fondateurs.",
+    "closingLead": "Écrivez à security@coconutos.com ou contactez-nous sur WhatsApp. L’un de nous vous répondra, pas une file de tickets."
+  },
+  "Partners": {
+    "meta": {
+      "title": "Partenaires de conception",
+      "description": "Nous choisissons 20 agences, studios et cabinets de conseil pour utiliser CoconutOS avec de vrais clients pendant la bêta privée, de février à mars 2027."
+    },
+    "eyebrow": "Partenaires de conception",
+    "h1": "Gérez votre travail client sur CoconutOS avant tout le monde.",
+    "lead": "Nous choisissons 20 agences, studios et cabinets de conseil pour utiliser CoconutOS avec de vrais clients pendant la bêta privée, et pour orienter ce que nous construirons ensuite.",
+    "apply": "Candidater",
+    "ask": "Poser d’abord une question",
+    "note": "20 places · bêta privée de février à mars 2027",
+    "dealLabel": "Ce que vous recevez et ce que nous demandons",
+    "get": {
+      "h2": "Ce que vous recevez",
+      "points": [
+        "Nous importons pour vous vos clients, vos devis en cours et vos projets.",
+        "Un groupe WhatsApp avec les trois fondateurs, pour tout, à tout moment.",
+        "Vos demandes passent en tête de liste, et vous les voyez mises en ligne."
+      ],
+      "offer": "Pro gratuit jusqu’au lancement, puis à moitié prix pendant un an."
+    },
+    "askUs": {
+      "h2": "Ce que nous demandons",
+      "points": [
+        "Utiliser CoconutOS pour au moins un vrai client pendant la bêta.",
+        "Un appel de 30 minutes avec nous toutes les deux semaines.",
+        "Nous dire franchement ce qui ne marche pas ou ce qui est lent.",
+        "Si vous êtes satisfait, nous laisser raconter votre histoire au lancement. Facultatif."
+      ]
+    },
+    "timeline": {
+      "h2": "Ce qui se passe après votre candidature.",
+      "items": [
+        {
+          "when": "Maintenant",
+          "t": "Candidatures ouvertes",
+          "d": "Parlez-nous de votre équipe ci-dessous."
+        },
+        {
+          "when": "Janvier 2027",
+          "t": "Nous choisissons 20 équipes",
+          "d": "Un appel pour comprendre votre façon de travailler, puis nous configurons votre espace."
+        },
+        {
+          "when": "Février à mars 2027",
+          "t": "Bêta privée",
+          "d": "Vous gérez de vrais projets clients ; nous corrigeons vite."
+        },
+        {
+          "when": "Avril 2027",
+          "t": "Lancement public",
+          "d": "Vous gardez votre tarif fondateur et votre place à la table."
+        }
+      ]
+    },
+    "fit": {
+      "h2": "Vous êtes un bon candidat si la plupart de ces points sont vrais.",
+      "points": [
+        "Vous êtes une agence, un studio ou un cabinet de conseil de 2 à 50 personnes.",
+        "Vous envoyez des devis et des factures presque chaque semaine.",
+        "Vos clients vous écrivent sur WhatsApp.",
+        "Vous en avez assez de recopier les mêmes informations entre outils et tableurs."
+      ]
+    },
+    "form": {
+      "h2": "Parlez-nous de votre équipe.",
+      "lead": "Environ deux minutes. Si la bêta ne vous convient pas, nous vous le dirons, et nous vous tiendrons informé pour le lancement.",
+      "name": "Votre nom",
+      "email": "E-mail professionnel",
+      "company": "Entreprise",
+      "size": "Taille de l’équipe",
+      "sizeOptions": [
+        "2 à 5 personnes",
+        "6 à 15 personnes",
+        "16 à 50 personnes",
+        "Plus de 50"
+      ],
+      "choose": "Choisir…",
+      "tools": "Qu’utilisez-vous aujourd’hui ?",
+      "toolsHint": "Par exemple : tableurs, un CRM, un outil de facturation, des groupes WhatsApp.",
+      "wa": "Numéro WhatsApp",
+      "waHint": "Pour vous répondre là où vous êtes déjà.",
+      "why": "Que voudriez-vous surtout que CoconutOS règle pour vous ?",
+      "submit": "Candidater",
+      "reply": "Nous répondons à chaque candidature sous une semaine.",
+      "success": "Merci. Votre candidature est bien reçue, nous vous répondrons sous une semaine."
+    },
+    "closing": "Aidez-nous à construire l’outil que vous voulez utiliser.",
+    "closingLead": "Bêta privée de février à mars 2027. Candidater prend environ deux minutes.",
+    "placesLeft": "{left} places restantes sur {total}",
+    "founders": "Vous travaillez directement avec les trois fondateurs."
+  },
+  "Contact": {
+    "meta": {
+      "title": "Contact",
+      "description": "Parlez aux personnes qui construisent CoconutOS. Écrivez-nous sur WhatsApp, réservez un appel de 20 minutes ou envoyez-nous un message. Une personne vous répondra, en général l’un des fondateurs."
+    },
+    "eyebrow": "Contact",
+    "h1": "Parlez à ceux qui le construisent.",
+    "lead": "Des questions avant de vous inscrire, besoin d’aide avec votre espace, ou une idée à nous soumettre. Une personne vous répondra, en général l’un des fondateurs.",
+    "ways": [
+      {
+        "t": "Écrire sur WhatsApp",
+        "d": "Le plus rapide. Nous répondons sous 2 heures ouvrées, du lundi au vendredi.",
+        "cta": "Ouvrir WhatsApp",
+        "href": "whatsapp",
+        "primary": true
+      },
+      {
+        "t": "Réserver un appel de 20 minutes",
+        "d": "Nous vous montrons CoconutOS avec un exemple tiré de votre type d’activité.",
+        "cta": "Choisir un créneau",
+        "href": "call",
+        "primary": false
+      },
+      {
+        "t": "Déjà client ?",
+        "d": "Écrivez au support, ou envoyez-nous un message depuis votre espace.",
+        "cta": "Écrire au support",
+        "href": "support",
+        "primary": false
+      }
+    ],
+    "write": {
+      "h2": "Écrivez-nous",
+      "lead": "Des questions, besoin d’aide avec votre espace, ou une idée à nous soumettre.",
+      "orEmail": "Ou par e-mail",
+      "or": "ou",
+      "otherWays": "Autres moyens de nous joindre",
+      "mails": [
+        "hello@coconutos.com",
+        "support@coconutos.com",
+        "security@coconutos.com",
+        "press@coconutos.com"
+      ]
+    },
+    "closing": "Vous préférez simplement l’essayer ?",
+    "closingLead": "Commencez gratuitement avec votre prochain client. Si vous bloquez, les fondateurs sont à un message de vous."
+  },
+  "Form": {
+    "name": "Votre nom",
+    "email": "E-mail",
+    "topic": "De quoi s’agit-il ?",
+    "topics": [
+      "Questions avant inscription",
+      "Aide avec mon espace",
+      "Partenaires de conception",
+      "Presse",
+      "Autre chose"
+    ],
+    "message": "Message",
+    "optional": "(facultatif)",
+    "submit": "Envoyer",
+    "sending": "Envoi…",
+    "reply": "Nous répondons sous 2 heures ouvrées.",
+    "honeypot": "Laissez ce champ vide",
+    "summaryOne": "Veuillez corriger 1 point",
+    "summaryMany": "Veuillez corriger {count} points",
+    "errors": {
+      "nameRequired": "Indiquez votre nom",
+      "emailRequired": "Indiquez votre adresse e-mail",
+      "emailInvalid": "Ajoutez un @ et un domaine, comme nadia@harbour.com",
+      "topicRequired": "Choisissez une option",
+      "messageRequired": "Écrivez un court message",
+      "messageShort": "Écrivez au moins 10 caractères",
+      "tooLong": "Raccourcissez ce texte",
+      "sizeRequired": "Choisissez une option",
+      "companyRequired": "Indiquez le nom de votre entreprise",
+      "toolsRequired": "Dites-nous ce que vous utilisez aujourd’hui"
+    },
+    "success": "Merci. Votre message est en route, et une personne vous répondra sous 2 heures ouvrées.",
+    "failed": "Désolé, l’envoi a échoué. Veuillez réessayer, ou écrivez à hello@coconutos.com.",
+    "rateLimited": "Vous avez envoyé plusieurs messages en peu de temps. Patientez une minute, puis réessayez.",
+    "privacy": "Nous n’utilisons vos informations que pour répondre à votre demande. Consultez notre {link}.",
+    "privacyLink": "politique de confidentialité"
+  },
+  "A11y": {
+    "meta": {
+      "title": "Déclaration d’accessibilité",
+      "description": "CoconutOS vise le niveau AA des WCAG 2.2 et la norme EN 301 549 sur coconutos.com, l’application et le portail client. Comment nous vérifions, les lacunes connues, et comment nous signaler un problème."
+    },
+    "eyebrow": "Accessibilité",
+    "h1": "CoconutOS doit fonctionner pour toutes les personnes qui l’utilisent.",
+    "lead": "Cela couvre coconutos.com, l’application CoconutOS et le portail client. Les clients qui ouvrent vos devis et vos factures sont inclus : ils n’ont pas choisi notre logiciel, il doit donc d’abord fonctionner pour eux.",
+    "std": {
+      "h2": "Nos objectifs",
+      "items": [
+        {
+          "t": "WCAG 2.2, niveau AA",
+          "d": "La norme internationale pour des sites et applications accessibles, sur laquelle reposent la plupart des lois."
+        },
+        {
+          "t": "EN 301 549",
+          "d": "La norme européenne utilisée par l’Acte européen sur l’accessibilité."
+        },
+        {
+          "t": "Compatible avec les technologies d’assistance",
+          "d": "Lecteurs d’écran (VoiceOver, TalkBack, NVDA, JAWS), commande vocale, accès par contacteur et loupes d’écran."
+        },
+        {
+          "t": "Dans toutes les langues proposées",
+          "d": "Les langues de droite à gauche et les grandes tailles de texte sont testées, pas seulement l’anglais en taille par défaut."
+        }
+      ]
+    },
+    "how": {
+      "h2": "À chaque version, avant sa mise en ligne.",
+      "items": [
+        {
+          "n": "01",
+          "t": "Contrôles automatiques",
+          "d": "Chaque modification est analysée (contraste, libellés, titres, structure) avant de pouvoir être publiée."
+        },
+        {
+          "n": "02",
+          "t": "Clavier uniquement",
+          "d": "Nous réalisons les tâches principales sans souris : s’inscrire, envoyer un devis, valider un travail, régler une facture."
+        },
+        {
+          "n": "03",
+          "t": "Lecteurs d’écran et zoom",
+          "d": "Nous testons avec VoiceOver et TalkBack sur téléphone, NVDA sous Windows, et avec un zoom de 200 % et 400 %."
+        }
+      ]
+    },
+    "gaps": {
+      "h2": "Ce qui n’est pas encore au point",
+      "lead": "Nous listons les problèmes ici dès que nous en avons connaissance, avec une date de correction.",
+      "items": [
+        {
+          "t": "Rien à signaler pour l’instant",
+          "d": "CoconutOS est en bêta privée jusqu’en avril 2027. Tout problème trouvé lors des tests sera listé ici, avec une date de correction."
+        },
+        {
+          "t": "Jamais uniquement en PDF",
+          "d": "Chaque devis, contrat et facture est d’abord une page web. Le PDF n’est qu’une copie : personne n’a besoin d’en dépendre."
+        }
+      ]
+    },
+    "tell": {
+      "h2": "Quelque chose ne fonctionne pas pour vous ?",
+      "body": "Dites-nous ce que vous essayiez de faire et ce qui vous en a empêché. Une personne vous répond sous 2 jours ouvrés. Si vous avez besoin d’un document dans un autre format, en gros caractères ou en texte brut par exemple, demandez-le et nous vous l’enverrons.",
+      "reach": [
+        {
+          "t": "E-mail",
+          "v": "accessibility@coconutos.com",
+          "href": "mailto:accessibility@coconutos.com"
+        },
+        {
+          "t": "WhatsApp",
+          "v": "Écrivez-nous",
+          "href": "whatsapp"
+        },
+        {
+          "t": "Courrier",
+          "v": "Demandez-nous notre adresse postale",
+          "href": "contact"
+        }
+      ]
+    },
+    "written": "Déclaration rédigée le 3 décembre 2026. Nous la révisons tous les six mois et à chaque version majeure.",
+    "closing": "Conçu pour fonctionner pour chaque client.",
+    "closingLead": "Essayez CoconutOS avec votre prochain client, et dites-nous dès que quelque chose vous gêne."
+  },
+  "Blog": {
+    "meta": {
+      "title": "Blog",
+      "description": "Les notes de l’équipe qui construit CoconutOS : gérer le travail client, être payé à temps, et ce que nous livrons."
+    },
+    "eyebrow": "Blog",
+    "h1": "Les notes de l’équipe qui construit CoconutOS.",
+    "lead": "Gérer le travail client, être payé à temps, et ce que nous livrons ensuite.",
+    "empty": "Les premiers articles arrivent. Laissez votre e-mail et nous vous préviendrons dès leur publication.",
+    "readMore": "Lire",
+    "by": "Par",
+    "published": "Publié le",
+    "back": "Tous les articles",
+    "minutes": "{count} min de lecture",
+    "notify": {
+      "h2": "Recevez les premiers articles par e-mail",
+      "email": "Votre e-mail",
+      "submit": "Me prévenir",
+      "success": "Merci. Nous vous écrirons dès la publication du premier article."
+    }
+  },
+  "ComingSoon": {
+    "eyebrow": "Bientôt disponible",
+    "lead": "Nous rédigeons cette page en ce moment. Si vous en avez besoin avant, demandez-nous : une personne vous répondra sous 2 heures ouvrées.",
+    "cta": "Nous contacter",
+    "home": "Retour à l’accueil",
+    "pages": {
+      "privacy": "Confidentialité",
+      "terms": "Conditions",
+      "data-processing": "Traitement des données",
+      "careers": "Carrières",
+      "help": "Centre d’aide",
+      "status": "État du service"
+    }
+  },
+  "Pricing": {
+    "eyebrow": "Tarifs",
+    "h1": "Par personne de votre équipe. Vos clients ne paient jamais.",
+    "lead": "Toutes les formules incluent le portail client, des clients illimités sur les formules payantes et la connexion en deux étapes. Essayez Pro gratuitement pendant 14 jours, sans carte bancaire.",
+    "billing": "Facturation",
+    "monthly": "Mensuelle",
+    "yearly": "Annuelle",
+    "save": "2 mois offerts",
+    "currency": "Devise",
+    "popular": "Le choix de la plupart",
+    "free": "gratuit pour toujours",
+    "per": "par personne / mois",
+    "noCard": "Sans carte bancaire",
+    "billedM": "Facturé au mois",
+    "billedY": "Facturé à l’année : {p} par personne",
+    "foot": "Prix par personne de votre équipe, par mois, hors taxes. Une personne, c’est tout membre de votre équipe qui se connecte. Les clients, et toute personne à qui vous envoyez seulement des liens, sont gratuits.",
+    "compare": "Comparer les formules",
+    "feature": "Fonctionnalité",
+    "included": "Inclus",
+    "notIncluded": "Non inclus",
+    "choosePlan": "Choisissez une formule pour voir ses fonctionnalités",
+    "tableCap": "Fonctionnalités de chaque formule",
+    "vals": {
+      "Basic": "Basique",
+      "Standard": "Standard",
+      "Extended": "Étendu",
+      "Fixed": "Fixe",
+      "Custom": "Sur mesure",
+      "Help centre": "Centre d’aide",
+      "Email and WhatsApp": "E-mail et WhatsApp",
+      "Priority": "Prioritaire, contact dédié"
+    },
+    "xTitle": "Ce que vous pourriez payer en plus",
+    "xLead": "Nous préférons vous le dire maintenant plutôt que sur votre première facture.",
+    "faqTitle": "Questions sur les tarifs",
+    "faqPre": "Autre chose ? ",
+    "faqLink": "Demandez-nous sur WhatsApp",
+    "faqPost": ". Nous répondons sous 2 heures ouvrées.",
+    "close": "Essayez Pro gratuitement pendant 14 jours.",
+    "plans": [
+      {
+        "name": "Free",
+        "who": "Deux personnes qui l’essaient avec quelques clients.",
+        "cta": "Essai gratuit",
+        "lead": "Inclut",
+        "features": [
+          "Jusqu’à 2 personnes et 10 clients actifs",
+          "Devis et factures",
+          "Portail client",
+          "Brouillons IA de base"
+        ]
+      },
+      {
+        "name": "Starter",
+        "who": "Une petite équipe qui s’organise.",
+        "cta": "Choisir Starter",
+        "lead": "Tout Free, plus",
+        "features": [
+          "Clients illimités",
+          "Prospects, affaires et projets",
+          "Contrats avec signature électronique",
+          "Envois et relances WhatsApp"
+        ]
+      },
+      {
+        "name": "Pro",
+        "who": "Les équipes qui veulent déléguer les tâches répétitives.",
+        "cta": "Essai gratuit",
+        "lead": "Tout Starter, plus",
+        "features": [
+          "Automatisations et liens de paiement",
+          "Pipelines et champs personnalisés",
+          "Demandes de modification et clôture mensuelle",
+          "Plus de brouillons IA, accès API"
+        ]
+      },
+      {
+        "name": "Business",
+        "who": "Les équipes plus grandes qui veulent plus de contrôle.",
+        "cta": "Nous contacter",
+        "lead": "Tout Pro, plus",
+        "features": [
+          "Rôles et équipes personnalisés",
+          "Rapports avancés",
+          "Support prioritaire, contact dédié",
+          "Aide à la migration depuis d’autres outils"
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "title": "Vendre",
+        "rows": [
+          "Prospects et affaires",
+          "Devis avec options",
+          "Contrats et signature électronique",
+          "Pipelines et champs personnalisés"
+        ]
+      },
+      {
+        "title": "Réaliser",
+        "rows": [
+          "Projets, tâches et jalons",
+          "Validations client dans le portail",
+          "Suivi du temps et budgets",
+          "Demandes de modification"
+        ]
+      },
+      {
+        "title": "Être payé",
+        "rows": [
+          "Factures et relevés",
+          "Relances automatiques",
+          "Liens de paiement",
+          "Clôture mensuelle pour votre comptable"
+        ]
+      },
+      {
+        "title": "WhatsApp et IA",
+        "rows": [
+          "Envoi depuis votre numéro WhatsApp",
+          "Boîte WhatsApp partagée",
+          "Brouillons IA",
+          "Automatisations"
+        ]
+      },
+      {
+        "title": "Contrôle et support",
+        "rows": [
+          "Connexion en deux étapes et journal d’audit",
+          "Rôles",
+          "Accès API",
+          "Support"
+        ]
+      }
+    ],
+    "extras": [
+      {
+        "t": "Frais de messages WhatsApp",
+        "d": "Meta facture de petits frais pour certains messages professionnels. Nous les refacturons à prix coûtant, sans marge, et affichons le montant avant l’envoi."
+      },
+      {
+        "t": "Frais de paiement par carte",
+        "d": "Votre prestataire de paiement prélève ses frais habituels quand un client paie par carte. Les virements n’entraînent aucun frais CoconutOS."
+      },
+      {
+        "t": "Taxes",
+        "d": "Les prix sont hors taxes. Nous ajoutons la taxe sur les ventes ou la TVA lorsque la loi l’exige."
+      },
+      {
+        "t": "Rien d’autre",
+        "d": "Pas de frais de mise en service, pas de frais par client, pas de frais de stockage en usage normal, et aucun engagement. Résiliez à tout moment."
+      }
+    ],
+    "faq": [
+      {
+        "q": "Mes clients doivent-ils payer ou s’inscrire ?",
+        "a": "Non. Les clients ouvrent les liens et utilisent le portail gratuitement, toujours. Ils se connectent avec un code à usage unique envoyé par WhatsApp ou par e-mail."
+      },
+      {
+        "q": "Qui compte comme une personne ?",
+        "a": "Tout membre de votre équipe qui se connecte à CoconutOS. Les freelances que vous ajoutez à un projet ne comptent que tant qu’ils y ont accès."
+      },
+      {
+        "q": "Que se passe-t-il à la fin de l’essai ?",
+        "a": "Choisissez une formule et continuez, ou ne faites rien et passez à Free. Rien n’est supprimé ; ce qui dépasse les limites de Free passe en lecture seule."
+      },
+      {
+        "q": "Puis-je changer de formule ou résilier ?",
+        "a": "Oui, à tout moment depuis les Paramètres. Les passages à une formule supérieure s’appliquent immédiatement ; les passages à une formule inférieure et les résiliations prennent effet à la fin de la période payée."
+      },
+      {
+        "q": "Comment payer ?",
+        "a": "Par carte, chaque mois ou chaque année. Les équipes Business peuvent aussi payer annuellement par virement, sur facture."
+      },
+      {
+        "q": "Puis-je récupérer mes données ?",
+        "a": "Oui. Exportez tout en CSV ou JSON quand vous le souhaitez, y compris avec la formule Free. Si vous fermez votre compte, nous supprimons vos données sous 30 jours."
+      }
+    ],
+    "meta": {
+      "title": "Tarifs",
+      "description": "Tarifs CoconutOS : par personne de votre équipe, vos clients ne paient jamais. Formules Free, Starter, Pro et Business. Essayez Pro gratuitement pendant 14 jours, sans carte bancaire."
+    },
+    "closingLead": "Sans carte bancaire. À la fin de l’essai, choisissez une formule ou passez à Free ; rien n’est supprimé."
+  },
+  "Legal": {
+    "draft": "Projet – en attente de relecture juridique",
+    "draftNote": "Ceci est un projet rédigé en langage clair pour la bêta privée. Il n’a pas encore été relu par un juriste et pourra changer avant le lancement public.",
+    "englishPrevails": "Ceci est une traduction. En cas de différence avec la version anglaise, la version anglaise prévaut.",
+    "updated": "Dernière mise à jour : 3 décembre 2026",
+    "contents": "Sur cette page",
+    "todo": "À faire",
+    "privacy": {
+      "meta": {
+        "title": "Politique de confidentialité",
+        "description": "Ce que CoconutOS collecte via coconutos.com et la bêta privée, pourquoi, qui le traite, combien de temps nous le conservons, et vos droits."
+      },
+      "h1": "Politique de confidentialité",
+      "lead": "Ce que nous collectons, pourquoi, qui nous aide à le traiter, combien de temps nous le conservons et ce que vous pouvez nous demander d’en faire. En termes simples.",
+      "sections": [
+        {
+          "h": "Qui nous sommes",
+          "p": [
+            "CoconutOS est un logiciel qui permet aux agences, studios et cabinets de conseil de gérer leur travail client, du premier message au dernier paiement. Il est conçu par l’équipe de Coconut Studio. Dans cette politique, « nous » désigne CoconutOS.",
+            "Pour toute question sur vos données personnelles, écrivez à privacy@coconutos.com. Chaque message est lu par une personne."
+          ]
+        },
+        {
+          "h": "Ce que couvre cette politique",
+          "p": [
+            "Cette politique couvre coconutos.com et la bêta privée de CoconutOS. Lorsque vous utilisez CoconutOS pour vos propres clients, c’est vous qui décidez de ce que vous enregistrez à leur sujet, et nous traitons ces données pour votre compte, uniquement pour vous fournir le service."
+          ]
+        },
+        {
+          "h": "Ce que nous collectons",
+          "list": [
+            "Formulaire de contact : votre nom, votre adresse e-mail, le sujet choisi et votre message.",
+            "Formulaire partenaire de conception : votre nom, votre e-mail professionnel, votre entreprise, la taille de votre équipe, les outils que vous utilisez aujourd’hui et, si vous les indiquez, votre numéro WhatsApp et ce que vous aimeriez que nous réglions.",
+            "Nouvelles du blog : votre adresse e-mail, si vous demandez à être prévenu des nouveaux articles.",
+            "Mesure d’audience, uniquement si vous l’acceptez : les pages que vous consultez, la façon dont vous êtes arrivé ici, votre type d’appareil et de navigateur, et une localisation approximative. Nous utilisons pour cela Google Analytics 4.",
+            "Un cookie nécessaire qui mémorise votre choix concernant les cookies, pour ne pas vous redemander. Il dure 180 jours.",
+            "Journaux techniques : notre hébergeur conserve brièvement des journaux de requêtes (comme l’adresse IP et le navigateur) pour assurer le fonctionnement et la sécurité du site."
+          ],
+          "p2": [
+            "Nous ne demandons pas, et vous prions de ne pas envoyer via nos formulaires, de données sensibles comme des informations de santé ou de carte bancaire."
+          ]
+        },
+        {
+          "h": "Pourquoi nous les utilisons",
+          "list": [
+            "Pour vous répondre et vous aider, parce que vous nous l’avez demandé.",
+            "Pour examiner les candidatures de partenaires de conception et configurer votre espace si vous nous rejoignez.",
+            "Pour vous envoyer les nouvelles auxquelles vous vous êtes inscrit. Chaque e-mail contient un lien de désinscription.",
+            "Pour comprendre quelles pages sont utiles, uniquement avec votre consentement. Vous pouvez changer d’avis à tout moment via « Paramètres des cookies » en bas de chaque page.",
+            "Pour assurer la sécurité et le bon fonctionnement du site et du service."
+          ],
+          "p2": [
+            "Lorsque la législation sur la protection des données exige une base légale : le consentement pour la mesure d’audience et les nouvelles du blog ; les mesures précontractuelles prises à votre demande pour les formulaires et les candidatures ; et notre intérêt légitime à assurer la sécurité du site."
+          ]
+        },
+        {
+          "h": "Qui les traite pour nous",
+          "p": [
+            "Nous faisons appel à un petit nombre de prestataires. Ils ne peuvent utiliser vos données que pour nous fournir leur service."
+          ],
+          "list": [
+            "Resend achemine vers notre boîte de réception les messages que vous envoyez via nos formulaires.",
+            "Vercel héberge coconutos.com et conserve brièvement des journaux de requêtes.",
+            "Google Analytics mesure les visites, uniquement si vous acceptez les cookies de mesure d’audience.",
+            "Sanity stocke le contenu de notre blog. Il ne reçoit pas ce que vous saisissez dans nos formulaires."
+          ],
+          "p2": [
+            "Nous ne vendons jamais vos données et ne les utilisons pas à des fins publicitaires. Certains de ces prestataires traitent des données hors de votre pays, notamment aux États-Unis ; nous nous appuyons sur leurs garanties contractuelles types pour ces transferts."
+          ]
+        },
+        {
+          "h": "Combien de temps nous les conservons",
+          "list": [
+            "Messages et candidatures : jusqu’à 24 mois après notre dernier échange avec vous, puis supprimés.",
+            "Inscriptions aux nouvelles du blog : jusqu’à votre désinscription.",
+            "Mesure d’audience : Google Analytics conserve les données d’événements pendant 14 mois.",
+            "Choix concernant les cookies : 180 jours, ou jusqu’à ce que vous l’effaciez.",
+            "Journaux de requêtes : conservés brièvement par notre hébergeur pour des raisons de sécurité, puis supprimés."
+          ]
+        },
+        {
+          "h": "Vos droits",
+          "p": [
+            "Vous pouvez nous demander d’accéder aux données que nous détenons sur vous, de les rectifier, de les supprimer ou d’arrêter de les utiliser, et vous pouvez retirer votre consentement à tout moment. Écrivez à privacy@coconutos.com et nous vous répondrons sous 30 jours. Si notre réponse ne vous satisfait pas, vous pouvez déposer une réclamation auprès de l’autorité de protection des données de votre pays."
+          ]
+        },
+        {
+          "h": "Enfants",
+          "p": [
+            "CoconutOS s’adresse aux entreprises. Il n’est pas destiné aux personnes de moins de 16 ans, et nous ne collectons pas sciemment leurs données."
+          ]
+        },
+        {
+          "h": "Modifications",
+          "p": [
+            "Si nous modifions cette politique, nous mettrons à jour cette page et la date indiquée en haut. Si une modification est importante, nous en informerons d’abord les partenaires de conception et les clients par e-mail."
+          ]
+        },
+        {
+          "h": "Contact",
+          "p": [
+            "Écrivez à privacy@coconutos.com pour toute question sur vos données, ou à hello@coconutos.com pour tout le reste."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "meta": {
+        "title": "Conditions",
+        "description": "Les conditions d’utilisation de coconutos.com et de la bêta privée de CoconutOS : ce qu’est la bêta, l’usage acceptable, les tarifs, la fermeture de votre compte et comment nous joindre."
+      },
+      "h1": "Conditions d’utilisation",
+      "lead": "Les règles d’utilisation de CoconutOS pendant la bêta privée, écrites pour être lues. Si quelque chose n’est pas clair, demandez-nous.",
+      "sections": [
+        {
+          "h": "À propos de ces conditions",
+          "p": [
+            "Ces conditions s’appliquent lorsque vous utilisez coconutos.com ou le service CoconutOS pendant la bêta privée. En créant un espace de travail ou en utilisant le service, vous les acceptez. Si vous utilisez CoconutOS pour le compte d’une entreprise, vous confirmez être habilité à les accepter en son nom."
+          ]
+        },
+        {
+          "h": "La bêta privée",
+          "p": [
+            "CoconutOS est en bêta privée jusqu’à son lancement public, prévu en avril 2027. Pendant la bêta, les fonctionnalités vont évoluer, certaines choses ne fonctionneront pas comme prévu et le service pourra parfois être indisponible. Conservez vos propres copies de tout ce que vous ne pouvez pas vous permettre de perdre ; vous pouvez exporter vos données à tout moment."
+          ]
+        },
+        {
+          "h": "Fourni en l’état",
+          "p": [
+            "Pendant la bêta, nous fournissons CoconutOS en l’état, sans garantie qu’il soit exempt d’erreurs ou toujours disponible, dans les limites permises par la loi. Nous ne sommes pas responsables des pertes indirectes, comme un manque à gagner ou une perte d’activité. Rien dans ces conditions ne limite les droits que la loi vous accorde et qui ne peuvent pas être limités."
+          ]
+        },
+        {
+          "h": "Vos données",
+          "p": [
+            "Ce que vous mettez dans CoconutOS vous appartient. Nous le traitons uniquement pour vous fournir le service, comme décrit dans notre politique de confidentialité. Vous pouvez tout exporter en CSV ou JSON à tout moment, quelle que soit votre formule."
+          ]
+        },
+        {
+          "h": "Usage acceptable",
+          "p": [
+            "Utilisez CoconutOS pour un travail client licite. En particulier, vous ne devez pas :"
+          ],
+          "list": [
+            "envoyer des messages à des personnes qui ne s’attendent pas à être contactées par vous, ni enfreindre les règles de WhatsApp sur la messagerie professionnelle ;",
+            "mettre en ligne des contenus illicites, ou que vous n’avez pas le droit de partager ;",
+            "tenter d’accéder à d’autres espaces de travail, tester notre sécurité sans autorisation ou perturber le service ;",
+            "revendre CoconutOS ou le proposer sous votre propre marque sans notre accord écrit."
+          ],
+          "p2": [
+            "Si un contenu enfreint ces règles, nous pouvons le retirer ou suspendre le compte concerné. Nous vous en expliquerons la raison, sauf si la loi nous en empêche."
+          ]
+        },
+        {
+          "h": "Tarifs",
+          "p": [
+            "Les formules et les prix figurent sur notre page Tarifs, par personne de votre équipe, hors taxes. Vos clients ne paient jamais. Les partenaires de conception bénéficient de l’offre convenue avec eux par écrit. Si nous modifions nos prix, nous vous en informerons au moins 30 jours avant que le changement ne s’applique à vous."
+          ]
+        },
+        {
+          "h": "Fermeture de votre compte",
+          "p": [
+            "Vous pouvez cesser d’utiliser CoconutOS et fermer votre espace de travail à tout moment. Nous pouvons fermer un espace de travail qui enfreint gravement ou de manière répétée ces conditions, ou mettre fin à la bêta, avec un préavis raisonnable lorsque c’est possible. Après la fermeture, vous disposez de 30 jours pour exporter vos données ; nous les supprimons ensuite."
+          ]
+        },
+        {
+          "h": "Modifications de ces conditions",
+          "p": [
+            "Nous pouvons mettre à jour ces conditions à mesure que le produit évolue. Nous mettrons à jour cette page et la date indiquée en haut, et vous informerons par e-mail avant qu’une modification importante ne prenne effet."
+          ]
+        },
+        {
+          "h": "Droit applicable",
+          "p": [
+            "Le droit applicable et la juridiction compétente en cas de litige seront précisés ici après relecture juridique."
+          ],
+          "todo": "Pour les fondateurs : choisir le droit applicable et les tribunaux compétents avec un conseil juridique avant le lancement."
+        },
+        {
+          "h": "Contact",
+          "p": [
+            "Questions sur ces conditions : hello@coconutos.com."
+          ]
+        }
+      ]
+    }
   }
 }

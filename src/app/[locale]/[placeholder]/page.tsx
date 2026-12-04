@@ -19,9 +19,9 @@ export function generateStaticParams() {
 const isKnown = (s: string): s is ComingSoonKey => (comingSoon as readonly string[]).includes(s);
 
 export async function generateMetadata({ params }: Params): Promise<Metadata> {
-  const { placeholder } = await params;
+  const { locale, placeholder } = await params;
   if (!isKnown(placeholder)) return { robots: { index: false } };
-  const t = await getTranslations({ locale: 'en', namespace: 'ComingSoon' });
+  const t = await getTranslations({ locale, namespace: 'ComingSoon' });
   return { title: t(`pages.${placeholder}`), robots: { index: false, follow: true } };
 }
 
@@ -29,9 +29,9 @@ export default async function ComingSoonPage({ params }: Params) {
   const { locale, placeholder } = await params;
   setRequestLocale(locale);
   if (!isKnown(placeholder)) notFound();
-  const t = await getTranslations({ locale: 'en', namespace: 'ComingSoon' });
+  const t = await getTranslations({ locale, namespace: 'ComingSoon' });
   return (
-    <PageShell locale={locale} contentLang="en">
+    <PageShell locale={locale} contentLang={locale}>
       <PageHero
         eyebrow={t('eyebrow')}
         title={t(`pages.${placeholder}`)}

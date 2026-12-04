@@ -1,6 +1,5 @@
 /**
- * CoconutOS mark: the ring and three dots on their own, in the current text colour (ink on light,
- * white on dark). The lime-square version stays as the app icon and favicon. Decorative.
+ * CoconutOS mark: the ring (current text colour) filled with brand lime, three ink dots. The lime-square version stays as the app icon and favicon. Decorative.
  */
 export function LogoMark({ size = 30 }: { size?: number }) {
   return (
@@ -12,10 +11,10 @@ export function LogoMark({ size = 30 }: { size?: number }) {
       focusable="false"
       className="flex-none"
     >
-      <circle cx="60" cy="60" r="31" fill="none" stroke="currentColor" strokeWidth="9" />
-      <circle cx="60" cy="49" r="7.5" fill="currentColor" />
-      <circle cx="49.5" cy="66" r="7.5" fill="currentColor" />
-      <circle cx="70.5" cy="66" r="7.5" fill="currentColor" />
+      <circle cx="60" cy="60" r="31" fill="#C8F04A" stroke="currentColor" strokeWidth="9" />
+      <circle cx="60" cy="49" r="7.5" fill="#121A16" />
+      <circle cx="49.5" cy="66" r="7.5" fill="#121A16" />
+      <circle cx="70.5" cy="66" r="7.5" fill="#121A16" />
     </svg>
   );
 }

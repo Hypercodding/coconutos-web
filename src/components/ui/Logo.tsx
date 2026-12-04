@@ -1,5 +1,5 @@
 /**
- * CoconutOS mark: the ring (current text colour) filled with brand lime, three ink dots. The lime-square version stays as the app icon and favicon. Decorative.
+ * CoconutOS mark: the ring (current text colour) filled with brand lime, three ink dots. The favicon and app icons (public/) use the same mark. Decorative.
  */
 export function LogoMark({ size = 30 }: { size?: number }) {
   return (

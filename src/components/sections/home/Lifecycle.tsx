@@ -226,16 +226,24 @@ export function Lifecycle({
             'transition-[color,border-color,transform] duration-150 ease-out active:scale-[0.98] lg:active:scale-100',
             'data-[state=active]:border-ink data-[state=active]:text-white',
             'lg:grid lg:w-full lg:grid-cols-[36px_minmax(0,1fr)] lg:items-start lg:gap-1.5 lg:rounded-none lg:border-0 lg:border-b lg:border-line lg:bg-transparent lg:px-3 lg:py-4 lg:text-start lg:whitespace-normal',
-            'lg:hover:bg-sand-2 lg:data-[state=active]:border-line lg:data-[state=active]:text-ink',
+            'lg:hover:bg-sand-2/60 lg:data-[state=active]:border-transparent lg:data-[state=active]:text-ink lg:data-[state=active]:hover:bg-transparent',
             'lg:focus-visible:outline-2 lg:focus-visible:-outline-offset-2',
           )}
         >
+          {value === s.key && desk ? (
+            <m.span
+              aria-hidden="true"
+              layoutId="life-glow"
+              className="life-glow absolute inset-1 -z-20 rounded-2xl"
+              transition={{ duration: pin ? 0.4 : 0.25, ease: EASE_OUT }}
+            />
+          ) : null}
           {value === s.key ? (
             <m.span
               aria-hidden="true"
               layoutId="life-tab"
               key={desk ? 'desk' : 'strip'}
-              className="absolute -inset-px -z-10 rounded-full bg-ink lg:inset-0 lg:rounded-none lg:bg-sand"
+              className="absolute -inset-px -z-10 rounded-full bg-ink lg:glass lg:inset-1 lg:rounded-2xl"
               transition={{ duration: pin ? 0.4 : 0.25, ease: EASE_OUT }}
             />
           ) : null}

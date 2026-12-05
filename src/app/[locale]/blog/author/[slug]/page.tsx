@@ -9,6 +9,7 @@ import { JsonLd, ORG_ID } from '@/lib/jsonld';
 import { sanityFetch } from '@/lib/sanity/client';
 import { authorQuery, authorSlugsQuery, type Author, type PostCard } from '@/lib/sanity/queries';
 import { urlFor } from '@/lib/sanity/image';
+import { FOUNDERS } from '@/content/founders';
 import { absoluteUrl, buildMetadata } from '@/lib/seo';
 import { PageShell } from '@/components/layout/PageShell';
 import { Container } from '@/components/ui/Container';
@@ -70,6 +71,14 @@ export default async function AuthorPage({ params }: Params) {
   const t = await getTranslations({ locale: cl, namespace: 'Blog' });
   const url = absoluteUrl(`/blog/author/${slug}`);
 
+  // The Sanity photo wins; otherwise the founder photo from content/founders.ts, matched by name.
+  const founder = FOUNDERS.find((f) => f.name === a.name || f.name.split(' ').includes(a.name));
+  const photo = a.image?.asset
+    ? { src: urlFor(a.image).width(192).height(192).fit('crop').url(), ld: urlFor(a.image).width(400).url() }
+    : founder?.photo
+      ? { src: founder.photo, ld: absoluteUrl(founder.photo) }
+      : null;
+
   return (
     <PageShell locale={locale} contentLang="en">
       <Breadcrumbs
@@ -91,7 +100,7 @@ export default async function AuthorPage({ params }: Params) {
             url,
             ...(a.role ? { jobTitle: a.role } : {}),
             ...(a.bio ? { description: a.bio } : {}),
-            ...(a.image?.asset ? { image: urlFor(a.image).width(400).url() } : {}),
+            ...(photo ? { image: photo.ld } : {}),
             ...(a.links?.length ? { sameAs: a.links } : {}),
             worksFor: { '@id': ORG_ID },
           },
@@ -108,9 +117,9 @@ export default async function AuthorPage({ params }: Params) {
           </Link>
           <Eyebrow>{t('author.eyebrow')}</Eyebrow>
           <div className="mt-4 mb-8 flex items-center gap-5">
-            {a.image?.asset ? (
+            {photo ? (
               <Image
-                src={urlFor(a.image).width(192).height(192).fit('crop').url()}
+                src={photo.src}
                 alt=""
                 width={96}
                 height={96}

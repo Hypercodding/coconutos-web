@@ -92,7 +92,7 @@ export default async function LocaleLayout({
   };
   // Structured data is always in English, so the founders' roles are too.
   const te = await getTranslations({ locale: 'en', namespace: 'Footer' });
-  const founders = FOUNDERS.map((f) => ({ name: f.name, role: te(f.role), links: f.links }));
+  const founders = FOUNDERS.map((f) => ({ name: f.name, role: te(f.role), links: f.links, photo: f.photo }));
   const ts = await getTranslations({ locale: 'en', namespace: 'Site' });
 
   return (

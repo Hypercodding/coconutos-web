@@ -15,7 +15,7 @@ export const WEBSITE_ID = `${SITE_URL}/#website`;
 const LANGUAGES = ['English', 'Arabic', 'Urdu', 'Spanish', 'French'];
 
 export function organizationLd(
-  founders: { name: string; role: string; links?: readonly string[] }[],
+  founders: { name: string; role: string; links?: readonly string[]; photo?: string }[],
   description: string,
 ): Json {
   const whatsapp = links.whatsapp.startsWith('http') ? links.whatsapp : undefined;
@@ -55,6 +55,7 @@ export function organizationLd(
       name: f.name,
       jobTitle: f.role,
       url: `${SITE_URL}/about#founders`,
+      ...(f.photo ? { image: `${SITE_URL}${f.photo}` } : {}),
       ...(f.links?.length ? { sameAs: f.links } : {}),
     })),
   };

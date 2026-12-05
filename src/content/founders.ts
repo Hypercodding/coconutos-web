@@ -18,6 +18,6 @@ export type Founder = {
 
 export const FOUNDERS: Founder[] = [
   { name: 'Tahir Bhatti', initials: 'TB', role: 'r1' },
-  { name: 'Muhammad Hammad', initials: 'MH', role: 'r2' },
+  { name: 'Muhammad Hammad', initials: 'MH', role: 'r2', photo: '/founders/hammad.jpg' },
   { name: 'Khaleeq Marth', initials: 'KM', role: 'r3' },
 ];

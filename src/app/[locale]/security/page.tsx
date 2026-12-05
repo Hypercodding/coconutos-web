@@ -2,6 +2,7 @@ import { getTranslations } from 'next-intl/server';
 import { initPage, metadataFor, type LocaleParams } from '@/lib/page';
 import { Breadcrumbs } from '@/lib/breadcrumbs';
 import { PageShell } from '@/components/layout/PageShell';
+import { FaqSection } from '@/components/sections/FaqSection';
 import { PageHero } from '@/components/sections/PageHero';
 import { SectionHeader, Split } from '@/components/sections/SectionHeader';
 import { FeatureGrid, type Feature } from '@/components/sections/FeatureGrid';
@@ -61,6 +62,12 @@ export default async function SecurityPage({ params }: LocaleParams) {
           </Panel>
         </Reveal>
       </Section>
+      <FaqSection
+        id="s-faq" tone="sand"
+        title={t('faq.title')}
+        items={t.raw('faq.items') as { q: string; a: string }[]}
+        locale={cl}
+      />
     </PageShell>
   );
 }

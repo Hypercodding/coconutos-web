@@ -46,6 +46,7 @@ export async function SiteFooter({
     {
       t: t('company'),
       l: [
+        [t('about'), '/about'],
         [t('partners'), '/design-partners'],
         [t('contact'), '/contact'],
         ...(blog ? [[t('blog'), '/blog']] : []),
@@ -116,9 +117,10 @@ export async function SiteFooter({
                   aria-labelledby={`f-col-${ci}`}
                   className="flex flex-col gap-0.5 text-sm"
                 >
-                  <h2 id={`f-col-${ci}`} className="m-0 mb-1.5 text-sm font-semibold">
+                  {/* A label, not a heading: repeated on every page, it would clutter each page's outline. */}
+                  <p id={`f-col-${ci}`} className="m-0 mb-1.5 text-sm font-semibold">
                     {c.t}
-                  </h2>
+                  </p>
                   <ul role="list" className="m-0 list-none p-0">
                     {c.l.map(([label, href]) => (
                       <li key={label}>

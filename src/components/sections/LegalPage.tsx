@@ -6,9 +6,9 @@ import { Lead } from '@/components/ui/Lead';
 
 type LegalSection = { h: string; p?: string[]; list?: string[]; p2?: string[]; todo?: string };
 
-const EMAIL = /([a-z]+@coconutos\.com)/g;
+const EMAIL = /([a-z]+@coconutos\.app)/g;
 
-/** Plain text with any coconutos.com address turned into a mailto link. */
+/** Plain text with any coconutos.app address turned into a mailto link. */
 function withMail(text: string): ReactNode {
   return text.split(EMAIL).map((part, i) =>
     i % 2 ? (

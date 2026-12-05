@@ -20,6 +20,9 @@ export function metadataFor(
   return async function generateMetadata({ params }: LocaleParams) {
     const { locale } = await params;
     const t = await getTranslations({ locale: contentLocale(page, locale), namespace });
-    return pageMetadata(page, locale, t('meta.title'), t('meta.description'), opts);
+    // meta.seoTitle is the search-result title (keyword first); meta.title stays the short page name
+    // used in breadcrumbs and menus.
+    const title = t.has('meta.seoTitle') ? t('meta.seoTitle') : t('meta.title');
+    return pageMetadata(page, locale, title, t('meta.description'), opts);
   };
 }

@@ -7,6 +7,12 @@ import { locales } from './routing';
  * Untranslated page/locale pairs render English content with lang="en", are noindex,
  * and are left out of the sitemap and of hreflang alternates.
  */
+/**
+ * When the marketing pages' copy last changed (sitemap lastmod). Bump it when you change page copy,
+ * so search engines know to re-crawl; leaving it stale is better than faking freshness.
+ */
+export const PAGES_UPDATED = '2026-12-05';
+
 /** Every page is translated into every site language. */
 const ALL = locales;
 
@@ -21,6 +27,7 @@ export const pages = {
   contact: { path: '/contact', translated: ALL },
   a11y: { path: '/accessibility', translated: ALL },
   blog: { path: '/blog', translated: ALL },
+  about: { path: '/about', translated: ALL },
 } as const satisfies Record<string, { path: string; translated: readonly Locale[] }>;
 
 export type PageKey = keyof typeof pages;

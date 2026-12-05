@@ -1,7 +1,13 @@
+import type { Metadata } from 'next';
 import { getLocale, getTranslations } from 'next-intl/server';
 import { CtaRow, PageHero } from '@/components/sections/PageHero';
 import { Button } from '@/components/ui/Button';
 import { SiteFooter } from '@/components/layout/SiteFooter';
+
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getTranslations({ locale: await getLocale(), namespace: 'NotFound' });
+  return { title: t('title'), robots: { index: false, follow: true } };
+}
 
 /** Branded 404 inside the site chrome, in the visitor's language. */
 export default async function NotFound() {
@@ -10,8 +16,6 @@ export default async function NotFound() {
   const nav = await getTranslations({ locale, namespace: 'Nav' });
   return (
     <>
-      <title>{`${t('title')} · CoconutOS`}</title>
-      <meta name="robots" content="noindex" />
       <main id="main" tabIndex={-1} className="outline-none">
         <PageHero eyebrow="404" title={t('h1')} lead={t('lead')} className="pb-section-roomy">
           <CtaRow>

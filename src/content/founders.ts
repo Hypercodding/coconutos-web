@@ -9,6 +9,11 @@ export type Founder = {
   /** Key of the role in the Footer messages (r1, r2, r3). */
   role: 'r1' | 'r2' | 'r3';
   photo?: string;
+  /**
+   * Public profiles (LinkedIn first). They become Person.sameAs in the site's structured data,
+   * which helps search engines and AI assistants connect the founders to CoconutOS.
+   */
+  links?: string[];
 };
 
 export const FOUNDERS: Founder[] = [

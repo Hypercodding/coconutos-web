@@ -3,6 +3,7 @@ import { initPage, metadataFor, type LocaleParams } from '@/lib/page';
 import { Breadcrumbs } from '@/lib/breadcrumbs';
 import { links } from '@/lib/site';
 import { PageShell } from '@/components/layout/PageShell';
+import { FaqSection } from '@/components/sections/FaqSection';
 import { CtaRow, PageHero } from '@/components/sections/PageHero';
 import { SectionHeader, Split } from '@/components/sections/SectionHeader';
 import { FeatureGrid, type Feature } from '@/components/sections/FeatureGrid';
@@ -74,6 +75,12 @@ export default async function PortalPage({ params }: LocaleParams) {
           <CheckList items={t.raw('brand.points') as string[]} />
         </Split>
       </Section>
+      <FaqSection
+        id="p-faq"
+        title={t('faq.title')}
+        items={t.raw('faq.items') as { q: string; a: string }[]}
+        locale={cl}
+      />
     </PageShell>
   );
 }

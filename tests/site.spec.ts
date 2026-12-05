@@ -51,7 +51,9 @@ for (const locale of LOCALES) {
   });
 }
 
-test('Arabic security page is translated, indexable and has all hreflang alternates', async ({ page }) => {
+test('Arabic security page is translated, indexable and has all hreflang alternates', async ({
+  page,
+}) => {
   await page.goto('/ar/security');
   await expect(page.locator('main#main')).not.toHaveAttribute('lang', /.+/);
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /^index/);
@@ -143,7 +145,7 @@ test('cookie settings reopen the consent dialog and remember the choice', async 
 }) => {
   await page.goto('/');
   await page.getByRole('button', { name: 'Cookie settings' }).click();
-  const dialog = page.getByRole('dialog', { name: 'Cookies on coconutos.com' });
+  const dialog = page.getByRole('dialog', { name: 'Cookies on coconutos.app' });
   await expect(dialog).toBeVisible();
   for (const name of ['Accept all', 'Reject all', 'Settings'])
     await expect(dialog.getByRole('button', { name })).toBeVisible();
@@ -177,7 +179,13 @@ test.describe('every page is translated', () => {
     await page.goto('/security');
     await page.getByRole('button', { name: /^EN/ }).click();
     const names = await page.getByRole('menu').getByRole('menuitem').allInnerTexts();
-    expect(names.map((n) => n.trim())).toEqual(['English', 'العربية', 'اردو', 'Español', 'Français']);
+    expect(names.map((n) => n.trim())).toEqual([
+      'English',
+      'العربية',
+      'اردو',
+      'Español',
+      'Français',
+    ]);
     const footer = page.locator('footer').getByRole('list', { name: 'Language' });
     await expect(footer.getByRole('link')).toHaveCount(5);
   });
@@ -221,7 +229,12 @@ test('privacy and terms are real, draft-marked and noindex', async ({ page }) =>
     await expect(page).toHaveURL(new RegExp(`${path}$`));
     await expect(page.locator('h1')).toHaveText(h1);
     await expect(page.locator('[data-legal-draft]')).toContainText('Draft – pending legal review');
-    await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
+    // Check the HTML the server sends, which is what crawlers read. (After a client-side
+    // navigation the previous page's robots tag can linger in the live DOM.)
+    const html = await (await page.request.get(path)).text();
+    const robots = html.match(/<meta name="robots" content="([^"]*)"/g) ?? [];
+    expect(robots).toHaveLength(1);
+    expect(robots[0]).toContain('noindex');
   }
   await page.goto('/contact');
   await expect(page.locator('form').getByRole('link', { name: 'privacy policy' })).toHaveAttribute(
@@ -237,8 +250,11 @@ test('the footer never links to a coming-soon page', async ({ page }) => {
     .evaluateAll((as) => as.map((a) => new URL((a as HTMLAnchorElement).href).pathname));
   for (const dead of ['/careers', '/help', '/status', '/data-processing'])
     expect(hrefs).not.toContain(dead);
-  // No posts yet, so no Blog link either.
-  expect(hrefs).not.toContain('/blog');
+  // Blog is linked only once a post is published (it depends on the Sanity dataset the build used).
+  await page.goto('/blog');
+  const hasPosts = (await page.locator('main article').count()) > 0;
+  if (hasPosts) expect(hrefs).toContain('/blog');
+  else expect(hrefs).not.toContain('/blog');
 });
 
 test('Sign in is hidden while NEXT_PUBLIC_APP_URL is unset', async ({ page }) => {
@@ -331,7 +347,9 @@ test.describe('pricing compare table', () => {
 });
 
 test.describe('home lifecycle scroll story', () => {
-  test('desktop: scrolling through the pinned section steps through the stages', async ({ page }) => {
+  test('desktop: scrolling through the pinned section steps through the stages', async ({
+    page,
+  }) => {
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.emulateMedia({ reducedMotion: 'no-preference' });
     await page.goto('/en');
@@ -350,11 +368,18 @@ test.describe('home lifecycle scroll story', () => {
       const list = document.querySelector('[aria-labelledby="life"] [role="tablist"]')!;
       const root = list.parentElement!.parentElement!; // sticky wrapper (heading + tabs)
       const t = root.parentElement!; // tall track
-      return { top: t.getBoundingClientRect().top + scrollY, h: t.offsetHeight, root: root.offsetHeight };
+      return {
+        top: t.getBoundingClientRect().top + scrollY,
+        h: t.offsetHeight,
+        root: root.offsetHeight,
+      };
     });
     const seen = new Set<string>();
     for (let k = 0; k <= 6; k++) {
-      await page.evaluate((y) => window.scrollTo(0, y), track.top - 96 + (k / 6) * (track.h - track.root));
+      await page.evaluate(
+        (y) => window.scrollTo(0, y),
+        track.top - 96 + (k / 6) * (track.h - track.root),
+      );
       await page.waitForTimeout(250);
       seen.add((await active()).split('\n')[1] ?? '');
     }
@@ -362,7 +387,10 @@ test.describe('home lifecycle scroll story', () => {
     await page.getByRole('tab', { name: /Invoice/ }).click();
     await expect.poll(active).toContain('Invoice');
     // Long jumps land on the clicked stage (a native smooth scroll used to stop a stage short).
-    await page.evaluate((y) => window.scrollTo({ top: y, behavior: 'instant' }), track.top - 96 + 10);
+    await page.evaluate(
+      (y) => window.scrollTo({ top: y, behavior: 'instant' }),
+      track.top - 96 + 10,
+    );
     await page.getByRole('tab', { name: /Support/ }).click();
     await expect.poll(active, { timeout: 3000 }).toContain('Support');
     await page.getByRole('tab', { name: /Lead/ }).click();
@@ -384,5 +412,71 @@ test.describe('home lifecycle scroll story', () => {
     expect(pos).not.toBe('sticky');
     await page.getByRole('tab', { name: /Contract/ }).click();
     await expect(page.getByRole('tabpanel')).toBeVisible();
+  });
+});
+
+test.describe('search and AI visibility', () => {
+  test('llms.txt describes CoconutOS in one line and links every page', async ({ request }) => {
+    const res = await request.get('/llms.txt');
+    expect(res.status()).toBe(200);
+    const body = await res.text();
+    expect(body).toMatch(/^# CoconutOS\n\n> CoconutOS is client-management software/);
+    for (const path of ['/how-it-works', '/whatsapp', '/client-portal', '/pricing', '/about'])
+      expect(body).toContain(path);
+  });
+
+  test('/en redirects permanently and no page links to it', async ({ page, request }) => {
+    const res = await request.get('/en/pricing', { maxRedirects: 0 });
+    expect(res.status()).toBe(308);
+    expect(res.headers()['location']).toMatch(/\/pricing$/);
+    await page.goto('/ar/pricing');
+    const hrefs = await page
+      .locator('a[href]')
+      .evaluateAll((as) => as.map((a) => a.getAttribute('href')));
+    expect(hrefs.filter((h) => h === '/en' || h?.startsWith('/en/'))).toEqual([]);
+    expect(hrefs).toContain('/pricing');
+  });
+
+  test('every FAQ answer is in the HTML and matches the FAQPage data', async ({ request }) => {
+    for (const path of ['/', '/whatsapp', '/client-portal', '/security', '/pricing']) {
+      const html = await (await request.get(path)).text();
+      const visible = html.replace(/<script[\s\S]*?<\/script>/g, '');
+      const lds = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+        .map((m) => JSON.parse(m[1]!))
+        .flat();
+      const faq = lds.find((x) => x['@type'] === 'FAQPage');
+      expect(faq, path).toBeTruthy();
+      for (const q of faq.mainEntity) {
+        const start = (q.acceptedAnswer.text as string).slice(0, 30).replace(/’/g, '&#x27;');
+        expect(
+          visible.includes(start) || visible.includes(q.acceptedAnswer.text.slice(0, 30)),
+          `${path}: ${q.name}`,
+        ).toBe(true);
+      }
+    }
+  });
+
+  test('sample data in mock-ups is kept out of search snippets', async ({ page }) => {
+    await page.goto('/');
+    const leaks = await page.evaluate(() => {
+      const copy = document.body.cloneNode(true) as HTMLElement;
+      copy.querySelectorAll('script, [data-nosnippet]').forEach((e) => e.remove());
+      return ['Faisal', 'Margalla', '2,146,000'].filter((s) => copy.textContent!.includes(s));
+    });
+    expect(leaks).toEqual([]);
+  });
+
+  test('the brand lives on one domain', async ({ request }) => {
+    for (const path of ['/', '/contact', '/privacy', '/accessibility', '/llms.txt']) {
+      expect(await (await request.get(path)).text(), path).not.toContain('coconutos.com');
+    }
+  });
+
+  test('About page names the company and its founders', async ({ page }) => {
+    await page.goto('/about');
+    await expect(page.locator('h1')).toHaveCount(1);
+    await expect(page.locator('main')).toContainText('CoconutOS is client-management software');
+    for (const name of ['Tahir Bhatti', 'Muhammad Hammad', 'Khaleeq Marth'])
+      await expect(page.locator('main')).toContainText(name);
   });
 });

@@ -1,4 +1,4 @@
-import { SITE_NAME, SITE_URL } from './site';
+import { CONTACT_EMAIL, links, SITE_NAME, SITE_URL, SOCIAL_LINKS } from './site';
 import { absoluteUrl, localePath } from './seo';
 
 type Json = Record<string, unknown>;
@@ -12,20 +12,51 @@ export function JsonLd({ data }: { data: Json | Json[] }) {
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
 
+const LANGUAGES = ['English', 'Arabic', 'Urdu', 'Spanish', 'French'];
+
 export function organizationLd(
-  founders: { name: string; role: string }[],
+  founders: { name: string; role: string; links?: readonly string[] }[],
   description: string,
 ): Json {
+  const whatsapp = links.whatsapp.startsWith('http') ? links.whatsapp : undefined;
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     '@id': ORG_ID,
     name: SITE_NAME,
+    alternateName: ['Coconut OS', 'CoconutOS app'],
     url: SITE_URL,
-    logo: `${SITE_URL}/icon-512.png`,
+    logo: {
+      '@type': 'ImageObject',
+      url: `${SITE_URL}/icon-512.png`,
+      width: 512,
+      height: 512,
+    },
     description,
-    email: 'hello@coconutos.com',
-    founder: founders.map((f) => ({ '@type': 'Person', name: f.name, jobTitle: f.role })),
+    email: CONTACT_EMAIL,
+    contactPoint: [
+      {
+        '@type': 'ContactPoint',
+        contactType: 'sales',
+        email: CONTACT_EMAIL,
+        url: whatsapp ?? `${SITE_URL}/contact`,
+        availableLanguage: LANGUAGES,
+      },
+      {
+        '@type': 'ContactPoint',
+        contactType: 'customer support',
+        email: 'support@coconutos.app',
+        availableLanguage: LANGUAGES,
+      },
+    ],
+    ...(SOCIAL_LINKS.length ? { sameAs: SOCIAL_LINKS } : {}),
+    founder: founders.map((f) => ({
+      '@type': 'Person',
+      name: f.name,
+      jobTitle: f.role,
+      url: `${SITE_URL}/about#founders`,
+      ...(f.links?.length ? { sameAs: f.links } : {}),
+    })),
   };
 }
 
@@ -71,6 +102,8 @@ export function softwareLd(opts: {
   description: string;
   url: string;
   offers: { name: string; price: string; currency: string; description: string }[];
+  /** What a price is for, e.g. "per person per month". */
+  unitText?: string;
 }): Json {
   return {
     '@context': 'https://schema.org',
@@ -88,6 +121,13 @@ export function softwareLd(opts: {
       priceCurrency: o.currency,
       description: o.description,
       url: opts.url,
+      priceSpecification: {
+        '@type': 'UnitPriceSpecification',
+        price: o.price,
+        priceCurrency: o.currency,
+        unitText: opts.unitText ?? 'per person per month',
+        referenceQuantity: { '@type': 'QuantitativeValue', value: 1, unitCode: 'MON' },
+      },
     })),
   };
 }
@@ -99,8 +139,13 @@ export function articleLd(a: {
   image?: string;
   datePublished?: string;
   dateModified?: string;
-  author?: string;
+  author?: { name: string; url?: string; jobTitle?: string; sameAs?: string[] };
 }): Json {
+  // Sanity's _updatedAt can be earlier than a publishedAt set by hand; modified is never before published.
+  const modified =
+    a.dateModified && a.datePublished && Date.parse(a.dateModified) < Date.parse(a.datePublished)
+      ? a.datePublished
+      : (a.dateModified ?? a.datePublished);
   return {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -110,8 +155,17 @@ export function articleLd(a: {
     mainEntityOfPage: a.url,
     ...(a.image ? { image: [a.image] } : {}),
     datePublished: a.datePublished,
-    dateModified: a.dateModified ?? a.datePublished,
-    author: a.author ? { '@type': 'Person', name: a.author } : { '@id': ORG_ID },
+    dateModified: modified,
+    author: a.author
+      ? {
+          '@type': 'Person',
+          name: a.author.name,
+          ...(a.author.url ? { url: a.author.url } : {}),
+          ...(a.author.jobTitle ? { jobTitle: a.author.jobTitle } : {}),
+          ...(a.author.sameAs?.length ? { sameAs: a.author.sameAs } : {}),
+          worksFor: { '@id': ORG_ID },
+        }
+      : { '@id': ORG_ID },
     publisher: { '@id': ORG_ID },
     inLanguage: 'en',
   };

@@ -33,7 +33,7 @@ export async function HomeHero({ locale }: { locale: string }) {
         </h1>
         <p data-hero="" style={step(2)} className="t-body m-0 max-w-[600px] text-lead text-ink-2">
           {/* Two lines on phones; the full sentence from tablets up. */}
-          <span className="sm:hidden">{t('leadShort')}</span>
+          <span data-nosnippet="" className="sm:hidden">{t('leadShort')}</span>
           <span className="hidden sm:inline">{t('lead')}</span>
         </p>
         <div className="mt-1 flex flex-col gap-3">
@@ -50,7 +50,7 @@ export async function HomeHero({ locale }: { locale: string }) {
             {t('note')}
           </p>
         </div>
-        <figure data-hero="" style={step(5)} className="m-0 mt-3 lg:hidden">
+        <figure data-nosnippet="" data-hero="" style={step(5)} className="m-0 mt-3 lg:hidden">
           <div role="img" aria-label={mt('m1.phoneLabel')}>
             <div aria-hidden="true">
               <PhoneFrame

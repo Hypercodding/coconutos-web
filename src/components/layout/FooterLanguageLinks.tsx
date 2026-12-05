@@ -1,6 +1,7 @@
 'use client';
 
-import { Link, usePathname } from '@/i18n/navigation';
+import { usePathname } from '@/i18n/navigation';
+import { LocaleLink } from './LocaleLink';
 import { menuLocales } from '@/i18n/pages';
 import { cn } from '@/lib/cn';
 
@@ -21,8 +22,8 @@ export function FooterLanguageLinks({
         .filter((l) => offered.includes(l.code))
         .map((l) => (
           <li key={l.code}>
-            <Link
-              href={pathname}
+            <LocaleLink
+              pathname={pathname}
               locale={l.code}
               lang={l.code}
               hrefLang={l.code}
@@ -33,7 +34,7 @@ export function FooterLanguageLinks({
               )}
             >
               {l.name}
-            </Link>
+            </LocaleLink>
           </li>
         ))}
     </ul>

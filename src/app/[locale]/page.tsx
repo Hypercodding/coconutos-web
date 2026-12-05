@@ -4,6 +4,7 @@ import { contentLocale } from '@/i18n/pages';
 import { initPage, metadataFor, type LocaleParams } from '@/lib/page';
 import { links } from '@/lib/site';
 import { PageShell } from '@/components/layout/PageShell';
+import { FaqSection } from '@/components/sections/FaqSection';
 import { Section } from '@/components/ui/Section';
 import { Reveal } from '@/components/ui/Reveal';
 import { SmartLink } from '@/components/ui/SmartLink';
@@ -101,6 +102,12 @@ export default async function HomePage({ params }: LocaleParams) {
           </SmartLink>
         </div>
       </Section>
+      <FaqSection
+        id="h-faq"
+        title={t('faq.title')}
+        items={t.raw('faq.items') as { q: string; a: string }[]}
+        locale={cl}
+      />
     </PageShell>
   );
 }

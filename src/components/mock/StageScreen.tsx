@@ -267,7 +267,7 @@ export async function StageScreen({
   }
 
   return (
-    <div className="w-full overflow-hidden rounded-xl border border-line-2 bg-paper font-ui text-[#14201b]">
+    <div data-nosnippet="" className="w-full overflow-hidden rounded-xl border border-line-2 bg-paper font-ui text-[#14201b]">
       <div className="flex h-10 items-center gap-2.5 border-b border-[#e8eae6] bg-[#fafaf9] px-3.5">
         <span
           aria-hidden="true"

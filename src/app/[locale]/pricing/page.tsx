@@ -4,7 +4,7 @@ import { Breadcrumbs } from '@/lib/breadcrumbs';
 import { faqLd, JsonLd, softwareLd } from '@/lib/jsonld';
 import { absoluteUrl, localePath } from '@/lib/seo';
 import { links } from '@/lib/site';
-import { MATRIX, PLAN_NAMES, PRICES } from '@/content/pricing';
+import { CURRENCIES, MATRIX, PLAN_NAMES, PRICES } from '@/content/pricing';
 import { PageShell } from '@/components/layout/PageShell';
 import { PricingState } from '@/components/sections/pricing/PricingState';
 import { Split } from '@/components/sections/SectionHeader';
@@ -85,12 +85,16 @@ export default async function PricingPage({ params }: LocaleParams) {
           softwareLd({
             description: t('lead'),
             url,
-            offers: PLAN_NAMES.map((name, i) => ({
-              name,
-              price: String(PRICES.USD[i]),
-              currency: 'USD',
-              description: plans[i]?.who ?? '',
-            })),
+            // Every currency the page offers, so "how much is it in PKR" has an answer in the data too.
+            offers: CURRENCIES.flatMap((cur) =>
+              PLAN_NAMES.map((name, i) => ({
+                name: `${name} (${cur})`,
+                price: String(PRICES[cur][i]),
+                currency: cur,
+                description: plans[i]?.who ?? '',
+              })),
+            ),
+            unitText: t('per'),
           }),
           faqLd(faq, cl),
         ]}

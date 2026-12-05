@@ -122,14 +122,14 @@ All are optional. See `.env.example` for the full annotated list. Set them on Ve
 
 | Variable                                                      | Purpose                                                    | Default                                   |
 | ------------------------------------------------------------- | ---------------------------------------------------------- | ----------------------------------------- |
-| `NEXT_PUBLIC_SITE_URL`                                        | Origin for canonical, hreflang, sitemap and OG URLs        | `https://coconutos.com`                   |
+| `NEXT_PUBLIC_SITE_URL`                                        | Origin for canonical, hreflang, sitemap and OG URLs        | `https://coconutos.app`                   |
 | `NEXT_PUBLIC_APP_URL`                                         | App origin; Sign in links to `<APP_URL>/sign-in`           | unset: Sign in is hidden                  |
 | `NEXT_PUBLIC_SIGNUP_URL`                                      | Start free target                                          | `/contact`                                |
 | `NEXT_PUBLIC_WHATSAPP_URL`                                    | "Chat with us on WhatsApp" target (e.g. `https://wa.me/…`) | `/contact`                                |
 | `NEXT_PUBLIC_BOOKING_URL`                                     | "Pick a time" target                                       | `/contact#write`                          |
 | `RESEND_API_KEY`                                              | Sends leads by email                                       | unset: dev logs; prod errors              |
-| `LEADS_TO_EMAIL`                                              | Lead recipient                                             | `hello@coconutos.com`                     |
-| `LEADS_FROM_EMAIL`                                            | Sender (verified Resend domain)                            | `CoconutOS website <leads@coconutos.com>` |
+| `LEADS_TO_EMAIL`                                              | Lead recipient                                             | `hello@coconutos.app`                     |
+| `LEADS_FROM_EMAIL`                                            | Sender (verified Resend domain)                            | `CoconutOS website <leads@coconutos.app>` |
 | `LEADS_DRY_RUN`                                               | `1` = log instead of send, even in production (tests only) | unset                                     |
 | `NEXT_PUBLIC_SANITY_PROJECT_ID`, `NEXT_PUBLIC_SANITY_DATASET` | Blog content source                                        | unset: empty blog / `production`          |
 | `SANITY_API_READ_TOKEN`                                       | Read token for private datasets                            | unset                                     |

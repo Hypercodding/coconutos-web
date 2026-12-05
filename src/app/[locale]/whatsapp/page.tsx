@@ -3,6 +3,7 @@ import { initPage, metadataFor, type LocaleParams } from '@/lib/page';
 import { Breadcrumbs } from '@/lib/breadcrumbs';
 import { links } from '@/lib/site';
 import { PageShell } from '@/components/layout/PageShell';
+import { FaqSection } from '@/components/sections/FaqSection';
 import { CtaRow, HeroNote } from '@/components/sections/PageHero';
 import { SectionHeader, Split } from '@/components/sections/SectionHeader';
 import { FeatureGrid, type Feature } from '@/components/sections/FeatureGrid';
@@ -96,6 +97,12 @@ export default async function WhatsAppPage({ params }: LocaleParams) {
         <SectionHeader id="w-rules" title={t('rules.h2')} />
         <FeatureGrid items={t.raw('rules.items') as Feature[]} cols={3} />
       </Section>
+      <FaqSection
+        id="w-faq" tone="sand"
+        title={t('faq.title')}
+        items={t.raw('faq.items') as { q: string; a: string }[]}
+        locale={cl}
+      />
     </PageShell>
   );
 }

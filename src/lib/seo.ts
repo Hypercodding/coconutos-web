@@ -55,7 +55,13 @@ export function buildMetadata({
   }
   const robotsIndex = isLocalized && !noindex;
   // Page-level openGraph replaces the file-based image, so point at the generated one explicitly.
-  const ogImages = images ?? [absoluteUrl(localePath(locale, '/opengraph-image'))];
+  // Marketing pages have their own share image next to them (app/[locale]/<page>/opengraph-image.tsx);
+  // anything else (legal, placeholders, authors) uses the home one.
+  const hasOwnOg = Object.values(pages).some((p) => p.path === path);
+  const ogPath = localePath(locale, hasOwnOg ? path : '/');
+  const ogImages = images ?? [
+    absoluteUrl(`${ogPath === '/' ? '' : ogPath}/opengraph-image`),
+  ];
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description,

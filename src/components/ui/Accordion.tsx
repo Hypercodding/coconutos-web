@@ -1,6 +1,7 @@
 'use client';
 
 import * as A from '@radix-ui/react-accordion';
+import { useState } from 'react';
 import { cn } from '@/lib/cn';
 import { Icon } from './Icon';
 
@@ -20,11 +21,13 @@ export function Accordion({
   defaultOpen?: number;
   className?: string;
 }) {
+  const [value, setValue] = useState(defaultOpen >= 0 ? `i${defaultOpen}` : '');
   return (
     <A.Root
       type="single"
       collapsible
-      defaultValue={defaultOpen >= 0 ? `i${defaultOpen}` : undefined}
+      value={value}
+      onValueChange={setValue}
       className={cn('border-t border-ink', className)}
     >
       {items.map((it, i) => (
@@ -47,7 +50,23 @@ export function Accordion({
               </A.Trigger>
             </h3>
           </A.Header>
-          <A.Content className="overflow-hidden data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down">
+          {/* forceMount keeps every answer in the HTML, so search engines and AI assistants can read
+              all of them, not just the one open by default. Closed answers are hidden="until-found":
+              out of sight and out of the accessibility tree, but find-in-page can still reveal them,
+              and that opens the item. */}
+          <A.Content
+            forceMount
+            hidden={value !== `i${i}`}
+            ref={(el) => {
+              if (!el) return;
+              // React only writes hidden as a boolean; upgrade it in the browser.
+              if (el.hidden) el.setAttribute('hidden', 'until-found');
+              const open = () => setValue(`i${i}`);
+              el.addEventListener('beforematch', open);
+              return () => el.removeEventListener('beforematch', open);
+            }}
+            className="overflow-hidden data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down"
+          >
             <p className="t-body m-0 pe-4 pb-5 text-body text-ink-2 sm:pe-11">{it.a}</p>
           </A.Content>
         </A.Item>

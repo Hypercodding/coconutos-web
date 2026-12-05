@@ -59,7 +59,8 @@
     "start": "Start free",
     "home": "CoconutOS home",
     "language": "Language",
-    "footerLabel": "Footer"
+    "footerLabel": "Footer",
+    "about": "About"
   },
   "Languages": {
     "en": "English",
@@ -69,7 +70,7 @@
     "fr": "Français"
   },
   "Consent": {
-    "title": "Cookies on coconutos.com",
+    "title": "Cookies on coconutos.app",
     "body": "We use analytics cookies to see which pages help people, only if you agree. The site works the same either way.",
     "accept": "Accept all",
     "reject": "Reject all",
@@ -114,12 +115,13 @@
     ],
     "breadcrumbHome": "Home",
     "skipLabel": "Skip to main content",
-    "productScreenNote": "Sample data from Coconut Studio, who run their own client work on CoconutOS."
+    "productScreenNote": "Sample data from Coconut Studio, who run their own client work on CoconutOS.",
+    "definition": "CoconutOS is client-management software for agencies, studios and consultancies of 2 to 50 people. It keeps leads, quotes, contracts, projects and invoices in one place, and sends them to clients as WhatsApp links they can open without an account."
   },
   "Home": {
     "meta": {
       "title": "CoconutOS: send the quote on WhatsApp, get paid on time",
-      "description": "CoconutOS keeps every lead, quote, contract, project and invoice in one place, and sends them to clients as one-tap WhatsApp links. Clients never need an account."
+      "description": "Leads, quotes, contracts, projects and invoices in one place, sent to clients as one-tap WhatsApp links. Clients never need an account."
     },
     "hero": {
       "audience": "For agencies, studios and consultancies of 2 to 50 people",
@@ -369,10 +371,43 @@
           "icon": "security"
         }
       ]
+    },
+    "faq": {
+      "title": "Questions about CoconutOS",
+      "items": [
+        {
+          "q": "What is CoconutOS?",
+          "a": "CoconutOS is client-management software for agencies, studios and consultancies of 2 to 50 people. It keeps leads, quotes, contracts, projects and invoices in one place, and sends them to clients as WhatsApp links they can open without an account."
+        },
+        {
+          "q": "Who is CoconutOS for?",
+          "a": "Agencies, studios and consultancies of 2 to 50 people who send quotes and invoices most weeks, and whose clients message them on WhatsApp."
+        },
+        {
+          "q": "Do my clients need an account or an app?",
+          "a": "No. Clients open a link from WhatsApp or email and sign in with a six-digit code. The client portal is free for every client, on every plan."
+        },
+        {
+          "q": "Does CoconutOS use my own WhatsApp number?",
+          "a": "Yes. CoconutOS uses Meta’s official WhatsApp Business Platform. You can move your existing business number across or start with a new one."
+        },
+        {
+          "q": "Can I still send quotes and invoices by email?",
+          "a": "Yes. Each client can choose WhatsApp, email or both. The links work the same."
+        },
+        {
+          "q": "How much does CoconutOS cost?",
+          "a": "There is a free plan. Paid plans are $18, $35 and $60 per person on your team per month, and clients never pay. You can try Pro free for 14 days, with no card needed."
+        },
+        {
+          "q": "When can I start using CoconutOS?",
+          "a": "The private beta runs from February to March 2027 with 20 design partners, and the public launch is in April 2027. You can apply to be a design partner now."
+        }
+      ]
     }
   },
   "Stage": {
-    "crumbBase": "coconutstudio.coconutos.com / ",
+    "crumbBase": "coconutstudio.coconutos.app / ",
     "crumbs": {
       "lead": "Leads / L-0418 Faisal Qureshi",
       "quote": "Deals / Margalla Properties / Q-0087",
@@ -540,7 +575,8 @@
   "How": {
     "meta": {
       "title": "How it works",
-      "description": "Six steps every client goes through, in one place: lead, quote, contract, project, invoice and support. Each step hands its details to the next."
+      "description": "Six steps every client goes through, in one place: lead, quote, contract, project, invoice and support. Each step hands its details to the next.",
+      "seoTitle": "How it works: from lead to payment in 6 steps"
     },
     "eyebrow": "How it works",
     "h1": "From the first message to the final payment.",
@@ -681,7 +717,8 @@
   "WhatsApp": {
     "meta": {
       "title": "WhatsApp",
-      "description": "Send quotes, contracts, invoices and updates from your business number as one-tap links. Replies land in a shared inbox, on the right client, for the whole team."
+      "description": "Send quotes, contracts, invoices and updates from your business number as one-tap links. Replies land in one shared inbox, on the right client.",
+      "seoTitle": "Send quotes and invoices on WhatsApp"
     },
     "eyebrow": "WhatsApp",
     "h1": "Your clients already reply on WhatsApp. Now your quotes and invoices can too.",
@@ -865,19 +902,45 @@
       ]
     },
     "closing": "Send your next quote on WhatsApp.",
-    "closingLead": "Connect your business number, send the quote as a link, and see the moment it is opened."
+    "closingLead": "Connect your business number, send the quote as a link, and see the moment it is opened.",
+    "faq": {
+      "title": "Questions about WhatsApp",
+      "items": [
+        {
+          "q": "Do I need the WhatsApp Business API?",
+          "a": "CoconutOS runs on Meta’s official WhatsApp Business Platform, the system behind WhatsApp for businesses. You connect your business number in CoconutOS: move your existing number across, or start with a new one."
+        },
+        {
+          "q": "Will my WhatsApp number get banned?",
+          "a": "CoconutOS uses Meta’s official platform, not a workaround that can get numbers banned. Messages go only to clients who gave you their number for this, anyone can reply STOP, and messages sent more than 24 hours after a client’s last reply use templates Meta has approved."
+        },
+        {
+          "q": "What does WhatsApp messaging cost?",
+          "a": "Meta charges a small fee for some messages. CoconutOS passes it on at cost and shows it before you send."
+        },
+        {
+          "q": "Can several people reply from one number?",
+          "a": "Yes. Replies land in a shared inbox, linked to the right client. You can assign a chat to a person or let it rotate across the sales team, and add private notes the client never sees."
+        },
+        {
+          "q": "Does AI send messages for me?",
+          "a": "No. AI can draft a reply from the client’s history, but a person always presses Send."
+        }
+      ]
+    }
   },
   "Portal": {
     "meta": {
       "title": "Client portal",
-      "description": "One link per client, no passwords. Work to approve, contracts to sign, invoices to pay and requests to raise, in one branded portal."
+      "description": "One link per client, no passwords. Work to approve, contracts to sign, invoices to pay and requests to raise, in one branded portal.",
+      "seoTitle": "Client portal with no passwords"
     },
     "eyebrow": "Client portal",
     "h1": "One link per client. No passwords.",
     "lead": "Each client gets one page for everything with you: work to approve, contracts to sign, invoices to pay and requests to raise. They sign in with a code, never an account.",
     "mock": {
       "label": "Example portal",
-      "url": "portal.coconutos.com/coconut-studio",
+      "url": "portal.coconutos.app/coconut-studio",
       "studio": "Coconut Studio",
       "for": "Portal for Harbour Properties",
       "greeting": "Hi Nadia, 2 things need you.",
@@ -972,12 +1035,42 @@
       ]
     },
     "closing": "Give your next client one link.",
-    "closingLead": "Free for every client, on every plan. They sign in with a code, never a password."
+    "closingLead": "Free for every client, on every plan. They sign in with a code, never a password.",
+    "faq": {
+      "title": "Questions about the client portal",
+      "items": [
+        {
+          "q": "How do clients sign in to the portal?",
+          "a": "They open their link from WhatsApp, email or a bookmark and enter a six-digit code sent by WhatsApp or email. There is no password. They stay signed in for 30 days on that device unless they sign out."
+        },
+        {
+          "q": "Do clients pay for the portal?",
+          "a": "No. The portal is free for every client, on every plan."
+        },
+        {
+          "q": "What can clients do in the portal?",
+          "a": "Approve designs and drafts, sign contracts, pay invoices by card, bank transfer or local payment apps, raise support requests, and find every file you have shared."
+        },
+        {
+          "q": "Can the portal use my brand?",
+          "a": "Yes. Your logo and colours appear on every page, link and PDF, and messages and emails come from your name."
+        },
+        {
+          "q": "Can a client see other clients’ work?",
+          "a": "No. Each client sees only their own work, and you choose which projects they see."
+        },
+        {
+          "q": "Which languages does the portal support?",
+          "a": "Messages go out in your client’s language. During the beta the portal itself is in English; more languages follow."
+        }
+      ]
+    }
   },
   "Security": {
     "meta": {
       "title": "Security",
-      "description": "How CoconutOS protects your clients’ data, in plain words: separated workspaces, encryption, two-step sign-in, audit logs, daily backups, and AI that never acts on its own."
+      "description": "How CoconutOS protects client data, in plain words: separated workspaces, encryption, two-step sign-in, audit logs, daily backups, and AI that never acts alone.",
+      "seoTitle": "Security and client data protection"
     },
     "eyebrow": "Security",
     "h1": "Your clients’ data, handled plainly.",
@@ -1071,16 +1164,46 @@
     "report": {
       "h2": "Found a problem?",
       "pre": "Email ",
-      "email": "security@coconutos.com",
+      "email": "security@coconutos.app",
       "post": ". A person replies within one working day, and we will tell you what we fixed."
     },
     "closing": "Questions about security? Ask the founders.",
-    "closingLead": "Email security@coconutos.com or message us on WhatsApp. One of us will answer, not a ticket queue."
+    "closingLead": "Email security@coconutos.app or message us on WhatsApp. One of us will answer, not a ticket queue.",
+    "faq": {
+      "title": "Questions about security",
+      "items": [
+        {
+          "q": "Is my data encrypted?",
+          "a": "Yes, in transit and at rest, including files and backups."
+        },
+        {
+          "q": "Does CoconutOS use my data to train AI?",
+          "a": "No. We do not use your data to train AI models, and the AI providers we use are not allowed to either."
+        },
+        {
+          "q": "Can I export my data?",
+          "a": "Yes. Export everything as CSV or JSON from Settings, on every plan including Free."
+        },
+        {
+          "q": "What happens to my data if I leave?",
+          "a": "Close your account and we delete your data within 30 days. Backups expire after 35 days."
+        },
+        {
+          "q": "Is CoconutOS SOC 2 or ISO 27001 certified?",
+          "a": "Not yet. We will say so on the security page when we are, and not before."
+        },
+        {
+          "q": "Can CoconutOS staff see my workspace?",
+          "a": "Only if you allow it, for a set time, and every view is logged for you to see."
+        }
+      ]
+    }
   },
   "Partners": {
     "meta": {
       "title": "Design partners",
-      "description": "We are choosing 20 agencies, studios and consultancies to use CoconutOS with real clients during the private beta, February to March 2027."
+      "description": "We are choosing 20 agencies, studios and consultancies to use CoconutOS with real clients during the private beta, February to March 2027.",
+      "seoTitle": "Design partner programme for agencies"
     },
     "eyebrow": "Design partners",
     "h1": "Run your client work on CoconutOS before anyone else.",
@@ -1172,7 +1295,8 @@
   "Contact": {
     "meta": {
       "title": "Contact",
-      "description": "Talk to the people building CoconutOS. Chat on WhatsApp, book a 20-minute call, or write to us. You will hear back from a person, usually one of the founders."
+      "description": "Talk to the people building CoconutOS. Chat on WhatsApp, book a 20-minute call, or write to us. You will hear back from a person, usually one of the founders.",
+      "seoTitle": "Contact the founders"
     },
     "eyebrow": "Contact",
     "h1": "Talk to the people building it.",
@@ -1207,10 +1331,10 @@
       "or": "or",
       "otherWays": "Other ways to reach us",
       "mails": [
-        "hello@coconutos.com",
-        "support@coconutos.com",
-        "security@coconutos.com",
-        "press@coconutos.com"
+        "hello@coconutos.app",
+        "support@coconutos.app",
+        "security@coconutos.app",
+        "press@coconutos.app"
       ]
     },
     "closing": "Rather just try it?",
@@ -1248,7 +1372,7 @@
       "toolsRequired": "Tell us what you use today"
     },
     "success": "Thank you. Your message is on its way, and a person will reply within 2 working hours.",
-    "failed": "Sorry, we could not send that. Please try again, or write to hello@coconutos.com.",
+    "failed": "Sorry, we could not send that. Please try again, or write to hello@coconutos.app.",
     "rateLimited": "You have sent a few messages in a short time. Please wait a minute and try again.",
     "privacy": "We only use your details for what you ask here. See our {link}.",
     "privacyLink": "privacy policy"
@@ -1256,11 +1380,11 @@
   "A11y": {
     "meta": {
       "title": "Accessibility statement",
-      "description": "CoconutOS aims for WCAG 2.2 level AA and EN 301 549 on coconutos.com, the app and the client portal. How we check, known gaps, and how to tell us when something does not work."
+      "description": "CoconutOS aims for WCAG 2.2 AA on this website, the app and the client portal. How we check, the known gaps, and how to tell us when something does not work."
     },
     "eyebrow": "Accessibility",
     "h1": "CoconutOS should work for everyone who uses it.",
-    "lead": "This covers coconutos.com, the CoconutOS app and the client portal. Clients who open your quotes and invoices are included: they did not choose our software, so it has to work for them first.",
+    "lead": "This covers coconutos.app, the CoconutOS app and the client portal. Clients who open your quotes and invoices are included: they did not choose our software, so it has to work for them first.",
     "std": {
       "h2": "What we aim for",
       "items": [
@@ -1322,8 +1446,8 @@
       "reach": [
         {
           "t": "Email",
-          "v": "accessibility@coconutos.com",
-          "href": "mailto:accessibility@coconutos.com"
+          "v": "accessibility@coconutos.app",
+          "href": "mailto:accessibility@coconutos.app"
         },
         {
           "t": "WhatsApp",
@@ -1344,7 +1468,8 @@
   "Blog": {
     "meta": {
       "title": "Blog",
-      "description": "Notes from the team building CoconutOS: running client work, getting paid on time, and what we are shipping."
+      "description": "Notes from the team building CoconutOS: running client work, getting paid on time, and what we are shipping.",
+      "seoTitle": "Blog: client work, quotes and getting paid"
     },
     "eyebrow": "Blog",
     "h1": "Notes from the team building CoconutOS.",
@@ -1360,6 +1485,12 @@
       "email": "Your email",
       "submit": "Get notified",
       "success": "Thank you. We will email you when the first post is up."
+    },
+    "author": {
+      "eyebrow": "Author",
+      "description": "Posts by {name}, from the team building CoconutOS.",
+      "posts": "Posts by {name}",
+      "links": "Profiles"
     }
   },
   "ComingSoon": {
@@ -1558,7 +1689,8 @@
     ],
     "meta": {
       "title": "Pricing",
-      "description": "CoconutOS pricing: per person on your team, clients never pay. Free, Starter, Pro and Business plans. Try Pro free for 14 days, no card needed."
+      "description": "CoconutOS pricing: per person on your team, clients never pay. Free, Starter, Pro and Business plans. Try Pro free for 14 days, no card needed.",
+      "seoTitle": "Pricing: free plan, then from $18 per person"
     },
     "closingLead": "No card needed. When the trial ends, pick a plan or drop to Free; nothing is deleted."
   },
@@ -1572,7 +1704,7 @@
     "privacy": {
       "meta": {
         "title": "Privacy policy",
-        "description": "What CoconutOS collects through coconutos.com and the private beta, why, who processes it, how long we keep it, and your rights."
+        "description": "What CoconutOS collects through coconutos.app and the private beta, why, who processes it, how long we keep it, and your rights."
       },
       "h1": "Privacy policy",
       "lead": "What we collect, why, who helps us process it, how long we keep it, and what you can ask us to do with it. In plain words.",
@@ -1581,13 +1713,13 @@
           "h": "Who we are",
           "p": [
             "CoconutOS is software for agencies, studios and consultancies to run client work, from the first message to the final payment. It is built by the team behind Coconut Studio. In this policy, “we” and “us” means CoconutOS.",
-            "For anything about your personal data, email privacy@coconutos.com. A person reads every message."
+            "For anything about your personal data, email privacy@coconutos.app. A person reads every message."
           ]
         },
         {
           "h": "What this policy covers",
           "p": [
-            "This policy covers coconutos.com and the CoconutOS private beta. When you use CoconutOS for your own clients, you decide what you store about them, and we process it on your behalf, only to run the service for you."
+            "This policy covers coconutos.app and the CoconutOS private beta. When you use CoconutOS for your own clients, you decide what you store about them, and we process it on your behalf, only to run the service for you."
           ]
         },
         {
@@ -1624,7 +1756,7 @@
           ],
           "list": [
             "Resend delivers the messages you send through our forms to our inbox.",
-            "Vercel hosts coconutos.com and keeps short-lived request logs.",
+            "Vercel hosts coconutos.app and keeps short-lived request logs.",
             "Google Analytics measures visits, only if you accept analytics cookies.",
             "Sanity stores our blog content. It does not receive what you type into our forms."
           ],
@@ -1645,7 +1777,7 @@
         {
           "h": "Your rights",
           "p": [
-            "You can ask us to show you the data we hold about you, correct it, delete it, or stop using it, and you can withdraw your consent at any time. Email privacy@coconutos.com and we will reply within 30 days. If you are not happy with our answer, you can complain to the data protection authority where you live."
+            "You can ask us to show you the data we hold about you, correct it, delete it, or stop using it, and you can withdraw your consent at any time. Email privacy@coconutos.app and we will reply within 30 days. If you are not happy with our answer, you can complain to the data protection authority where you live."
           ]
         },
         {
@@ -1663,7 +1795,7 @@
         {
           "h": "Contact",
           "p": [
-            "Email privacy@coconutos.com for anything about your data, or hello@coconutos.com for everything else."
+            "Email privacy@coconutos.app for anything about your data, or hello@coconutos.app for everything else."
           ]
         }
       ]
@@ -1671,7 +1803,7 @@
     "terms": {
       "meta": {
         "title": "Terms",
-        "description": "The terms for using coconutos.com and the CoconutOS private beta: what the beta is, acceptable use, fees, ending your account, and how to reach us."
+        "description": "The terms for using coconutos.app and the CoconutOS private beta: what the beta is, acceptable use, fees, ending your account, and how to reach us."
       },
       "h1": "Terms",
       "lead": "The rules for using CoconutOS during the private beta, written to be read. If anything is unclear, ask us.",
@@ -1679,7 +1811,7 @@
         {
           "h": "About these terms",
           "p": [
-            "These terms apply when you use coconutos.com or the CoconutOS service during the private beta. By creating a workspace or using the service you agree to them. If you use CoconutOS for a company, you confirm you may agree on its behalf."
+            "These terms apply when you use coconutos.app or the CoconutOS service during the private beta. By creating a workspace or using the service you agree to them. If you use CoconutOS for a company, you confirm you may agree on its behalf."
           ]
         },
         {
@@ -1743,10 +1875,82 @@
         {
           "h": "Contact",
           "p": [
-            "Questions about these terms: hello@coconutos.com."
+            "Questions about these terms: hello@coconutos.app."
           ]
         }
       ]
     }
+  },
+  "About": {
+    "meta": {
+      "title": "About",
+      "seoTitle": "About CoconutOS: who we are and what we build",
+      "description": "CoconutOS is client-management software for agencies, studios and consultancies, built by the team behind Coconut Studio. Meet the founders and how we work."
+    },
+    "eyebrow": "About CoconutOS",
+    "h1": "We build the tool we wanted for our own client work.",
+    "story": {
+      "h2": "Why CoconutOS exists",
+      "body": [
+        "CoconutOS is built by the team behind Coconut Studio, who run their own client work on it.",
+        "Clients message on WhatsApp, while quotes, contracts and invoices live in Excel, Word and email. Details get copied from one to the next, and things get lost. CoconutOS keeps each client in one record, from the first message to the final payment, and sends every step to the client as a link they can open with one tap."
+      ]
+    },
+    "facts": {
+      "h2": "CoconutOS in brief",
+      "items": [
+        {
+          "t": "What it is",
+          "d": "Client-management software: leads, quotes, contracts, projects, invoices and support in one place."
+        },
+        {
+          "t": "Who it is for",
+          "d": "Agencies, studios and consultancies of 2 to 50 people."
+        },
+        {
+          "t": "How clients use it",
+          "d": "One-tap links on WhatsApp or email, and a free client portal with no passwords."
+        },
+        {
+          "t": "Languages",
+          "d": "This website is in English, Arabic, Urdu, Spanish and French. Messages to clients go out in their language."
+        },
+        {
+          "t": "Price",
+          "d": "A free plan, then from $18 per person on your team per month. Clients never pay."
+        },
+        {
+          "t": "Status",
+          "d": "Private beta from February to March 2027, public launch in April 2027."
+        }
+      ]
+    },
+    "principles": {
+      "h2": "How we work",
+      "items": [
+        {
+          "t": "Clients never need an account",
+          "d": "They open links and sign in with a one-time code. The portal is free for every client."
+        },
+        {
+          "t": "AI drafts. People decide.",
+          "d": "Nothing reaches a client until someone on your team presses Send."
+        },
+        {
+          "t": "Your data is yours",
+          "d": "Export everything at any time. We make money from subscriptions and never sell your data."
+        },
+        {
+          "t": "We say what we have not done yet",
+          "d": "No badges we have not earned. Our security page lists what we do not claim."
+        }
+      ]
+    },
+    "founders": {
+      "h2": "The founders",
+      "lead": "You can talk to the founders directly, on WhatsApp or by email."
+    },
+    "closing": "Talk to the people building it.",
+    "closingLead": "Chat on WhatsApp, book a 20-minute call, or write to us. You will hear back from a person, usually one of the founders."
   }
 }

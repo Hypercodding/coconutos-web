@@ -10,8 +10,8 @@ export type Lead = {
   fields: Record<string, string | undefined>;
 };
 
-const TO = process.env.LEADS_TO_EMAIL || 'hello@coconutos.com';
-const FROM = process.env.LEADS_FROM_EMAIL || 'CoconutOS website <leads@coconutos.com>';
+const TO = process.env.LEADS_TO_EMAIL || 'hello@coconutos.app';
+const FROM = process.env.LEADS_FROM_EMAIL || 'CoconutOS website <leads@coconutos.app>';
 
 const escapeHtml = (s: string) =>
   s.replace(

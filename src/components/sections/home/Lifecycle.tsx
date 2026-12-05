@@ -369,7 +369,7 @@ export function Lifecycle({
                     >
                       <p className="sr-only">{s.d}</p>
                       {panels[s.key]}
-                      <p className="m-0 text-sm text-muted">{s.note}</p>
+                      <p data-nosnippet="" className="m-0 text-sm text-muted">{s.note}</p>
                     </m.div>
                   );
                 })}
@@ -389,7 +389,7 @@ export function Lifecycle({
                   >
                     <p className="t-body measure m-0 text-body text-ink-2 lg:sr-only">{s.d}</p>
                     {panels[s.key]}
-                    <p className="m-0 text-sm text-muted">{s.note}</p>
+                    <p data-nosnippet="" className="m-0 text-sm text-muted">{s.note}</p>
                   </m.div>
                 </Tabs.Content>
               ))

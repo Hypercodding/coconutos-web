@@ -6,7 +6,8 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { ReactNode } from 'react';
 import { routing, dirFor } from '@/i18n/routing';
 import { fontVariables } from '@/lib/fonts';
-import { SITE_NAME, SITE_URL } from '@/lib/site';
+import { SITE_NAME, SITE_URL, X_HANDLE } from '@/lib/site';
+import { FOUNDERS } from '@/content/founders';
 import { JsonLd, organizationLd, websiteLd } from '@/lib/jsonld';
 import { consentBootstrapScript } from '@/lib/analytics/consent';
 import { SiteHeader } from '@/components/layout/SiteHeader';
@@ -46,6 +47,16 @@ export async function generateMetadata({
       apple: '/apple-icon.png?v=2',
     },
     manifest: '/manifest.webmanifest',
+    ...(X_HANDLE ? { twitter: { site: `@${X_HANDLE}` } } : {}),
+    // Search Console and Bing Webmaster Tools ownership tags, set in Vercel when the accounts exist.
+    verification: {
+      ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+        ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
+        : {}),
+      ...(process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
+        ? { other: { 'msvalidate.01': process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION } }
+        : {}),
+    },
   };
 }
 
@@ -61,7 +72,6 @@ export default async function LocaleLayout({
   setRequestLocale(locale);
 
   const tc = await getTranslations('Consent');
-  const tf = await getTranslations('Footer');
   const tn = await getTranslations('Nav');
   const consent = {
     title: tc('title'),
@@ -80,11 +90,10 @@ export default async function LocaleLayout({
     close: tc('close'),
     privacy: tc('privacy'),
   };
-  const founders = [
-    { name: 'Tahir Bhatti', role: 'Founder and CEO' },
-    { name: 'Muhammad Hammad', role: 'Co-founder and CTO' },
-    { name: 'Khaleeq Marth', role: 'Co-founder' },
-  ];
+  // Structured data is always in English, so the founders' roles are too.
+  const te = await getTranslations({ locale: 'en', namespace: 'Footer' });
+  const founders = FOUNDERS.map((f) => ({ name: f.name, role: te(f.role), links: f.links }));
+  const ts = await getTranslations({ locale: 'en', namespace: 'Site' });
 
   return (
     <html lang={locale} dir={dirFor(locale)} className={fontVariables(locale)}>
@@ -118,7 +127,7 @@ export default async function LocaleLayout({
             {children}
           </MotionProvider>
         </NextIntlClientProvider>
-        <JsonLd data={[organizationLd(founders, tf('tag')), websiteLd(locale)]} />
+        <JsonLd data={[organizationLd(founders, ts('definition')), websiteLd(locale)]} />
         {GA_ID ? <GoogleAnalytics gaId={GA_ID} /> : null}
       </body>
     </html>

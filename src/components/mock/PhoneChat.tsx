@@ -149,6 +149,7 @@ export function PhoneFrame({
 }) {
   return (
     <div
+      data-nosnippet=""
       dir="ltr"
       lang="en"
       className="relative mx-auto box-border h-[666px] w-[314px] flex-none rounded-[48px] bg-[#111] p-[7px] font-ui text-[#111b21] shadow-[0_0_0_1px_#2b2b2b,0_20px_40px_rgba(18,26,22,0.18)]"

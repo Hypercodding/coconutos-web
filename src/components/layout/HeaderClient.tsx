@@ -19,6 +19,7 @@ import {
 import { AnimatePresence, m, useReducedMotion, type Variants } from 'motion/react';
 import { useEffect, useState } from 'react';
 import { Link, usePathname } from '@/i18n/navigation';
+import { LocaleLink } from './LocaleLink';
 import { menuLocales } from '@/i18n/pages';
 import { dirFor } from '@/i18n/routing';
 import { cn } from '@/lib/cn';
@@ -283,8 +284,8 @@ export function HeaderClient({
               >
                 {languages.map((l) => (
                   <DM.Item key={l.code} asChild>
-                    <Link
-                      href={pathname}
+                    <LocaleLink
+                      pathname={pathname}
                       locale={l.code}
                       lang={l.code}
                       hrefLang={l.code}
@@ -303,7 +304,7 @@ export function HeaderClient({
                           className="text-olive"
                         />
                       ) : null}
-                    </Link>
+                    </LocaleLink>
                   </DM.Item>
                 ))}
                 {partial ? (
@@ -507,8 +508,8 @@ export function HeaderClient({
                           >
                             {languages.map((l) => (
                               <li key={l.code}>
-                                <Link
-                                  href={pathname}
+                                <LocaleLink
+                                  pathname={pathname}
                                   locale={l.code}
                                   lang={l.code}
                                   hrefLang={l.code}
@@ -529,7 +530,7 @@ export function HeaderClient({
                                     />
                                   ) : null}
                                   {l.name}
-                                </Link>
+                                </LocaleLink>
                               </li>
                             ))}
                           </ul>

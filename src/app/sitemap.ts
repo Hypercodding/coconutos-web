@@ -1,9 +1,9 @@
 import type { MetadataRoute } from 'next';
-import { pages } from '@/i18n/pages';
+import { pages, PAGES_UPDATED } from '@/i18n/pages';
 import { defaultLocale } from '@/i18n/routing';
 import { absoluteUrl, localePath } from '@/lib/seo';
 import { sanityFetch } from '@/lib/sanity/client';
-import { slugsQuery } from '@/lib/sanity/queries';
+import { authorSlugsQuery, slugsQuery } from '@/lib/sanity/queries';
 
 export const revalidate = 3600;
 
@@ -22,8 +22,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     for (const l of translated) {
       entries.push({
         url: absoluteUrl(localePath(l, page.path)),
-        changeFrequency: page.path === '/' ? 'weekly' : 'monthly',
-        priority: page.path === '/' ? 1 : 0.7,
+        lastModified: PAGES_UPDATED,
         ...(languages ? { alternates: { languages } } : {}),
       });
     }
@@ -38,9 +37,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     entries.push({
       url: absoluteUrl(`/blog/${p.slug}`),
       lastModified: p._updatedAt,
-      changeFrequency: 'monthly',
-      priority: 0.5,
     });
+  }
+  const authors = await sanityFetch<{ slug: string; _updatedAt?: string }[]>(
+    authorSlugsQuery,
+    {},
+    [],
+  );
+  for (const a of authors) {
+    entries.push({ url: absoluteUrl(`/blog/author/${a.slug}`), lastModified: a._updatedAt });
   }
   return entries;
 }

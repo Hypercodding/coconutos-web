@@ -38,7 +38,7 @@ export async function HomeMoments({ locale }: { locale: string }) {
   const card =
     'flex w-full flex-col gap-3 rounded-[14px] border border-[#2c3d07]/15 bg-paper p-4 font-ui';
   const chatCard = (
-    <figure className="m-0 flex w-full flex-col gap-3">
+    <figure data-nosnippet="" className="m-0 flex w-full flex-col gap-3">
       <Caption meta={t('m1.meta')} title={t('m1.title')} />
       <div className="flex-1 overflow-hidden rounded-[14px] border border-[#2c3d07]/15 bg-wa-bg font-ui">
         <div className="flex items-center gap-2 border-b border-[#e8e4dc] bg-paper px-3 py-2.5">
@@ -60,7 +60,7 @@ export async function HomeMoments({ locale }: { locale: string }) {
     </figure>
   );
   const quoteCard = (
-    <figure className="m-0 flex w-full flex-col gap-3">
+    <figure data-nosnippet="" className="m-0 flex w-full flex-col gap-3">
       <Caption meta={t('m2.meta')} title={t('m2.title')} />
       <div className={cn(card, 'flex-1')}>
         <span className="text-sm text-ink-2">{t('m2.mobileHead')}</span>
@@ -84,7 +84,7 @@ export async function HomeMoments({ locale }: { locale: string }) {
     </figure>
   );
   const paidCard = (
-    <figure className="m-0 flex w-full flex-col gap-3">
+    <figure data-nosnippet="" className="m-0 flex w-full flex-col gap-3">
       <Caption meta={t('m3.meta')} title={t('m3.title')} />
       <div className={cn(card, 'flex-1')}>
         <div className="flex flex-wrap justify-between gap-x-2 text-sm text-ink-2">
@@ -109,7 +109,7 @@ export async function HomeMoments({ locale }: { locale: string }) {
       <Container>
         {/* Desktop: the full three-up composition. The quote and invoice play once when in view. */}
         <MomentsPlayer className="hidden gap-6 xl:grid xl:grid-cols-[314px_minmax(0,452px)_minmax(0,418px)] xl:items-start xl:justify-between">
-          <figure className="m-0 flex flex-col gap-3.5">
+          <figure data-nosnippet="" className="m-0 flex flex-col gap-3.5">
             <Caption meta={t('m1.meta')} title={t('m1.title')} />
             <div role="img" aria-label={t('m1.phoneLabel')}>
               <div aria-hidden="true">
@@ -126,7 +126,7 @@ export async function HomeMoments({ locale }: { locale: string }) {
             </div>
           </figure>
 
-          <figure className="m-0 flex flex-col gap-3.5">
+          <figure data-nosnippet="" className="m-0 flex flex-col gap-3.5">
             <Caption meta={t('m2.meta')} title={t('m2.title')} />
             <article
               aria-label={t('m2.docLabel')}
@@ -214,7 +214,7 @@ export async function HomeMoments({ locale }: { locale: string }) {
             </article>
           </figure>
 
-          <figure className="m-0 flex flex-col gap-3.5">
+          <figure data-nosnippet="" className="m-0 flex flex-col gap-3.5">
             <Caption meta={t('m3.meta')} title={t('m3.title')} />
             <div className="relative flex flex-col">
               <article

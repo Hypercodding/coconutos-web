@@ -75,10 +75,19 @@ export default async function PostPage({ params }: Params) {
           title: post.title,
           description: post.seo?.description || post.excerpt,
           url,
-          image: post.mainImage?.asset ? urlFor(post.mainImage).width(1200).url() : undefined,
+          image: post.mainImage?.asset
+            ? urlFor(post.mainImage).width(1200).url()
+            : absoluteUrl('/opengraph-image'),
           datePublished: post.publishedAt,
           dateModified: post._updatedAt,
-          author: post.author?.name,
+          author: post.author
+            ? {
+                name: post.author.name,
+                url: post.author.slug ? absoluteUrl(`/blog/author/${post.author.slug}`) : undefined,
+                jobTitle: post.author.role,
+                sameAs: post.author.links,
+              }
+            : undefined,
         })}
       />
       <article aria-labelledby="h1" className="pt-9 pb-14 lg:pt-[72px] lg:pb-[104px]">
@@ -96,7 +105,19 @@ export default async function PostPage({ params }: Params) {
           </h1>
           <p className="m-0 font-mono text-[13px] text-muted">
             {t('published')} <time dateTime={post.publishedAt}>{date}</time>
-            {post.author?.name ? ` · ${t('by')} ${post.author.name}` : ''}
+            {post.author?.name ? (
+              <>
+                {` · ${t('by')} `}
+                {post.author.slug ? (
+                  <Link href={`/blog/author/${post.author.slug}`} rel="author" className="underline">
+                    {post.author.name}
+                  </Link>
+                ) : (
+                  post.author.name
+                )}
+                {post.author.role ? `, ${post.author.role}` : ''}
+              </>
+            ) : null}
           </p>
           {post.mainImage ? <SanityFigure value={post.mainImage} priority /> : null}
           {post.body ? <PostBody value={post.body} /> : null}

@@ -37,6 +37,7 @@ export function PortalMock({
 }) {
   return (
     <div
+      data-nosnippet=""
       dir="ltr"
       className="overflow-hidden rounded-2xl border border-line-2 bg-paper font-ui text-ink shadow-[0_24px_60px_rgba(18,26,22,0.10)]"
     >

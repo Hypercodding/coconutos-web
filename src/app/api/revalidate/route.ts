@@ -2,6 +2,8 @@ import { revalidatePath, revalidateTag } from 'next/cache';
 import { type NextRequest, NextResponse } from 'next/server';
 import { parseBody } from 'next-sanity/webhook';
 import { SANITY_TAG } from '@/lib/sanity/client';
+import { pingIndexNow } from '@/lib/indexnow';
+import { SITE_URL } from '@/lib/site';
 
 /**
  * Sanity webhook → on-demand ISR. Configure a GROQ-powered webhook in Sanity that POSTs to
@@ -26,6 +28,12 @@ export async function POST(req: NextRequest) {
     revalidatePath('/[locale]/blog', 'page');
     if (body?.slug) revalidatePath(`/[locale]/blog/${body.slug}`, 'page');
     revalidatePath('/sitemap.xml');
+    // Tell IndexNow engines what changed: the post (if any), the blog index and the sitemap.
+    await pingIndexNow([
+      ...(body?.slug ? [`${SITE_URL}/blog/${body.slug}`] : []),
+      `${SITE_URL}/blog`,
+      `${SITE_URL}/sitemap.xml`,
+    ]);
     return NextResponse.json({ ok: true, revalidated: true, type: body?._type ?? null });
   } catch (err) {
     return NextResponse.json({ ok: false, message: (err as Error).message }, { status: 400 });

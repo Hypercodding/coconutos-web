@@ -28,6 +28,7 @@ export function InboxMock({
 }) {
   return (
     <figure
+      data-nosnippet=""
       aria-label={label}
       className="m-0 overflow-hidden rounded-[14px] border border-line-2 bg-paper font-ui text-ink"
     >

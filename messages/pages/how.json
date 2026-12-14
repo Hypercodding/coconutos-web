@@ -1,1 +1,1897 @@
-{"en": {}, "ar": {}, "ur": {}, "es": {}, "fr": {}}
+{
+  "en": {
+    "meta": {
+      "title": "How it works",
+      "description": "Six steps every client goes through, in one place: lead, quote, contract, project, invoice and support. Each step hands its details to the next.",
+      "seoTitle": "How it works: from lead to payment in 6 steps"
+    },
+    "closing": "See it with your next client.",
+    "eyebrow": "How it works",
+    "h1a": "From the first message to the",
+    "h1b": "final payment",
+    "h1c": ".",
+    "lead": "Six steps every client goes through, in one place. Each step hands its details to the next, so nobody types the same thing twice and clients only ever get a link.",
+    "cta": "Join the private beta",
+    "cta2": "See the client portal",
+    "cta3": "Talk to us",
+    "note": "Private beta 22 March to 30 April 2027 · Public launch 24 May 2027",
+    "jobK": "Follow one job",
+    "jobT": "Margalla Properties · Website redesign",
+    "jobD": "A property developer in Islamabad asks for a new website on WhatsApp. This is everything that happens next, step by step.",
+    "sample": "Sample data",
+    "now": "Now",
+    "track": [
+      [
+        "Lead",
+        "L-0418",
+        "WhatsApp, Monday 09:12"
+      ],
+      [
+        "Quote",
+        "Q-0097 v2",
+        "Accepted on Tuesday"
+      ],
+      [
+        "Contract",
+        "C-0036",
+        "Signed 8 minutes later"
+      ],
+      [
+        "Project",
+        "7/12",
+        "Designs approved"
+      ],
+      [
+        "Invoice",
+        "INV-0157",
+        "Deposit paid"
+      ],
+      [
+        "Support",
+        "CR-012",
+        "A priced change"
+      ]
+    ],
+    "tlK": "The journey",
+    "tlH": "Six steps, one record",
+    "tlP": "Each step starts from the one before it. Your team makes the decisions, Coconut OS carries the details forward, and the assistant only ever prepares drafts.",
+    "lYou": "What you do",
+    "lOs": "What Coconut OS does",
+    "lClient": "The client sees:",
+    "lAi": "Assistant · draft only",
+    "bReview": "Review draft",
+    "bEdit": "Edit",
+    "steps": [
+      {
+        "short": "Lead",
+        "t": "Every enquiry lands in one list.",
+        "d": "WhatsApp messages, website forms, Meta ads and emails arrive in the same place, with the source recorded. Each one is scored, with a suggestion for who should reply.",
+        "you": [
+          "Pick up the lead, or accept the suggested owner.",
+          "Turn it into a client and a deal in one step."
+        ],
+        "os": [
+          "Records the source and fills in the details.",
+          "Spots duplicates and merges them.",
+          "Tracks reply-time targets, so nobody waits a day."
+        ],
+        "client": "A quick reply on WhatsApp, from a person, not a bot.",
+        "ai": "Drafts a first reply in the client's language. Someone on your team edits it and presses send."
+      },
+      {
+        "short": "Quote",
+        "t": "Quotes priced from your own list.",
+        "d": "Pick services from your catalogue, add optional items, and tax is worked out for you. Send it as a link the client can open on any phone.",
+        "you": [
+          "Choose the services and set the price.",
+          "Approve any discount above your limit."
+        ],
+        "os": [
+          "Shows when the client opens it, and how often.",
+          "Keeps every version, so you can see what changed.",
+          "Sends discounts above your limit to a manager first."
+        ],
+        "client": "A clean quote they can accept with one tap.",
+        "ai": "Drafts the scope text from the conversation so far. You check every line before it goes into the quote."
+      },
+      {
+        "short": "Contract",
+        "t": "The contract writes itself from the accepted quote.",
+        "d": "Your template, filled in with the scope, price and payment schedule from the quote. The client signs on their phone with a one-time code.",
+        "you": [
+          "Read the draft and countersign.",
+          "Change the template once, and use it everywhere."
+        ],
+        "os": [
+          "Fills in scope, price and payment schedule.",
+          "Gives both sides a signed PDF.",
+          "Reminds the client if it is not signed in three days."
+        ],
+        "client": "One link to read and sign. No printing, no scanning.",
+        "ai": "Drafts the short message that goes with the signing link. It waits for your OK."
+      },
+      {
+        "short": "Project",
+        "t": "The project is planned before work starts.",
+        "d": "Milestones and tasks come straight from the quote. Clients approve work in the portal, and changes are priced before anyone does them.",
+        "you": [
+          "Assign the work and review it.",
+          "Share designs for approval in the portal."
+        ],
+        "os": [
+          "Board, list and calendar views.",
+          "Warns when someone is over 100% of their hours.",
+          "Tracks the budget in hours, with a warning at 75%."
+        ],
+        "client": "Progress updates and approvals in their portal.",
+        "ai": "Writes a weekly progress update from the project. The project manager reads it before it reaches the client."
+      },
+      {
+        "short": "Invoice",
+        "t": "Invoices go out on time and chase themselves.",
+        "d": "Invoices follow the payment schedule from the contract. Polite reminders go out before and after the due date, and stop the moment the client pays.",
+        "you": [
+          "Approve the invoice and the reminder wording.",
+          "Close the month with statements for your accountant."
+        ],
+        "os": [
+          "Takes card, bank transfer and local payment apps.",
+          "Matches each payment to the right invoice.",
+          "Stops reminders the moment the client pays."
+        ],
+        "client": "An invoice they can pay in under a minute.",
+        "ai": "Drafts the reminder wording in English, Urdu or Arabic. Nothing is sent until you approve it."
+      },
+      {
+        "short": "Support",
+        "t": "After the project, clients still get answers.",
+        "d": "Requests from the portal or WhatsApp become tickets, with reply-time targets that count only your working hours.",
+        "you": [
+          "Reply, or turn the request into a priced change.",
+          "See who is waiting longest at a glance."
+        ],
+        "os": [
+          "Counts reply time in your working hours only.",
+          "Keeps every ticket on the client record.",
+          "Turns a request into a priced change in one step."
+        ],
+        "client": "A reply they can track, not a message lost in a group chat.",
+        "ai": "Suggests a reply based on the contract and past tickets. A person checks it and sends it."
+      }
+    ],
+    "m": {
+      "lead": {
+        "title": "Leads",
+        "sub": "3 new today",
+        "reply": "Reply within 1 h",
+        "score": "Score",
+        "owner": "Suggested owner: Bilal",
+        "dup": "1 duplicate merged",
+        "rows": [
+          [
+            "wa",
+            "Faisal Qureshi · Margalla Properties",
+            "WhatsApp",
+            "We need a new website before our spring launch.",
+            "09:12"
+          ],
+          [
+            "web",
+            "Hina Baig · Crescent Clinics",
+            "Website form",
+            "A booking page for three branches.",
+            "08:40"
+          ],
+          [
+            "ad",
+            "Omar Sheikh",
+            "Meta ad",
+            "Could you send your price list?",
+            "Sun"
+          ]
+        ]
+      },
+      "quote": {
+        "title": "Q-0097",
+        "ver": "Version 2 · Margalla Properties",
+        "opened": "Opened 3 times",
+        "l1": "Website design and build, 12 pages",
+        "a1": "PKR 2,146,000",
+        "l2": "Content migration",
+        "a2": "PKR 150,000",
+        "newTag": "Added in v2",
+        "tax": "Sales tax 16%",
+        "taxA": "PKR 367,360",
+        "total": "Total",
+        "totalA": "PKR 2,663,360",
+        "acc": "Accepted by Faisal, Tuesday 15:02",
+        "accChip": "Accepted"
+      },
+      "contract": {
+        "title": "C-0036",
+        "sub": "From quote Q-0097, version 2",
+        "sched": "Payment schedule",
+        "parts": [
+          [
+            "40%",
+            "Deposit",
+            4
+          ],
+          [
+            "40%",
+            "Designs approved",
+            4
+          ],
+          [
+            "20%",
+            "Launch",
+            2
+          ]
+        ],
+        "s1": "Faisal Qureshi",
+        "s1k": "Signed with a code, Tuesday 15:10",
+        "signed": "Signed",
+        "s2": "Ayesha Yousuf",
+        "s2k": "Your countersignature",
+        "btn": "Countersign"
+      },
+      "project": {
+        "title": "Website redesign",
+        "sub": "Milestone 2 of 3",
+        "view": "Board",
+        "ms": [
+          [
+            "done",
+            "Discovery",
+            "Done"
+          ],
+          [
+            "now",
+            "Design",
+            "7 of 12 approved"
+          ],
+          [
+            "todo",
+            "Build",
+            "Starts 6 January"
+          ]
+        ],
+        "hours": "Budget",
+        "warn": "75% used",
+        "hoursV": "154 / 205 h",
+        "load": "Workload this week",
+        "ppl": [
+          [
+            "Usman",
+            "82%"
+          ],
+          [
+            "Hira",
+            "104%"
+          ]
+        ]
+      },
+      "invoice": {
+        "title": "INV-0157",
+        "sub": "Deposit, 40% · due Friday",
+        "paid": "Paid",
+        "l1": "Deposit for contract C-0036",
+        "a1": "PKR 858,400",
+        "tax": "Sales tax 16%",
+        "taxA": "PKR 137,344",
+        "total": "Total",
+        "totalA": "PKR 995,744",
+        "tl": [
+          [
+            "done",
+            "Sent by link",
+            "Wed 10:00"
+          ],
+          [
+            "done",
+            "Reminder before the due date",
+            "Approved"
+          ],
+          [
+            "paid",
+            "Paid by bank transfer",
+            "Thu 09:41"
+          ],
+          [
+            "done",
+            "Matched to INV-0157",
+            "Reminders stopped"
+          ]
+        ],
+        "payBy": "Pay by",
+        "pays": [
+          "Raast",
+          "Bank transfer",
+          "Card"
+        ]
+      },
+      "support": {
+        "title": "T-0240",
+        "from": "From the portal · Margalla Properties",
+        "due": "Reply due in 3h 40m",
+        "who": "Faisal Qureshi",
+        "q": "Could you add a careers page to the new site?",
+        "out": "Outside the agreed scope, so it becomes a change",
+        "cr": "Change request CR-012",
+        "crV": "PKR 96,000",
+        "crD": "3 working days",
+        "wait": "Waiting for Faisal"
+      }
+    },
+    "mockLabels": [
+      "Example lead list",
+      "Example quote",
+      "Example contract",
+      "Example project",
+      "Example invoice",
+      "Example support ticket"
+    ],
+    "aiK": "The assistant",
+    "aiH": "It drafts. A person sends.",
+    "aiP": "At every step the assistant prepares something for your team: a reply, scope text, a note, an update, a reminder. It never sends, signs or charges anything on its own.",
+    "drafts": [
+      "First reply",
+      "Scope text",
+      "Signing note",
+      "Progress update",
+      "Payment reminder",
+      "Ticket reply"
+    ],
+    "rules": [
+      [
+        "Drafts only",
+        "Messages, quotes, contracts and payments stay drafts until someone on your team approves them."
+      ],
+      [
+        "Your records, your rules",
+        "It works from your own data and only sees what the person asking is allowed to see."
+      ],
+      [
+        "Not used for training",
+        "Customer data is not used to train AI models."
+      ]
+    ],
+    "setK": "Getting started",
+    "setH": "Set up in an afternoon.",
+    "setP": "No consultant, no training course. Most teams send their first quote on day one.",
+    "setup": [
+      [
+        "Create your workspace",
+        "Your name, logo and currencies. About two minutes."
+      ],
+      [
+        "Bring your clients",
+        "Upload a spreadsheet. The assistant matches the columns and you check them."
+      ],
+      [
+        "Connect WhatsApp",
+        "Use your existing business number or a new one."
+      ],
+      [
+        "Invite your team",
+        "Choose who sees money and margins. Then send your first quote."
+      ]
+    ]
+  },
+  "ar": {
+    "meta": {
+      "title": "كيف يعمل",
+      "description": "ست خطوات يمر بها كل عميل، في مكان واحد: عميل محتمل، عرض سعر، عقد، مشروع، فاتورة، ودعم. كل خطوة تسلّم تفاصيلها إلى التالية.",
+      "seoTitle": "كيف يعمل: من العميل المحتمل إلى الدفع في 6 خطوات"
+    },
+    "closing": "جرّبه مع عميلك القادم.",
+    "eyebrow": "كيف يعمل",
+    "h1a": "من أول رسالة حتى",
+    "h1b": "الدفعة الأخيرة",
+    "h1c": ".",
+    "lead": "ست خطوات يمرّ بها كل عميل، في مكان واحد. كل خطوة تسلّم تفاصيلها إلى التالية، فلا يكتب أحد الشيء نفسه مرتين، ولا يصل إلى العميل إلا رابط.",
+    "cta": "انضم إلى النسخة التجريبية الخاصة",
+    "cta2": "شاهد بوابة العميل",
+    "cta3": "تحدّث إلينا",
+    "note": "النسخة التجريبية الخاصة من 22 مارس إلى 30 أبريل 2027 · الإطلاق العام في 24 مايو 2027",
+    "jobK": "تابع مشروعًا واحدًا",
+    "jobT": "Margalla Properties · إعادة تصميم الموقع",
+    "jobD": "شركة تطوير عقاري في إسلام آباد تطلب موقعًا جديدًا عبر واتساب. هذا كل ما يحدث بعد ذلك، خطوة بخطوة.",
+    "sample": "بيانات توضيحية",
+    "now": "الآن",
+    "track": [
+      [
+        "عميل محتمل",
+        "L-0418",
+        "واتساب، الاثنين 09:12"
+      ],
+      [
+        "عرض سعر",
+        "Q-0097 v2",
+        "قُبل يوم الثلاثاء"
+      ],
+      [
+        "عقد",
+        "C-0036",
+        "وُقّع بعد 8 دقائق"
+      ],
+      [
+        "مشروع",
+        "7/12",
+        "تصاميم معتمدة"
+      ],
+      [
+        "فاتورة",
+        "INV-0157",
+        "دُفعت الدفعة المقدمة"
+      ],
+      [
+        "دعم",
+        "CR-012",
+        "تعديل مسعّر"
+      ]
+    ],
+    "tlK": "الرحلة",
+    "tlH": "ست خطوات، وسجل واحد",
+    "tlP": "كل خطوة تبدأ مما قبلها. فريقك يتخذ القرارات، وCoconut OS ينقل التفاصيل إلى الأمام، والمساعد لا يُعدّ إلا مسودات.",
+    "lYou": "ما تقوم به أنت",
+    "lOs": "ما يقوم به Coconut OS",
+    "lClient": "ما يراه العميل:",
+    "lAi": "المساعد · مسودة فقط",
+    "bReview": "راجع المسودة",
+    "bEdit": "تعديل",
+    "steps": [
+      {
+        "short": "عميل محتمل",
+        "t": "كل استفسار يصل إلى قائمة واحدة.",
+        "d": "رسائل واتساب ونماذج الموقع وإعلانات Meta والبريد الإلكتروني تصل إلى المكان نفسه، مع تسجيل المصدر. يُقيَّم كل استفسار، مع اقتراح لمن يجب أن يرد.",
+        "you": [
+          "تتولى العميل المحتمل، أو تقبل المسؤول المقترح.",
+          "تحوّله إلى عميل وصفقة بخطوة واحدة."
+        ],
+        "os": [
+          "يسجّل المصدر ويملأ التفاصيل.",
+          "يكتشف التكرار ويدمجه.",
+          "يتابع أهداف وقت الرد، فلا ينتظر أحد يومًا كاملًا."
+        ],
+        "client": "ردًّا سريعًا على واتساب، من شخص حقيقي لا من روبوت.",
+        "ai": "يكتب مسودة أول رد بلغة العميل. يعدّلها أحد أفراد فريقك ثم يضغط إرسال."
+      },
+      {
+        "short": "عرض سعر",
+        "t": "عروض أسعار من قائمة أسعارك.",
+        "d": "اختر الخدمات من كتالوجك، وأضف بنودًا اختيارية، وتُحسب الضريبة تلقائيًا. أرسل العرض رابطًا يفتحه العميل على أي هاتف.",
+        "you": [
+          "تختار الخدمات وتحدد السعر.",
+          "توافق على أي خصم يتجاوز حدّك."
+        ],
+        "os": [
+          "يبيّن متى فتح العميل العرض وكم مرة.",
+          "يحتفظ بكل نسخة، فترى ما الذي تغيّر.",
+          "يحيل الخصومات التي تتجاوز حدّك إلى المدير أولًا."
+        ],
+        "client": "عرض سعر واضح يقبله بلمسة واحدة.",
+        "ai": "يكتب مسودة نص النطاق من المحادثة حتى الآن. تراجع كل سطر قبل أن يدخل العرض."
+      },
+      {
+        "short": "عقد",
+        "t": "العقد يُكتب تلقائيًا من العرض المقبول.",
+        "d": "قالبك نفسه، مملوءًا بالنطاق والسعر وجدول الدفعات من العرض. يوقّع العميل على هاتفه برمز لمرة واحدة.",
+        "you": [
+          "تقرأ المسودة وتوقّع من جهتك.",
+          "تغيّر القالب مرة واحدة وتستخدمه في كل مكان."
+        ],
+        "os": [
+          "يملأ النطاق والسعر وجدول الدفعات.",
+          "يرسل إلى الطرفين ملف PDF موقّعًا.",
+          "يذكّر العميل إن لم يوقّع خلال ثلاثة أيام."
+        ],
+        "client": "رابط واحد للقراءة والتوقيع. بلا طباعة ولا مسح ضوئي.",
+        "ai": "يكتب مسودة الرسالة القصيرة المرافقة لرابط التوقيع، وينتظر موافقتك."
+      },
+      {
+        "short": "مشروع",
+        "t": "المشروع مخطط قبل بدء العمل.",
+        "d": "المراحل والمهام تأتي مباشرة من العرض. يعتمد العملاء الأعمال في البوابة، وتُسعَّر التعديلات قبل أن يبدأ أحد بتنفيذها.",
+        "you": [
+          "توزّع العمل وتراجعه.",
+          "تشارك التصاميم للاعتماد في البوابة."
+        ],
+        "os": [
+          "عرض لوحة وقائمة وتقويم.",
+          "ينبّه حين تتجاوز ساعات أحدهم 100%.",
+          "يتابع الميزانية بالساعات، مع تنبيه عند 75%."
+        ],
+        "client": "تحديثات التقدم وطلبات الاعتماد في بوابته.",
+        "ai": "يكتب تحديثًا أسبوعيًا عن سير المشروع. يقرؤه مدير المشروع قبل أن يصل إلى العميل."
+      },
+      {
+        "short": "فاتورة",
+        "t": "الفواتير تصدر في موعدها وتتابع نفسها.",
+        "d": "تتبع الفواتير جدول الدفعات في العقد. تُرسل تذكيرات لطيفة قبل تاريخ الاستحقاق وبعده، وتتوقف لحظة دفع العميل.",
+        "you": [
+          "توافق على الفاتورة وصياغة التذكير.",
+          "تُقفل الشهر بكشوف جاهزة لمحاسبك."
+        ],
+        "os": [
+          "يقبل البطاقات والتحويل البنكي وتطبيقات الدفع المحلية.",
+          "يطابق كل دفعة مع فاتورتها الصحيحة.",
+          "يوقف التذكيرات لحظة دفع العميل."
+        ],
+        "client": "فاتورة يدفعها في أقل من دقيقة.",
+        "ai": "يكتب مسودة نص التذكير بالإنجليزية أو الأردية أو العربية. لا يُرسل شيء قبل موافقتك."
+      },
+      {
+        "short": "دعم",
+        "t": "بعد المشروع، يبقى العملاء على تواصل.",
+        "d": "الطلبات من البوابة أو واتساب تصبح تذاكر، بأهداف لوقت الرد لا تحتسب إلا ساعات عملك.",
+        "you": [
+          "ترد، أو تحوّل الطلب إلى تعديل مسعّر.",
+          "ترى بنظرة من ينتظر أطول وقت."
+        ],
+        "os": [
+          "يحتسب وقت الرد ضمن ساعات عملك فقط.",
+          "يحفظ كل تذكرة في سجل العميل.",
+          "يحوّل الطلب إلى تعديل مسعّر بخطوة واحدة."
+        ],
+        "client": "ردًّا يمكنه متابعته، لا رسالة تضيع في مجموعة دردشة.",
+        "ai": "يقترح ردًّا بناءً على العقد والتذاكر السابقة. يراجعه شخص ثم يرسله."
+      }
+    ],
+    "m": {
+      "lead": {
+        "title": "العملاء المحتملون",
+        "sub": "3 جدد اليوم",
+        "reply": "الرد خلال ساعة",
+        "score": "التقييم",
+        "owner": "المسؤول المقترح: بلال",
+        "dup": "دُمج تكرار واحد",
+        "rows": [
+          [
+            "wa",
+            "فيصل قريشي · Margalla Properties",
+            "واتساب",
+            "نحتاج موقعًا جديدًا قبل إطلاق الربيع.",
+            "09:12"
+          ],
+          [
+            "web",
+            "هنا بيغ · Crescent Clinics",
+            "نموذج الموقع",
+            "صفحة حجز لثلاثة فروع.",
+            "08:40"
+          ],
+          [
+            "ad",
+            "عمر شيخ",
+            "إعلان Meta",
+            "هل يمكنكم إرسال قائمة الأسعار؟",
+            "الأحد"
+          ]
+        ]
+      },
+      "quote": {
+        "title": "Q-0097",
+        "ver": "النسخة 2 · Margalla Properties",
+        "opened": "فُتح 3 مرات",
+        "l1": "تصميم الموقع وبناؤه، 12 صفحة",
+        "a1": "PKR 2,146,000",
+        "l2": "نقل المحتوى",
+        "a2": "PKR 150,000",
+        "newTag": "أُضيف في النسخة 2",
+        "tax": "ضريبة المبيعات 16%",
+        "taxA": "PKR 367,360",
+        "total": "الإجمالي",
+        "totalA": "PKR 2,663,360",
+        "acc": "قبله فيصل، الثلاثاء 15:02",
+        "accChip": "مقبول"
+      },
+      "contract": {
+        "title": "C-0036",
+        "sub": "من عرض السعر Q-0097، النسخة 2",
+        "sched": "جدول الدفعات",
+        "parts": [
+          [
+            "40%",
+            "دفعة مقدمة",
+            4
+          ],
+          [
+            "40%",
+            "اعتماد التصاميم",
+            4
+          ],
+          [
+            "20%",
+            "الإطلاق",
+            2
+          ]
+        ],
+        "s1": "فيصل قريشي",
+        "s1k": "وقّع برمز، الثلاثاء 15:10",
+        "signed": "موقّع",
+        "s2": "عائشة يوسف",
+        "s2k": "توقيعك المقابل",
+        "btn": "وقّع"
+      },
+      "project": {
+        "title": "إعادة تصميم الموقع",
+        "sub": "المرحلة 2 من 3",
+        "view": "لوحة",
+        "ms": [
+          [
+            "done",
+            "الاستكشاف",
+            "منجز"
+          ],
+          [
+            "now",
+            "التصميم",
+            "اعتُمد 7 من 12"
+          ],
+          [
+            "todo",
+            "البناء",
+            "يبدأ في 6 يناير"
+          ]
+        ],
+        "hours": "الميزانية",
+        "warn": "استُخدم 75%",
+        "hoursV": "154 / 205 h",
+        "load": "عبء العمل هذا الأسبوع",
+        "ppl": [
+          [
+            "عثمان",
+            "82%"
+          ],
+          [
+            "حرا",
+            "104%"
+          ]
+        ]
+      },
+      "invoice": {
+        "title": "INV-0157",
+        "sub": "دفعة مقدمة 40% · مستحقة الجمعة",
+        "paid": "مدفوعة",
+        "l1": "دفعة مقدمة للعقد C-0036",
+        "a1": "PKR 858,400",
+        "tax": "ضريبة المبيعات 16%",
+        "taxA": "PKR 137,344",
+        "total": "الإجمالي",
+        "totalA": "PKR 995,744",
+        "tl": [
+          [
+            "done",
+            "أُرسلت برابط",
+            "الأربعاء 10:00"
+          ],
+          [
+            "done",
+            "تذكير قبل الاستحقاق",
+            "تمت الموافقة"
+          ],
+          [
+            "paid",
+            "دُفعت بتحويل بنكي",
+            "الخميس 09:41"
+          ],
+          [
+            "done",
+            "طوبقت مع INV-0157",
+            "توقفت التذكيرات"
+          ]
+        ],
+        "payBy": "الدفع عبر",
+        "pays": [
+          "Raast",
+          "تحويل بنكي",
+          "بطاقة"
+        ]
+      },
+      "support": {
+        "title": "T-0240",
+        "from": "من البوابة · Margalla Properties",
+        "due": "الرد خلال 3h 40m",
+        "who": "فيصل قريشي",
+        "q": "هل يمكنكم إضافة صفحة للوظائف إلى الموقع الجديد؟",
+        "out": "خارج النطاق المتفق عليه، لذا يصبح تعديلًا",
+        "cr": "طلب تعديل CR-012",
+        "crV": "PKR 96,000",
+        "crD": "3 أيام عمل",
+        "wait": "بانتظار فيصل"
+      }
+    },
+    "mockLabels": [
+      "مثال على قائمة العملاء المحتملين",
+      "مثال على عرض سعر",
+      "مثال على عقد",
+      "مثال على مشروع",
+      "مثال على فاتورة",
+      "مثال على تذكرة دعم"
+    ],
+    "aiK": "المساعد",
+    "aiH": "هو يكتب المسودة، وشخص يرسلها.",
+    "aiP": "في كل خطوة يُعدّ المساعد شيئًا لفريقك: ردًّا، أو نص نطاق، أو ملاحظة، أو تحديثًا، أو تذكيرًا. لا يرسل ولا يوقّع ولا يحصّل أي مبلغ من تلقاء نفسه.",
+    "drafts": [
+      "أول رد",
+      "نص النطاق",
+      "رسالة التوقيع",
+      "تحديث التقدم",
+      "تذكير بالدفع",
+      "رد على تذكرة"
+    ],
+    "rules": [
+      [
+        "مسودات فقط",
+        "الرسائل وعروض الأسعار والعقود والمدفوعات تبقى مسودات حتى يوافق عليها أحد أفراد فريقك."
+      ],
+      [
+        "بياناتك وقواعدك",
+        "يعمل من بياناتك أنت، ولا يرى إلا ما يحق للشخص الذي يسأله أن يراه."
+      ],
+      [
+        "لا يُستخدم للتدريب",
+        "لا تُستخدم بيانات العملاء لتدريب نماذج الذكاء الاصطناعي."
+      ]
+    ],
+    "setK": "البداية",
+    "setH": "جاهز خلال فترة بعد الظهر.",
+    "setP": "بلا مستشار ولا دورة تدريبية. معظم الفرق ترسل أول عرض سعر في اليوم الأول.",
+    "setup": [
+      [
+        "أنشئ مساحة عملك",
+        "اسمك وشعارك وعملاتك. نحو دقيقتين."
+      ],
+      [
+        "أضف عملاءك",
+        "ارفع جدول بيانات. يطابق المساعد الأعمدة وتراجعها أنت."
+      ],
+      [
+        "اربط واتساب",
+        "استخدم رقم عملك الحالي أو رقمًا جديدًا."
+      ],
+      [
+        "ادعُ فريقك",
+        "اختر من يرى الأموال والهوامش. ثم أرسل أول عرض سعر."
+      ]
+    ]
+  },
+  "ur": {
+    "meta": {
+      "title": "یہ کیسے کام کرتا ہے",
+      "description": "چھ مراحل جن سے ہر کلائنٹ گزرتا ہے، ایک ہی جگہ: لیڈ، کوٹیشن، کنٹریکٹ، پروجیکٹ، انوائس اور سپورٹ۔ ہر مرحلہ اپنی تفصیلات اگلے کو دے دیتا ہے۔",
+      "seoTitle": "یہ کیسے کام کرتا ہے: لیڈ سے ادائیگی تک 6 مراحل"
+    },
+    "closing": "اپنے اگلے کلائنٹ کے ساتھ آزما کر دیکھیں۔",
+    "eyebrow": "یہ کیسے کام کرتا ہے",
+    "h1a": "پہلے پیغام سے",
+    "h1b": "آخری ادائیگی",
+    "h1c": " تک۔",
+    "lead": "چھ مراحل جن سے ہر کلائنٹ گزرتا ہے، ایک ہی جگہ۔ ہر مرحلہ اپنی تفصیلات اگلے کو دے دیتا ہے، اس لیے کوئی ایک ہی چیز دو بار نہیں لکھتا اور کلائنٹ کو صرف ایک لنک ملتا ہے۔",
+    "cta": "پرائیویٹ بیٹا میں شامل ہوں",
+    "cta2": "کلائنٹ پورٹل دیکھیں",
+    "cta3": "ہم سے بات کریں",
+    "note": "پرائیویٹ بیٹا 22 مارچ سے 30 اپریل 2027 تک · عام لانچ 24 مئی 2027",
+    "jobK": "ایک کام کو شروع سے آخر تک دیکھیں",
+    "jobT": "Margalla Properties · ویب سائٹ کی نئی ڈیزائننگ",
+    "jobD": "اسلام آباد کی ایک پراپرٹی کمپنی واٹس ایپ پر نئی ویب سائٹ کا پوچھتی ہے۔ اس کے بعد جو کچھ ہوتا ہے، قدم بہ قدم۔",
+    "sample": "نمونے کا ڈیٹا",
+    "now": "ابھی",
+    "track": [
+      [
+        "لیڈ",
+        "L-0418",
+        "واٹس ایپ، پیر 09:12"
+      ],
+      [
+        "کوٹیشن",
+        "Q-0097 v2",
+        "منگل کو منظور"
+      ],
+      [
+        "معاہدہ",
+        "C-0036",
+        "8 منٹ بعد دستخط"
+      ],
+      [
+        "پروجیکٹ",
+        "7/12",
+        "ڈیزائن منظور"
+      ],
+      [
+        "انوائس",
+        "INV-0157",
+        "ایڈوانس ادا"
+      ],
+      [
+        "سپورٹ",
+        "CR-012",
+        "قیمت والی تبدیلی"
+      ]
+    ],
+    "tlK": "سفر",
+    "tlH": "چھ مراحل، ایک ریکارڈ",
+    "tlP": "ہر مرحلہ پچھلے سے شروع ہوتا ہے۔ فیصلے آپ کی ٹیم کرتی ہے، Coconut OS تفصیلات آگے لے جاتا ہے، اور اسسٹنٹ صرف ڈرافٹ تیار کرتا ہے۔",
+    "lYou": "آپ کیا کرتے ہیں",
+    "lOs": "Coconut OS کیا کرتا ہے",
+    "lClient": "کلائنٹ کو کیا نظر آتا ہے:",
+    "lAi": "اسسٹنٹ · صرف ڈرافٹ",
+    "bReview": "ڈرافٹ دیکھیں",
+    "bEdit": "ترمیم",
+    "steps": [
+      {
+        "short": "لیڈ",
+        "t": "ہر پوچھ گچھ ایک ہی فہرست میں آتی ہے۔",
+        "d": "واٹس ایپ پیغامات، ویب سائٹ فارم، Meta اشتہارات اور ای میلز ایک ہی جگہ آتے ہیں، ذریعہ بھی درج ہوتا ہے۔ ہر ایک کو اسکور ملتا ہے، اور تجویز کہ کون جواب دے۔",
+        "you": [
+          "لیڈ خود لیں، یا تجویز کردہ ذمہ دار کو منظور کریں۔",
+          "ایک قدم میں اسے کلائنٹ اور ڈیل بنائیں۔"
+        ],
+        "os": [
+          "ذریعہ درج کرتا ہے اور تفصیلات بھرتا ہے۔",
+          "دہرے ریکارڈ پکڑ کر ملا دیتا ہے۔",
+          "جواب کے وقت کا ہدف دیکھتا ہے، تاکہ کوئی دن بھر انتظار نہ کرے۔"
+        ],
+        "client": "واٹس ایپ پر جلد جواب، کسی انسان کی طرف سے، بوٹ سے نہیں۔",
+        "ai": "کلائنٹ کی زبان میں پہلے جواب کا ڈرافٹ لکھتا ہے۔ آپ کی ٹیم کا کوئی فرد اس میں ترمیم کر کے بھیجتا ہے۔"
+      },
+      {
+        "short": "کوٹیشن",
+        "t": "آپ کی اپنی قیمتوں سے بنی کوٹیشن۔",
+        "d": "اپنی فہرست سے سروسز چنیں، اختیاری آئٹم شامل کریں، ٹیکس خود حساب ہو جاتا ہے۔ اسے لنک کی صورت بھیجیں جو کلائنٹ کسی بھی فون پر کھول سکے۔",
+        "you": [
+          "سروسز چنیں اور قیمت طے کریں۔",
+          "اپنی حد سے زیادہ رعایت کی منظوری دیں۔"
+        ],
+        "os": [
+          "دکھاتا ہے کہ کلائنٹ نے اسے کب اور کتنی بار کھولا۔",
+          "ہر ورژن محفوظ رکھتا ہے، تاکہ پتا چلے کیا بدلا۔",
+          "حد سے زیادہ رعایت پہلے مینیجر کو بھیجتا ہے۔"
+        ],
+        "client": "صاف ستھری کوٹیشن جو ایک ٹیپ میں منظور ہو جائے۔",
+        "ai": "اب تک کی گفتگو سے اسکوپ کا متن ڈرافٹ کرتا ہے۔ کوٹیشن میں جانے سے پہلے آپ ہر سطر دیکھتے ہیں۔"
+      },
+      {
+        "short": "معاہدہ",
+        "t": "منظور شدہ کوٹیشن سے معاہدہ خود تیار ہوتا ہے۔",
+        "d": "آپ کا اپنا ٹیمپلیٹ، کوٹیشن کے اسکوپ، قیمت اور ادائیگی کے شیڈول سے بھرا ہوا۔ کلائنٹ اپنے فون پر ایک بار کے کوڈ سے دستخط کرتا ہے۔",
+        "you": [
+          "ڈرافٹ پڑھیں اور جوابی دستخط کریں۔",
+          "ٹیمپلیٹ ایک بار بدلیں، ہر جگہ استعمال کریں۔"
+        ],
+        "os": [
+          "اسکوپ، قیمت اور ادائیگی کا شیڈول بھرتا ہے۔",
+          "دونوں فریقوں کو دستخط شدہ PDF دیتا ہے۔",
+          "تین دن میں دستخط نہ ہوں تو کلائنٹ کو یاد دلاتا ہے۔"
+        ],
+        "client": "پڑھنے اور دستخط کے لیے ایک لنک۔ نہ پرنٹ، نہ اسکین۔",
+        "ai": "دستخط کے لنک کے ساتھ جانے والا مختصر پیغام ڈرافٹ کرتا ہے، اور آپ کی منظوری کا انتظار کرتا ہے۔"
+      },
+      {
+        "short": "پروجیکٹ",
+        "t": "کام شروع ہونے سے پہلے پروجیکٹ کی منصوبہ بندی ہو چکی ہوتی ہے۔",
+        "d": "مراحل اور کام سیدھے کوٹیشن سے آتے ہیں۔ کلائنٹ پورٹل میں کام منظور کرتے ہیں، اور تبدیلیوں کی قیمت کام سے پہلے طے ہوتی ہے۔",
+        "you": [
+          "کام تقسیم کریں اور اس کا جائزہ لیں۔",
+          "منظوری کے لیے ڈیزائن پورٹل میں شیئر کریں۔"
+        ],
+        "os": [
+          "بورڈ، فہرست اور کیلنڈر ویو۔",
+          "کسی کے گھنٹے 100% سے بڑھیں تو خبردار کرتا ہے۔",
+          "بجٹ گھنٹوں میں دیکھتا ہے، 75% پر انتباہ کے ساتھ۔"
+        ],
+        "client": "اپنے پورٹل میں پیش رفت اور منظوریاں۔",
+        "ai": "پروجیکٹ سے ہفتہ وار پیش رفت کی رپورٹ لکھتا ہے۔ کلائنٹ تک پہنچنے سے پہلے پروجیکٹ مینیجر اسے پڑھتا ہے۔"
+      },
+      {
+        "short": "انوائس",
+        "t": "انوائس وقت پر جاتی ہیں اور خود یاد دہانی کراتی ہیں۔",
+        "d": "انوائس معاہدے کے ادائیگی شیڈول کے مطابق بنتی ہیں۔ مقررہ تاریخ سے پہلے اور بعد میں نرم یاد دہانیاں جاتی ہیں، اور ادائیگی ہوتے ہی رک جاتی ہیں۔",
+        "you": [
+          "انوائس اور یاد دہانی کے الفاظ منظور کریں۔",
+          "اپنے اکاؤنٹنٹ کے لیے گوشواروں کے ساتھ مہینہ بند کریں۔"
+        ],
+        "os": [
+          "کارڈ، بینک ٹرانسفر اور مقامی ادائیگی ایپس قبول کرتا ہے۔",
+          "ہر ادائیگی کو درست انوائس سے ملاتا ہے۔",
+          "ادائیگی ہوتے ہی یاد دہانیاں روک دیتا ہے۔"
+        ],
+        "client": "ایسی انوائس جو ایک منٹ سے کم میں ادا ہو جائے۔",
+        "ai": "یاد دہانی کے الفاظ انگریزی، اردو یا عربی میں ڈرافٹ کرتا ہے۔ آپ کی منظوری کے بغیر کچھ نہیں جاتا۔"
+      },
+      {
+        "short": "سپورٹ",
+        "t": "پروجیکٹ کے بعد بھی کلائنٹس کو جواب ملتے ہیں۔",
+        "d": "پورٹل یا واٹس ایپ سے آنے والی درخواستیں ٹکٹ بن جاتی ہیں، جواب کے ایسے ہدف کے ساتھ جو صرف آپ کے کام کے اوقات گنتا ہے۔",
+        "you": [
+          "جواب دیں، یا درخواست کو قیمت والی تبدیلی بنائیں۔",
+          "ایک نظر میں دیکھیں کہ کون سب سے زیادہ انتظار میں ہے۔"
+        ],
+        "os": [
+          "جواب کا وقت صرف آپ کے کام کے اوقات میں گنتا ہے۔",
+          "ہر ٹکٹ کلائنٹ کے ریکارڈ میں رکھتا ہے۔",
+          "ایک قدم میں درخواست کو قیمت والی تبدیلی بناتا ہے۔"
+        ],
+        "client": "ایسا جواب جسے وہ ٹریک کر سکیں، کسی گروپ چیٹ میں گم پیغام نہیں۔",
+        "ai": "معاہدے اور پچھلے ٹکٹوں کی بنیاد پر جواب تجویز کرتا ہے۔ کوئی فرد اسے دیکھ کر بھیجتا ہے۔"
+      }
+    ],
+    "m": {
+      "lead": {
+        "title": "لیڈز",
+        "sub": "آج 3 نئی",
+        "reply": "1 گھنٹے میں جواب",
+        "score": "اسکور",
+        "owner": "تجویز کردہ ذمہ دار: بلال",
+        "dup": "1 دہرا ریکارڈ ملایا گیا",
+        "rows": [
+          [
+            "wa",
+            "فیصل قریشی · Margalla Properties",
+            "واٹس ایپ",
+            "بہار کے لانچ سے پہلے ہمیں نئی ویب سائٹ چاہیے۔",
+            "09:12"
+          ],
+          [
+            "web",
+            "حنا بیگ · Crescent Clinics",
+            "ویب سائٹ فارم",
+            "تین برانچوں کے لیے بکنگ پیج۔",
+            "08:40"
+          ],
+          [
+            "ad",
+            "عمر شیخ",
+            "Meta اشتہار",
+            "کیا آپ اپنی قیمتوں کی فہرست بھیج سکتے ہیں؟",
+            "اتوار"
+          ]
+        ]
+      },
+      "quote": {
+        "title": "Q-0097",
+        "ver": "ورژن 2 · Margalla Properties",
+        "opened": "3 بار کھولی گئی",
+        "l1": "ویب سائٹ ڈیزائن اور تیاری، 12 صفحات",
+        "a1": "PKR 2,146,000",
+        "l2": "مواد کی منتقلی",
+        "a2": "PKR 150,000",
+        "newTag": "ورژن 2 میں شامل",
+        "tax": "سیلز ٹیکس 16%",
+        "taxA": "PKR 367,360",
+        "total": "کل",
+        "totalA": "PKR 2,663,360",
+        "acc": "فیصل نے منظور کی، منگل 15:02",
+        "accChip": "منظور"
+      },
+      "contract": {
+        "title": "C-0036",
+        "sub": "کوٹیشن Q-0097 ورژن 2 سے",
+        "sched": "ادائیگی کا شیڈول",
+        "parts": [
+          [
+            "40%",
+            "ایڈوانس",
+            4
+          ],
+          [
+            "40%",
+            "ڈیزائن منظور",
+            4
+          ],
+          [
+            "20%",
+            "لانچ",
+            2
+          ]
+        ],
+        "s1": "فیصل قریشی",
+        "s1k": "کوڈ سے دستخط، منگل 15:10",
+        "signed": "دستخط شدہ",
+        "s2": "عائشہ یوسف",
+        "s2k": "آپ کے جوابی دستخط",
+        "btn": "دستخط کریں"
+      },
+      "project": {
+        "title": "ویب سائٹ کی نئی ڈیزائننگ",
+        "sub": "مرحلہ 2 از 3",
+        "view": "بورڈ",
+        "ms": [
+          [
+            "done",
+            "ابتدائی جائزہ",
+            "مکمل"
+          ],
+          [
+            "now",
+            "ڈیزائن",
+            "12 میں سے 7 منظور"
+          ],
+          [
+            "todo",
+            "تیاری",
+            "6 جنوری سے"
+          ]
+        ],
+        "hours": "بجٹ",
+        "warn": "75% استعمال",
+        "hoursV": "154 / 205 h",
+        "load": "اس ہفتے کا کام",
+        "ppl": [
+          [
+            "عثمان",
+            "82%"
+          ],
+          [
+            "حرا",
+            "104%"
+          ]
+        ]
+      },
+      "invoice": {
+        "title": "INV-0157",
+        "sub": "ایڈوانس 40% · جمعہ تک",
+        "paid": "ادا شدہ",
+        "l1": "معاہدہ C-0036 کا ایڈوانس",
+        "a1": "PKR 858,400",
+        "tax": "سیلز ٹیکس 16%",
+        "taxA": "PKR 137,344",
+        "total": "کل",
+        "totalA": "PKR 995,744",
+        "tl": [
+          [
+            "done",
+            "لنک سے بھیجی گئی",
+            "بدھ 10:00"
+          ],
+          [
+            "done",
+            "مقررہ تاریخ سے پہلے یاد دہانی",
+            "منظور"
+          ],
+          [
+            "paid",
+            "بینک ٹرانسفر سے ادا",
+            "جمعرات 09:41"
+          ],
+          [
+            "done",
+            "INV-0157 سے ملائی گئی",
+            "یاد دہانیاں بند"
+          ]
+        ],
+        "payBy": "ادائیگی",
+        "pays": [
+          "Raast",
+          "بینک ٹرانسفر",
+          "کارڈ"
+        ]
+      },
+      "support": {
+        "title": "T-0240",
+        "from": "پورٹل سے · Margalla Properties",
+        "due": "جواب 3h 40m میں",
+        "who": "فیصل قریشی",
+        "q": "کیا آپ نئی سائٹ میں کیریئرز کا صفحہ شامل کر سکتے ہیں؟",
+        "out": "طے شدہ اسکوپ سے باہر، اس لیے یہ تبدیلی بنتی ہے",
+        "cr": "تبدیلی کی درخواست CR-012",
+        "crV": "PKR 96,000",
+        "crD": "3 کاروباری دن",
+        "wait": "فیصل کی منظوری کا انتظار"
+      }
+    },
+    "mockLabels": [
+      "لیڈز کی فہرست کی مثال",
+      "کوٹیشن کی مثال",
+      "معاہدے کی مثال",
+      "پروجیکٹ کی مثال",
+      "انوائس کی مثال",
+      "سپورٹ ٹکٹ کی مثال"
+    ],
+    "aiK": "اسسٹنٹ",
+    "aiH": "وہ ڈرافٹ لکھتا ہے۔ بھیجتا انسان ہے۔",
+    "aiP": "ہر مرحلے پر اسسٹنٹ آپ کی ٹیم کے لیے کچھ تیار کرتا ہے: جواب، اسکوپ کا متن، نوٹ، پیش رفت کی رپورٹ یا یاد دہانی۔ وہ خود سے کبھی کچھ نہیں بھیجتا، دستخط نہیں کرتا اور رقم نہیں لیتا۔",
+    "drafts": [
+      "پہلا جواب",
+      "اسکوپ کا متن",
+      "دستخط کا پیغام",
+      "پیش رفت کی رپورٹ",
+      "ادائیگی کی یاد دہانی",
+      "ٹکٹ کا جواب"
+    ],
+    "rules": [
+      [
+        "صرف ڈرافٹ",
+        "پیغامات، کوٹیشن، معاہدے اور ادائیگیاں تب تک ڈرافٹ رہتی ہیں جب تک آپ کی ٹیم کا کوئی فرد منظوری نہ دے۔"
+      ],
+      [
+        "آپ کا ریکارڈ، آپ کے اصول",
+        "یہ آپ کے اپنے ڈیٹا سے کام کرتا ہے اور صرف وہی دیکھتا ہے جو پوچھنے والے کو دیکھنے کی اجازت ہے۔"
+      ],
+      [
+        "تربیت کے لیے استعمال نہیں",
+        "کسٹمر ڈیٹا AI ماڈلز کی تربیت کے لیے استعمال نہیں ہوتا۔"
+      ]
+    ],
+    "setK": "آغاز",
+    "setH": "ایک دوپہر میں سیٹ اپ۔",
+    "setP": "نہ کنسلٹنٹ، نہ تربیتی کورس۔ زیادہ تر ٹیمیں پہلے ہی دن اپنی پہلی کوٹیشن بھیج دیتی ہیں۔",
+    "setup": [
+      [
+        "اپنا ورک اسپیس بنائیں",
+        "آپ کا نام، لوگو اور کرنسیاں۔ تقریباً دو منٹ۔"
+      ],
+      [
+        "اپنے کلائنٹس لائیں",
+        "اسپریڈ شیٹ اپ لوڈ کریں۔ اسسٹنٹ کالم ملاتا ہے اور آپ جانچ لیتے ہیں۔"
+      ],
+      [
+        "واٹس ایپ جوڑیں",
+        "اپنا موجودہ بزنس نمبر استعمال کریں یا نیا۔"
+      ],
+      [
+        "اپنی ٹیم کو بلائیں",
+        "چنیں کہ رقم اور منافع کون دیکھے۔ پھر اپنی پہلی کوٹیشن بھیجیں۔"
+      ]
+    ]
+  },
+  "es": {
+    "meta": {
+      "title": "Cómo funciona",
+      "description": "Los seis pasos de cada cliente, en un solo lugar: prospecto, presupuesto, contrato, proyecto, factura y soporte. Cada paso pasa sus datos al siguiente.",
+      "seoTitle": "Cómo funciona: del prospecto al pago en 6 pasos"
+    },
+    "closing": "Pruébalo con tu próximo cliente.",
+    "eyebrow": "Cómo funciona",
+    "h1a": "Del primer mensaje al",
+    "h1b": "pago final",
+    "h1c": ".",
+    "lead": "Seis pasos por los que pasa cada cliente, en un solo lugar. Cada paso entrega sus datos al siguiente, así nadie escribe lo mismo dos veces y el cliente solo recibe un enlace.",
+    "cta": "Únete a la beta privada",
+    "cta2": "Ver el portal del cliente",
+    "cta3": "Habla con nosotros",
+    "note": "Beta privada del 22 de marzo al 30 de abril de 2027 · Lanzamiento público el 24 de mayo de 2027",
+    "jobK": "Sigue un trabajo",
+    "jobT": "Margalla Properties · Rediseño del sitio web",
+    "jobD": "Una promotora inmobiliaria de Islamabad pide un sitio web nuevo por WhatsApp. Esto es todo lo que pasa después, paso a paso.",
+    "sample": "Datos de ejemplo",
+    "now": "Ahora",
+    "track": [
+      [
+        "Contacto",
+        "L-0418",
+        "WhatsApp, lunes 09:12"
+      ],
+      [
+        "Presupuesto",
+        "Q-0097 v2",
+        "Aceptado el martes"
+      ],
+      [
+        "Contrato",
+        "C-0036",
+        "Firmado 8 minutos después"
+      ],
+      [
+        "Proyecto",
+        "7/12",
+        "Diseños aprobados"
+      ],
+      [
+        "Factura",
+        "INV-0157",
+        "Anticipo pagado"
+      ],
+      [
+        "Soporte",
+        "CR-012",
+        "Un cambio presupuestado"
+      ]
+    ],
+    "tlK": "El recorrido",
+    "tlH": "Seis pasos, un solo registro",
+    "tlP": "Cada paso parte del anterior. Tu equipo toma las decisiones, Coconut OS lleva los datos hacia adelante y el asistente solo prepara borradores.",
+    "lYou": "Lo que haces tú",
+    "lOs": "Lo que hace Coconut OS",
+    "lClient": "Lo que ve el cliente:",
+    "lAi": "Asistente · solo borradores",
+    "bReview": "Revisar borrador",
+    "bEdit": "Editar",
+    "steps": [
+      {
+        "short": "Contacto",
+        "t": "Cada consulta llega a una sola lista.",
+        "d": "Mensajes de WhatsApp, formularios web, anuncios de Meta y correos llegan al mismo lugar, con el origen registrado. Cada uno recibe una puntuación y una sugerencia de quién debe responder.",
+        "you": [
+          "Toma el contacto o acepta al responsable sugerido.",
+          "Conviértelo en cliente y oportunidad en un paso."
+        ],
+        "os": [
+          "Registra el origen y completa los datos.",
+          "Detecta duplicados y los une.",
+          "Controla los tiempos de respuesta, para que nadie espere un día."
+        ],
+        "client": "Una respuesta rápida por WhatsApp, de una persona, no de un bot.",
+        "ai": "Redacta una primera respuesta en el idioma del cliente. Alguien de tu equipo la edita y pulsa enviar."
+      },
+      {
+        "short": "Presupuesto",
+        "t": "Presupuestos con tus propios precios.",
+        "d": "Elige servicios de tu catálogo, añade partidas opcionales y los impuestos se calculan solos. Envíalo como un enlace que el cliente abre en cualquier móvil.",
+        "you": [
+          "Elige los servicios y fija el precio.",
+          "Aprueba cualquier descuento por encima de tu límite."
+        ],
+        "os": [
+          "Muestra cuándo lo abre el cliente y cuántas veces.",
+          "Guarda cada versión, para ver qué cambió.",
+          "Envía primero a un responsable los descuentos fuera de límite."
+        ],
+        "client": "Un presupuesto claro que acepta con un toque.",
+        "ai": "Redacta el texto del alcance a partir de la conversación. Revisas cada línea antes de que entre en el presupuesto."
+      },
+      {
+        "short": "Contrato",
+        "t": "El contrato se redacta solo a partir del presupuesto aceptado.",
+        "d": "Tu plantilla, completada con el alcance, el precio y el calendario de pagos del presupuesto. El cliente firma en su móvil con un código de un solo uso.",
+        "you": [
+          "Lee el borrador y firma tú también.",
+          "Cambia la plantilla una vez y úsala en todas partes."
+        ],
+        "os": [
+          "Completa alcance, precio y calendario de pagos.",
+          "Entrega a ambas partes un PDF firmado.",
+          "Avisa al cliente si no firma en tres días."
+        ],
+        "client": "Un enlace para leer y firmar. Sin imprimir ni escanear.",
+        "ai": "Redacta el mensaje breve que acompaña al enlace de firma. Espera tu visto bueno."
+      },
+      {
+        "short": "Proyecto",
+        "t": "El proyecto está planificado antes de empezar.",
+        "d": "Hitos y tareas salen directamente del presupuesto. Los clientes aprueban el trabajo en el portal y los cambios se presupuestan antes de hacerlos.",
+        "you": [
+          "Asigna el trabajo y revísalo.",
+          "Comparte los diseños para aprobación en el portal."
+        ],
+        "os": [
+          "Vistas de tablero, lista y calendario.",
+          "Avisa cuando alguien supera el 100% de sus horas.",
+          "Controla el presupuesto en horas, con aviso al 75%."
+        ],
+        "client": "Avances y aprobaciones en su portal.",
+        "ai": "Escribe un resumen semanal del avance del proyecto. La jefa de proyecto lo lee antes de que llegue al cliente."
+      },
+      {
+        "short": "Factura",
+        "t": "Las facturas salen a tiempo y se reclaman solas.",
+        "d": "Las facturas siguen el calendario de pagos del contrato. Se envían recordatorios amables antes y después del vencimiento, y se detienen en cuanto el cliente paga.",
+        "you": [
+          "Aprueba la factura y el texto del recordatorio.",
+          "Cierra el mes con extractos para tu contable."
+        ],
+        "os": [
+          "Acepta tarjeta, transferencia y apps de pago locales.",
+          "Asocia cada pago a la factura correcta.",
+          "Detiene los recordatorios en cuanto el cliente paga."
+        ],
+        "client": "Una factura que paga en menos de un minuto.",
+        "ai": "Redacta el texto del recordatorio en inglés, urdu o árabe. No se envía nada hasta que lo apruebas."
+      },
+      {
+        "short": "Soporte",
+        "t": "Después del proyecto, los clientes siguen teniendo respuesta.",
+        "d": "Las solicitudes del portal o de WhatsApp se convierten en tickets, con tiempos de respuesta que solo cuentan tu horario laboral.",
+        "you": [
+          "Responde, o convierte la solicitud en un cambio presupuestado.",
+          "Ve de un vistazo quién lleva más tiempo esperando."
+        ],
+        "os": [
+          "Cuenta el tiempo de respuesta solo en tu horario.",
+          "Guarda cada ticket en la ficha del cliente.",
+          "Convierte una solicitud en un cambio presupuestado en un paso."
+        ],
+        "client": "Una respuesta que puede seguir, no un mensaje perdido en un grupo.",
+        "ai": "Sugiere una respuesta basada en el contrato y en tickets anteriores. Una persona la revisa y la envía."
+      }
+    ],
+    "m": {
+      "lead": {
+        "title": "Contactos",
+        "sub": "3 nuevos hoy",
+        "reply": "Responder en 1 h",
+        "score": "Puntuación",
+        "owner": "Responsable sugerido: Bilal",
+        "dup": "1 duplicado unido",
+        "rows": [
+          [
+            "wa",
+            "Faisal Qureshi · Margalla Properties",
+            "WhatsApp",
+            "Necesitamos un sitio nuevo antes del lanzamiento de primavera.",
+            "09:12"
+          ],
+          [
+            "web",
+            "Hina Baig · Crescent Clinics",
+            "Formulario web",
+            "Una página de reservas para tres sedes.",
+            "08:40"
+          ],
+          [
+            "ad",
+            "Omar Sheikh",
+            "Anuncio de Meta",
+            "¿Pueden enviarme su lista de precios?",
+            "dom"
+          ]
+        ]
+      },
+      "quote": {
+        "title": "Q-0097",
+        "ver": "Versión 2 · Margalla Properties",
+        "opened": "Abierto 3 veces",
+        "l1": "Diseño y desarrollo web, 12 páginas",
+        "a1": "PKR 2,146,000",
+        "l2": "Migración de contenidos",
+        "a2": "PKR 150,000",
+        "newTag": "Añadido en v2",
+        "tax": "Impuesto sobre ventas 16%",
+        "taxA": "PKR 367,360",
+        "total": "Total",
+        "totalA": "PKR 2,663,360",
+        "acc": "Aceptado por Faisal, martes 15:02",
+        "accChip": "Aceptado"
+      },
+      "contract": {
+        "title": "C-0036",
+        "sub": "Del presupuesto Q-0097, versión 2",
+        "sched": "Calendario de pagos",
+        "parts": [
+          [
+            "40%",
+            "Anticipo",
+            4
+          ],
+          [
+            "40%",
+            "Diseños aprobados",
+            4
+          ],
+          [
+            "20%",
+            "Lanzamiento",
+            2
+          ]
+        ],
+        "s1": "Faisal Qureshi",
+        "s1k": "Firmado con código, martes 15:10",
+        "signed": "Firmado",
+        "s2": "Ayesha Yousuf",
+        "s2k": "Tu firma",
+        "btn": "Firmar"
+      },
+      "project": {
+        "title": "Rediseño del sitio web",
+        "sub": "Hito 2 de 3",
+        "view": "Tablero",
+        "ms": [
+          [
+            "done",
+            "Descubrimiento",
+            "Hecho"
+          ],
+          [
+            "now",
+            "Diseño",
+            "7 de 12 aprobados"
+          ],
+          [
+            "todo",
+            "Desarrollo",
+            "Empieza el 6 de enero"
+          ]
+        ],
+        "hours": "Presupuesto",
+        "warn": "75% usado",
+        "hoursV": "154 / 205 h",
+        "load": "Carga esta semana",
+        "ppl": [
+          [
+            "Usman",
+            "82%"
+          ],
+          [
+            "Hira",
+            "104%"
+          ]
+        ]
+      },
+      "invoice": {
+        "title": "INV-0157",
+        "sub": "Anticipo 40% · vence el viernes",
+        "paid": "Pagada",
+        "l1": "Anticipo del contrato C-0036",
+        "a1": "PKR 858,400",
+        "tax": "Impuesto sobre ventas 16%",
+        "taxA": "PKR 137,344",
+        "total": "Total",
+        "totalA": "PKR 995,744",
+        "tl": [
+          [
+            "done",
+            "Enviada por enlace",
+            "mié 10:00"
+          ],
+          [
+            "done",
+            "Recordatorio antes del vencimiento",
+            "Aprobado"
+          ],
+          [
+            "paid",
+            "Pagada por transferencia",
+            "jue 09:41"
+          ],
+          [
+            "done",
+            "Asociada a INV-0157",
+            "Recordatorios detenidos"
+          ]
+        ],
+        "payBy": "Pagar con",
+        "pays": [
+          "Raast",
+          "Transferencia",
+          "Tarjeta"
+        ]
+      },
+      "support": {
+        "title": "T-0240",
+        "from": "Desde el portal · Margalla Properties",
+        "due": "Responder en 3h 40m",
+        "who": "Faisal Qureshi",
+        "q": "¿Podrían añadir una página de empleo al sitio nuevo?",
+        "out": "Fuera del alcance acordado, así que pasa a ser un cambio",
+        "cr": "Solicitud de cambio CR-012",
+        "crV": "PKR 96,000",
+        "crD": "3 días laborables",
+        "wait": "Esperando a Faisal"
+      }
+    },
+    "mockLabels": [
+      "Ejemplo de lista de contactos",
+      "Ejemplo de presupuesto",
+      "Ejemplo de contrato",
+      "Ejemplo de proyecto",
+      "Ejemplo de factura",
+      "Ejemplo de ticket de soporte"
+    ],
+    "aiK": "El asistente",
+    "aiH": "Él redacta. Una persona envía.",
+    "aiP": "En cada paso el asistente prepara algo para tu equipo: una respuesta, un alcance, una nota, un resumen, un recordatorio. Nunca envía, firma ni cobra nada por su cuenta.",
+    "drafts": [
+      "Primera respuesta",
+      "Texto del alcance",
+      "Nota de firma",
+      "Resumen de avance",
+      "Recordatorio de pago",
+      "Respuesta a ticket"
+    ],
+    "rules": [
+      [
+        "Solo borradores",
+        "Mensajes, presupuestos, contratos y pagos siguen siendo borradores hasta que alguien de tu equipo los aprueba."
+      ],
+      [
+        "Tus datos, tus reglas",
+        "Trabaja con tus propios datos y solo ve lo que la persona que pregunta puede ver."
+      ],
+      [
+        "No se usa para entrenar",
+        "Los datos de los clientes no se usan para entrenar modelos de IA."
+      ]
+    ],
+    "setK": "Primeros pasos",
+    "setH": "Listo en una tarde.",
+    "setP": "Sin consultores ni cursos. La mayoría de los equipos envía su primer presupuesto el primer día.",
+    "setup": [
+      [
+        "Crea tu espacio de trabajo",
+        "Tu nombre, logotipo y monedas. Unos dos minutos."
+      ],
+      [
+        "Trae a tus clientes",
+        "Sube una hoja de cálculo. El asistente asocia las columnas y tú las revisas."
+      ],
+      [
+        "Conecta WhatsApp",
+        "Usa tu número de empresa actual o uno nuevo."
+      ],
+      [
+        "Invita a tu equipo",
+        "Elige quién ve el dinero y los márgenes. Luego envía tu primer presupuesto."
+      ]
+    ]
+  },
+  "fr": {
+    "meta": {
+      "title": "Fonctionnement",
+      "description": "Les six étapes de chaque client, au même endroit : prospect, devis, contrat, projet, facture et support. Chaque étape transmet ses informations à la suivante.",
+      "seoTitle": "Du prospect au paiement en 6 étapes"
+    },
+    "closing": "Essayez-le avec votre prochain client.",
+    "eyebrow": "Comment ça marche",
+    "h1a": "Du premier message au",
+    "h1b": "dernier paiement",
+    "h1c": ".",
+    "lead": "Six étapes que suit chaque client, au même endroit. Chaque étape transmet ses informations à la suivante : personne ne ressaisit rien, et le client ne reçoit jamais qu'un lien.",
+    "cta": "Rejoindre la bêta privée",
+    "cta2": "Voir le portail client",
+    "cta3": "Nous parler",
+    "note": "Bêta privée du 22 mars au 30 avril 2027 · Lancement public le 24 mai 2027",
+    "jobK": "Suivez un projet",
+    "jobT": "Margalla Properties · Refonte du site web",
+    "jobD": "Un promoteur immobilier d'Islamabad demande un nouveau site sur WhatsApp. Voici tout ce qui se passe ensuite, étape par étape.",
+    "sample": "Données d'exemple",
+    "now": "En cours",
+    "track": [
+      [
+        "Prospect",
+        "L-0418",
+        "WhatsApp, lundi 09:12"
+      ],
+      [
+        "Devis",
+        "Q-0097 v2",
+        "Accepté mardi"
+      ],
+      [
+        "Contrat",
+        "C-0036",
+        "Signé 8 minutes après"
+      ],
+      [
+        "Projet",
+        "7/12",
+        "Maquettes validées"
+      ],
+      [
+        "Facture",
+        "INV-0157",
+        "Acompte payé"
+      ],
+      [
+        "Support",
+        "CR-012",
+        "Une modification chiffrée"
+      ]
+    ],
+    "tlK": "Le parcours",
+    "tlH": "Six étapes, une seule fiche",
+    "tlP": "Chaque étape part de la précédente. Votre équipe décide, Coconut OS fait suivre les informations, et l'assistant ne prépare que des brouillons.",
+    "lYou": "Ce que vous faites",
+    "lOs": "Ce que fait Coconut OS",
+    "lClient": "Ce que voit le client :",
+    "lAi": "Assistant · brouillon seulement",
+    "bReview": "Relire le brouillon",
+    "bEdit": "Modifier",
+    "steps": [
+      {
+        "short": "Prospect",
+        "t": "Chaque demande arrive dans une seule liste.",
+        "d": "Messages WhatsApp, formulaires du site, publicités Meta et e-mails arrivent au même endroit, avec leur source. Chacun reçoit un score et une suggestion de la personne qui doit répondre.",
+        "you": [
+          "Prenez le prospect, ou acceptez le responsable suggéré.",
+          "Transformez-le en client et en affaire en une étape."
+        ],
+        "os": [
+          "Enregistre la source et remplit les informations.",
+          "Repère les doublons et les fusionne.",
+          "Suit les délais de réponse, pour que personne n'attende une journée."
+        ],
+        "client": "Une réponse rapide sur WhatsApp, d'une personne, pas d'un robot.",
+        "ai": "Rédige une première réponse dans la langue du client. Quelqu'un de votre équipe la modifie et l'envoie."
+      },
+      {
+        "short": "Devis",
+        "t": "Des devis basés sur vos propres tarifs.",
+        "d": "Choisissez des services dans votre catalogue, ajoutez des options, et les taxes se calculent toutes seules. Envoyez-le sous forme de lien, lisible sur n'importe quel téléphone.",
+        "you": [
+          "Choisissez les services et fixez le prix.",
+          "Validez toute remise au-delà de votre limite."
+        ],
+        "os": [
+          "Indique quand le client l'ouvre, et combien de fois.",
+          "Garde chaque version, pour voir ce qui a changé.",
+          "Envoie d'abord à un responsable les remises hors limite."
+        ],
+        "client": "Un devis clair, accepté d'un seul geste.",
+        "ai": "Rédige le texte du périmètre à partir des échanges. Vous relisez chaque ligne avant qu'elle n'entre dans le devis."
+      },
+      {
+        "short": "Contrat",
+        "t": "Le contrat se rédige à partir du devis accepté.",
+        "d": "Votre modèle, rempli avec le périmètre, le prix et l'échéancier du devis. Le client signe sur son téléphone avec un code à usage unique.",
+        "you": [
+          "Relisez le brouillon et contresignez.",
+          "Modifiez le modèle une fois, utilisez-le partout."
+        ],
+        "os": [
+          "Remplit le périmètre, le prix et l'échéancier.",
+          "Remet un PDF signé aux deux parties.",
+          "Relance le client s'il n'a pas signé sous trois jours."
+        ],
+        "client": "Un seul lien pour lire et signer. Sans imprimer, sans scanner.",
+        "ai": "Rédige le court message qui accompagne le lien de signature. Il attend votre accord."
+      },
+      {
+        "short": "Projet",
+        "t": "Le projet est planifié avant le début du travail.",
+        "d": "Jalons et tâches viennent directement du devis. Les clients valident le travail dans le portail, et les modifications sont chiffrées avant d'être réalisées.",
+        "you": [
+          "Répartissez le travail et relisez-le.",
+          "Partagez les maquettes à valider dans le portail."
+        ],
+        "os": [
+          "Vues tableau, liste et calendrier.",
+          "Prévient quand quelqu'un dépasse 100% de ses heures.",
+          "Suit le budget en heures, avec une alerte à 75%."
+        ],
+        "client": "L'avancement et les validations dans son portail.",
+        "ai": "Rédige un point d'avancement hebdomadaire. La cheffe de projet le relit avant qu'il n'arrive au client."
+      },
+      {
+        "short": "Facture",
+        "t": "Les factures partent à l'heure et se relancent seules.",
+        "d": "Les factures suivent l'échéancier du contrat. Des relances courtoises partent avant et après l'échéance, et s'arrêtent dès que le client paie.",
+        "you": [
+          "Validez la facture et le texte des relances.",
+          "Clôturez le mois avec des relevés pour votre comptable."
+        ],
+        "os": [
+          "Accepte carte, virement et applications de paiement locales.",
+          "Rapproche chaque paiement de la bonne facture.",
+          "Arrête les relances dès que le client paie."
+        ],
+        "client": "Une facture réglée en moins d'une minute.",
+        "ai": "Rédige le texte des relances en anglais, en ourdou ou en arabe. Rien ne part sans votre accord."
+      },
+      {
+        "short": "Support",
+        "t": "Après le projet, les clients ont toujours des réponses.",
+        "d": "Les demandes venues du portail ou de WhatsApp deviennent des tickets, avec des délais de réponse qui ne comptent que vos heures d'ouverture.",
+        "you": [
+          "Répondez, ou transformez la demande en modification chiffrée.",
+          "Voyez d'un coup d'œil qui attend depuis le plus longtemps."
+        ],
+        "os": [
+          "Compte le délai de réponse sur vos seules heures d'ouverture.",
+          "Range chaque ticket dans la fiche du client.",
+          "Transforme une demande en modification chiffrée en une étape."
+        ],
+        "client": "Une réponse qu'il peut suivre, pas un message perdu dans un groupe.",
+        "ai": "Propose une réponse à partir du contrat et des anciens tickets. Une personne la relit et l'envoie."
+      }
+    ],
+    "m": {
+      "lead": {
+        "title": "Prospects",
+        "sub": "3 nouveaux aujourd'hui",
+        "reply": "Répondre sous 1 h",
+        "score": "Score",
+        "owner": "Responsable suggéré : Bilal",
+        "dup": "1 doublon fusionné",
+        "rows": [
+          [
+            "wa",
+            "Faisal Qureshi · Margalla Properties",
+            "WhatsApp",
+            "Il nous faut un nouveau site avant notre lancement de printemps.",
+            "09:12"
+          ],
+          [
+            "web",
+            "Hina Baig · Crescent Clinics",
+            "Formulaire du site",
+            "Une page de réservation pour trois cliniques.",
+            "08:40"
+          ],
+          [
+            "ad",
+            "Omar Sheikh",
+            "Publicité Meta",
+            "Pouvez-vous m'envoyer vos tarifs ?",
+            "dim."
+          ]
+        ]
+      },
+      "quote": {
+        "title": "Q-0097",
+        "ver": "Version 2 · Margalla Properties",
+        "opened": "Ouvert 3 fois",
+        "l1": "Conception et réalisation du site, 12 pages",
+        "a1": "PKR 2,146,000",
+        "l2": "Migration des contenus",
+        "a2": "PKR 150,000",
+        "newTag": "Ajouté en v2",
+        "tax": "Taxe sur les ventes 16%",
+        "taxA": "PKR 367,360",
+        "total": "Total",
+        "totalA": "PKR 2,663,360",
+        "acc": "Accepté par Faisal, mardi 15:02",
+        "accChip": "Accepté"
+      },
+      "contract": {
+        "title": "C-0036",
+        "sub": "Issu du devis Q-0097, version 2",
+        "sched": "Échéancier",
+        "parts": [
+          [
+            "40%",
+            "Acompte",
+            4
+          ],
+          [
+            "40%",
+            "Maquettes validées",
+            4
+          ],
+          [
+            "20%",
+            "Mise en ligne",
+            2
+          ]
+        ],
+        "s1": "Faisal Qureshi",
+        "s1k": "Signé avec un code, mardi 15:10",
+        "signed": "Signé",
+        "s2": "Ayesha Yousuf",
+        "s2k": "Votre contresignature",
+        "btn": "Contresigner"
+      },
+      "project": {
+        "title": "Refonte du site web",
+        "sub": "Jalon 2 sur 3",
+        "view": "Tableau",
+        "ms": [
+          [
+            "done",
+            "Cadrage",
+            "Terminé"
+          ],
+          [
+            "now",
+            "Design",
+            "7 sur 12 validées"
+          ],
+          [
+            "todo",
+            "Développement",
+            "Début le 6 janvier"
+          ]
+        ],
+        "hours": "Budget",
+        "warn": "75% utilisé",
+        "hoursV": "154 / 205 h",
+        "load": "Charge cette semaine",
+        "ppl": [
+          [
+            "Usman",
+            "82%"
+          ],
+          [
+            "Hira",
+            "104%"
+          ]
+        ]
+      },
+      "invoice": {
+        "title": "INV-0157",
+        "sub": "Acompte 40% · échéance vendredi",
+        "paid": "Payée",
+        "l1": "Acompte du contrat C-0036",
+        "a1": "PKR 858,400",
+        "tax": "Taxe sur les ventes 16%",
+        "taxA": "PKR 137,344",
+        "total": "Total",
+        "totalA": "PKR 995,744",
+        "tl": [
+          [
+            "done",
+            "Envoyée par lien",
+            "mer. 10:00"
+          ],
+          [
+            "done",
+            "Relance avant l'échéance",
+            "Validée"
+          ],
+          [
+            "paid",
+            "Payée par virement",
+            "jeu. 09:41"
+          ],
+          [
+            "done",
+            "Rapprochée de INV-0157",
+            "Relances arrêtées"
+          ]
+        ],
+        "payBy": "Payer par",
+        "pays": [
+          "Raast",
+          "Virement",
+          "Carte"
+        ]
+      },
+      "support": {
+        "title": "T-0240",
+        "from": "Depuis le portail · Margalla Properties",
+        "due": "Réponse sous 3h 40m",
+        "who": "Faisal Qureshi",
+        "q": "Pourriez-vous ajouter une page carrières au nouveau site ?",
+        "out": "Hors du périmètre convenu, donc c'est une modification",
+        "cr": "Demande de modification CR-012",
+        "crV": "PKR 96,000",
+        "crD": "3 jours ouvrés",
+        "wait": "En attente de Faisal"
+      }
+    },
+    "mockLabels": [
+      "Exemple de liste de prospects",
+      "Exemple de devis",
+      "Exemple de contrat",
+      "Exemple de projet",
+      "Exemple de facture",
+      "Exemple de ticket de support"
+    ],
+    "aiK": "L'assistant",
+    "aiH": "Il rédige. Une personne envoie.",
+    "aiP": "À chaque étape, l'assistant prépare quelque chose pour votre équipe : une réponse, un périmètre, un message, un point d'avancement, une relance. Il n'envoie, ne signe et n'encaisse jamais rien de lui-même.",
+    "drafts": [
+      "Première réponse",
+      "Texte du périmètre",
+      "Message de signature",
+      "Point d'avancement",
+      "Relance de paiement",
+      "Réponse au ticket"
+    ],
+    "rules": [
+      [
+        "Brouillons uniquement",
+        "Messages, devis, contrats et paiements restent des brouillons tant que quelqu'un de votre équipe ne les a pas validés."
+      ],
+      [
+        "Vos données, vos règles",
+        "Il travaille avec vos propres données et ne voit que ce que la personne qui le sollicite a le droit de voir."
+      ],
+      [
+        "Pas d'entraînement",
+        "Les données clients ne servent pas à entraîner des modèles d'IA."
+      ]
+    ],
+    "setK": "Pour commencer",
+    "setH": "Prêt en un après-midi.",
+    "setP": "Ni consultant, ni formation. La plupart des équipes envoient leur premier devis dès le premier jour.",
+    "setup": [
+      [
+        "Créez votre espace",
+        "Votre nom, votre logo et vos devises. Environ deux minutes."
+      ],
+      [
+        "Importez vos clients",
+        "Chargez un tableur. L'assistant associe les colonnes, vous vérifiez."
+      ],
+      [
+        "Connectez WhatsApp",
+        "Utilisez votre numéro professionnel actuel ou un nouveau."
+      ],
+      [
+        "Invitez votre équipe",
+        "Choisissez qui voit l'argent et les marges. Puis envoyez votre premier devis."
+      ]
+    ]
+  }
+}

@@ -294,20 +294,19 @@ test.describe('phone chat: the newest message is fully visible', () => {
 test.describe('home on a phone', () => {
   test.use({ viewport: { width: 390, height: 844 }, hasTouch: true });
 
-  test('the phone mock peeks above the fold and the moments carousel moves', async ({ page }) => {
+  test('the stage chips switch the lifecycle screen', async ({ page }) => {
     await page.goto('/');
-    const top = await page
-      .locator('[data-phone-screen]')
-      .first()
-      .evaluate((el) => {
-        return el.closest('[dir="ltr"]')!.getBoundingClientRect().top;
-      });
-    expect(top).toBeLessThan(844 - 666 * 0.35);
-    const carousel = page.getByRole('region', { name: 'The quote and the payment' });
-    const next = carousel.getByRole('button', { name: 'Next' });
-    await expect(carousel.getByRole('button', { name: 'Previous' })).toBeDisabled();
-    await next.click();
-    await expect(carousel.getByRole('button', { name: 'Previous' })).toBeEnabled();
+    const chips = page.getByRole('tablist', { name: 'Stages' }).first();
+    await expect(chips).toBeVisible();
+    await chips.getByRole('tab', { name: /Contract/ }).click();
+    await expect(chips.getByRole('tab', { name: /Contract/ })).toHaveAttribute(
+      'aria-selected',
+      'true',
+    );
+    await expect(page.locator('#life-panel')).toContainText('C-0036');
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
+      390,
+    );
   });
 });
 
@@ -339,79 +338,51 @@ test.describe('pricing compare table', () => {
     await expect(page.getByRole('tabpanel')).toContainText('Not included');
   });
 
-  test('home teaser links to the compare table', async ({ page }) => {
+  test('home teaser links to full pricing', async ({ page }) => {
     await page.goto('/');
-    await page.getByRole('link', { name: 'Compare all features' }).click();
-    await expect(page).toHaveURL(/\/pricing#compare$/);
+    await page
+      .getByRole('link', { name: 'See full pricing, PKR prices and every feature' })
+      .click();
+    await expect(page).toHaveURL(/\/pricing$/);
   });
 });
 
-test.describe('home lifecycle scroll story', () => {
-  test('desktop: scrolling through the pinned section steps through the stages', async ({
-    page,
-  }) => {
+test.describe('home lifecycle tabs', () => {
+  test('desktop: tabs switch the screen, with arrow keys too', async ({ page }) => {
     await page.setViewportSize({ width: 1440, height: 900 });
-    await page.emulateMedia({ reducedMotion: 'no-preference' });
-    await page.goto('/en');
-    const active = () =>
-      page.locator('[aria-labelledby="life"] [role="tab"][data-state="active"]').innerText();
-    const rootPos = () =>
-      page.evaluate(
-        () =>
-          getComputedStyle(
-            document.querySelector('[aria-labelledby="life"] [role="tablist"]')!.parentElement!
-              .parentElement!,
-          ).position,
-      );
-    await expect.poll(rootPos).toBe('sticky');
-    const track = await page.evaluate(() => {
-      const list = document.querySelector('[aria-labelledby="life"] [role="tablist"]')!;
-      const root = list.parentElement!.parentElement!; // sticky wrapper (heading + tabs)
-      const t = root.parentElement!; // tall track
-      return {
-        top: t.getBoundingClientRect().top + scrollY,
-        h: t.offsetHeight,
-        root: root.offsetHeight,
-      };
-    });
-    const seen = new Set<string>();
-    for (let k = 0; k <= 6; k++) {
-      await page.evaluate(
-        (y) => window.scrollTo(0, y),
-        track.top - 96 + (k / 6) * (track.h - track.root),
-      );
-      await page.waitForTimeout(250);
-      seen.add((await active()).split('\n')[1] ?? '');
-    }
-    expect(seen.size).toBeGreaterThanOrEqual(5);
-    await page.getByRole('tab', { name: /Invoice/ }).click();
-    await expect.poll(active).toContain('Invoice');
-    // Long jumps land on the clicked stage (a native smooth scroll used to stop a stage short).
-    await page.evaluate(
-      (y) => window.scrollTo({ top: y, behavior: 'instant' }),
-      track.top - 96 + 10,
-    );
-    await page.getByRole('tab', { name: /Support/ }).click();
-    await expect.poll(active, { timeout: 3000 }).toContain('Support');
-    await page.getByRole('tab', { name: /Lead/ }).click();
-    await expect.poll(active, { timeout: 3000 }).toContain('Lead');
+    await page.goto('/');
+    const list = page.locator('.ltabs [role="tablist"]');
+    const panel = page.locator('#life-panel');
+    await expect(list.getByRole('tab', { name: /Quote/ })).toHaveAttribute('aria-selected', 'true');
+    await expect(panel).toContainText('Q-0087');
+    await list.getByRole('tab', { name: /Invoice/ }).click();
+    await expect(panel).toContainText('INV-0161');
+    await page.keyboard.press('ArrowDown');
+    await expect(list.getByRole('tab', { name: /Support/ })).toBeFocused();
+    await expect(panel).toContainText('T-0318');
+    await page.keyboard.press('Home');
+    await expect(list.getByRole('tab', { name: /Lead/ })).toHaveAttribute('aria-selected', 'true');
+    await expect(panel).toContainText('L-0418');
   });
 
-  test('reduced motion keeps plain tabs, no pinning', async ({ page }) => {
+  test('the role, country and billing switches change what is shown', async ({ page }) => {
     await page.setViewportSize({ width: 1440, height: 900 });
-    await page.emulateMedia({ reducedMotion: 'reduce' });
-    await page.goto('/en');
-    await page.waitForLoadState('networkidle');
-    const pos = await page.evaluate(
-      () =>
-        getComputedStyle(
-          document.querySelector('[aria-labelledby="life"] [role="tablist"]')!.parentElement!
-            .parentElement!,
-        ).position,
-    );
-    expect(pos).not.toBe('sticky');
-    await page.getByRole('tab', { name: /Contract/ }).click();
-    await expect(page.getByRole('tabpanel')).toBeVisible();
+    await page.goto('/');
+    await page
+      .getByRole('tablist', { name: 'View as' })
+      .getByRole('tab', { name: 'Client' })
+      .click();
+    await expect(page.locator('#role-panel')).toContainText('Faisal Qureshi');
+    await page
+      .getByRole('tablist', { name: 'Client country' })
+      .getByRole('tab', { name: 'UAE' })
+      .click();
+    await expect(page.locator('#ctry-panel')).toContainText('AED 14,070.00');
+    await page
+      .getByRole('tablist', { name: 'Billing' })
+      .getByRole('tab', { name: 'Monthly' })
+      .click();
+    await expect(page.locator('#bill-panel')).toContainText('$175 a month');
   });
 });
 

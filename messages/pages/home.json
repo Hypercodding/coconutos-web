@@ -1,1 +1,3227 @@
-{"en": {}, "ar": {}, "ur": {}, "es": {}, "fr": {}}
+{
+  "en": {
+    "meta": {
+      "title": "Coconut OS: send the quote on WhatsApp, get paid on time",
+      "description": "Leads, quotes, contracts, projects and invoices in one place, sent to clients as one-tap WhatsApp links. Clients never need an account."
+    },
+    "aud": "For agencies, consultancies and IT service teams of 2 to 100 people",
+    "h1a": "From first enquiry to final payment, in",
+    "h1b": "one workspace",
+    "h1c": ".",
+    "lead": "Coconut OS is your CRM, quotes and contracts, projects, invoices, support desk and client portal, sharing one record per client. Built-in AI drafts follow-ups, proposals and payment reminders for your team to check and send.",
+    "cta": "Join the private beta",
+    "demo": "Book a demo",
+    "note": "Private beta from March 2027 · Public launch May 2027",
+    "sToday": "Today",
+    "sDash": "Dashboard",
+    "gSell": "Sell",
+    "sLeads": "Leads",
+    "sDeals": "Deals",
+    "sQuotes": "Quotes",
+    "sContracts": "Contracts",
+    "gDeliver": "Deliver",
+    "sProjects": "Projects",
+    "sFiles": "Files",
+    "gMoney": "Money",
+    "sInvoices": "Invoices",
+    "gSupport": "Support",
+    "sTickets": "Tickets",
+    "sClients": "Clients",
+    "greet": "Good morning, Ayesha",
+    "sub": "Monday 14 December · 7 things need you today",
+    "briefT": "Your brief · written at 07:30",
+    "briefP": "Margalla Properties signed overnight, so their project is set up and the deposit invoice is ready for review. Crescent Clinics has not paid [[INV-0158]] for 7 days. Two leads from your website are waiting more than 2 hours.",
+    "a1": "Approve 18% discount on Q-0092 · Indus Foods",
+    "a1k": "Asked by Bilal (Sales) · above your 15% limit",
+    "decline": "Decline",
+    "approve": "Approve",
+    "a2": "Chase [[PKR 412,000]] from Crescent Clinics",
+    "a2k": "INV-0158 · 7 days overdue · reminder drafted",
+    "reviewDraft": "Review draft",
+    "a3": "Reply to ticket T-0231 · \"Login page not loading\"",
+    "a3k": "Halcyon Retail · first response due in [[1h 12m]]",
+    "sla": "SLA",
+    "a4": "Two new website leads to assign",
+    "a4k": "Routed to you by rule · scored by AI",
+    "open": "Open",
+    "a5": "Countersign contract C-0036 · Margalla Properties",
+    "a5k": "Client signed Sun 22:14 · deposit invoice waits for this",
+    "k1l": "Cash collected · December",
+    "k1d": "of [[PKR 5.2M]] invoiced",
+    "k2l": "Weighted pipeline",
+    "k2d": "[[23]] open deals · win rate [[34%]]",
+    "k3l": "Overdue",
+    "k3d": "[[4]] invoices · oldest [[31]] days",
+    "k4l": "Projects",
+    "k4v": "[[9 on track]]",
+    "k4d": "[[2]] at risk · [[1]] off track",
+    "sample": "Sample data",
+    "lifeH": "One record per client, from enquiry to renewal",
+    "lifeLead": "Each step starts from the one before it. A lead becomes a quote, the signed quote becomes a project, and finished milestones become invoices. Nothing is typed twice.",
+    "stagesAria": "Stages",
+    "stages": [
+      [
+        "Lead",
+        "A website form, email, Meta ad or WhatsApp message becomes a lead, with the details filled in for you to check.",
+        "Faisal's enquiry on Monday became lead L-0418 in seconds."
+      ],
+      [
+        "Quote",
+        "Price from your own list, add optional items, and tax is worked out. Send it as a link and see each time it is opened.",
+        "Version 2 added content migration after Faisal asked for it."
+      ],
+      [
+        "Contract",
+        "Drafted from the accepted quote with your own template. The client signs on their phone with a code.",
+        "Faisal signed 8 minutes after accepting. Ayesha countersigns from Today."
+      ],
+      [
+        "Project",
+        "Milestones and tasks come from the quote. The client approves designs in their portal.",
+        "Seven of twelve page designs are already approved."
+      ],
+      [
+        "Invoice and payment",
+        "Invoices follow the payment schedule, with polite reminders that stop the moment the client pays.",
+        "The 40% deposit arrived the next morning and matched itself."
+      ],
+      [
+        "Support",
+        "Requests come in from the portal, email or WhatsApp, with a reply-time target that respects your working hours.",
+        "An extra page became a paid change request, not free work."
+      ]
+    ],
+    "aiH": "AI that drafts, reminds and summarises, then waits for you",
+    "aiLead": "It works from your own records and only sees what the person asking is allowed to see. Messages, quotes, contracts and payments stay drafts until someone on your team approves them. Customer data is not used to train AI models.",
+    "ai1h": "A daily brief for everyone",
+    "ai1p": "At 07:30 each person gets their own list: what is due, what is stuck and what to do first.",
+    "ai1t": "Brief for Nadia · Finance",
+    "ai1w": "3 invoices are due this week ([[PKR 1.4M]]). Crescent Clinics is 7 days late; a reminder is drafted. One bank transfer of [[PKR 250,000]] needs matching.",
+    "ai2h": "First drafts everywhere",
+    "ai2p": "Follow-ups, proposal text, payment reminders and ticket replies, in your tone and your client's language.",
+    "ai2t": "Draft reply · checked before sending",
+    "ai2w": "Hi Dr. Sana, a quick reminder that invoice INV-0158 for [[PKR 412,000]] was due last Monday. You can pay by card or bank transfer from this link.",
+    "send": "Send",
+    "edit": "Edit",
+    "shorter": "Make it shorter",
+    "ai3h": "Ask anything about your business",
+    "ai3p": "Plain questions, answers from your own data, limited to what you are allowed to see.",
+    "ai3q": "Which clients owe us for more than 30 days?",
+    "ai4h": "Set up from your old spreadsheets",
+    "ai4p": "Upload your client list, price list and old invoices. The AI maps the columns and builds your workspace.",
+    "ai4s1": "412 rows · 14 columns",
+    "ai4f2": "Clients and contacts",
+    "ai4s2": "[[398]] ready · [[14]] to check",
+    "pH": "A portal where clients approve, sign and pay",
+    "pLead": "Each client sees their projects, approvals, files, quotes, contracts, invoices and tickets, under your brand. Client logins are always free.",
+    "f1b": "Approve, sign and pay in a tap",
+    "f1s": "Secure links reach clients on WhatsApp or email. No account or password needed.",
+    "f2b": "Only what they should see",
+    "f2s": "Internal notes, costs, margins and other clients never reach the portal.",
+    "f3b": "A helper for your clients",
+    "f3s": "Clients ask \"where is my project?\" and get an answer from their own records.",
+    "pvia": "Opened from a WhatsApp or email link · [[studio.coconutos.app/p/margalla]] · no password",
+    "pSub": "Client portal · Margalla Properties",
+    "pc1l": "Waiting for you",
+    "pc1v": "Approve homepage design, version 3",
+    "pc1k": "Shared by Ayesha · 2 hours ago",
+    "approveV3": "Approve version 3",
+    "askChanges": "Ask for changes",
+    "pc2l": "Project",
+    "pc2v": "Website redesign",
+    "pc2k": "Milestone 2 of 3 · design",
+    "pc3l": "Invoices",
+    "pc3v": "[[Nothing due]]",
+    "pc3k": "Last paid [[PKR 858,400]] · Fri",
+    "pc4l": "Documents",
+    "pc4v": "Contract C-0036",
+    "pc4k": "Signed by both sides",
+    "pc5l": "Support",
+    "pc5v": "1 open request",
+    "pc5k": "Replied today 10:02",
+    "rolesH": "Each role sees only what it needs",
+    "rolesLead": "Pick a role and watch the same screen change. Every screen, search and AI answer follows the same rules.",
+    "viewAs": "View as",
+    "sees": "Sees",
+    "never": "Never sees",
+    "asks": "Asks the AI",
+    "roles": {
+      "owner": {
+        "t": "Owner",
+        "can": [
+          "Cash, profit and pipeline",
+          "Every client and project",
+          "Approvals for discounts and refunds"
+        ],
+        "cant": [
+          "Client passwords or card numbers"
+        ],
+        "q": "\"What was our margin on Margalla?\"",
+        "a": "38% so far. Costs are on track; 31 hours are left in the budget."
+      },
+      "sales": {
+        "t": "Sales",
+        "can": [
+          "Their own leads and deals",
+          "Quotes, with discounts up to 15%",
+          "Project status for their clients"
+        ],
+        "cant": [
+          "Colleagues' deals",
+          "Costs, margins and cash"
+        ],
+        "q": "\"What is our cash this month?\"",
+        "a": "You don't have access to company finances. I can show your own deals."
+      },
+      "pm": {
+        "t": "Project manager",
+        "can": [
+          "Projects, milestones and tasks",
+          "The team's workload and hours",
+          "What clients are waiting for"
+        ],
+        "cant": [
+          "Costs and margins",
+          "Cash and invoices"
+        ],
+        "q": "\"Who has room for 10 more hours this week?\"",
+        "a": "Usman has 12 free hours. Hira is fully booked until Thursday."
+      },
+      "finance": {
+        "t": "Finance",
+        "can": [
+          "Invoices, payments and reminders",
+          "Expenses and who owes what",
+          "Cash collected and overdue"
+        ],
+        "cant": [
+          "Pipeline and private deal notes"
+        ],
+        "q": "\"Who owes us for more than 30 days?\"",
+        "a": "Crescent Clinics, PKR 412,000, 37 days. A reminder is drafted for you."
+      },
+      "team": {
+        "t": "Team member",
+        "can": [
+          "Their tasks for today",
+          "Files they work on",
+          "Their own time logs"
+        ],
+        "cant": [
+          "Money of any kind",
+          "Leads, deals and other clients"
+        ],
+        "q": "\"How much is the Margalla project worth?\"",
+        "a": "I can't share amounts with your role. Your next task there is due at 15:00."
+      },
+      "client": {
+        "t": "Client",
+        "can": [
+          "Their own projects and files",
+          "Their quotes, contracts and invoices",
+          "Their support requests"
+        ],
+        "cant": [
+          "Internal notes, costs and margins",
+          "Every other client"
+        ],
+        "q": "\"Where is my project?\"",
+        "a": "Milestone 2 of 3. Seven of twelve designs are approved; three wait for you."
+      }
+    },
+    "hidden": {
+      "owner": "Hidden for owner",
+      "sales": "Hidden for sales",
+      "pm": "Hidden for project managers",
+      "finance": "Hidden for finance",
+      "team": "Hidden for team members",
+      "client": "Hidden for clients"
+    },
+    "tiles": [
+      {
+        "l": "Cash collected · December",
+        "all": [
+          "PKR 3.84M",
+          "of PKR 5.2M invoiced"
+        ]
+      },
+      {
+        "l": "Pipeline",
+        "all": [
+          "PKR 11.6M",
+          "23 open deals · win rate 34%"
+        ],
+        "by": {
+          "sales": [
+            "PKR 4.2M",
+            "Your 9 open deals"
+          ]
+        }
+      },
+      {
+        "l": "Margin · Margalla website",
+        "all": [
+          "38%",
+          "Budget PKR 2.1M · cost PKR 1.3M"
+        ]
+      },
+      {
+        "l": "Margalla website",
+        "all": [
+          "Milestone 2 of 3",
+          "7 of 12 designs approved"
+        ],
+        "by": {
+          "client": [
+            "Milestone 2 of 3",
+            "3 designs wait for your approval"
+          ],
+          "finance": [
+            "Milestone 2 of 3",
+            "Next invoice when milestone 2 is done"
+          ]
+        }
+      },
+      {
+        "l": "Needs you today",
+        "all": [
+          "3 approvals",
+          "Discount, expense, refund"
+        ],
+        "by": {
+          "sales": [
+            "4 follow-ups",
+            "2 quotes opened yesterday"
+          ],
+          "pm": [
+            "6 tasks",
+            "2 overdue on Halcyon"
+          ],
+          "finance": [
+            "2 payments",
+            "Bank transfers to match"
+          ],
+          "team": [
+            "5 tasks",
+            "2 due before 12:00"
+          ],
+          "client": [
+            "1 approval",
+            "Homepage design, version 3"
+          ]
+        }
+      },
+      {
+        "l": "Overdue invoices",
+        "all": [
+          "PKR 1.12M",
+          "4 invoices · oldest 37 days"
+        ],
+        "by": {
+          "client": [
+            "Nothing due",
+            "Last paid PKR 858,400 on Friday"
+          ]
+        }
+      }
+    ],
+    "yourInvoices": "Your invoices",
+    "locH": "Local currencies, taxes and ways to pay",
+    "locLead": "Choose a country. The same invoice changes its currency, tax, tax ID, payment options and the language of its reminder.",
+    "ctryAria": "Client country",
+    "dCur": "Currency",
+    "dTax": "Tax",
+    "dPrinted": "Printed on the invoice",
+    "dPay": "Clients pay by",
+    "dRem": "AI reminders in",
+    "invAria": "Invoice preview",
+    "invNo": "[[INV-0161 · due 18 Dec]]",
+    "billTo": "Bill to",
+    "total": "Total",
+    "payBy": "Pay by",
+    "draftT": "Payment reminder drafted in {lang} · waits for your OK",
+    "ctry": {
+      "PK": {
+        "name": "Pakistan",
+        "cur": "PKR, Pakistani rupee",
+        "taxShort": "Sales tax on services 16%",
+        "idLabel": "NTN and STRN",
+        "doc": "Sales tax invoice",
+        "from": "Islamabad",
+        "city": "Islamabad",
+        "lines": [
+          "Website build, milestone 2",
+          "Content migration"
+        ],
+        "taxName": "Sales tax 16%",
+        "pay": [
+          "Raast",
+          "Bank transfer",
+          "Card"
+        ],
+        "payShort": "Raast, bank transfer or card",
+        "langName": "Urdu"
+      },
+      "AE": {
+        "name": "UAE",
+        "cur": "AED, UAE dirham",
+        "taxShort": "VAT 5%",
+        "idLabel": "TRN",
+        "doc": "Tax invoice",
+        "from": "Islamabad · UAE VAT registered",
+        "city": "Dubai",
+        "lines": [
+          "Website build, milestone 2",
+          "Content migration"
+        ],
+        "taxName": "VAT 5%",
+        "pay": [
+          "Card",
+          "Bank transfer"
+        ],
+        "payShort": "Card or bank transfer",
+        "langName": "Arabic"
+      },
+      "SA": {
+        "name": "Saudi Arabia",
+        "cur": "SAR, Saudi riyal",
+        "taxShort": "VAT 15%",
+        "idLabel": "VAT number",
+        "doc": "Tax invoice",
+        "from": "Islamabad · KSA VAT registered",
+        "city": "Riyadh",
+        "lines": [
+          "Website build, milestone 2",
+          "Content migration"
+        ],
+        "taxName": "VAT 15%",
+        "pay": [
+          "Card",
+          "Bank transfer"
+        ],
+        "payShort": "Card or bank transfer",
+        "langName": "Arabic"
+      },
+      "US": {
+        "name": "USA",
+        "cur": "USD, US dollar",
+        "taxShort": "Set per state; none on this invoice",
+        "idLabel": "Tax ID",
+        "doc": "Invoice",
+        "from": "Islamabad",
+        "city": "Austin, Texas",
+        "lines": [
+          "Website build, milestone 2",
+          "Content migration"
+        ],
+        "taxName": "Sales tax · not charged on this service",
+        "pay": [
+          "Card",
+          "ACH bank transfer"
+        ],
+        "payShort": "Card or ACH bank transfer",
+        "langName": "English"
+      }
+    },
+    "priceH": "Priced per team member. Client logins are free.",
+    "priceLead": "Prices are being tested in the private beta and will be confirmed before launch.",
+    "billAria": "Billing",
+    "monthly": "Monthly",
+    "yearly": "Yearly · 2 months free",
+    "topTag": "Most teams pick this",
+    "per": "/ person / month",
+    "forever": "forever",
+    "noCard": "No card needed",
+    "billedYear": "Billed {x} a year per person",
+    "billedMonth": "Billed monthly",
+    "planD": [
+      "For trying it with your first clients.",
+      "For small teams getting organised.",
+      "For teams that want it all running.",
+      "For larger teams with more control."
+    ],
+    "planF": [
+      [
+        "2 people, 10 active clients",
+        "Quotes, invoices and client portal",
+        "Basic AI drafts"
+      ],
+      [
+        "Every core module",
+        "Email and WhatsApp links",
+        "Payment reminders",
+        "Client portal under your brand"
+      ],
+      [
+        "Everything in Starter",
+        "Automations and payment links",
+        "Custom pipelines and fields",
+        "More AI, and API access"
+      ],
+      [
+        "Everything in Pro",
+        "Custom roles and teams",
+        "Advanced reports",
+        "Priority support"
+      ]
+    ],
+    "calcY": "5 people on Pro: $1,750 a year, about $146 a month. Your clients log in free.",
+    "calcM": "5 people on Pro: $175 a month. Your clients log in free.",
+    "fullLink": "See full pricing, PKR prices and every feature",
+    "closing": "Bring your client list. We will set up the rest with you.",
+    "stage": {
+      "crumbs": {
+        "lead": [
+          "Leads",
+          "L-0418 Faisal Qureshi"
+        ],
+        "quote": [
+          "Deals",
+          "Margalla Properties",
+          "Q-0087"
+        ],
+        "contract": [
+          "Deals",
+          "Margalla Properties",
+          "C-0036"
+        ],
+        "project": [
+          "Projects",
+          "P-0058 Margalla Properties website"
+        ],
+        "invoice": [
+          "Invoices",
+          "INV-0161"
+        ],
+        "support": [
+          "Tickets",
+          "T-0318"
+        ]
+      },
+      "lead": {
+        "role": "Director · Margalla Properties",
+        "msg": "Hi. Can you redesign our property website? Around 140 listings.",
+        "meta": "WhatsApp · Mon 10:12",
+        "became": "Became lead L-0418 automatically · first reply in 8 min",
+        "filled": "Filled from the message · check and edit",
+        "fields": [
+          [
+            "Need",
+            "Website redesign"
+          ],
+          [
+            "Size",
+            "About 140 listings"
+          ],
+          [
+            "Budget",
+            "Not said yet"
+          ],
+          [
+            "Owner",
+            "Ayesha Khan"
+          ]
+        ],
+        "convert": "Convert to deal"
+      },
+      "quote": {
+        "title": "Website redesign · version 2",
+        "sub": "Q-0087 · Margalla Properties · valid until 15 Dec",
+        "viewed": "Viewed 3 times",
+        "lines": [
+          "UX research and sitemap",
+          "UI design, 12 page templates",
+          "Next.js build and editor",
+          "Search set-up",
+          "Content migration · added in v2"
+        ],
+        "tax": "Sales tax 16%",
+        "total": "Total",
+        "terms": "Deposit 40% on acceptance · 30% after design · 30% at launch",
+        "send": "Send on WhatsApp"
+      },
+      "contract": {
+        "title": "C-0036 · Website redesign agreement",
+        "sub": "Drafted from Q-0087 v2 · your template, filled in",
+        "signers": [
+          {
+            "who": "Faisal Qureshi, Margalla Properties",
+            "how": "Signed on his phone with a code sent to WhatsApp · Thu 10:52",
+            "state": "Signed"
+          },
+          {
+            "who": "Ayesha Khan, Coconut Studio",
+            "how": "Countersign from Today or the WhatsApp alert",
+            "state": "Your turn"
+          }
+        ],
+        "after": "When both have signed: project P-0058 is created and deposit invoice INV-0161 goes out."
+      },
+      "project": {
+        "title": "P-0058 · Margalla Properties website",
+        "sub": "Sara Javed (PM) · Hamza Ali · launch 12 Feb 2027",
+        "status": "On track",
+        "milestones": [
+          [
+            "Discovery and sitemap",
+            "Done · approved by Faisal"
+          ],
+          [
+            "Design, 12 templates",
+            "7 of 12 approved"
+          ],
+          [
+            "Build and content migration",
+            "Starts 4 Jan"
+          ],
+          [
+            "Launch",
+            "12 Feb 2027"
+          ]
+        ]
+      },
+      "invoice": {
+        "title": "INV-0161 · Deposit 40%",
+        "sub": "Margalla Properties · sales tax invoice",
+        "paid": "Paid",
+        "of": "40% of [[PKR 1,850,000]]",
+        "tax": "Sales tax 16%",
+        "total": "Total",
+        "paidBy": "Paid by bank transfer · Fri 09:20",
+        "matched": "Receipt matched to this invoice; Nadia confirmed at 09:31.",
+        "reminders": "Reminders",
+        "steps": [
+          "−3 days",
+          "Due date",
+          "+3 days",
+          "+7 days",
+          "+14 days"
+        ],
+        "cancelled": "Cancelled",
+        "stopped": "Stopped the moment it was paid."
+      },
+      "support": {
+        "title": "T-0318 · Can we add an Urdu page?",
+        "sub": "From Faisal in the client portal · linked to P-0058",
+        "replied": "Replied in 1 h 12 min",
+        "target": "First reply within 4 working hours",
+        "hours": "Counts only your working hours",
+        "who": "Sara Javed:",
+        "reply": "Yes. It's a change to the agreed scope, so I've sent change request CR-014 for [[PKR 95,000]] to approve in your portal."
+      }
+    },
+    "faq": {
+      "title": "Questions about Coconut OS",
+      "items": [
+        {
+          "q": "What is Coconut OS?",
+          "a": "Coconut OS is client-management software for agencies, studios and consultancies of 2 to 100 people. It keeps leads, quotes, contracts, projects and invoices in one place, and sends them to clients as WhatsApp links they can open without an account."
+        },
+        {
+          "q": "Who is Coconut OS for?",
+          "a": "Agencies, studios and consultancies of 2 to 100 people who send quotes and invoices most weeks, and whose clients message them on WhatsApp."
+        },
+        {
+          "q": "Do my clients need an account or an app?",
+          "a": "No. Clients open a link from WhatsApp or email and sign in with a six-digit code. The client portal is free for every client, on every plan."
+        },
+        {
+          "q": "Does Coconut OS use my own WhatsApp number?",
+          "a": "Yes. Coconut OS uses Meta’s official WhatsApp Business Platform. You can move your existing business number across or start with a new one."
+        },
+        {
+          "q": "Can I still send quotes and invoices by email?",
+          "a": "Yes. Each client can choose WhatsApp, email or both. The links work the same."
+        },
+        {
+          "q": "How much does Coconut OS cost?",
+          "a": "There is a free plan. Paid plans are $18, $35 and $60 per person on your team per month, and clients never pay. You can try Pro free for 14 days, with no card needed."
+        },
+        {
+          "q": "When can I start using Coconut OS?",
+          "a": "The private beta runs from 22 March to 30 April 2027, and the public launch is on 24 May 2027. You can apply to be a design partner now."
+        }
+      ]
+    }
+  },
+  "ar": {
+    "meta": {
+      "title": "Coconut OS: أرسل عرض السعر على WhatsApp وتقاضَ أجرك في موعده",
+      "description": "العملاء المحتملون وعروض الأسعار والعقود والمشاريع والفواتير في مكان واحد، تُرسل إلى العملاء كروابط WhatsApp تُفتح بلمسة. لا يحتاج العملاء إلى حساب."
+    },
+    "aud": "لوكالات التسويق والشركات الاستشارية وفرق خدمات تقنية المعلومات من 2 إلى 100 شخص",
+    "h1a": "من أول استفسار إلى آخر دفعة، في",
+    "h1b": "مساحة عمل واحدة",
+    "h1c": ".",
+    "lead": "يجمع Coconut OS إدارة علاقات العملاء، وعروض الأسعار والعقود، والمشاريع، والفواتير، ومكتب الدعم، وبوابة العملاء، في سجل واحد لكل عميل. ويكتب الذكاء الاصطناعي المدمج مسودات المتابعات والعروض وتذكيرات الدفع ليراجعها فريقك ثم يرسلها.",
+    "cta": "انضم إلى النسخة التجريبية الخاصة",
+    "demo": "احجز عرضًا توضيحيًا",
+    "note": "النسخة التجريبية الخاصة من مارس 2027 · الإطلاق العام في مايو 2027",
+    "sToday": "اليوم",
+    "sDash": "لوحة المعلومات",
+    "gSell": "البيع",
+    "sLeads": "العملاء المحتملون",
+    "sDeals": "الصفقات",
+    "sQuotes": "عروض الأسعار",
+    "sContracts": "العقود",
+    "gDeliver": "التنفيذ",
+    "sProjects": "المشاريع",
+    "sFiles": "الملفات",
+    "gMoney": "المال",
+    "sInvoices": "الفواتير",
+    "gSupport": "الدعم",
+    "sTickets": "التذاكر",
+    "sClients": "العملاء",
+    "greet": "صباح الخير، Ayesha",
+    "sub": "الاثنين 14 ديسمبر · 7 أمور تحتاج إليك اليوم",
+    "briefT": "ملخّصك · كُتب الساعة 07:30",
+    "briefP": "وقّعت Margalla Properties خلال الليل، فأُنشئ مشروعها وأصبحت فاتورة الدفعة المقدّمة جاهزة للمراجعة. لم تسدّد Crescent Clinics الفاتورة [[INV-0158]] منذ 7 أيام. وهناك عميلان محتملان من موقعك ينتظران منذ أكثر من ساعتين.",
+    "a1": "اعتماد خصم 18% على Q-0092 · Indus Foods",
+    "a1k": "طلبه Bilal (المبيعات) · أعلى من حدّك البالغ 15%",
+    "decline": "رفض",
+    "approve": "اعتماد",
+    "a2": "تحصيل [[PKR 412,000]] من Crescent Clinics",
+    "a2k": "INV-0158 · متأخرة 7 أيام · التذكير جاهز كمسودة",
+    "reviewDraft": "مراجعة المسودة",
+    "a3": "الرد على التذكرة T-0231 · «صفحة تسجيل الدخول لا تعمل»",
+    "a3k": "Halcyon Retail · أول رد مطلوب خلال ساعة و12 دقيقة",
+    "sla": "SLA",
+    "a4": "عميلان محتملان جديدان من الموقع بانتظار التعيين",
+    "a4k": "وُجّها إليك وفق قاعدة · قيّمهما الذكاء الاصطناعي",
+    "open": "فتح",
+    "a5": "التوقيع المقابل على العقد C-0036 · Margalla Properties",
+    "a5k": "وقّع العميل الأحد 22:14 · فاتورة الدفعة المقدّمة بانتظار ذلك",
+    "k1l": "النقد المحصَّل · ديسمبر",
+    "k1d": "من أصل [[PKR 5.2M]] مفوترة",
+    "k2l": "خط الصفقات المرجَّح",
+    "k2d": "[[23]] صفقة مفتوحة · نسبة الفوز [[34%]]",
+    "k3l": "المتأخرات",
+    "k3d": "[[4]] فواتير · أقدمها منذ [[31]] يومًا",
+    "k4l": "المشاريع",
+    "k4v": "[[9]] تسير وفق الخطة",
+    "k4d": "[[2]] معرّضان للخطر · [[1]] متعثّر",
+    "sample": "بيانات تجريبية",
+    "lifeH": "سجل واحد لكل عميل، من الاستفسار إلى التجديد",
+    "lifeLead": "كل خطوة تبدأ من التي قبلها. يتحوّل العميل المحتمل إلى عرض سعر، والعرض الموقّع إلى مشروع، والمراحل المنجزة إلى فواتير. لا شيء يُكتب مرتين.",
+    "stagesAria": "المراحل",
+    "stages": [
+      [
+        "عميل محتمل",
+        "نموذج على موقعك أو بريد إلكتروني أو إعلان على Meta أو رسالة واتساب يصبح عميلًا محتملًا، مع تعبئة التفاصيل لتراجعها.",
+        "تحوّل استفسار Faisal يوم الاثنين إلى العميل المحتمل L-0418 خلال ثوانٍ."
+      ],
+      [
+        "عرض السعر",
+        "سعّر من قائمتك، وأضف بنودًا اختيارية، وتُحسب الضريبة تلقائيًا. أرسله كرابط واعرف كل مرة يُفتح فيها.",
+        "أضافت النسخة 2 نقل المحتوى بعد أن طلبه Faisal."
+      ],
+      [
+        "العقد",
+        "يُصاغ من عرض السعر المقبول باستخدام قالبك. ويوقّع العميل على هاتفه برمز تحقق.",
+        "وقّع Faisal بعد 8 دقائق من القبول، وتوقّع Ayesha من صفحة اليوم."
+      ],
+      [
+        "المشروع",
+        "المراحل والمهام مأخوذة من عرض السعر، ويعتمد العميل التصاميم في بوابته.",
+        "اعتُمد سبعة من اثني عشر تصميمًا للصفحات حتى الآن."
+      ],
+      [
+        "الفاتورة والدفع",
+        "تصدر الفواتير وفق جدول الدفع، مع تذكيرات لطيفة تتوقف لحظة سداد العميل.",
+        "وصلت الدفعة المقدّمة البالغة 40% صباح اليوم التالي وطوبقت تلقائيًا."
+      ],
+      [
+        "الدعم",
+        "تصل الطلبات من البوابة أو البريد الإلكتروني أو واتساب، مع هدف لوقت الرد يراعي ساعات عملك.",
+        "تحوّلت صفحة إضافية إلى طلب تغيير مدفوع، لا إلى عمل مجاني."
+      ]
+    ],
+    "aiH": "ذكاء اصطناعي يكتب المسودات ويذكّر ويلخّص، ثم ينتظرك",
+    "aiLead": "يعمل من سجلاتك أنت، ولا يرى إلا ما يحق للشخص السائل رؤيته. تبقى الرسائل وعروض الأسعار والعقود والمدفوعات مسودات حتى يعتمدها أحد أفراد فريقك. ولا تُستخدم بيانات العملاء لتدريب نماذج الذكاء الاصطناعي.",
+    "ai1h": "ملخّص يومي لكل شخص",
+    "ai1p": "في الساعة 07:30 يتلقى كل شخص قائمته: ما المستحق، وما المتعثّر، وبماذا يبدأ.",
+    "ai1t": "ملخّص Nadia · المالية",
+    "ai1w": "3 فواتير بقيمة [[PKR 1.4M]] مستحقة هذا الأسبوع. وتأخرت Crescent Clinics في السداد 7 أيام، والتذكير جاهز كمسودة. وهناك تحويل بنكي بقيمة [[PKR 250,000]] يحتاج إلى مطابقة.",
+    "ai2h": "مسودات أولى في كل مكان",
+    "ai2p": "المتابعات ونصوص العروض وتذكيرات الدفع والردود على التذاكر، بأسلوبك وبلغة عميلك.",
+    "ai2t": "مسودة رد · تُراجَع قبل الإرسال",
+    "ai2w": "مرحبًا د. Sana، نذكّرك بأن الفاتورة INV-0158 بقيمة [[PKR 412,000]] كانت مستحقة يوم الاثنين الماضي. يمكنك الدفع بالبطاقة أو بالتحويل البنكي من هذا الرابط.",
+    "send": "إرسال",
+    "edit": "تعديل",
+    "shorter": "اجعلها أقصر",
+    "ai3h": "اسأل أي سؤال عن عملك",
+    "ai3p": "أسئلة بسيطة، وإجابات من بياناتك، في حدود ما يحق لك رؤيته.",
+    "ai3q": "أيّ العملاء مدينون لنا منذ أكثر من 30 يومًا؟",
+    "ai4h": "ابدأ من جداول البيانات القديمة",
+    "ai4p": "ارفع قائمة عملائك وقائمة أسعارك وفواتيرك القديمة. يطابق الذكاء الاصطناعي الأعمدة ويبني مساحة عملك.",
+    "ai4s1": "412 صفًا · 14 عمودًا",
+    "ai4f2": "العملاء وجهات الاتصال",
+    "ai4s2": "[[398]] جاهز · [[14]] للمراجعة",
+    "pH": "بوابة يعتمد فيها العملاء ويوقّعون ويدفعون",
+    "pLead": "يرى كل عميل مشاريعه وموافقاته وملفاته وعروض أسعاره وعقوده وفواتيره وتذاكره، تحت علامتك التجارية. دخول العملاء مجاني دائمًا.",
+    "f1b": "اعتماد وتوقيع ودفع بلمسة واحدة",
+    "f1s": "روابط آمنة تصل إلى العملاء عبر واتساب أو البريد الإلكتروني. بلا حساب ولا كلمة مرور.",
+    "f2b": "ما يجب أن يروه فقط",
+    "f2s": "الملاحظات الداخلية والتكاليف والهوامش والعملاء الآخرون لا تصل إلى البوابة أبدًا.",
+    "f3b": "مساعد لعملائك",
+    "f3s": "يسأل العملاء «أين وصل مشروعي؟» فيحصلون على إجابة من سجلاتهم.",
+    "pvia": "فُتحت من رابط واتساب أو بريد إلكتروني · [[studio.coconutos.app/p/margalla]] · بلا كلمة مرور",
+    "pSub": "بوابة العميل · Margalla Properties",
+    "pc1l": "بانتظارك",
+    "pc1v": "اعتماد تصميم الصفحة الرئيسية، النسخة 3",
+    "pc1k": "شاركته Ayesha · قبل ساعتين",
+    "approveV3": "اعتماد النسخة 3",
+    "askChanges": "طلب تعديلات",
+    "pc2l": "المشروع",
+    "pc2v": "إعادة تصميم الموقع",
+    "pc2k": "المرحلة 2 من 3 · التصميم",
+    "pc3l": "الفواتير",
+    "pc3v": "لا شيء مستحق",
+    "pc3k": "آخر دفعة [[PKR 858,400]] · الجمعة",
+    "pc4l": "المستندات",
+    "pc4v": "العقد C-0036",
+    "pc4k": "موقّع من الطرفين",
+    "pc5l": "الدعم",
+    "pc5v": "طلب واحد مفتوح",
+    "pc5k": "تم الرد اليوم 10:02",
+    "rolesH": "كل دور يرى ما يحتاج إليه فقط",
+    "rolesLead": "اختر دورًا وشاهد الشاشة نفسها تتغيّر. كل شاشة وكل بحث وكل إجابة من الذكاء الاصطناعي تتبع القواعد نفسها.",
+    "viewAs": "اعرض بصفة",
+    "sees": "يرى",
+    "never": "لا يرى أبدًا",
+    "asks": "يسأل الذكاء الاصطناعي",
+    "roles": {
+      "owner": {
+        "t": "المالك",
+        "can": [
+          "النقد والأرباح وخط الصفقات",
+          "كل العملاء وكل المشاريع",
+          "اعتماد الخصومات والمبالغ المستردة"
+        ],
+        "cant": [
+          "كلمات مرور العملاء أو أرقام بطاقاتهم"
+        ],
+        "q": "«كم كان هامشنا في مشروع Margalla؟»",
+        "a": "38% حتى الآن. التكاليف ضمن الخطة، وتبقّت 31 ساعة في الميزانية."
+      },
+      "sales": {
+        "t": "المبيعات",
+        "can": [
+          "عملاؤه المحتملون وصفقاته",
+          "عروض الأسعار، بخصم حتى 15%",
+          "حالة مشاريع عملائه"
+        ],
+        "cant": [
+          "صفقات الزملاء",
+          "التكاليف والهوامش والنقد"
+        ],
+        "q": "«كم لدينا من النقد هذا الشهر؟»",
+        "a": "لا تملك صلاحية الاطلاع على مالية الشركة. يمكنني عرض صفقاتك أنت."
+      },
+      "pm": {
+        "t": "مدير المشروع",
+        "can": [
+          "المشاريع والمراحل والمهام",
+          "عبء عمل الفريق وساعاته",
+          "ما ينتظره العملاء"
+        ],
+        "cant": [
+          "التكاليف والهوامش",
+          "النقد والفواتير"
+        ],
+        "q": "«من لديه متّسع لـ10 ساعات إضافية هذا الأسبوع؟»",
+        "a": "لدى Usman 12 ساعة متاحة، وHira مشغولة بالكامل حتى الخميس."
+      },
+      "finance": {
+        "t": "المالية",
+        "can": [
+          "الفواتير والمدفوعات والتذكيرات",
+          "المصروفات ومن يدين بماذا",
+          "النقد المحصَّل والمتأخرات"
+        ],
+        "cant": [
+          "خط الصفقات وملاحظات الصفقات الخاصة"
+        ],
+        "q": "«من يدين لنا منذ أكثر من 30 يومًا؟»",
+        "a": "Crescent Clinics بمبلغ PKR 412,000 منذ 37 يومًا. التذكير جاهز كمسودة لك."
+      },
+      "team": {
+        "t": "عضو الفريق",
+        "can": [
+          "مهامه لهذا اليوم",
+          "الملفات التي يعمل عليها",
+          "سجلات وقته"
+        ],
+        "cant": [
+          "أي مبالغ مالية",
+          "العملاء المحتملون والصفقات والعملاء الآخرون"
+        ],
+        "q": "«كم قيمة مشروع Margalla؟»",
+        "a": "لا يمكنني مشاركة المبالغ مع دورك. مهمتك التالية فيه مستحقة الساعة 15:00."
+      },
+      "client": {
+        "t": "العميل",
+        "can": [
+          "مشاريعه وملفاته",
+          "عروض أسعاره وعقوده وفواتيره",
+          "طلبات الدعم الخاصة به"
+        ],
+        "cant": [
+          "الملاحظات الداخلية والتكاليف والهوامش",
+          "كل العملاء الآخرين"
+        ],
+        "q": "«أين وصل مشروعي؟»",
+        "a": "المرحلة 2 من 3. اعتُمد سبعة من اثني عشر تصميمًا، وثلاثة بانتظارك."
+      }
+    },
+    "hidden": {
+      "owner": "مخفي عن المالك",
+      "sales": "مخفي عن المبيعات",
+      "pm": "مخفي عن مديري المشاريع",
+      "finance": "مخفي عن المالية",
+      "team": "مخفي عن أعضاء الفريق",
+      "client": "مخفي عن العملاء"
+    },
+    "tiles": [
+      {
+        "l": "النقد المحصَّل · ديسمبر",
+        "all": [
+          "PKR 3.84M",
+          "من أصل PKR 5.2M مفوترة"
+        ]
+      },
+      {
+        "l": "خط الصفقات",
+        "all": [
+          "PKR 11.6M",
+          "23 صفقة مفتوحة · نسبة الفوز 34%"
+        ],
+        "by": {
+          "sales": [
+            "PKR 4.2M",
+            "صفقاتك المفتوحة: 9"
+          ]
+        }
+      },
+      {
+        "l": "الهامش · موقع Margalla",
+        "all": [
+          "38%",
+          "الميزانية PKR 2.1M · التكلفة PKR 1.3M"
+        ]
+      },
+      {
+        "l": "موقع Margalla",
+        "all": [
+          "المرحلة 2 من 3",
+          "اعتُمد 7 من 12 تصميمًا"
+        ],
+        "by": {
+          "client": [
+            "المرحلة 2 من 3",
+            "3 تصاميم بانتظار اعتمادك"
+          ],
+          "finance": [
+            "المرحلة 2 من 3",
+            "الفاتورة التالية عند اكتمال المرحلة 2"
+          ]
+        }
+      },
+      {
+        "l": "يحتاج إليك اليوم",
+        "all": [
+          "3 موافقات",
+          "خصم، مصروف، استرداد"
+        ],
+        "by": {
+          "sales": [
+            "4 متابعات",
+            "فُتح عرضا سعر أمس"
+          ],
+          "pm": [
+            "6 مهام",
+            "مهمتان متأخرتان في Halcyon"
+          ],
+          "finance": [
+            "دفعتان",
+            "تحويلات بنكية للمطابقة"
+          ],
+          "team": [
+            "5 مهام",
+            "مهمتان قبل 12:00"
+          ],
+          "client": [
+            "موافقة واحدة",
+            "تصميم الصفحة الرئيسية، النسخة 3"
+          ]
+        }
+      },
+      {
+        "l": "الفواتير المتأخرة",
+        "all": [
+          "PKR 1.12M",
+          "4 فواتير · أقدمها منذ 37 يومًا"
+        ],
+        "by": {
+          "client": [
+            "لا شيء مستحق",
+            "آخر دفعة PKR 858,400 يوم الجمعة"
+          ]
+        }
+      }
+    ],
+    "yourInvoices": "فواتيرك",
+    "locH": "عملات وضرائب وطرق دفع محلية",
+    "locLead": "اختر بلدًا. تتغيّر في الفاتورة نفسها العملة والضريبة والرقم الضريبي وخيارات الدفع ولغة التذكير.",
+    "ctryAria": "بلد العميل",
+    "dCur": "العملة",
+    "dTax": "الضريبة",
+    "dPrinted": "يُطبع على الفاتورة",
+    "dPay": "يدفع العملاء عبر",
+    "dRem": "لغة تذكيرات الذكاء الاصطناعي",
+    "invAria": "معاينة الفاتورة",
+    "invNo": "[[INV-0161]] · تستحق في 18 ديسمبر",
+    "billTo": "فاتورة إلى",
+    "total": "الإجمالي",
+    "payBy": "الدفع عبر",
+    "draftT": "تذكير بالدفع مكتوب كمسودة باللغة {lang} · ينتظر موافقتك",
+    "ctry": {
+      "PK": {
+        "name": "باكستان",
+        "cur": "PKR، الروبية الباكستانية",
+        "taxShort": "ضريبة المبيعات على الخدمات 16%",
+        "idLabel": "NTN و STRN",
+        "doc": "فاتورة ضريبة المبيعات",
+        "from": "إسلام آباد",
+        "city": "إسلام آباد",
+        "lines": [
+          "بناء الموقع، المرحلة 2",
+          "نقل المحتوى"
+        ],
+        "taxName": "ضريبة المبيعات 16%",
+        "pay": [
+          "Raast",
+          "تحويل بنكي",
+          "بطاقة"
+        ],
+        "payShort": "Raast أو تحويل بنكي أو بطاقة",
+        "langName": "الأردية"
+      },
+      "AE": {
+        "name": "الإمارات",
+        "cur": "AED، الدرهم الإماراتي",
+        "taxShort": "ضريبة القيمة المضافة 5%",
+        "idLabel": "TRN",
+        "doc": "فاتورة ضريبية",
+        "from": "إسلام آباد · مسجّلة لضريبة القيمة المضافة في الإمارات",
+        "city": "دبي",
+        "lines": [
+          "بناء الموقع، المرحلة 2",
+          "نقل المحتوى"
+        ],
+        "taxName": "ضريبة القيمة المضافة 5%",
+        "pay": [
+          "بطاقة",
+          "تحويل بنكي"
+        ],
+        "payShort": "بطاقة أو تحويل بنكي",
+        "langName": "العربية"
+      },
+      "SA": {
+        "name": "السعودية",
+        "cur": "SAR، الريال السعودي",
+        "taxShort": "ضريبة القيمة المضافة 15%",
+        "idLabel": "الرقم الضريبي",
+        "doc": "فاتورة ضريبية",
+        "from": "إسلام آباد · مسجّلة لضريبة القيمة المضافة في السعودية",
+        "city": "الرياض",
+        "lines": [
+          "بناء الموقع، المرحلة 2",
+          "نقل المحتوى"
+        ],
+        "taxName": "ضريبة القيمة المضافة 15%",
+        "pay": [
+          "بطاقة",
+          "تحويل بنكي"
+        ],
+        "payShort": "بطاقة أو تحويل بنكي",
+        "langName": "العربية"
+      },
+      "US": {
+        "name": "الولايات المتحدة",
+        "cur": "USD، الدولار الأمريكي",
+        "taxShort": "تُحدَّد حسب الولاية؛ لا شيء في هذه الفاتورة",
+        "idLabel": "المعرّف الضريبي",
+        "doc": "فاتورة",
+        "from": "إسلام آباد",
+        "city": "أوستن، تكساس",
+        "lines": [
+          "بناء الموقع، المرحلة 2",
+          "نقل المحتوى"
+        ],
+        "taxName": "ضريبة المبيعات · لا تُفرض على هذه الخدمة",
+        "pay": [
+          "بطاقة",
+          "تحويل بنكي ACH"
+        ],
+        "payShort": "بطاقة أو تحويل بنكي ACH",
+        "langName": "الإنجليزية"
+      }
+    },
+    "priceH": "السعر لكل عضو في الفريق. دخول العملاء مجاني.",
+    "priceLead": "تُختبر الأسعار خلال النسخة التجريبية الخاصة وستُعتمد قبل الإطلاق.",
+    "billAria": "الفوترة",
+    "monthly": "شهري",
+    "yearly": "سنوي · شهران مجانًا",
+    "topTag": "اختيار معظم الفرق",
+    "per": "/ للشخص / شهريًا",
+    "forever": "دائمًا",
+    "noCard": "دون بطاقة",
+    "billedYear": "يُدفع {x} سنويًا لكل شخص",
+    "billedMonth": "يُدفع شهريًا",
+    "planD": [
+      "لتجربته مع أول عملائك.",
+      "للفرق الصغيرة التي تنظّم عملها.",
+      "للفرق التي تريد تشغيل كل شيء.",
+      "للفرق الأكبر التي تحتاج إلى تحكّم أكبر."
+    ],
+    "planF": [
+      [
+        "شخصان، 10 عملاء نشطين",
+        "عروض الأسعار والفواتير وبوابة العملاء",
+        "مسودات أساسية بالذكاء الاصطناعي"
+      ],
+      [
+        "كل الوحدات الأساسية",
+        "روابط عبر البريد الإلكتروني وواتساب",
+        "تذكيرات الدفع",
+        "بوابة العملاء بعلامتك التجارية"
+      ],
+      [
+        "كل ما في Starter",
+        "الأتمتة وروابط الدفع",
+        "مسارات وحقول مخصّصة",
+        "ذكاء اصطناعي أكثر، وواجهة API"
+      ],
+      [
+        "كل ما في Pro",
+        "أدوار وفرق مخصّصة",
+        "تقارير متقدّمة",
+        "دعم ذو أولوية"
+      ]
+    ],
+    "calcY": "5 أشخاص على خطة Pro يدفعون [[$1,750]] سنويًا، أي نحو [[$146]] شهريًا. ويدخل عملاؤك مجانًا.",
+    "calcM": "5 أشخاص على خطة Pro يدفعون [[$175]] شهريًا. ويدخل عملاؤك مجانًا.",
+    "fullLink": "اطّلع على الأسعار كاملة والأسعار بالروبية وكل الميزات",
+    "closing": "أحضر قائمة عملائك، وسنُعدّ الباقي معك.",
+    "stage": {
+      "crumbs": {
+        "lead": [
+          "العملاء المحتملون",
+          "L-0418 Faisal Qureshi"
+        ],
+        "quote": [
+          "الصفقات",
+          "Margalla Properties",
+          "Q-0087"
+        ],
+        "contract": [
+          "الصفقات",
+          "Margalla Properties",
+          "C-0036"
+        ],
+        "project": [
+          "المشاريع",
+          "P-0058 موقع Margalla Properties"
+        ],
+        "invoice": [
+          "الفواتير",
+          "INV-0161"
+        ],
+        "support": [
+          "التذاكر",
+          "T-0318"
+        ]
+      },
+      "lead": {
+        "role": "مدير · Margalla Properties",
+        "msg": "مرحبًا. هل يمكنكم إعادة تصميم موقعنا العقاري؟ فيه نحو 140 عقارًا معروضًا.",
+        "meta": "واتساب · الاثنين 10:12",
+        "became": "أصبح العميل المحتمل L-0418 تلقائيًا · أول رد خلال 8 دقائق",
+        "filled": "عُبّئ من الرسالة · راجِع وعدِّل",
+        "fields": [
+          [
+            "الحاجة",
+            "إعادة تصميم الموقع"
+          ],
+          [
+            "الحجم",
+            "نحو 140 عقارًا معروضًا"
+          ],
+          [
+            "الميزانية",
+            "لم تُحدَّد بعد"
+          ],
+          [
+            "المسؤول",
+            "Ayesha Khan"
+          ]
+        ],
+        "convert": "تحويل إلى صفقة"
+      },
+      "quote": {
+        "title": "إعادة تصميم الموقع · النسخة 2",
+        "sub": "Q-0087 · Margalla Properties · صالح حتى 15 ديسمبر",
+        "viewed": "فُتح 3 مرات",
+        "lines": [
+          "بحث تجربة المستخدم وخريطة الموقع",
+          "تصميم الواجهة، 12 قالب صفحة",
+          "البناء بـ Next.js ومحرّر المحتوى",
+          "إعداد البحث",
+          "نقل المحتوى · أُضيف في النسخة 2"
+        ],
+        "tax": "ضريبة المبيعات 16%",
+        "total": "الإجمالي",
+        "terms": "دفعة مقدّمة 40% عند القبول · 30% بعد التصميم · 30% عند الإطلاق",
+        "send": "أرسل على واتساب"
+      },
+      "contract": {
+        "title": "C-0036 · اتفاقية إعادة تصميم الموقع",
+        "sub": "صيغت من Q-0087 النسخة 2 · قالبك، معبّأً بالبيانات",
+        "signers": [
+          {
+            "who": "Faisal Qureshi، Margalla Properties",
+            "how": "وقّع على هاتفه برمز أُرسل إلى واتساب · الخميس 10:52",
+            "state": "تم التوقيع"
+          },
+          {
+            "who": "Ayesha Khan، Coconut Studio",
+            "how": "التوقيع المقابل من صفحة اليوم أو من تنبيه واتساب",
+            "state": "دورك"
+          }
+        ],
+        "after": "عندما يوقّع الطرفان: يُنشأ المشروع P-0058 وتُرسل فاتورة الدفعة المقدّمة INV-0161."
+      },
+      "project": {
+        "title": "P-0058 · موقع Margalla Properties",
+        "sub": "Sara Javed (مديرة المشروع) · Hamza Ali · الإطلاق 12 فبراير 2027",
+        "status": "يسير وفق الخطة",
+        "milestones": [
+          [
+            "الاستكشاف وخريطة الموقع",
+            "منجزة · اعتمدها Faisal"
+          ],
+          [
+            "التصميم، 12 قالبًا",
+            "اعتُمد 7 من 12"
+          ],
+          [
+            "البناء ونقل المحتوى",
+            "تبدأ في 4 يناير"
+          ],
+          [
+            "الإطلاق",
+            "12 فبراير 2027"
+          ]
+        ]
+      },
+      "invoice": {
+        "title": "INV-0161 · دفعة مقدّمة 40%",
+        "sub": "Margalla Properties · فاتورة ضريبة مبيعات",
+        "paid": "مدفوعة",
+        "of": "40% من [[PKR 1,850,000]]",
+        "tax": "ضريبة المبيعات 16%",
+        "total": "الإجمالي",
+        "paidBy": "دُفعت بتحويل بنكي · الجمعة 09:20",
+        "matched": "طوبق الإيصال مع هذه الفاتورة، وأكّدت Nadia ذلك الساعة 09:31.",
+        "reminders": "التذكيرات",
+        "steps": [
+          "قبل 3 أيام",
+          "تاريخ الاستحقاق",
+          "بعد 3 أيام",
+          "بعد 7 أيام",
+          "بعد 14 يومًا"
+        ],
+        "cancelled": "أُلغي",
+        "stopped": "توقّفت لحظة السداد."
+      },
+      "support": {
+        "title": "T-0318 · هل يمكن إضافة صفحة بالأردية؟",
+        "sub": "من Faisal في بوابة العملاء · مرتبطة بـ P-0058",
+        "replied": "رُدّ عليها خلال ساعة و12 دقيقة",
+        "target": "أول رد خلال 4 ساعات عمل",
+        "hours": "تُحتسب ساعات عملك فقط",
+        "who": "Sara Javed:",
+        "reply": "نعم. هذا تغيير في النطاق المتفق عليه، لذا أرسلت طلب التغيير CR-014 بقيمة [[PKR 95,000]] لتعتمده في بوابتك."
+      }
+    },
+    "faq": {
+      "title": "أسئلة عن Coconut OS",
+      "items": [
+        {
+          "q": "ما هو Coconut OS؟",
+          "a": "Coconut OS برنامج لإدارة العملاء مخصّص للوكالات والاستوديوهات والشركات الاستشارية من 2 إلى 100 شخصًا. يجمع العملاء المحتملين وعروض الأسعار والعقود والمشاريع والفواتير في مكان واحد، ويرسلها إلى العملاء كروابط WhatsApp يفتحونها دون حساب."
+        },
+        {
+          "q": "لمن صُمّم Coconut OS؟",
+          "a": "للوكالات والاستوديوهات والشركات الاستشارية من 2 إلى 100 شخصًا، التي ترسل عروض أسعار وفواتير في معظم الأسابيع، ويراسلها عملاؤها على WhatsApp."
+        },
+        {
+          "q": "هل يحتاج عملائي إلى حساب أو تطبيق؟",
+          "a": "لا. يفتح العملاء رابطًا من WhatsApp أو البريد الإلكتروني ويسجّلون الدخول برمز من ستة أرقام. وبوابة العملاء مجانية لكل عميل، في كل الخطط."
+        },
+        {
+          "q": "هل يستخدم Coconut OS رقم WhatsApp الخاص بي؟",
+          "a": "نعم. يستخدم Coconut OS منصة WhatsApp Business الرسمية من Meta. يمكنك نقل رقم عملك الحالي أو البدء برقم جديد."
+        },
+        {
+          "q": "هل يمكنني إرسال عروض الأسعار والفواتير بالبريد الإلكتروني أيضًا؟",
+          "a": "نعم. يمكن لكل عميل اختيار WhatsApp أو البريد الإلكتروني أو كليهما. والروابط تعمل بالطريقة نفسها."
+        },
+        {
+          "q": "كم تبلغ تكلفة Coconut OS؟",
+          "a": "هناك خطة مجانية. أما الخطط المدفوعة فبسعر $18 و$35 و$60 لكل فرد في فريقك شهريًا، والعملاء لا يدفعون أبدًا. يمكنك تجربة Pro مجانًا لمدة 14 يومًا، دون بطاقة."
+        },
+        {
+          "q": "متى يمكنني البدء باستخدام Coconut OS؟",
+          "a": "تمتد النسخة التجريبية الخاصة من 22 مارس إلى 30 أبريل 2027، والإطلاق العام في 24 مايو 2027. يمكنك التقديم الآن لتصبح شريك تصميم."
+        }
+      ]
+    }
+  },
+  "ur": {
+    "meta": {
+      "title": "Coconut OS: کوٹیشن WhatsApp پر بھیجیں، ادائیگی وقت پر پائیں",
+      "description": "لیڈز، کوٹیشنز، کنٹریکٹس، پروجیکٹس اور انوائسز ایک جگہ، کلائنٹس کو ایک ٹیپ والے WhatsApp لنکس کی صورت میں۔ کلائنٹس کو کبھی اکاؤنٹ کی ضرورت نہیں۔"
+    },
+    "aud": "2 سے 100 افراد پر مشتمل ایجنسیوں، کنسلٹنسیوں اور آئی ٹی سروس ٹیموں کے لیے",
+    "h1a": "پہلی انکوائری سے آخری ادائیگی تک، سب کچھ",
+    "h1b": "ایک ورک اسپیس میں",
+    "h1c": "۔",
+    "lead": "Coconut OS آپ کا CRM، کوٹس اور کنٹریکٹس، پروجیکٹس، انوائسز، سپورٹ ڈیسک اور کلائنٹ پورٹل ہے، اور ہر کلائنٹ کا ایک ہی ریکارڈ سب جگہ استعمال ہوتا ہے۔ بلٹ اِن AI فالو اپس، پروپوزلز اور ادائیگی کی یاد دہانیوں کے ڈرافٹ بناتا ہے، جنہیں آپ کی ٹیم چیک کر کے بھیجتی ہے۔",
+    "cta": "پرائیویٹ بیٹا میں شامل ہوں",
+    "demo": "ڈیمو بک کریں",
+    "note": "پرائیویٹ بیٹا مارچ 2027 سے · پبلک لانچ مئی 2027",
+    "sToday": "آج",
+    "sDash": "ڈیش بورڈ",
+    "gSell": "سیلز",
+    "sLeads": "لیڈز",
+    "sDeals": "ڈیلز",
+    "sQuotes": "کوٹس",
+    "sContracts": "کنٹریکٹس",
+    "gDeliver": "ڈیلیوری",
+    "sProjects": "پروجیکٹس",
+    "sFiles": "فائلیں",
+    "gMoney": "مالیات",
+    "sInvoices": "انوائسز",
+    "gSupport": "سپورٹ",
+    "sTickets": "ٹکٹس",
+    "sClients": "کلائنٹس",
+    "greet": "صبح بخیر، Ayesha",
+    "sub": "پیر 14 دسمبر · آج 7 کام آپ کے منتظر ہیں",
+    "briefT": "آپ کی بریف · 07:30 پر لکھی گئی",
+    "briefP": "Margalla Properties نے رات کو دستخط کر دیے، اس لیے ان کا پروجیکٹ بن چکا ہے اور ایڈوانس کی انوائس جائزے کے لیے تیار ہے۔ Crescent Clinics نے 7 دن سے [[INV-0158]] ادا نہیں کی۔ آپ کی ویب سائٹ کی دو لیڈز 2 گھنٹے سے زیادہ سے انتظار میں ہیں۔",
+    "a1": "Q-0092 پر 18% ڈسکاؤنٹ منظور کریں · Indus Foods",
+    "a1k": "Bilal (سیلز) کی درخواست · آپ کی 15% حد سے زیادہ",
+    "decline": "مسترد",
+    "approve": "منظور",
+    "a2": "Crescent Clinics سے [[PKR 412,000]] وصول کریں",
+    "a2k": "INV-0158 · 7 دن کی تاخیر · یاد دہانی کا ڈرافٹ تیار",
+    "reviewDraft": "ڈرافٹ دیکھیں",
+    "a3": "ٹکٹ T-0231 کا جواب دیں · “لاگ اِن پیج نہیں کھل رہا”",
+    "a3k": "Halcyon Retail · پہلا جواب 1 گھنٹہ 12 منٹ میں دینا ہے",
+    "sla": "SLA",
+    "a4": "ویب سائٹ کی دو نئی لیڈز تفویض کرنی ہیں",
+    "a4k": "قاعدے کے تحت آپ کو بھیجی گئیں · AI نے اسکور کیا",
+    "open": "کھولیں",
+    "a5": "کنٹریکٹ C-0036 پر جوابی دستخط · Margalla Properties",
+    "a5k": "کلائنٹ نے اتوار 22:14 پر دستخط کیے · ایڈوانس انوائس اسی کی منتظر ہے",
+    "k1l": "وصول شدہ رقم · دسمبر",
+    "k1d": "[[PKR 5.2M]] کی انوائسز میں سے",
+    "k2l": "ویٹڈ پائپ لائن",
+    "k2d": "[[23]] کھلی ڈیلز · کامیابی کی شرح [[34%]]",
+    "k3l": "واجب الادا",
+    "k3d": "[[4]] انوائسز · سب سے پرانی [[31]] دن",
+    "k4l": "پروجیکٹس",
+    "k4v": "[[9]] وقت پر",
+    "k4d": "[[2]] خطرے میں · [[1]] تاخیر کا شکار",
+    "sample": "نمونے کا ڈیٹا",
+    "lifeH": "ہر کلائنٹ کا ایک ریکارڈ، انکوائری سے تجدید تک",
+    "lifeLead": "ہر قدم پچھلے قدم سے شروع ہوتا ہے۔ لیڈ کوٹ بنتی ہے، دستخط شدہ کوٹ پروجیکٹ بنتا ہے، اور مکمل مائل اسٹونز انوائسز بن جاتے ہیں۔ کچھ بھی دو بار ٹائپ نہیں کرنا پڑتا۔",
+    "stagesAria": "مراحل",
+    "stages": [
+      [
+        "لیڈ",
+        "ویب سائٹ فارم، ای میل، Meta اشتہار یا واٹس ایپ پیغام لیڈ بن جاتا ہے، اور تفصیلات آپ کے جائزے کے لیے پہلے سے بھری ہوتی ہیں۔",
+        "پیر کو Faisal کی انکوائری چند سیکنڈ میں لیڈ L-0418 بن گئی۔"
+      ],
+      [
+        "کوٹ",
+        "اپنی قیمتوں کی فہرست سے قیمت لگائیں، اختیاری آئٹمز شامل کریں، ٹیکس خود حساب ہو جاتا ہے۔ اسے لنک کی صورت میں بھیجیں اور ہر بار کھلنے کی خبر پائیں۔",
+        "Faisal کے کہنے پر ورژن 2 میں کنٹینٹ مائیگریشن شامل کی گئی۔"
+      ],
+      [
+        "کنٹریکٹ",
+        "منظور شدہ کوٹ سے آپ کے اپنے ٹیمپلیٹ پر تیار ہوتا ہے۔ کلائنٹ اپنے فون پر کوڈ کے ذریعے دستخط کرتا ہے۔",
+        "Faisal نے منظوری کے 8 منٹ بعد دستخط کیے۔ Ayesha آج کے صفحے سے جوابی دستخط کرتی ہیں۔"
+      ],
+      [
+        "پروجیکٹ",
+        "مائل اسٹونز اور ٹاسکس کوٹ سے بنتے ہیں۔ کلائنٹ اپنے پورٹل میں ڈیزائن منظور کرتا ہے۔",
+        "بارہ میں سے سات صفحات کے ڈیزائن منظور ہو چکے ہیں۔"
+      ],
+      [
+        "انوائس اور ادائیگی",
+        "انوائسز ادائیگی کے شیڈول کے مطابق بنتی ہیں، اور شائستہ یاد دہانیاں کلائنٹ کے ادائیگی کرتے ہی رک جاتی ہیں۔",
+        "40% ایڈوانس اگلی صبح آ گیا اور خود بخود میچ ہو گیا۔"
+      ],
+      [
+        "سپورٹ",
+        "درخواستیں پورٹل، ای میل یا واٹس ایپ سے آتی ہیں، اور جواب کا ہدف آپ کے کام کے اوقات کے مطابق ہوتا ہے۔",
+        "ایک اضافی صفحہ مفت کام کے بجائے ادا شدہ چینج ریکویسٹ بن گیا۔"
+      ]
+    ],
+    "aiH": "AI جو ڈرافٹ بناتا ہے، یاد دلاتا ہے اور خلاصہ کرتا ہے، پھر آپ کا انتظار کرتا ہے",
+    "aiLead": "یہ آپ کے اپنے ریکارڈز سے کام کرتا ہے اور صرف وہی دیکھتا ہے جو سوال کرنے والے کو دیکھنے کی اجازت ہو۔ پیغامات، کوٹس، کنٹریکٹس اور ادائیگیاں اس وقت تک ڈرافٹ رہتی ہیں جب تک آپ کی ٹیم کا کوئی فرد انہیں منظور نہ کرے۔ کلائنٹس کا ڈیٹا AI ماڈلز کی تربیت کے لیے استعمال نہیں ہوتا۔",
+    "ai1h": "ہر فرد کے لیے روزانہ بریف",
+    "ai1p": "صبح 07:30 پر ہر فرد کو اپنی فہرست ملتی ہے: کیا واجب ہے، کیا رکا ہوا ہے اور پہلے کیا کرنا ہے۔",
+    "ai1t": "Nadia کے لیے بریف · فنانس",
+    "ai1w": "اس ہفتے [[PKR 1.4M]] کی 3 انوائسز واجب الادا ہیں۔ Crescent Clinics کی ادائیگی 7 دن لیٹ ہے؛ یاد دہانی کا ڈرافٹ تیار ہے۔ [[PKR 250,000]] کی ایک بینک ٹرانسفر میچ کرنی ہے۔",
+    "ai2h": "ہر جگہ پہلا ڈرافٹ",
+    "ai2p": "فالو اپس، پروپوزل کا متن، ادائیگی کی یاد دہانیاں اور ٹکٹ کے جواب، آپ کے انداز اور آپ کے کلائنٹ کی زبان میں۔",
+    "ai2t": "جوابی ڈرافٹ · بھیجنے سے پہلے چیک ہوتا ہے",
+    "ai2w": "ڈاکٹر Sana، یاد دہانی کے طور پر عرض ہے کہ [[PKR 412,000]] کی انوائس INV-0158 پچھلے پیر کو واجب الادا تھی۔ آپ اسی لنک سے کارڈ یا بینک ٹرانسفر کے ذریعے ادائیگی کر سکتی ہیں۔",
+    "send": "بھیجیں",
+    "edit": "ترمیم",
+    "shorter": "مختصر کریں",
+    "ai3h": "اپنے کاروبار کے بارے میں کچھ بھی پوچھیں",
+    "ai3p": "سادہ سوال، آپ کے اپنے ڈیٹا سے جواب، اتنا ہی جتنا آپ کو دیکھنے کی اجازت ہے۔",
+    "ai3q": "کن کلائنٹس پر 30 دن سے زیادہ کی رقم واجب ہے؟",
+    "ai4h": "پرانی اسپریڈشیٹس سے سیٹ اپ",
+    "ai4p": "اپنی کلائنٹ لسٹ، قیمتوں کی فہرست اور پرانی انوائسز اپ لوڈ کریں۔ AI کالمز میچ کر کے آپ کی ورک اسپیس بنا دیتا ہے۔",
+    "ai4s1": "412 قطاریں · 14 کالم",
+    "ai4f2": "کلائنٹس اور رابطے",
+    "ai4s2": "[[398]] تیار · [[14]] چیک کرنے ہیں",
+    "pH": "ایک پورٹل جہاں کلائنٹس منظوری دیتے، دستخط کرتے اور ادائیگی کرتے ہیں",
+    "pLead": "ہر کلائنٹ آپ کے برانڈ کے تحت اپنے پروجیکٹس، منظوریاں، فائلیں، کوٹس، کنٹریکٹس، انوائسز اور ٹکٹس دیکھتا ہے۔ کلائنٹ لاگ اِن ہمیشہ مفت ہیں۔",
+    "f1b": "ایک ٹیپ میں منظوری، دستخط اور ادائیگی",
+    "f1s": "محفوظ لنکس واٹس ایپ یا ای میل پر کلائنٹس تک پہنچتے ہیں۔ نہ اکاؤنٹ چاہیے نہ پاس ورڈ۔",
+    "f2b": "صرف وہی جو انہیں دیکھنا چاہیے",
+    "f2s": "اندرونی نوٹس، لاگت، مارجن اور دوسرے کلائنٹس کبھی پورٹل تک نہیں پہنچتے۔",
+    "f3b": "آپ کے کلائنٹس کے لیے ایک مددگار",
+    "f3s": "کلائنٹس پوچھتے ہیں “میرا پروجیکٹ کہاں تک پہنچا؟” اور انہیں اپنے ہی ریکارڈ سے جواب ملتا ہے۔",
+    "pvia": "واٹس ایپ یا ای میل لنک سے کھولا گیا · [[studio.coconutos.app/p/margalla]] · بغیر پاس ورڈ",
+    "pSub": "کلائنٹ پورٹل · Margalla Properties",
+    "pc1l": "آپ کی منتظر",
+    "pc1v": "ہوم پیج ڈیزائن، ورژن 3 منظور کریں",
+    "pc1k": "Ayesha نے شیئر کیا · 2 گھنٹے پہلے",
+    "approveV3": "ورژن 3 منظور کریں",
+    "askChanges": "تبدیلیاں مانگیں",
+    "pc2l": "پروجیکٹ",
+    "pc2v": "ویب سائٹ کا نیا ڈیزائن",
+    "pc2k": "مائل اسٹون 3 میں سے 2 · ڈیزائن",
+    "pc3l": "انوائسز",
+    "pc3v": "کچھ واجب نہیں",
+    "pc3k": "آخری ادائیگی [[PKR 858,400]] · جمعہ",
+    "pc4l": "دستاویزات",
+    "pc4v": "کنٹریکٹ C-0036",
+    "pc4k": "دونوں فریقوں کے دستخط",
+    "pc5l": "سپورٹ",
+    "pc5v": "1 کھلی درخواست",
+    "pc5k": "آج 10:02 پر جواب دیا",
+    "rolesH": "ہر رول صرف وہی دیکھتا ہے جس کی اسے ضرورت ہے",
+    "rolesLead": "کوئی رول منتخب کریں اور وہی اسکرین بدلتی دیکھیں۔ ہر اسکرین، سرچ اور AI جواب انہی اصولوں پر چلتا ہے۔",
+    "viewAs": "بطور دیکھیں",
+    "sees": "دیکھتا ہے",
+    "never": "کبھی نہیں دیکھتا",
+    "asks": "AI سے پوچھتا ہے",
+    "roles": {
+      "owner": {
+        "t": "مالک",
+        "can": [
+          "کیش، منافع اور پائپ لائن",
+          "ہر کلائنٹ اور پروجیکٹ",
+          "ڈسکاؤنٹ اور ریفنڈ کی منظوریاں"
+        ],
+        "cant": [
+          "کلائنٹس کے پاس ورڈ یا کارڈ نمبر"
+        ],
+        "q": "“Margalla پر ہمارا مارجن کتنا رہا؟”",
+        "a": "اب تک 38%۔ لاگت قابو میں ہے؛ بجٹ میں 31 گھنٹے باقی ہیں۔"
+      },
+      "sales": {
+        "t": "سیلز",
+        "can": [
+          "اپنی لیڈز اور ڈیلز",
+          "کوٹس، 15% تک ڈسکاؤنٹ کے ساتھ",
+          "اپنے کلائنٹس کے پروجیکٹس کی صورتحال"
+        ],
+        "cant": [
+          "ساتھیوں کی ڈیلز",
+          "لاگت، مارجن اور کیش"
+        ],
+        "q": "“اس مہینے ہمارے پاس کتنا کیش ہے؟”",
+        "a": "آپ کو کمپنی کی مالیات تک رسائی نہیں۔ میں آپ کی اپنی ڈیلز دکھا سکتا ہوں۔"
+      },
+      "pm": {
+        "t": "پروجیکٹ مینیجر",
+        "can": [
+          "پروجیکٹس، مائل اسٹونز اور ٹاسکس",
+          "ٹیم کا ورک لوڈ اور اوقات",
+          "کلائنٹس کس چیز کے منتظر ہیں"
+        ],
+        "cant": [
+          "لاگت اور مارجن",
+          "کیش اور انوائسز"
+        ],
+        "q": "“اس ہفتے کس کے پاس مزید 10 گھنٹوں کی گنجائش ہے؟”",
+        "a": "Usman کے پاس 12 گھنٹے خالی ہیں۔ Hira جمعرات تک مکمل مصروف ہیں۔"
+      },
+      "finance": {
+        "t": "فنانس",
+        "can": [
+          "انوائسز، ادائیگیاں اور یاد دہانیاں",
+          "اخراجات اور کس پر کتنا واجب ہے",
+          "وصول شدہ اور واجب الادا رقم"
+        ],
+        "cant": [
+          "پائپ لائن اور ڈیلز کے نجی نوٹس"
+        ],
+        "q": "“کس پر 30 دن سے زیادہ کی رقم واجب ہے؟”",
+        "a": "Crescent Clinics، PKR 412,000، 37 دن۔ آپ کے لیے یاد دہانی کا ڈرافٹ تیار ہے۔"
+      },
+      "team": {
+        "t": "ٹیم ممبر",
+        "can": [
+          "آج کے اپنے ٹاسکس",
+          "وہ فائلیں جن پر کام کر رہے ہیں",
+          "اپنے وقت کا ریکارڈ"
+        ],
+        "cant": [
+          "کسی بھی قسم کی رقم",
+          "لیڈز، ڈیلز اور دوسرے کلائنٹس"
+        ],
+        "q": "“Margalla پروجیکٹ کی مالیت کتنی ہے؟”",
+        "a": "میں آپ کے رول کے ساتھ رقوم شیئر نہیں کر سکتا۔ وہاں آپ کا اگلا ٹاسک 15:00 بجے تک ہے۔"
+      },
+      "client": {
+        "t": "کلائنٹ",
+        "can": [
+          "اپنے پروجیکٹس اور فائلیں",
+          "اپنے کوٹس، کنٹریکٹس اور انوائسز",
+          "اپنی سپورٹ درخواستیں"
+        ],
+        "cant": [
+          "اندرونی نوٹس، لاگت اور مارجن",
+          "باقی تمام کلائنٹس"
+        ],
+        "q": "“میرا پروجیکٹ کہاں تک پہنچا؟”",
+        "a": "مائل اسٹون 3 میں سے 2۔ بارہ میں سے سات ڈیزائن منظور ہو چکے ہیں؛ تین آپ کے منتظر ہیں۔"
+      }
+    },
+    "hidden": {
+      "owner": "مالک سے پوشیدہ",
+      "sales": "سیلز سے پوشیدہ",
+      "pm": "پروجیکٹ مینیجرز سے پوشیدہ",
+      "finance": "فنانس سے پوشیدہ",
+      "team": "ٹیم ممبرز سے پوشیدہ",
+      "client": "کلائنٹس سے پوشیدہ"
+    },
+    "tiles": [
+      {
+        "l": "وصول شدہ رقم · دسمبر",
+        "all": [
+          "PKR 3.84M",
+          "PKR 5.2M کی انوائسز میں سے"
+        ]
+      },
+      {
+        "l": "پائپ لائن",
+        "all": [
+          "PKR 11.6M",
+          "23 کھلی ڈیلز · کامیابی کی شرح 34%"
+        ],
+        "by": {
+          "sales": [
+            "PKR 4.2M",
+            "آپ کی 9 کھلی ڈیلز"
+          ]
+        }
+      },
+      {
+        "l": "مارجن · Margalla ویب سائٹ",
+        "all": [
+          "38%",
+          "بجٹ PKR 2.1M · لاگت PKR 1.3M"
+        ]
+      },
+      {
+        "l": "Margalla ویب سائٹ",
+        "all": [
+          "مائل اسٹون 3 میں سے 2",
+          "12 میں سے 7 ڈیزائن منظور"
+        ],
+        "by": {
+          "client": [
+            "مائل اسٹون 3 میں سے 2",
+            "3 ڈیزائن آپ کی منظوری کے منتظر"
+          ],
+          "finance": [
+            "مائل اسٹون 3 میں سے 2",
+            "مائل اسٹون 2 مکمل ہونے پر اگلی انوائس"
+          ]
+        }
+      },
+      {
+        "l": "آج آپ کی ضرورت ہے",
+        "all": [
+          "3 منظوریاں",
+          "ڈسکاؤنٹ، خرچ، ریفنڈ"
+        ],
+        "by": {
+          "sales": [
+            "4 فالو اپس",
+            "کل 2 کوٹس کھولے گئے"
+          ],
+          "pm": [
+            "6 ٹاسکس",
+            "Halcyon پر 2 تاخیر سے"
+          ],
+          "finance": [
+            "2 ادائیگیاں",
+            "بینک ٹرانسفرز میچ کرنی ہیں"
+          ],
+          "team": [
+            "5 ٹاسکس",
+            "2 کی مہلت 12:00 تک"
+          ],
+          "client": [
+            "1 منظوری",
+            "ہوم پیج ڈیزائن، ورژن 3"
+          ]
+        }
+      },
+      {
+        "l": "واجب الادا انوائسز",
+        "all": [
+          "PKR 1.12M",
+          "4 انوائسز · سب سے پرانی 37 دن"
+        ],
+        "by": {
+          "client": [
+            "کچھ واجب نہیں",
+            "آخری ادائیگی PKR 858,400 جمعہ کو"
+          ]
+        }
+      }
+    ],
+    "yourInvoices": "آپ کی انوائسز",
+    "locH": "مقامی کرنسیاں، ٹیکس اور ادائیگی کے طریقے",
+    "locLead": "کوئی ملک منتخب کریں۔ وہی انوائس اپنی کرنسی، ٹیکس، ٹیکس نمبر، ادائیگی کے طریقے اور یاد دہانی کی زبان بدل لیتی ہے۔",
+    "ctryAria": "کلائنٹ کا ملک",
+    "dCur": "کرنسی",
+    "dTax": "ٹیکس",
+    "dPrinted": "انوائس پر درج",
+    "dPay": "کلائنٹس ادائیگی کرتے ہیں",
+    "dRem": "AI یاد دہانیوں کی زبان",
+    "invAria": "انوائس کا پیش منظر",
+    "invNo": "[[INV-0161]] · آخری تاریخ 18 دسمبر",
+    "billTo": "بنام",
+    "total": "کل",
+    "payBy": "ادائیگی بذریعہ",
+    "draftT": "ادائیگی کی یاد دہانی کا ڈرافٹ {lang} میں · آپ کی منظوری کا منتظر",
+    "ctry": {
+      "PK": {
+        "name": "پاکستان",
+        "cur": "PKR، پاکستانی روپیہ",
+        "taxShort": "خدمات پر سیلز ٹیکس 16%",
+        "idLabel": "NTN اور STRN",
+        "doc": "سیلز ٹیکس انوائس",
+        "from": "اسلام آباد",
+        "city": "اسلام آباد",
+        "lines": [
+          "ویب سائٹ کی تیاری، مائل اسٹون 2",
+          "کنٹینٹ مائیگریشن"
+        ],
+        "taxName": "سیلز ٹیکس 16%",
+        "pay": [
+          "Raast",
+          "بینک ٹرانسفر",
+          "کارڈ"
+        ],
+        "payShort": "Raast، بینک ٹرانسفر یا کارڈ",
+        "langName": "اردو"
+      },
+      "AE": {
+        "name": "متحدہ عرب امارات",
+        "cur": "AED، اماراتی درہم",
+        "taxShort": "VAT 5%",
+        "idLabel": "TRN",
+        "doc": "ٹیکس انوائس",
+        "from": "اسلام آباد · UAE VAT میں رجسٹرڈ",
+        "city": "دبئی",
+        "lines": [
+          "ویب سائٹ کی تیاری، مائل اسٹون 2",
+          "کنٹینٹ مائیگریشن"
+        ],
+        "taxName": "VAT 5%",
+        "pay": [
+          "کارڈ",
+          "بینک ٹرانسفر"
+        ],
+        "payShort": "کارڈ یا بینک ٹرانسفر",
+        "langName": "عربی"
+      },
+      "SA": {
+        "name": "سعودی عرب",
+        "cur": "SAR، سعودی ریال",
+        "taxShort": "VAT 15%",
+        "idLabel": "VAT نمبر",
+        "doc": "ٹیکس انوائس",
+        "from": "اسلام آباد · KSA VAT میں رجسٹرڈ",
+        "city": "ریاض",
+        "lines": [
+          "ویب سائٹ کی تیاری، مائل اسٹون 2",
+          "کنٹینٹ مائیگریشن"
+        ],
+        "taxName": "VAT 15%",
+        "pay": [
+          "کارڈ",
+          "بینک ٹرانسفر"
+        ],
+        "payShort": "کارڈ یا بینک ٹرانسفر",
+        "langName": "عربی"
+      },
+      "US": {
+        "name": "امریکا",
+        "cur": "USD، امریکی ڈالر",
+        "taxShort": "ہر ریاست کے لحاظ سے؛ اس انوائس پر کوئی نہیں",
+        "idLabel": "ٹیکس آئی ڈی",
+        "doc": "انوائس",
+        "from": "اسلام آباد",
+        "city": "آسٹن، ٹیکساس",
+        "lines": [
+          "ویب سائٹ کی تیاری، مائل اسٹون 2",
+          "کنٹینٹ مائیگریشن"
+        ],
+        "taxName": "سیلز ٹیکس · اس سروس پر لاگو نہیں",
+        "pay": [
+          "کارڈ",
+          "ACH بینک ٹرانسفر"
+        ],
+        "payShort": "کارڈ یا ACH بینک ٹرانسفر",
+        "langName": "انگریزی"
+      }
+    },
+    "priceH": "قیمت فی ٹیم ممبر۔ کلائنٹ لاگ اِن مفت ہیں۔",
+    "priceLead": "قیمتیں پرائیویٹ بیٹا میں آزمائی جا رہی ہیں اور لانچ سے پہلے طے کی جائیں گی۔",
+    "billAria": "بلنگ",
+    "monthly": "ماہانہ",
+    "yearly": "سالانہ · 2 مہینے مفت",
+    "topTag": "زیادہ تر ٹیمیں یہی چنتی ہیں",
+    "per": "/ فی فرد / ماہانہ",
+    "forever": "ہمیشہ",
+    "noCard": "کارڈ کی ضرورت نہیں",
+    "billedYear": "سالانہ {x} فی فرد بل",
+    "billedMonth": "ماہانہ بل",
+    "planD": [
+      "اپنے پہلے کلائنٹس کے ساتھ آزمانے کے لیے۔",
+      "منظم ہوتی چھوٹی ٹیموں کے لیے۔",
+      "ان ٹیموں کے لیے جو سب کچھ ایک جگہ چلانا چاہتی ہیں۔",
+      "زیادہ کنٹرول چاہنے والی بڑی ٹیموں کے لیے۔"
+    ],
+    "planF": [
+      [
+        "2 افراد، 10 فعال کلائنٹس",
+        "کوٹس، انوائسز اور کلائنٹ پورٹل",
+        "بنیادی AI ڈرافٹس"
+      ],
+      [
+        "تمام بنیادی ماڈیولز",
+        "ای میل اور واٹس ایپ لنکس",
+        "ادائیگی کی یاد دہانیاں",
+        "آپ کے برانڈ کے ساتھ کلائنٹ پورٹل"
+      ],
+      [
+        "Starter کی ہر چیز",
+        "آٹومیشنز اور پیمنٹ لنکس",
+        "حسبِ ضرورت پائپ لائنز اور فیلڈز",
+        "زیادہ AI، اور API تک رسائی"
+      ],
+      [
+        "Pro کی ہر چیز",
+        "حسبِ ضرورت رولز اور ٹیمیں",
+        "تفصیلی رپورٹس",
+        "ترجیحی سپورٹ"
+      ]
+    ],
+    "calcY": "Pro پر 5 افراد: سالانہ [[$1,750]]، یعنی تقریباً [[$146]] ماہانہ۔ آپ کے کلائنٹس مفت لاگ اِن کرتے ہیں۔",
+    "calcM": "Pro پر 5 افراد: [[$175]] ماہانہ۔ آپ کے کلائنٹس مفت لاگ اِن کرتے ہیں۔",
+    "fullLink": "مکمل قیمتیں، PKR میں قیمتیں اور تمام فیچرز دیکھیں",
+    "closing": "اپنی کلائنٹ لسٹ لائیں۔ باقی سیٹ اپ ہم آپ کے ساتھ مل کر کریں گے۔",
+    "stage": {
+      "crumbs": {
+        "lead": [
+          "لیڈز",
+          "L-0418 Faisal Qureshi"
+        ],
+        "quote": [
+          "ڈیلز",
+          "Margalla Properties",
+          "Q-0087"
+        ],
+        "contract": [
+          "ڈیلز",
+          "Margalla Properties",
+          "C-0036"
+        ],
+        "project": [
+          "پروجیکٹس",
+          "P-0058 Margalla Properties ویب سائٹ"
+        ],
+        "invoice": [
+          "انوائسز",
+          "INV-0161"
+        ],
+        "support": [
+          "ٹکٹس",
+          "T-0318"
+        ]
+      },
+      "lead": {
+        "role": "ڈائریکٹر · Margalla Properties",
+        "msg": "سلام۔ کیا آپ ہماری پراپرٹی ویب سائٹ کو نئے سرے سے ڈیزائن کر سکتے ہیں؟ تقریباً 140 لسٹنگز ہیں۔",
+        "meta": "واٹس ایپ · پیر 10:12",
+        "became": "خود بخود لیڈ L-0418 بن گئی · پہلا جواب 8 منٹ میں",
+        "filled": "پیغام سے بھرا گیا · جانچیں اور ترمیم کریں",
+        "fields": [
+          [
+            "ضرورت",
+            "ویب سائٹ کا نیا ڈیزائن"
+          ],
+          [
+            "حجم",
+            "تقریباً 140 لسٹنگز"
+          ],
+          [
+            "بجٹ",
+            "ابھی نہیں بتایا"
+          ],
+          [
+            "ذمہ دار",
+            "Ayesha Khan"
+          ]
+        ],
+        "convert": "ڈیل میں بدلیں"
+      },
+      "quote": {
+        "title": "ویب سائٹ کا نیا ڈیزائن · ورژن 2",
+        "sub": "Q-0087 · Margalla Properties · 15 دسمبر تک کارآمد",
+        "viewed": "3 بار کھولا گیا",
+        "lines": [
+          "UX ریسرچ اور سائٹ میپ",
+          "UI ڈیزائن، 12 صفحات کے ٹیمپلیٹ",
+          "Next.js بلڈ اور ایڈیٹر",
+          "سرچ سیٹ اپ",
+          "کنٹینٹ مائیگریشن · ورژن 2 میں شامل"
+        ],
+        "tax": "سیلز ٹیکس 16%",
+        "total": "کل",
+        "terms": "منظوری پر 40% ایڈوانس · ڈیزائن کے بعد 30% · لانچ پر 30%",
+        "send": "واٹس ایپ پر بھیجیں"
+      },
+      "contract": {
+        "title": "C-0036 · ویب سائٹ ری ڈیزائن کا معاہدہ",
+        "sub": "Q-0087 ورژن 2 سے تیار · آپ کا اپنا ٹیمپلیٹ، بھرا ہوا",
+        "signers": [
+          {
+            "who": "Faisal Qureshi، Margalla Properties",
+            "how": "واٹس ایپ پر بھیجے گئے کوڈ سے اپنے فون پر دستخط کیے · جمعرات 10:52",
+            "state": "دستخط ہو گئے"
+          },
+          {
+            "who": "Ayesha Khan، Coconut Studio",
+            "how": "آج کے صفحے یا واٹس ایپ الرٹ سے جوابی دستخط کریں",
+            "state": "آپ کی باری"
+          }
+        ],
+        "after": "دونوں کے دستخط ہوتے ہی پروجیکٹ P-0058 بن جاتا ہے اور ایڈوانس انوائس INV-0161 چلی جاتی ہے۔"
+      },
+      "project": {
+        "title": "P-0058 · Margalla Properties ویب سائٹ",
+        "sub": "Sara Javed (PM) · Hamza Ali · لانچ 12 فروری 2027",
+        "status": "شیڈول کے مطابق",
+        "milestones": [
+          [
+            "ڈسکوری اور سائٹ میپ",
+            "مکمل · Faisal نے منظور کیا"
+          ],
+          [
+            "ڈیزائن، 12 ٹیمپلیٹ",
+            "12 میں سے 7 منظور"
+          ],
+          [
+            "بلڈ اور کنٹینٹ مائیگریشن",
+            "4 جنوری سے شروع"
+          ],
+          [
+            "لانچ",
+            "12 فروری 2027"
+          ]
+        ]
+      },
+      "invoice": {
+        "title": "INV-0161 · 40% ایڈوانس",
+        "sub": "Margalla Properties · سیلز ٹیکس انوائس",
+        "paid": "ادا شدہ",
+        "of": "[[PKR 1,850,000]] کا 40%",
+        "tax": "سیلز ٹیکس 16%",
+        "total": "کل",
+        "paidBy": "بینک ٹرانسفر سے ادائیگی · جمعہ 09:20",
+        "matched": "رسید اسی انوائس سے میچ ہو گئی؛ Nadia نے 09:31 پر تصدیق کی۔",
+        "reminders": "یاد دہانیاں",
+        "steps": [
+          "3 دن پہلے",
+          "آخری تاریخ",
+          "3 دن بعد",
+          "7 دن بعد",
+          "14 دن بعد"
+        ],
+        "cancelled": "منسوخ",
+        "stopped": "ادائیگی ہوتے ہی رک گئیں۔"
+      },
+      "support": {
+        "title": "T-0318 · کیا اردو صفحہ شامل ہو سکتا ہے؟",
+        "sub": "کلائنٹ پورٹل میں Faisal کی طرف سے · P-0058 سے منسلک",
+        "replied": "1 گھنٹہ 12 منٹ میں جواب دیا",
+        "target": "کام کے 4 گھنٹوں میں پہلا جواب",
+        "hours": "صرف آپ کے کام کے اوقات شمار ہوتے ہیں",
+        "who": "Sara Javed:",
+        "reply": "جی ہاں۔ یہ طے شدہ اسکوپ میں تبدیلی ہے، اس لیے میں نے [[PKR 95,000]] کی چینج ریکویسٹ CR-014 بھیج دی ہے جسے آپ اپنے پورٹل میں منظور کر سکتے ہیں۔"
+      }
+    },
+    "faq": {
+      "title": "Coconut OS کے بارے میں سوالات",
+      "items": [
+        {
+          "q": "Coconut OS کیا ہے؟",
+          "a": "Coconut OS 2 سے 100 افراد کی ایجنسیوں، اسٹوڈیوز اور کنسلٹنسیز کے لیے کلائنٹ مینجمنٹ سافٹ ویئر ہے۔ یہ لیڈز، کوٹیشنز، کنٹریکٹس، پروجیکٹس اور انوائسز ایک جگہ رکھتا ہے، اور انہیں کلائنٹس کو ایسے WhatsApp لنکس کی صورت میں بھیجتا ہے جو وہ اکاؤنٹ کے بغیر کھول سکتے ہیں۔"
+        },
+        {
+          "q": "Coconut OS کس کے لیے ہے؟",
+          "a": "2 سے 100 افراد کی ایجنسیوں، اسٹوڈیوز اور کنسلٹنسیز کے لیے جو تقریباً ہر ہفتے کوٹیشنز اور انوائسز بھیجتی ہیں، اور جن کے کلائنٹس انہیں WhatsApp پر پیغام کرتے ہیں۔"
+        },
+        {
+          "q": "کیا میرے کلائنٹس کو اکاؤنٹ یا ایپ کی ضرورت ہے؟",
+          "a": "نہیں۔ کلائنٹس WhatsApp یا ای میل سے لنک کھولتے ہیں اور چھ ہندسوں کے کوڈ سے سائن اِن کرتے ہیں۔ کلائنٹ پورٹل ہر پلان پر، ہر کلائنٹ کے لیے مفت ہے۔"
+        },
+        {
+          "q": "کیا Coconut OS میرا اپنا WhatsApp نمبر استعمال کرتا ہے؟",
+          "a": "جی ہاں۔ Coconut OS، Meta کا آفیشل WhatsApp Business Platform استعمال کرتا ہے۔ آپ اپنا موجودہ بزنس نمبر منتقل کر سکتے ہیں یا نئے نمبر سے شروع کر سکتے ہیں۔"
+        },
+        {
+          "q": "کیا میں اب بھی کوٹیشنز اور انوائسز ای میل سے بھیج سکتا ہوں؟",
+          "a": "جی ہاں۔ ہر کلائنٹ WhatsApp، ای میل یا دونوں چن سکتا ہے۔ لنکس ایک جیسے کام کرتے ہیں۔"
+        },
+        {
+          "q": "Coconut OS کی قیمت کتنی ہے؟",
+          "a": "ایک مفت پلان موجود ہے۔ پیڈ پلانز آپ کی ٹیم کے ہر فرد کے لیے ماہانہ $18، $35 اور $60 ہیں، اور کلائنٹس کبھی ادائیگی نہیں کرتے۔ آپ Pro کو 14 دن مفت آزما سکتے ہیں، کارڈ کی ضرورت نہیں۔"
+        },
+        {
+          "q": "میں Coconut OS کب سے استعمال کر سکتا ہوں؟",
+          "a": "پرائیویٹ بیٹا 22 مارچ سے 30 اپریل 2027 تک چلے گا، اور عام لانچ 24 مئی 2027 کو ہے۔ آپ ابھی ڈیزائن پارٹنر بننے کے لیے اپلائی کر سکتے ہیں۔"
+        }
+      ]
+    }
+  },
+  "es": {
+    "meta": {
+      "title": "Coconut OS: envía el presupuesto por WhatsApp y cobra a tiempo",
+      "description": "Prospectos, presupuestos, contratos, proyectos y facturas en un lugar, enviados como enlaces de WhatsApp de un toque. Tus clientes nunca necesitan una cuenta."
+    },
+    "aud": "Para agencias, consultoras y equipos de servicios de TI de 2 a 100 personas",
+    "h1a": "Del primer contacto al último pago, en",
+    "h1b": "un solo espacio de trabajo",
+    "h1c": ".",
+    "lead": "Coconut OS es tu CRM, presupuestos y contratos, proyectos, facturas, soporte y portal de clientes, con un único registro por cliente. La IA integrada redacta seguimientos, propuestas y recordatorios de pago para que tu equipo los revise y los envíe.",
+    "cta": "Únete a la beta privada",
+    "demo": "Reserva una demo",
+    "note": "Beta privada desde marzo de 2027 · Lanzamiento público en mayo de 2027",
+    "sToday": "Hoy",
+    "sDash": "Panel",
+    "gSell": "Vender",
+    "sLeads": "Prospectos",
+    "sDeals": "Oportunidades",
+    "sQuotes": "Presupuestos",
+    "sContracts": "Contratos",
+    "gDeliver": "Entregar",
+    "sProjects": "Proyectos",
+    "sFiles": "Archivos",
+    "gMoney": "Dinero",
+    "sInvoices": "Facturas",
+    "gSupport": "Soporte",
+    "sTickets": "Tickets",
+    "sClients": "Clientes",
+    "greet": "Buenos días, Ayesha",
+    "sub": "Lunes 14 de diciembre · 7 cosas te necesitan hoy",
+    "briefT": "Tu resumen · escrito a las 07:30",
+    "briefP": "Margalla Properties firmó anoche, así que su proyecto ya está creado y la factura del anticipo está lista para revisar. Crescent Clinics lleva 7 días sin pagar [[INV-0158]]. Dos prospectos de tu web esperan desde hace más de 2 horas.",
+    "a1": "Aprobar un 18% de descuento en Q-0092 · Indus Foods",
+    "a1k": "Lo pide Bilal (Ventas) · supera tu límite del 15%",
+    "decline": "Rechazar",
+    "approve": "Aprobar",
+    "a2": "Cobrar [[PKR 412,000]] a Crescent Clinics",
+    "a2k": "INV-0158 · 7 días de retraso · recordatorio redactado",
+    "reviewDraft": "Revisar borrador",
+    "a3": "Responder al ticket T-0231 · “La página de acceso no carga”",
+    "a3k": "Halcyon Retail · primera respuesta en [[1h 12m]]",
+    "sla": "SLA",
+    "a4": "Dos prospectos nuevos de la web por asignar",
+    "a4k": "Asignados a ti por regla · puntuados por la IA",
+    "open": "Abrir",
+    "a5": "Contrafirmar el contrato C-0036 · Margalla Properties",
+    "a5k": "El cliente firmó el dom. a las 22:14 · la factura del anticipo espera esto",
+    "k1l": "Cobrado · diciembre",
+    "k1d": "de [[PKR 5.2M]] facturados",
+    "k2l": "Pipeline ponderado",
+    "k2d": "[[23]] oportunidades abiertas · tasa de cierre [[34%]]",
+    "k3l": "Vencido",
+    "k3d": "[[4]] facturas · la más antigua de [[31]] días",
+    "k4l": "Proyectos",
+    "k4v": "[[9 en plazo]]",
+    "k4d": "[[2]] en riesgo · [[1]] desviado",
+    "sample": "Datos de ejemplo",
+    "lifeH": "Un registro por cliente, del primer contacto a la renovación",
+    "lifeLead": "Cada paso parte del anterior. Un prospecto se convierte en presupuesto, el presupuesto firmado en proyecto y los hitos terminados en facturas. Nada se escribe dos veces.",
+    "stagesAria": "Etapas",
+    "stages": [
+      [
+        "Prospecto",
+        "Un formulario web, un correo, un anuncio de Meta o un mensaje de WhatsApp se convierte en prospecto, con los datos ya rellenados para que los revises.",
+        "La consulta de Faisal del lunes se convirtió en el prospecto L-0418 en segundos."
+      ],
+      [
+        "Presupuesto",
+        "Pon precios desde tu propia lista, añade partidas opcionales y el impuesto se calcula solo. Envíalo como enlace y ve cada vez que se abre.",
+        "La versión 2 añadió la migración de contenidos a petición de Faisal."
+      ],
+      [
+        "Contrato",
+        "Se redacta a partir del presupuesto aceptado con tu propia plantilla. El cliente firma en su móvil con un código.",
+        "Faisal firmó 8 minutos después de aceptar. Ayesha contrafirma desde Hoy."
+      ],
+      [
+        "Proyecto",
+        "Los hitos y las tareas salen del presupuesto. El cliente aprueba los diseños en su portal.",
+        "Ya están aprobados siete de los doce diseños de página."
+      ],
+      [
+        "Factura y pago",
+        "Las facturas siguen el calendario de pagos, con recordatorios amables que se detienen en cuanto el cliente paga.",
+        "El anticipo del 40% llegó a la mañana siguiente y se concilió solo."
+      ],
+      [
+        "Soporte",
+        "Las solicitudes llegan desde el portal, el correo o WhatsApp, con un objetivo de respuesta que respeta tu horario laboral.",
+        "Una página extra se convirtió en una solicitud de cambio pagada, no en trabajo gratis."
+      ]
+    ],
+    "aiH": "IA que redacta, recuerda y resume, y luego te espera",
+    "aiLead": "Trabaja con tus propios registros y solo ve lo que la persona que pregunta tiene permiso para ver. Mensajes, presupuestos, contratos y pagos siguen siendo borradores hasta que alguien de tu equipo los aprueba. Los datos de clientes no se usan para entrenar modelos de IA.",
+    "ai1h": "Un resumen diario para cada persona",
+    "ai1p": "A las 07:30 cada persona recibe su propia lista: qué vence, qué está atascado y qué hacer primero.",
+    "ai1t": "Resumen para Nadia · Finanzas",
+    "ai1w": "3 facturas vencen esta semana ([[PKR 1.4M]]). Crescent Clinics lleva 7 días de retraso; hay un recordatorio redactado. Una transferencia bancaria de [[PKR 250,000]] está pendiente de conciliar.",
+    "ai2h": "Primeros borradores en todas partes",
+    "ai2p": "Seguimientos, textos de propuestas, recordatorios de pago y respuestas a tickets, con tu tono y en el idioma de tu cliente.",
+    "ai2t": "Borrador de respuesta · se revisa antes de enviar",
+    "ai2w": "Hola, Dra. Sana: le recordamos que la factura INV-0158 por [[PKR 412,000]] venció el lunes pasado. Puede pagar con tarjeta o transferencia bancaria desde este enlace.",
+    "send": "Enviar",
+    "edit": "Editar",
+    "shorter": "Hazlo más corto",
+    "ai3h": "Pregunta lo que quieras sobre tu negocio",
+    "ai3p": "Preguntas sencillas, respuestas con tus propios datos, limitadas a lo que puedes ver.",
+    "ai3q": "¿Qué clientes nos deben desde hace más de 30 días?",
+    "ai4h": "Empieza desde tus hojas de cálculo",
+    "ai4p": "Sube tu lista de clientes, tu lista de precios y tus facturas antiguas. La IA asigna las columnas y monta tu espacio de trabajo.",
+    "ai4s1": "412 filas · 14 columnas",
+    "ai4f2": "Clientes y contactos",
+    "ai4s2": "[[398]] listos · [[14]] por revisar",
+    "pH": "Un portal donde los clientes aprueban, firman y pagan",
+    "pLead": "Cada cliente ve sus proyectos, aprobaciones, archivos, presupuestos, contratos, facturas y tickets, con tu marca. Los accesos de clientes siempre son gratis.",
+    "f1b": "Aprobar, firmar y pagar con un toque",
+    "f1s": "Los enlaces seguros llegan por WhatsApp o correo. Sin cuenta ni contraseña.",
+    "f2b": "Solo lo que deben ver",
+    "f2s": "Las notas internas, los costes, los márgenes y los demás clientes nunca llegan al portal.",
+    "f3b": "Un asistente para tus clientes",
+    "f3s": "Los clientes preguntan “¿cómo va mi proyecto?” y reciben una respuesta basada en sus propios registros.",
+    "pvia": "Abierto desde un enlace de WhatsApp o correo · [[studio.coconutos.app/p/margalla]] · sin contraseña",
+    "pSub": "Portal de clientes · Margalla Properties",
+    "pc1l": "Te espera",
+    "pc1v": "Aprobar el diseño de inicio, versión 3",
+    "pc1k": "Compartido por Ayesha · hace 2 horas",
+    "approveV3": "Aprobar versión 3",
+    "askChanges": "Pedir cambios",
+    "pc2l": "Proyecto",
+    "pc2v": "Rediseño del sitio web",
+    "pc2k": "Hito 2 de 3 · diseño",
+    "pc3l": "Facturas",
+    "pc3v": "[[Nada pendiente]]",
+    "pc3k": "Último pago [[PKR 858,400]] · vie.",
+    "pc4l": "Documentos",
+    "pc4v": "Contrato C-0036",
+    "pc4k": "Firmado por ambas partes",
+    "pc5l": "Soporte",
+    "pc5v": "1 solicitud abierta",
+    "pc5k": "Respondida hoy a las 10:02",
+    "rolesH": "Cada rol ve solo lo que necesita",
+    "rolesLead": "Elige un rol y mira cómo cambia la misma pantalla. Cada pantalla, búsqueda y respuesta de la IA sigue las mismas reglas.",
+    "viewAs": "Ver como",
+    "sees": "Ve",
+    "never": "Nunca ve",
+    "asks": "Pregunta a la IA",
+    "roles": {
+      "owner": {
+        "t": "Propietario",
+        "can": [
+          "Caja, beneficio y pipeline",
+          "Todos los clientes y proyectos",
+          "Aprobación de descuentos y reembolsos"
+        ],
+        "cant": [
+          "Contraseñas o números de tarjeta de clientes"
+        ],
+        "q": "“¿Qué margen tuvimos en Margalla?”",
+        "a": "Un 38% por ahora. Los costes van según lo previsto; quedan 31 horas de presupuesto."
+      },
+      "sales": {
+        "t": "Ventas",
+        "can": [
+          "Sus propios prospectos y oportunidades",
+          "Presupuestos, con descuentos de hasta el 15%",
+          "Estado de los proyectos de sus clientes"
+        ],
+        "cant": [
+          "Oportunidades de sus compañeros",
+          "Costes, márgenes y caja"
+        ],
+        "q": "“¿Cuánta caja tenemos este mes?”",
+        "a": "No tienes acceso a las finanzas de la empresa. Puedo mostrarte tus propias oportunidades."
+      },
+      "pm": {
+        "t": "Jefe de proyecto",
+        "can": [
+          "Proyectos, hitos y tareas",
+          "Carga de trabajo y horas del equipo",
+          "Lo que esperan los clientes"
+        ],
+        "cant": [
+          "Costes y márgenes",
+          "Caja y facturas"
+        ],
+        "q": "“¿Quién tiene hueco para 10 horas más esta semana?”",
+        "a": "Usman tiene 12 horas libres. Hira está completa hasta el jueves."
+      },
+      "finance": {
+        "t": "Finanzas",
+        "can": [
+          "Facturas, pagos y recordatorios",
+          "Gastos y quién debe qué",
+          "Cobros y vencidos"
+        ],
+        "cant": [
+          "Pipeline y notas privadas de oportunidades"
+        ],
+        "q": "“¿Quién nos debe desde hace más de 30 días?”",
+        "a": "Crescent Clinics, PKR 412,000, 37 días. Tienes un recordatorio redactado."
+      },
+      "team": {
+        "t": "Miembro del equipo",
+        "can": [
+          "Sus tareas de hoy",
+          "Los archivos en los que trabaja",
+          "Sus propios registros de horas"
+        ],
+        "cant": [
+          "Dinero de cualquier tipo",
+          "Prospectos, oportunidades y otros clientes"
+        ],
+        "q": "“¿Cuánto vale el proyecto Margalla?”",
+        "a": "No puedo compartir importes con tu rol. Tu próxima tarea allí vence a las 15:00."
+      },
+      "client": {
+        "t": "Cliente",
+        "can": [
+          "Sus propios proyectos y archivos",
+          "Sus presupuestos, contratos y facturas",
+          "Sus solicitudes de soporte"
+        ],
+        "cant": [
+          "Notas internas, costes y márgenes",
+          "Todos los demás clientes"
+        ],
+        "q": "“¿Cómo va mi proyecto?”",
+        "a": "Hito 2 de 3. Siete de doce diseños están aprobados; tres esperan tu aprobación."
+      }
+    },
+    "hidden": {
+      "owner": "Oculto para propietarios",
+      "sales": "Oculto para ventas",
+      "pm": "Oculto para jefes de proyecto",
+      "finance": "Oculto para finanzas",
+      "team": "Oculto para miembros del equipo",
+      "client": "Oculto para clientes"
+    },
+    "tiles": [
+      {
+        "l": "Cobrado · diciembre",
+        "all": [
+          "PKR 3.84M",
+          "de PKR 5.2M facturados"
+        ]
+      },
+      {
+        "l": "Pipeline",
+        "all": [
+          "PKR 11.6M",
+          "23 oportunidades abiertas · tasa de cierre 34%"
+        ],
+        "by": {
+          "sales": [
+            "PKR 4.2M",
+            "Tus 9 oportunidades abiertas"
+          ]
+        }
+      },
+      {
+        "l": "Margen · web de Margalla",
+        "all": [
+          "38%",
+          "Presupuesto PKR 2.1M · coste PKR 1.3M"
+        ]
+      },
+      {
+        "l": "Web de Margalla",
+        "all": [
+          "Hito 2 de 3",
+          "7 de 12 diseños aprobados"
+        ],
+        "by": {
+          "client": [
+            "Hito 2 de 3",
+            "3 diseños esperan tu aprobación"
+          ],
+          "finance": [
+            "Hito 2 de 3",
+            "Próxima factura al cerrar el hito 2"
+          ]
+        }
+      },
+      {
+        "l": "Te necesita hoy",
+        "all": [
+          "3 aprobaciones",
+          "Descuento, gasto, reembolso"
+        ],
+        "by": {
+          "sales": [
+            "4 seguimientos",
+            "2 presupuestos abiertos ayer"
+          ],
+          "pm": [
+            "6 tareas",
+            "2 atrasadas en Halcyon"
+          ],
+          "finance": [
+            "2 pagos",
+            "Transferencias por conciliar"
+          ],
+          "team": [
+            "5 tareas",
+            "2 vencen antes de las 12:00"
+          ],
+          "client": [
+            "1 aprobación",
+            "Diseño de inicio, versión 3"
+          ]
+        }
+      },
+      {
+        "l": "Facturas vencidas",
+        "all": [
+          "PKR 1.12M",
+          "4 facturas · la más antigua de 37 días"
+        ],
+        "by": {
+          "client": [
+            "Nada pendiente",
+            "Último pago PKR 858,400 el viernes"
+          ]
+        }
+      }
+    ],
+    "yourInvoices": "Tus facturas",
+    "locH": "Monedas, impuestos y formas de pago locales",
+    "locLead": "Elige un país. La misma factura cambia de moneda, impuesto, identificación fiscal, formas de pago e idioma del recordatorio.",
+    "ctryAria": "País del cliente",
+    "dCur": "Moneda",
+    "dTax": "Impuesto",
+    "dPrinted": "Impreso en la factura",
+    "dPay": "Los clientes pagan con",
+    "dRem": "Recordatorios de la IA en",
+    "invAria": "Vista previa de la factura",
+    "invNo": "[[INV-0161 · vence 18 dic.]]",
+    "billTo": "Facturar a",
+    "total": "Total",
+    "payBy": "Pagar con",
+    "draftT": "Recordatorio de pago redactado en {lang} · espera tu visto bueno",
+    "ctry": {
+      "PK": {
+        "name": "Pakistán",
+        "cur": "PKR, rupia pakistaní",
+        "taxShort": "Impuesto sobre ventas de servicios 16%",
+        "idLabel": "NTN y STRN",
+        "doc": "Factura con impuesto sobre ventas",
+        "from": "Islamabad",
+        "city": "Islamabad",
+        "lines": [
+          "Desarrollo web, hito 2",
+          "Migración de contenidos"
+        ],
+        "taxName": "Impuesto sobre ventas 16%",
+        "pay": [
+          "Raast",
+          "Transferencia bancaria",
+          "Tarjeta"
+        ],
+        "payShort": "Raast, transferencia bancaria o tarjeta",
+        "langName": "urdu"
+      },
+      "AE": {
+        "name": "EAU",
+        "cur": "AED, dírham de los EAU",
+        "taxShort": "IVA 5%",
+        "idLabel": "TRN",
+        "doc": "Factura fiscal",
+        "from": "Islamabad · registrada en el IVA de los EAU",
+        "city": "Dubái",
+        "lines": [
+          "Desarrollo web, hito 2",
+          "Migración de contenidos"
+        ],
+        "taxName": "IVA 5%",
+        "pay": [
+          "Tarjeta",
+          "Transferencia bancaria"
+        ],
+        "payShort": "Tarjeta o transferencia bancaria",
+        "langName": "árabe"
+      },
+      "SA": {
+        "name": "Arabia Saudí",
+        "cur": "SAR, riyal saudí",
+        "taxShort": "IVA 15%",
+        "idLabel": "Número de IVA",
+        "doc": "Factura fiscal",
+        "from": "Islamabad · registrada en el IVA de Arabia Saudí",
+        "city": "Riad",
+        "lines": [
+          "Desarrollo web, hito 2",
+          "Migración de contenidos"
+        ],
+        "taxName": "IVA 15%",
+        "pay": [
+          "Tarjeta",
+          "Transferencia bancaria"
+        ],
+        "payShort": "Tarjeta o transferencia bancaria",
+        "langName": "árabe"
+      },
+      "US": {
+        "name": "EE. UU.",
+        "cur": "USD, dólar estadounidense",
+        "taxShort": "Según el estado; ninguno en esta factura",
+        "idLabel": "Identificación fiscal",
+        "doc": "Factura",
+        "from": "Islamabad",
+        "city": "Austin, Texas",
+        "lines": [
+          "Desarrollo web, hito 2",
+          "Migración de contenidos"
+        ],
+        "taxName": "Impuesto sobre ventas · no aplica a este servicio",
+        "pay": [
+          "Tarjeta",
+          "Transferencia ACH"
+        ],
+        "payShort": "Tarjeta o transferencia ACH",
+        "langName": "inglés"
+      }
+    },
+    "priceH": "Precio por miembro del equipo. Los accesos de clientes son gratis.",
+    "priceLead": "Los precios se están probando en la beta privada y se confirmarán antes del lanzamiento.",
+    "billAria": "Facturación",
+    "monthly": "Mensual",
+    "yearly": "Anual · 2 meses gratis",
+    "topTag": "La que elige la mayoría",
+    "per": "/ persona / mes",
+    "forever": "para siempre",
+    "noCard": "Sin tarjeta",
+    "billedYear": "Se factura {x} al año por persona",
+    "billedMonth": "Facturación mensual",
+    "planD": [
+      "Para probarlo con tus primeros clientes.",
+      "Para equipos pequeños que se están organizando.",
+      "Para equipos que quieren tenerlo todo en marcha.",
+      "Para equipos más grandes que quieren más control."
+    ],
+    "planF": [
+      [
+        "2 personas, 10 clientes activos",
+        "Presupuestos, facturas y portal de clientes",
+        "Borradores básicos con IA"
+      ],
+      [
+        "Todos los módulos principales",
+        "Enlaces por correo y WhatsApp",
+        "Recordatorios de pago",
+        "Portal de clientes con tu marca"
+      ],
+      [
+        "Todo lo de Starter",
+        "Automatizaciones y enlaces de pago",
+        "Pipelines y campos personalizados",
+        "Más IA y acceso a la API"
+      ],
+      [
+        "Todo lo de Pro",
+        "Roles y equipos personalizados",
+        "Informes avanzados",
+        "Soporte prioritario"
+      ]
+    ],
+    "calcY": "5 personas en Pro: $1,750 al año, unos $146 al mes. Tus clientes acceden gratis.",
+    "calcM": "5 personas en Pro: $175 al mes. Tus clientes acceden gratis.",
+    "fullLink": "Ver todos los precios, precios en PKR y todas las funciones",
+    "closing": "Trae tu lista de clientes. Nosotros preparamos el resto contigo.",
+    "stage": {
+      "crumbs": {
+        "lead": [
+          "Prospectos",
+          "L-0418 Faisal Qureshi"
+        ],
+        "quote": [
+          "Oportunidades",
+          "Margalla Properties",
+          "Q-0087"
+        ],
+        "contract": [
+          "Oportunidades",
+          "Margalla Properties",
+          "C-0036"
+        ],
+        "project": [
+          "Proyectos",
+          "P-0058 Web de Margalla Properties"
+        ],
+        "invoice": [
+          "Facturas",
+          "INV-0161"
+        ],
+        "support": [
+          "Tickets",
+          "T-0318"
+        ]
+      },
+      "lead": {
+        "role": "Director · Margalla Properties",
+        "msg": "Hola. ¿Pueden rediseñar la web de nuestra inmobiliaria? Tiene unos 140 anuncios.",
+        "meta": "WhatsApp · lun. 10:12",
+        "became": "Se convirtió en el prospecto L-0418 automáticamente · primera respuesta en 8 min",
+        "filled": "Rellenado a partir del mensaje · revisa y edita",
+        "fields": [
+          [
+            "Necesidad",
+            "Rediseño web"
+          ],
+          [
+            "Tamaño",
+            "Unos 140 anuncios"
+          ],
+          [
+            "Presupuesto",
+            "Aún sin indicar"
+          ],
+          [
+            "Responsable",
+            "Ayesha Khan"
+          ]
+        ],
+        "convert": "Convertir en oportunidad"
+      },
+      "quote": {
+        "title": "Rediseño web · versión 2",
+        "sub": "Q-0087 · Margalla Properties · válido hasta el 15 dic.",
+        "viewed": "Visto 3 veces",
+        "lines": [
+          "Investigación UX y mapa del sitio",
+          "Diseño UI, 12 plantillas de página",
+          "Desarrollo en Next.js y editor",
+          "Configuración de la búsqueda",
+          "Migración de contenidos · añadida en v2"
+        ],
+        "tax": "Impuesto sobre ventas 16%",
+        "total": "Total",
+        "terms": "Anticipo del 40% al aceptar · 30% tras el diseño · 30% en el lanzamiento",
+        "send": "Enviar por WhatsApp"
+      },
+      "contract": {
+        "title": "C-0036 · Contrato de rediseño web",
+        "sub": "Redactado a partir de Q-0087 v2 · tu plantilla, ya rellenada",
+        "signers": [
+          {
+            "who": "Faisal Qureshi, Margalla Properties",
+            "how": "Firmó en su móvil con un código enviado por WhatsApp · jue. 10:52",
+            "state": "Firmado"
+          },
+          {
+            "who": "Ayesha Khan, Coconut Studio",
+            "how": "Contrafirma desde Hoy o desde el aviso de WhatsApp",
+            "state": "Te toca"
+          }
+        ],
+        "after": "Cuando ambos han firmado, se crea el proyecto P-0058 y sale la factura del anticipo INV-0161."
+      },
+      "project": {
+        "title": "P-0058 · Web de Margalla Properties",
+        "sub": "Sara Javed (PM) · Hamza Ali · lanzamiento 12 feb. 2027",
+        "status": "En plazo",
+        "milestones": [
+          [
+            "Descubrimiento y mapa del sitio",
+            "Hecho · aprobado por Faisal"
+          ],
+          [
+            "Diseño, 12 plantillas",
+            "7 de 12 aprobadas"
+          ],
+          [
+            "Desarrollo y migración de contenidos",
+            "Empieza el 4 ene."
+          ],
+          [
+            "Lanzamiento",
+            "12 feb. 2027"
+          ]
+        ]
+      },
+      "invoice": {
+        "title": "INV-0161 · Anticipo del 40%",
+        "sub": "Margalla Properties · factura con impuesto sobre ventas",
+        "paid": "Pagada",
+        "of": "40% de [[PKR 1,850,000]]",
+        "tax": "Impuesto sobre ventas 16%",
+        "total": "Total",
+        "paidBy": "Pagada por transferencia bancaria · vie. 09:20",
+        "matched": "Recibo conciliado con esta factura; Nadia lo confirmó a las 09:31.",
+        "reminders": "Recordatorios",
+        "steps": [
+          "−3 días",
+          "Vencimiento",
+          "+3 días",
+          "+7 días",
+          "+14 días"
+        ],
+        "cancelled": "Cancelado",
+        "stopped": "Se detuvieron en cuanto se pagó."
+      },
+      "support": {
+        "title": "T-0318 · ¿Podemos añadir una página en urdu?",
+        "sub": "De Faisal en el portal de clientes · vinculado a P-0058",
+        "replied": "Respondido en 1 h 12 min",
+        "target": "Primera respuesta en 4 horas laborables",
+        "hours": "Solo cuenta tu horario laboral",
+        "who": "Sara Javed:",
+        "reply": "Sí. Es un cambio sobre el alcance acordado, así que te he enviado la solicitud de cambio CR-014 por [[PKR 95,000]] para que la apruebes en tu portal."
+      }
+    },
+    "faq": {
+      "title": "Preguntas sobre Coconut OS",
+      "items": [
+        {
+          "q": "¿Qué es Coconut OS?",
+          "a": "Coconut OS es un software de gestión de clientes para agencias, estudios y consultoras de 2 a 100 personas. Reúne prospectos, presupuestos, contratos, proyectos y facturas en un solo lugar, y se los envía a tus clientes como enlaces de WhatsApp que pueden abrir sin una cuenta."
+        },
+        {
+          "q": "¿Para quién es Coconut OS?",
+          "a": "Para agencias, estudios y consultoras de 2 a 100 personas que envían presupuestos y facturas casi todas las semanas y cuyos clientes les escriben por WhatsApp."
+        },
+        {
+          "q": "¿Mis clientes necesitan una cuenta o una app?",
+          "a": "No. Tus clientes abren un enlace desde WhatsApp o el correo e inician sesión con un código de seis dígitos. El portal de clientes es gratis para todos tus clientes, en todos los planes."
+        },
+        {
+          "q": "¿Coconut OS usa mi propio número de WhatsApp?",
+          "a": "Sí. Coconut OS usa la WhatsApp Business Platform oficial de Meta. Puedes trasladar tu número de empresa actual o empezar con uno nuevo."
+        },
+        {
+          "q": "¿Puedo seguir enviando presupuestos y facturas por correo?",
+          "a": "Sí. Cada cliente puede elegir WhatsApp, correo o ambos. Los enlaces funcionan igual."
+        },
+        {
+          "q": "¿Cuánto cuesta Coconut OS?",
+          "a": "Hay un plan gratuito. Los planes de pago cuestan $18, $35 y $60 por persona de tu equipo al mes, y tus clientes nunca pagan. Puedes probar Pro gratis durante 14 días, sin tarjeta."
+        },
+        {
+          "q": "¿Cuándo puedo empezar a usar Coconut OS?",
+          "a": "La beta privada va del 22 de marzo al 30 de abril de 2027, y el lanzamiento público es el 24 de mayo de 2027. Ya puedes solicitar plaza como socio de diseño."
+        }
+      ]
+    }
+  },
+  "fr": {
+    "meta": {
+      "title": "Coconut OS : envoyez le devis sur WhatsApp, soyez payé à temps",
+      "description": "Prospects, devis, contrats, projets et factures au même endroit, envoyés à vos clients en liens WhatsApp ouverts en un geste. Sans compte pour vos clients."
+    },
+    "aud": "Pour les agences, cabinets de conseil et équipes de services informatiques de 2 à 100 personnes",
+    "h1a": "Du premier contact au dernier paiement, dans",
+    "h1b": "un seul espace de travail",
+    "h1c": ".",
+    "lead": "Coconut OS réunit votre CRM, vos devis et contrats, vos projets, vos factures, votre support et votre portail client, autour d’une seule fiche par client. L’IA intégrée rédige relances, propositions et rappels de paiement, que votre équipe vérifie avant de les envoyer.",
+    "cta": "Rejoindre la bêta privée",
+    "demo": "Réserver une démo",
+    "note": "Bêta privée dès mars 2027 · Lancement public en mai 2027",
+    "sToday": "Aujourd’hui",
+    "sDash": "Tableau de bord",
+    "gSell": "Vendre",
+    "sLeads": "Prospects",
+    "sDeals": "Affaires",
+    "sQuotes": "Devis",
+    "sContracts": "Contrats",
+    "gDeliver": "Livrer",
+    "sProjects": "Projets",
+    "sFiles": "Fichiers",
+    "gMoney": "Finances",
+    "sInvoices": "Factures",
+    "gSupport": "Support",
+    "sTickets": "Tickets",
+    "sClients": "Clients",
+    "greet": "Bonjour, Ayesha",
+    "sub": "Lundi 14 décembre · 7 choses vous attendent aujourd’hui",
+    "briefT": "Votre point du jour · rédigé à 07:30",
+    "briefP": "Margalla Properties a signé cette nuit : leur projet est créé et la facture d’acompte est prête à vérifier. Crescent Clinics n’a pas réglé [[INV-0158]] depuis 7 jours. Deux prospects venus de votre site attendent depuis plus de 2 heures.",
+    "a1": "Valider une remise de 18% sur Q-0092 · Indus Foods",
+    "a1k": "Demandée par Bilal (Ventes) · au-delà de votre limite de 15%",
+    "decline": "Refuser",
+    "approve": "Valider",
+    "a2": "Relancer Crescent Clinics pour [[PKR 412,000]]",
+    "a2k": "INV-0158 · 7 jours de retard · relance rédigée",
+    "reviewDraft": "Voir le brouillon",
+    "a3": "Répondre au ticket T-0231 · « La page de connexion ne charge pas »",
+    "a3k": "Halcyon Retail · première réponse attendue dans [[1h 12m]]",
+    "sla": "SLA",
+    "a4": "Deux nouveaux prospects du site à attribuer",
+    "a4k": "Attribués par règle · notés par l’IA",
+    "open": "Ouvrir",
+    "a5": "Contresigner le contrat C-0036 · Margalla Properties",
+    "a5k": "Le client a signé dim. à 22:14 · la facture d’acompte en dépend",
+    "k1l": "Encaissé · décembre",
+    "k1d": "sur [[PKR 5.2M]] facturés",
+    "k2l": "Pipeline pondéré",
+    "k2d": "[[23]] affaires ouvertes · taux de réussite [[34%]]",
+    "k3l": "En retard",
+    "k3d": "[[4]] factures · la plus ancienne à [[31]] jours",
+    "k4l": "Projets",
+    "k4v": "[[9 dans les temps]]",
+    "k4d": "[[2]] à risque · [[1]] en dérive",
+    "sample": "Données d’exemple",
+    "lifeH": "Une fiche par client, du premier contact au renouvellement",
+    "lifeLead": "Chaque étape part de la précédente. Un prospect devient un devis, le devis signé devient un projet et les jalons terminés deviennent des factures. Rien n’est saisi deux fois.",
+    "stagesAria": "Étapes",
+    "stages": [
+      [
+        "Prospect",
+        "Un formulaire web, un e-mail, une publicité Meta ou un message WhatsApp devient un prospect, avec les informations déjà remplies pour que vous les vérifiiez.",
+        "La demande de Faisal lundi est devenue le prospect L-0418 en quelques secondes."
+      ],
+      [
+        "Devis",
+        "Chiffrez à partir de votre grille tarifaire, ajoutez des options, la taxe est calculée. Envoyez-le par lien et voyez chaque ouverture.",
+        "La version 2 a ajouté la migration de contenu à la demande de Faisal."
+      ],
+      [
+        "Contrat",
+        "Rédigé à partir du devis accepté avec votre propre modèle. Le client signe sur son téléphone avec un code.",
+        "Faisal a signé 8 minutes après avoir accepté. Ayesha contresigne depuis Aujourd’hui."
+      ],
+      [
+        "Projet",
+        "Les jalons et les tâches viennent du devis. Le client valide les maquettes dans son portail.",
+        "Sept des douze maquettes de pages sont déjà validées."
+      ],
+      [
+        "Facture et paiement",
+        "Les factures suivent l’échéancier, avec des rappels courtois qui s’arrêtent dès que le client paie.",
+        "L’acompte de 40% est arrivé le lendemain matin et s’est rapproché tout seul."
+      ],
+      [
+        "Support",
+        "Les demandes arrivent par le portail, l’e-mail ou WhatsApp, avec un délai de réponse cible qui respecte vos horaires de travail.",
+        "Une page en plus est devenue une demande de modification payante, pas du travail gratuit."
+      ]
+    ],
+    "aiH": "Une IA qui rédige, relance et résume, puis attend votre accord",
+    "aiLead": "Elle s’appuie sur vos propres données et ne voit que ce que la personne qui pose la question a le droit de voir. Messages, devis, contrats et paiements restent des brouillons jusqu’à ce qu’un membre de votre équipe les valide. Les données clients ne servent pas à entraîner des modèles d’IA.",
+    "ai1h": "Un point quotidien pour chacun",
+    "ai1p": "À 07:30, chaque personne reçoit sa propre liste : ce qui arrive à échéance, ce qui bloque et par quoi commencer.",
+    "ai1t": "Point pour Nadia · Finance",
+    "ai1w": "3 factures arrivent à échéance cette semaine ([[PKR 1.4M]]). Crescent Clinics a 7 jours de retard ; une relance est rédigée. Un virement de [[PKR 250,000]] reste à rapprocher.",
+    "ai2h": "Des premiers jets partout",
+    "ai2p": "Relances, textes de propositions, rappels de paiement et réponses aux tickets, dans votre ton et la langue de votre client.",
+    "ai2t": "Brouillon de réponse · vérifié avant envoi",
+    "ai2w": "Bonjour Dr Sana, petit rappel : la facture INV-0158 de [[PKR 412,000]] était due lundi dernier. Vous pouvez payer par carte ou par virement depuis ce lien.",
+    "send": "Envoyer",
+    "edit": "Modifier",
+    "shorter": "Plus court",
+    "ai3h": "Posez n’importe quelle question sur votre activité",
+    "ai3p": "Des questions simples, des réponses tirées de vos données, dans la limite de ce que vous pouvez voir.",
+    "ai3q": "Quels clients nous doivent de l’argent depuis plus de 30 jours ?",
+    "ai4h": "Démarrez avec vos anciens tableurs",
+    "ai4p": "Importez votre liste de clients, votre grille tarifaire et vos anciennes factures. L’IA associe les colonnes et construit votre espace de travail.",
+    "ai4s1": "412 lignes · 14 colonnes",
+    "ai4f2": "Clients et contacts",
+    "ai4s2": "[[398]] prêts · [[14]] à vérifier",
+    "pH": "Un portail où les clients valident, signent et paient",
+    "pLead": "Chaque client voit ses projets, validations, fichiers, devis, contrats, factures et tickets, à vos couleurs. Les accès clients sont toujours gratuits.",
+    "f1b": "Valider, signer et payer en un geste",
+    "f1s": "Des liens sécurisés arrivent par WhatsApp ou e-mail. Ni compte ni mot de passe.",
+    "f2b": "Seulement ce qu’ils doivent voir",
+    "f2s": "Notes internes, coûts, marges et autres clients n’atteignent jamais le portail.",
+    "f3b": "Un assistant pour vos clients",
+    "f3s": "Les clients demandent « où en est mon projet ? » et obtiennent une réponse tirée de leurs propres données.",
+    "pvia": "Ouvert depuis un lien WhatsApp ou e-mail · [[studio.coconutos.app/p/margalla]] · sans mot de passe",
+    "pSub": "Portail client · Margalla Properties",
+    "pc1l": "En attente de votre part",
+    "pc1v": "Valider la maquette d’accueil, version 3",
+    "pc1k": "Partagée par Ayesha · il y a 2 heures",
+    "approveV3": "Valider la version 3",
+    "askChanges": "Demander des changements",
+    "pc2l": "Projet",
+    "pc2v": "Refonte du site web",
+    "pc2k": "Jalon 2 sur 3 · design",
+    "pc3l": "Factures",
+    "pc3v": "[[Rien à payer]]",
+    "pc3k": "Dernier paiement [[PKR 858,400]] · ven.",
+    "pc4l": "Documents",
+    "pc4v": "Contrat C-0036",
+    "pc4k": "Signé par les deux parties",
+    "pc5l": "Support",
+    "pc5v": "1 demande ouverte",
+    "pc5k": "Réponse aujourd’hui à 10:02",
+    "rolesH": "Chaque rôle ne voit que ce dont il a besoin",
+    "rolesLead": "Choisissez un rôle et regardez le même écran changer. Chaque écran, recherche et réponse de l’IA suit les mêmes règles.",
+    "viewAs": "Voir en tant que",
+    "sees": "Voit",
+    "never": "Ne voit jamais",
+    "asks": "Demande à l’IA",
+    "roles": {
+      "owner": {
+        "t": "Propriétaire",
+        "can": [
+          "Trésorerie, bénéfice et pipeline",
+          "Tous les clients et projets",
+          "Validation des remises et remboursements"
+        ],
+        "cant": [
+          "Mots de passe ou numéros de carte des clients"
+        ],
+        "q": "« Quelle marge avons-nous faite sur Margalla ? »",
+        "a": "38% pour l’instant. Les coûts sont maîtrisés ; il reste 31 heures au budget."
+      },
+      "sales": {
+        "t": "Ventes",
+        "can": [
+          "Ses propres prospects et affaires",
+          "Les devis, avec remises jusqu’à 15%",
+          "L’avancement des projets de ses clients"
+        ],
+        "cant": [
+          "Les affaires de ses collègues",
+          "Coûts, marges et trésorerie"
+        ],
+        "q": "« Quelle est notre trésorerie ce mois-ci ? »",
+        "a": "Vous n’avez pas accès aux finances de l’entreprise. Je peux vous montrer vos propres affaires."
+      },
+      "pm": {
+        "t": "Chef de projet",
+        "can": [
+          "Projets, jalons et tâches",
+          "La charge et les heures de l’équipe",
+          "Ce que les clients attendent"
+        ],
+        "cant": [
+          "Coûts et marges",
+          "Trésorerie et factures"
+        ],
+        "q": "« Qui peut prendre 10 heures de plus cette semaine ? »",
+        "a": "Usman a 12 heures libres. Hira est complète jusqu’à jeudi."
+      },
+      "finance": {
+        "t": "Finance",
+        "can": [
+          "Factures, paiements et relances",
+          "Dépenses et qui doit quoi",
+          "Encaissements et retards"
+        ],
+        "cant": [
+          "Pipeline et notes privées sur les affaires"
+        ],
+        "q": "« Qui nous doit de l’argent depuis plus de 30 jours ? »",
+        "a": "Crescent Clinics, PKR 412,000, 37 jours. Une relance est rédigée pour vous."
+      },
+      "team": {
+        "t": "Membre de l’équipe",
+        "can": [
+          "Ses tâches du jour",
+          "Les fichiers sur lesquels il travaille",
+          "Ses propres temps saisis"
+        ],
+        "cant": [
+          "Tout montant, quel qu’il soit",
+          "Prospects, affaires et autres clients"
+        ],
+        "q": "« Combien vaut le projet Margalla ? »",
+        "a": "Je ne peux pas communiquer de montants à votre rôle. Votre prochaine tâche sur ce projet est due à 15:00."
+      },
+      "client": {
+        "t": "Client",
+        "can": [
+          "Ses propres projets et fichiers",
+          "Ses devis, contrats et factures",
+          "Ses demandes de support"
+        ],
+        "cant": [
+          "Notes internes, coûts et marges",
+          "Tous les autres clients"
+        ],
+        "q": "« Où en est mon projet ? »",
+        "a": "Jalon 2 sur 3. Sept maquettes sur douze sont validées ; trois attendent votre accord."
+      }
+    },
+    "hidden": {
+      "owner": "Masqué pour les propriétaires",
+      "sales": "Masqué pour les ventes",
+      "pm": "Masqué pour les chefs de projet",
+      "finance": "Masqué pour la finance",
+      "team": "Masqué pour les membres de l’équipe",
+      "client": "Masqué pour les clients"
+    },
+    "tiles": [
+      {
+        "l": "Encaissé · décembre",
+        "all": [
+          "PKR 3.84M",
+          "sur PKR 5.2M facturés"
+        ]
+      },
+      {
+        "l": "Pipeline",
+        "all": [
+          "PKR 11.6M",
+          "23 affaires ouvertes · taux de réussite 34%"
+        ],
+        "by": {
+          "sales": [
+            "PKR 4.2M",
+            "Vos 9 affaires ouvertes"
+          ]
+        }
+      },
+      {
+        "l": "Marge · site Margalla",
+        "all": [
+          "38%",
+          "Budget PKR 2.1M · coût PKR 1.3M"
+        ]
+      },
+      {
+        "l": "Site Margalla",
+        "all": [
+          "Jalon 2 sur 3",
+          "7 maquettes sur 12 validées"
+        ],
+        "by": {
+          "client": [
+            "Jalon 2 sur 3",
+            "3 maquettes attendent votre accord"
+          ],
+          "finance": [
+            "Jalon 2 sur 3",
+            "Prochaine facture à la fin du jalon 2"
+          ]
+        }
+      },
+      {
+        "l": "Vous attend aujourd’hui",
+        "all": [
+          "3 validations",
+          "Remise, dépense, remboursement"
+        ],
+        "by": {
+          "sales": [
+            "4 relances",
+            "2 devis ouverts hier"
+          ],
+          "pm": [
+            "6 tâches",
+            "2 en retard sur Halcyon"
+          ],
+          "finance": [
+            "2 paiements",
+            "Virements à rapprocher"
+          ],
+          "team": [
+            "5 tâches",
+            "2 à rendre avant 12:00"
+          ],
+          "client": [
+            "1 validation",
+            "Maquette d’accueil, version 3"
+          ]
+        }
+      },
+      {
+        "l": "Factures en retard",
+        "all": [
+          "PKR 1.12M",
+          "4 factures · la plus ancienne à 37 jours"
+        ],
+        "by": {
+          "client": [
+            "Rien à payer",
+            "Dernier paiement PKR 858,400 vendredi"
+          ]
+        }
+      }
+    ],
+    "yourInvoices": "Vos factures",
+    "locH": "Devises, taxes et moyens de paiement locaux",
+    "locLead": "Choisissez un pays. La même facture change de devise, de taxe, d’identifiant fiscal, de moyens de paiement et de langue de relance.",
+    "ctryAria": "Pays du client",
+    "dCur": "Devise",
+    "dTax": "Taxe",
+    "dPrinted": "Mentionné sur la facture",
+    "dPay": "Les clients paient par",
+    "dRem": "Relances de l’IA en",
+    "invAria": "Aperçu de la facture",
+    "invNo": "[[INV-0161 · échéance 18 déc.]]",
+    "billTo": "Facturer à",
+    "total": "Total",
+    "payBy": "Payer par",
+    "draftT": "Relance de paiement rédigée en {lang} · attend votre accord",
+    "ctry": {
+      "PK": {
+        "name": "Pakistan",
+        "cur": "PKR, roupie pakistanaise",
+        "taxShort": "Taxe sur les ventes de services 16%",
+        "idLabel": "NTN et STRN",
+        "doc": "Facture avec taxe sur les ventes",
+        "from": "Islamabad",
+        "city": "Islamabad",
+        "lines": [
+          "Création du site, jalon 2",
+          "Migration de contenu"
+        ],
+        "taxName": "Taxe sur les ventes 16%",
+        "pay": [
+          "Raast",
+          "Virement bancaire",
+          "Carte"
+        ],
+        "payShort": "Raast, virement ou carte",
+        "langName": "ourdou"
+      },
+      "AE": {
+        "name": "Émirats",
+        "cur": "AED, dirham des Émirats",
+        "taxShort": "TVA 5%",
+        "idLabel": "TRN",
+        "doc": "Facture fiscale",
+        "from": "Islamabad · assujettie à la TVA aux Émirats",
+        "city": "Dubaï",
+        "lines": [
+          "Création du site, jalon 2",
+          "Migration de contenu"
+        ],
+        "taxName": "TVA 5%",
+        "pay": [
+          "Carte",
+          "Virement bancaire"
+        ],
+        "payShort": "Carte ou virement",
+        "langName": "arabe"
+      },
+      "SA": {
+        "name": "Arabie saoudite",
+        "cur": "SAR, riyal saoudien",
+        "taxShort": "TVA 15%",
+        "idLabel": "Numéro de TVA",
+        "doc": "Facture fiscale",
+        "from": "Islamabad · assujettie à la TVA en Arabie saoudite",
+        "city": "Riyad",
+        "lines": [
+          "Création du site, jalon 2",
+          "Migration de contenu"
+        ],
+        "taxName": "TVA 15%",
+        "pay": [
+          "Carte",
+          "Virement bancaire"
+        ],
+        "payShort": "Carte ou virement",
+        "langName": "arabe"
+      },
+      "US": {
+        "name": "États-Unis",
+        "cur": "USD, dollar américain",
+        "taxShort": "Selon l’État ; aucune sur cette facture",
+        "idLabel": "Identifiant fiscal",
+        "doc": "Facture",
+        "from": "Islamabad",
+        "city": "Austin, Texas",
+        "lines": [
+          "Création du site, jalon 2",
+          "Migration de contenu"
+        ],
+        "taxName": "Taxe sur les ventes · non applicable à ce service",
+        "pay": [
+          "Carte",
+          "Virement ACH"
+        ],
+        "payShort": "Carte ou virement ACH",
+        "langName": "anglais"
+      }
+    },
+    "priceH": "Tarif par membre de l’équipe. Les accès clients sont gratuits.",
+    "priceLead": "Les prix sont testés pendant la bêta privée et seront confirmés avant le lancement.",
+    "billAria": "Facturation",
+    "monthly": "Mensuel",
+    "yearly": "Annuel · 2 mois offerts",
+    "topTag": "Le choix de la plupart",
+    "per": "/ personne / mois",
+    "forever": "pour toujours",
+    "noCard": "Sans carte bancaire",
+    "billedYear": "Facturé {x} par an et par personne",
+    "billedMonth": "Facturé chaque mois",
+    "planD": [
+      "Pour l’essayer avec vos premiers clients.",
+      "Pour les petites équipes qui s’organisent.",
+      "Pour les équipes qui veulent tout faire tourner.",
+      "Pour les grandes équipes qui veulent plus de contrôle."
+    ],
+    "planF": [
+      [
+        "2 personnes, 10 clients actifs",
+        "Devis, factures et portail client",
+        "Brouillons IA de base"
+      ],
+      [
+        "Tous les modules de base",
+        "Liens par e-mail et WhatsApp",
+        "Rappels de paiement",
+        "Portail client à vos couleurs"
+      ],
+      [
+        "Tout Starter",
+        "Automatisations et liens de paiement",
+        "Pipelines et champs personnalisés",
+        "Plus d’IA et accès à l’API"
+      ],
+      [
+        "Tout Pro",
+        "Rôles et équipes personnalisés",
+        "Rapports avancés",
+        "Support prioritaire"
+      ]
+    ],
+    "calcY": "5 personnes sur Pro : $1,750 par an, environ $146 par mois. Vos clients se connectent gratuitement.",
+    "calcM": "5 personnes sur Pro : $175 par mois. Vos clients se connectent gratuitement.",
+    "fullLink": "Voir tous les tarifs, les prix en PKR et toutes les fonctionnalités",
+    "closing": "Apportez votre liste de clients. Nous préparons le reste avec vous.",
+    "stage": {
+      "crumbs": {
+        "lead": [
+          "Prospects",
+          "L-0418 Faisal Qureshi"
+        ],
+        "quote": [
+          "Affaires",
+          "Margalla Properties",
+          "Q-0087"
+        ],
+        "contract": [
+          "Affaires",
+          "Margalla Properties",
+          "C-0036"
+        ],
+        "project": [
+          "Projets",
+          "P-0058 Site de Margalla Properties"
+        ],
+        "invoice": [
+          "Factures",
+          "INV-0161"
+        ],
+        "support": [
+          "Tickets",
+          "T-0318"
+        ]
+      },
+      "lead": {
+        "role": "Directeur · Margalla Properties",
+        "msg": "Bonjour. Pouvez-vous refaire le site de notre agence immobilière ? Environ 140 annonces.",
+        "meta": "WhatsApp · lun. 10:12",
+        "became": "Devenu le prospect L-0418 automatiquement · première réponse en 8 min",
+        "filled": "Rempli à partir du message · vérifiez et modifiez",
+        "fields": [
+          [
+            "Besoin",
+            "Refonte du site"
+          ],
+          [
+            "Taille",
+            "Environ 140 annonces"
+          ],
+          [
+            "Budget",
+            "Pas encore précisé"
+          ],
+          [
+            "Responsable",
+            "Ayesha Khan"
+          ]
+        ],
+        "convert": "Convertir en affaire"
+      },
+      "quote": {
+        "title": "Refonte du site · version 2",
+        "sub": "Q-0087 · Margalla Properties · valable jusqu’au 15 déc.",
+        "viewed": "Ouvert 3 fois",
+        "lines": [
+          "Recherche UX et arborescence",
+          "Design UI, 12 modèles de page",
+          "Développement Next.js et éditeur",
+          "Mise en place de la recherche",
+          "Migration de contenu · ajoutée en v2"
+        ],
+        "tax": "Taxe sur les ventes 16%",
+        "total": "Total",
+        "terms": "Acompte de 40% à l’acceptation · 30% après le design · 30% au lancement",
+        "send": "Envoyer sur WhatsApp"
+      },
+      "contract": {
+        "title": "C-0036 · Contrat de refonte du site",
+        "sub": "Rédigé à partir de Q-0087 v2 · votre modèle, déjà rempli",
+        "signers": [
+          {
+            "who": "Faisal Qureshi, Margalla Properties",
+            "how": "A signé sur son téléphone avec un code reçu sur WhatsApp · jeu. 10:52",
+            "state": "Signé"
+          },
+          {
+            "who": "Ayesha Khan, Coconut Studio",
+            "how": "Contresignez depuis Aujourd’hui ou l’alerte WhatsApp",
+            "state": "À vous"
+          }
+        ],
+        "after": "Quand les deux ont signé, le projet P-0058 est créé et la facture d’acompte INV-0161 part."
+      },
+      "project": {
+        "title": "P-0058 · Site de Margalla Properties",
+        "sub": "Sara Javed (cheffe de projet) · Hamza Ali · lancement le 12 févr. 2027",
+        "status": "Dans les temps",
+        "milestones": [
+          [
+            "Cadrage et arborescence",
+            "Terminé · validé par Faisal"
+          ],
+          [
+            "Design, 12 modèles",
+            "7 sur 12 validés"
+          ],
+          [
+            "Développement et migration de contenu",
+            "Début le 4 janv."
+          ],
+          [
+            "Lancement",
+            "12 févr. 2027"
+          ]
+        ]
+      },
+      "invoice": {
+        "title": "INV-0161 · Acompte de 40%",
+        "sub": "Margalla Properties · facture avec taxe sur les ventes",
+        "paid": "Payée",
+        "of": "40% de [[PKR 1,850,000]]",
+        "tax": "Taxe sur les ventes 16%",
+        "total": "Total",
+        "paidBy": "Payée par virement · ven. 09:20",
+        "matched": "Reçu rapproché de cette facture ; Nadia a confirmé à 09:31.",
+        "reminders": "Relances",
+        "steps": [
+          "−3 jours",
+          "Échéance",
+          "+3 jours",
+          "+7 jours",
+          "+14 jours"
+        ],
+        "cancelled": "Annulée",
+        "stopped": "Arrêtées dès le paiement."
+      },
+      "support": {
+        "title": "T-0318 · Peut-on ajouter une page en ourdou ?",
+        "sub": "De Faisal dans le portail client · lié à P-0058",
+        "replied": "Réponse en 1 h 12 min",
+        "target": "Première réponse sous 4 heures ouvrées",
+        "hours": "Seules vos heures de travail comptent",
+        "who": "Sara Javed :",
+        "reply": "Oui. C’est un changement du périmètre convenu, je vous ai donc envoyé la demande de modification CR-014 de [[PKR 95,000]] à valider dans votre portail."
+      }
+    },
+    "faq": {
+      "title": "Questions sur Coconut OS",
+      "items": [
+        {
+          "q": "Qu’est-ce que Coconut OS ?",
+          "a": "Coconut OS est un logiciel de gestion client pour les agences, studios et cabinets de conseil de 2 à 100 personnes. Il réunit prospects, devis, contrats, projets et factures au même endroit, et les envoie aux clients sous forme de liens WhatsApp qu’ils ouvrent sans compte."
+        },
+        {
+          "q": "À qui s’adresse Coconut OS ?",
+          "a": "Aux agences, studios et cabinets de conseil de 2 à 100 personnes qui envoient des devis et des factures presque chaque semaine, et dont les clients leur écrivent sur WhatsApp."
+        },
+        {
+          "q": "Mes clients ont-ils besoin d’un compte ou d’une application ?",
+          "a": "Non. Vos clients ouvrent un lien depuis WhatsApp ou un e-mail et se connectent avec un code à six chiffres. Le portail client est gratuit pour tous vos clients, quelle que soit la formule."
+        },
+        {
+          "q": "Coconut OS utilise-t-il mon propre numéro WhatsApp ?",
+          "a": "Oui. Coconut OS utilise la plateforme officielle WhatsApp Business de Meta. Vous pouvez transférer votre numéro professionnel actuel ou commencer avec un nouveau."
+        },
+        {
+          "q": "Puis-je toujours envoyer devis et factures par e-mail ?",
+          "a": "Oui. Chaque client peut choisir WhatsApp, l’e-mail ou les deux. Les liens fonctionnent de la même façon."
+        },
+        {
+          "q": "Combien coûte Coconut OS ?",
+          "a": "Il existe une formule gratuite. Les formules payantes coûtent $18, $35 et $60 par personne de votre équipe et par mois, et vos clients ne paient jamais. Vous pouvez essayer Pro gratuitement pendant 14 jours, sans carte bancaire."
+        },
+        {
+          "q": "Quand pourrai-je commencer à utiliser Coconut OS ?",
+          "a": "La bêta privée se déroule du 22 mars au 30 avril 2027, et le lancement public a lieu le 24 mai 2027. Vous pouvez dès maintenant candidater pour devenir partenaire de conception."
+        }
+      ]
+    }
+  }
+}

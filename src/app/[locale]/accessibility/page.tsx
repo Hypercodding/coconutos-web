@@ -3,74 +3,251 @@ import { initPage, metadataFor, type LocaleParams } from '@/lib/page';
 import { Breadcrumbs } from '@/lib/breadcrumbs';
 import { links } from '@/lib/site';
 import { PageShell } from '@/components/layout/PageShell';
-import { PageHero } from '@/components/sections/PageHero';
-import { SectionHeader, Split } from '@/components/sections/SectionHeader';
-import { FeatureGrid, type Feature } from '@/components/sections/FeatureGrid';
-import { Heading } from '@/components/ui/Heading';
-import { Reveal } from '@/components/ui/Reveal';
-import { Section } from '@/components/ui/Section';
 import { SmartLink } from '@/components/ui/SmartLink';
+import '@/components/v2/a11y/a11y.css';
 
-export const generateMetadata = metadataFor('a11y', 'A11y');
+export const generateMetadata = metadataFor('a11y', 'A11yV2');
 
-type Reach = { t: string; v: string; href: string };
-const resolve = (href: string) =>
-  href === 'whatsapp' ? links.whatsapp : href === 'contact' ? '/contact' : href;
+/** The accessibility contact address the site has always published. */
+const A11Y_EMAIL = 'accessibility@coconutos.app';
+
+const pad = (i: number) => `0${i + 1}`;
+
+/**
+ * The phone layout sets the table to display:block, which drops implicit table semantics in some
+ * browsers, so every part carries its role explicitly. jsx-a11y wrongly treats <td> as interactive
+ * (it maps to gridcell), hence the spread.
+ */
+const cell = { role: 'cell' } as const;
+
+type Pair = [string, string];
+/** Issue, detail, where, status, status kind ("test" | "plan"), planned fix. */
+type Row = [string, string, string, string, string, string];
 
 export default async function AccessibilityPage({ params }: LocaleParams) {
   const { locale, cl } = await initPage(params, 'a11y');
-  const t = await getTranslations({ locale: cl, namespace: 'A11y' });
-  const reach = t.raw('tell.reach') as Reach[];
+  const t = await getTranslations({ locale: cl, namespace: 'A11yV2' });
+  const foot = await getTranslations({ locale: cl, namespace: 'Footer' });
+  const cols = t.raw('cols') as string[];
+  const rows = t.raw('rows') as Row[];
+  const toc = [
+    ['ax-std', t('stdH')],
+    ['ax-check', t('chkH')],
+    ['ax-issues', t('issH')],
+    ['ax-report', t('repH')],
+  ] as const;
+
   return (
     <PageShell
       locale={locale}
       contentLang={cl}
-      closing={{ title: t('closing'), lead: t('closingLead') }}
+      closing={{ title: t('closing'), lead: foot('lead'), founders: true }}
     >
       <Breadcrumbs locale={locale} trail={[{ name: t('meta.title'), path: '/accessibility' }]} />
-      <PageHero eyebrow={t('eyebrow')} title={t('h1')} lead={t('lead')} />
-      <Section labelledBy="a-std">
-        <Split>
-          <SectionHeader id="a-std" title={t('std.h2')} />
-          <FeatureGrid items={t.raw('std.items') as Feature[]} cols={2} />
-        </Split>
-      </Section>
-      <Section tone="sand" labelledBy="a-how" inner="flex flex-col gap-8 lg:gap-14">
-        <SectionHeader id="a-how" title={t('how.h2')} />
-        <FeatureGrid items={t.raw('how.items') as Feature[]} cols={3} />
-      </Section>
-      <Section labelledBy="a-limits">
-        <Split>
-          <SectionHeader id="a-limits" title={t('gaps.h2')} lead={t('gaps.lead')} />
-          <FeatureGrid items={t.raw('gaps.items') as Feature[]} cols={2} />
-        </Split>
-      </Section>
-      <Section space="top-none" labelledBy="a-tell">
-        <Reveal className="grid grid-cols-1 gap-8 rounded-[20px] bg-ink p-6 text-white md:p-10 lg:grid-cols-2 lg:gap-14 lg:p-12">
-          <div data-dark="" className="contents">
-            <div className="flex flex-col gap-3">
-              <Heading id="a-tell">{t('tell.h2')}</Heading>
-              <p className="t-body m-0 text-lead text-on-dark">{t('tell.body')}</p>
+      <div className="v2">
+        <section className="hero ax-hero" aria-labelledby="ax-h1">
+          <div className="wrap ax-hg">
+            <div>
+              <span className="eyebrow ax-eb">{t('eyebrow')}</span>
+              <h1 id="ax-h1">
+                {t('h1a')} <span className="hl">{t('h1b')}</span>
+                {t('h1c')}
+              </h1>
+              <p className="lead-p">{t('lead')}</p>
             </div>
-            <dl className="m-0 flex flex-col border-t border-ink-2">
-              {reach.map((r) => (
-                <div
-                  key={r.t}
-                  className="flex flex-wrap justify-between gap-x-4 gap-y-1 border-b border-ink-2 py-3.5"
-                >
-                  <dt className="text-on-dark">{r.t}</dt>
-                  <dd className="m-0">
-                    <SmartLink href={resolve(r.href)} className="font-semibold text-lime">
-                      {r.v}
-                    </SmartLink>
-                  </dd>
-                </div>
-              ))}
-            </dl>
+            <aside className="ax-glance" aria-labelledby="ax-gl-h">
+              <h2 id="ax-gl-h" className="ax-glh">
+                {t('glance')}
+              </h2>
+              <dl>
+                {(t.raw('gl') as Pair[]).map(([k, v]) => (
+                  <div key={k}>
+                    <dt>{k}</dt>
+                    <dd>{v}</dd>
+                  </div>
+                ))}
+              </dl>
+            </aside>
           </div>
-        </Reveal>
-        <p className="m-0 mt-5 font-mono text-[13px] text-muted">{t('written')}</p>
-      </Section>
+        </section>
+
+        <div className="ax-body">
+          <div className="wrap ax-cols">
+            <nav className="ax-toc" aria-labelledby="ax-toc-h">
+              <h2 id="ax-toc-h" className="ax-toch">
+                {t('tocH')}
+              </h2>
+              <ol>
+                {toc.map(([id, label], i) => (
+                  <li key={id}>
+                    <a href={`#${id}`}>
+                      <span className="num" aria-hidden="true">
+                        {pad(i)}
+                      </span>
+                      <span>{label}</span>
+                    </a>
+                  </li>
+                ))}
+              </ol>
+            </nav>
+
+            <div className="ax-art">
+              <section className="ax-sec" id="ax-std" aria-labelledby="ax-std-h">
+                <h2 id="ax-std-h">
+                  <span className="ax-sn num" aria-hidden="true">
+                    01
+                  </span>
+                  <span>{t('stdH')}</span>
+                </h2>
+                <p>{t('stdP')}</p>
+                <dl className="ax-std">
+                  {(t.raw('std') as Pair[]).map(([a, b]) => (
+                    <div key={a}>
+                      <dt>{a}</dt>
+                      <dd>{b}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </section>
+
+              <section className="ax-sec" id="ax-check" aria-labelledby="ax-check-h">
+                <h2 id="ax-check-h">
+                  <span className="ax-sn num" aria-hidden="true">
+                    02
+                  </span>
+                  <span>{t('chkH')}</span>
+                </h2>
+                <p>{t('chkP')}</p>
+                <ol className="ax-steps">
+                  {(t.raw('chk') as Pair[]).map(([a, b], i) => (
+                    <li key={a}>
+                      <span className="ax-badge num" aria-hidden="true">
+                        {pad(i)}
+                      </span>
+                      <div>
+                        <strong>{a}</strong>
+                        <span className="ax-d">{b}</span>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+                <h3>{t('expH')}</h3>
+                <ul className="ax-exp">
+                  {(t.raw('exp') as string[]).map((x) => (
+                    <li key={x}>
+                      <svg className="ico" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M5 12.5l4.2 4.2L19 7" />
+                      </svg>
+                      <span>{x}</span>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+
+              <section className="ax-sec" id="ax-issues" aria-labelledby="ax-issues-h">
+                <h2 id="ax-issues-h">
+                  <span className="ax-sn num" aria-hidden="true">
+                    03
+                  </span>
+                  <span>{t('issH')}</span>
+                </h2>
+                <p>{t('issP')}</p>
+                <div className="ax-tw">
+                  <table className="ax-tbl" role="table">
+                    <caption>{t('cap')}</caption>
+                    <thead role="rowgroup">
+                      <tr role="row">
+                        {cols.map((c) => (
+                          <th key={c} scope="col" role="columnheader">
+                            {c}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody role="rowgroup">
+                      {rows.map(([title, d, where, status, k, fix]) => (
+                        <tr key={title} role="row">
+                          <th scope="row" role="rowheader">
+                            <strong>{title}</strong>
+                            <span className="ax-td">{d}</span>
+                          </th>
+                          <td {...cell} data-l={cols[1]}>
+                            {where}
+                          </td>
+                          <td {...cell} data-l={cols[2]}>
+                            <span className="ax-st" data-k={k}>
+                              {status}
+                            </span>
+                          </td>
+                          <td {...cell} data-l={cols[3]}>
+                            {fix}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                <div className="ax-note">
+                  <svg className="ico" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M14 3H6v18h12V7z" />
+                    <path d="M14 3v4h4M9 13h6M9 17h4" />
+                  </svg>
+                  <div>
+                    <b>{t('pdfT')}</b>
+                    <span>{t('pdfD')}</span>
+                  </div>
+                </div>
+              </section>
+
+              <section className="ax-sec ax-rep" id="ax-report" aria-labelledby="ax-report-h">
+                <div className="ax-box">
+                  <div>
+                    <h2 id="ax-report-h">{t('repH')}</h2>
+                    <p>{t('repP')}</p>
+                    <a className="btn dark" href={`mailto:${A11Y_EMAIL}`}>
+                      <svg className="ico" viewBox="0 0 24 24" aria-hidden="true">
+                        <rect x="3" y="5" width="18" height="14" rx="2" />
+                        <path d="M3.5 6.5l8.5 6.5 8.5-6.5" />
+                      </svg>
+                      {t('emailBtn')}
+                    </a>
+                    <p>{t('fmtP')}</p>
+                  </div>
+                  <div>
+                    <dl className="ax-reach">
+                      <div>
+                        <dt>{t('rEmail')}</dt>
+                        <dd>
+                          <a href={`mailto:${A11Y_EMAIL}`} dir="ltr">
+                            {A11Y_EMAIL}
+                          </a>
+                        </dd>
+                      </div>
+                      <div>
+                        <dt>{t('rWa')}</dt>
+                        <dd>
+                          <SmartLink href={links.whatsapp}>{t('vWa')}</SmartLink>
+                        </dd>
+                      </div>
+                      <div>
+                        <dt>{t('rPost')}</dt>
+                        <dd>{t('vPost')}</dd>
+                      </div>
+                    </dl>
+                    <h3>{t('helpH')}</h3>
+                    <ul>
+                      {(t.raw('help') as string[]).map((h) => (
+                        <li key={h}>{h}</li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
+                <p className="ax-meta">{t('written')}</p>
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
     </PageShell>
   );
 }

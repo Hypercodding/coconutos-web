@@ -1,0 +1,106 @@
+/* Accessibility statement (v2), copied from the approved design. All rules scoped .v2 .ax- */
+.v2:lang(ar) .ax-eb,.v2:lang(ur) .ax-eb{font-family:inherit;letter-spacing:0;text-transform:none}
+.v2 .hero.ax-hero{padding:72px 0 64px;border-bottom:1px solid var(--bds);overflow:visible}
+.v2 .ax-hg{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:72px;align-items:end}
+.v2 .hero.ax-hero h1{font-size:56px;line-height:1.06;max-width:780px;margin-top:16px}
+.v2:lang(ur) .hero.ax-hero h1{font-size:46px;line-height:1.7}
+.v2 .hero.ax-hero .lead-p{margin-top:22px;max-width:62ch;font-size:19px;line-height:1.6;color:var(--ink2)}
+.v2:lang(ur) .hero.ax-hero .lead-p{line-height:2}
+.v2 .ax-glance{border:1px solid var(--bd);border-radius:var(--r3);background:var(--surf);padding:22px 24px}
+.v2 .ax-glh{font-size:15px;letter-spacing:0;font-weight:600}
+.v2 .ax-glance dl{margin:10px 0 0}
+.v2 .ax-glance dl div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-top:1px solid var(--bds);font-size:15px;line-height:1.5}
+.v2 .ax-glance dt{color:var(--sec)}
+.v2 .ax-glance dd{margin:0;font-weight:600;text-align:end}
+.v2 .ax-body{padding:72px 0 104px}
+.v2 .ax-cols{display:grid;grid-template-columns:232px minmax(0,1fr);gap:80px;align-items:start}
+.v2 .ax-toc{position:sticky;top:104px}
+.v2 .ax-toch{font-size:14px;font-weight:600;letter-spacing:0;color:var(--sec)}
+.v2 .ax-toc ol{list-style:none;margin:12px 0 0;padding:0;border-inline-start:2px solid var(--bds)}
+.v2 .ax-toc a{display:flex;gap:10px;align-items:baseline;min-height:44px;padding:10px 14px;margin-inline-start:-2px;border-inline-start:2px solid transparent;font-size:15px;line-height:1.5;color:var(--ink2)}
+.v2 .ax-toc a:hover{color:var(--ink);border-inline-start-color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.v2 .ax-toc .num{font-size:12px;color:var(--mut)}
+.v2 .ax-art{min-width:0}
+.v2 .ax-sec{padding:0 0 56px;margin:0 0 56px;border-bottom:1px solid var(--bds);scroll-margin-top:104px}
+.v2 .ax-sec h2{font-size:34px;line-height:1.15;letter-spacing:-.03em;display:flex;gap:14px;align-items:baseline}
+.v2:lang(ur) .ax-sec h2{line-height:1.75}
+.v2 .ax-sn{font-size:14px;font-weight:500;color:var(--mut)}
+.v2 .ax-art p{max-width:68ch;font-size:17px;line-height:1.65;color:var(--ink2);margin:16px 0 0}
+.v2:lang(ur) .ax-art p,.v2:lang(ur) .ax-art li,.v2:lang(ur) .ax-art dd{line-height:2.05}
+.v2 .ax-std{margin:28px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--bds);border-radius:var(--r3);overflow:hidden;background:var(--surf)}
+.v2 .ax-std div{padding:22px 24px;border-top:1px solid var(--bds);border-inline-start:1px solid var(--bds)}
+.v2 .ax-std div:nth-child(-n+2){border-top:0}
+.v2 .ax-std div:nth-child(odd){border-inline-start:0}
+.v2 .ax-std dt{font-weight:600;font-size:17px}
+.v2 .ax-std dd{margin:6px 0 0;font-size:15px;line-height:1.6;color:var(--sec)}
+.v2 .ax-steps{list-style:none;margin:28px 0 0;padding:0;border-top:1px solid var(--bds)}
+.v2 .ax-steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:16px;padding:20px 0;border-bottom:1px solid var(--bds)}
+.v2 .ax-badge{width:36px;height:36px;border-radius:10px;background:var(--lime);color:var(--ink);display:grid;place-items:center;font-size:13px;font-weight:600}
+.v2 .ax-steps strong{display:block;font-size:17px;font-weight:600}
+.v2 .ax-d{display:block;margin-top:4px;font-size:16px;line-height:1.6;color:var(--ink2);max-width:64ch}
+.v2 .ax-art h3{font-size:20px;letter-spacing:-.02em;margin-top:40px}
+.v2 .ax-exp{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:12px;max-width:70ch}
+.v2 .ax-exp li{display:flex;gap:12px;font-size:16px;line-height:1.6;color:var(--ink2)}
+.v2 .ax-exp .ico{margin-top:4px;color:var(--ink)}
+.v2 .ax-tw{margin-top:28px;border:1px solid var(--bd);border-radius:var(--r3);background:var(--surf);overflow:hidden}
+.v2 .ax-tbl{width:100%;border-collapse:collapse;font-size:15px;line-height:1.55}
+.v2 .ax-tbl caption{caption-side:top;text-align:start;padding:14px 20px;font-size:14px;color:var(--sec);background:var(--page);border-bottom:1px solid var(--bds)}
+.v2 .ax-tbl thead th{padding:12px 20px;text-align:start;font-size:13px;font-weight:600;color:var(--sec);border-bottom:1px solid var(--ink);white-space:nowrap}
+.v2 .ax-tbl tbody th,.v2 .ax-tbl td{padding:18px 20px;text-align:start;vertical-align:top;border-bottom:1px solid var(--bds);font-weight:400}
+.v2 .ax-tbl tbody tr:last-child>*{border-bottom:0}
+.v2 .ax-tbl tbody th{width:50%}
+.v2 .ax-tbl tbody th strong{display:block;font-weight:600;font-size:16px}
+.v2 .ax-td{display:block;margin-top:6px;color:var(--sec)}
+.v2 .ax-st{display:inline-block;padding:2px 10px;border-radius:999px;font-size:13px;font-weight:600;line-height:1.6;white-space:nowrap;background:var(--sub);color:var(--ink2);border:1px solid var(--bd)}
+.v2:lang(ur) .ax-st{line-height:2.1;padding:0 10px}
+.v2 .ax-st[data-k="test"]{background:var(--warns);color:var(--warn);border-color:#E7CFA6}
+.v2 .ax-note{margin-top:20px;display:flex;gap:14px;align-items:flex-start;padding:18px 20px;border-radius:var(--r3);background:var(--limes);border:1px solid var(--limeb)}
+.v2 .ax-note .ico{margin-top:3px}
+.v2 .ax-note b{display:block;font-weight:600}
+.v2 .ax-note span{display:block;font-size:15px;line-height:1.6;color:var(--ink2);margin-top:2px}
+.v2 .ax-rep{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.v2 .ax-box{border:2px solid var(--ink);border-radius:20px;background:var(--surf);padding:36px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px}
+.v2 .ax-box h2{display:block}
+.v2 .ax-box .btn{margin-top:24px;height:48px;padding:0 20px;font-size:16px}
+.v2:lang(ur) .ax-box .btn{height:auto;min-height:48px;padding:8px 20px;line-height:1.6}
+.v2 .ax-reach{margin:0;border-top:1px solid var(--bds)}
+.v2 .ax-reach div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;padding:14px 0;border-bottom:1px solid var(--bds);font-size:15px}
+.v2 .ax-reach dt{color:var(--sec)}
+.v2 .ax-reach dd{margin:0;font-weight:600}
+.v2 .ax-reach a{text-decoration:underline;text-underline-offset:3px}
+.v2 .ax-box h3{font-size:16px;letter-spacing:0;margin-top:24px}
+.v2 .ax-box ul{margin:10px 0 0;padding-inline-start:20px;font-size:15px;line-height:1.6;color:var(--ink2)}
+.v2 .ax-box ul li{margin-top:4px}
+.v2 .ax-art p.ax-meta{margin-top:28px;font-size:14px;color:var(--mut)}
+/* port: the site resets list-style on ul; the design shows bullets here */
+.v2 .ax-box ul{list-style:disc}
+@media (max-width:900px){
+  .v2 .hero.ax-hero{padding:40px 0}
+  .v2 .ax-hg,.v2 .ax-cols,.v2 .ax-box{grid-template-columns:minmax(0,1fr)}
+  .v2 .ax-hg{gap:32px}
+  .v2 .hero.ax-hero h1{font-size:38px}
+  .v2:lang(ur) .hero.ax-hero h1{font-size:31px}
+  .v2 .hero.ax-hero .lead-p{font-size:17px}
+  .v2 .ax-body{padding:40px 0 72px}
+  .v2 .ax-cols{gap:40px}
+  .v2 .ax-toc{position:static;border:1px solid var(--bds);border-radius:var(--r3);background:var(--surf);padding:16px 18px 6px}
+  .v2 .ax-toc ol{border:0;margin-top:6px}
+  .v2 .ax-toc a{margin:0;padding:10px 0;border:0;border-top:1px solid var(--bds)}
+  .v2 .ax-sec{padding-bottom:40px;margin-bottom:40px}
+  .v2 .ax-sec h2{font-size:27px}
+  .v2 .ax-art p{font-size:16px}
+  .v2 .ax-std{grid-template-columns:minmax(0,1fr)}
+  .v2 .ax-std div:nth-child(n){border-inline-start:0;border-top:1px solid var(--bds)}
+  .v2 .ax-std div:first-child{border-top:0}
+  .v2 .ax-tw{border:0;background:transparent;overflow:visible}
+  .v2 .ax-tbl caption{display:block;padding:0 0 12px;background:transparent;border:0}
+  .v2 .ax-tbl thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .v2 .ax-tbl,.v2 .ax-tbl tbody,.v2 .ax-tbl tr,.v2 .ax-tbl tbody th,.v2 .ax-tbl td{display:block;width:auto}
+  .v2 .ax-tbl tbody tr{border:1px solid var(--bd);border-radius:var(--r3);background:var(--surf);padding:4px 18px;margin-bottom:12px}
+  .v2 .ax-tbl tbody th,.v2 .ax-tbl td{padding:12px 0}
+  .v2 .ax-tbl tbody tr>*{border-bottom:1px solid var(--bds)}
+  .v2 .ax-tbl tbody tr>*:last-child{border-bottom:0}
+  .v2 .ax-tbl td::before{content:attr(data-l);display:block;font-size:13px;font-weight:600;color:var(--sec);margin-bottom:4px}
+  .v2 .ax-box{padding:22px;gap:24px}
+  .v2 .ax-box .btn{width:100%;justify-content:center;white-space:normal;text-align:center;height:auto;min-height:48px;padding:10px 16px}
+}

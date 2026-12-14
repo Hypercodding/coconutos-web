@@ -1,0 +1,135 @@
+/* Pricing v2 (approved design SitePricingV2). Page-only rules, scoped .v2 .prc-*. */
+.v2.prc :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.v2.prc *{animation:none !important;transition:none !important;scroll-behavior:auto !important}}
+/* pricing page: everything scoped .v2 .prc- */
+.v2 .prc-hero{padding-bottom:0}
+.v2 .prc-hero .ctas{justify-content:center}
+.v2 .prc-ctl{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:44px}
+.v2 .prc-ctl .seg{margin:0}
+.v2 .prc-sb{font-family:inherit}
+.v2 .prc-sb[aria-checked="true"]{color:var(--ink)}
+.v2 .prc-sb.m{font-family:var(--font-geist-mono),ui-monospace,monospace;font-size:14px}
+.v2 .prc-plans{padding:48px 0 0}
+.v2 .prc-plans .plan2 h3{font-family:var(--v2-sans)}
+.v2 .prc-cur{font:500 15px var(--font-geist-mono),ui-monospace,monospace;opacity:.7}
+.v2 .plan2 li.prc-li0{font-weight:600}
+.v2 .prc-foot{margin-top:20px;padding:18px 24px;border-radius:var(--r3);background:var(--sub);font-size:15px;color:var(--ink2)}
+.v2 .prc-foot p{margin:0}
+/* beta band */
+.v2 .prc-beta{padding:72px 0 0}
+.v2 .prc-bcard{position:relative;isolation:isolate;border-radius:28px;padding:40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px;align-items:center}
+.v2 .prc-bcard .glass{inset:0;border-radius:28px}
+.v2 .prc-bcard .lglow{inset:-8px -12px;border-radius:34px;filter:blur(22px);opacity:.75}
+.v2 .prc-bcard h2{font-size:30px;line-height:1.2;margin-top:10px}
+.v2 .prc-bcard p{margin:12px 0 0;font-size:16px;color:var(--ink2)}
+.v2 .prc-bcard .btn{margin-top:22px}
+.v2 .prc-tl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.v2 .prc-tl li{background:var(--surf);border:1px solid var(--bds);border-radius:var(--r3);padding:20px;display:flex;flex-direction:column;gap:6px}
+.v2 .prc-tl .k{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--sec)}
+.v2 .prc-tl .d{width:10px;height:10px;border-radius:50%;background:var(--ink);flex:none}
+.v2 .prc-tl .d.l{background:var(--lime);box-shadow:0 0 0 1px var(--ink)}
+.v2 .prc-tl b{font-size:20px;font-weight:600;letter-spacing:-.02em}
+.v2 .prc-tl span.s{font-size:14px;color:var(--sec)}
+/* calculator */
+.v2 .prc-calcs{padding:112px 0 0}
+.v2 .prc-calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:stretch}
+.v2 .prc-cp{border:1px solid var(--bds);border-radius:var(--r3);background:var(--surf);padding:32px;display:flex;flex-direction:column;gap:28px}
+.v2 .prc-lab{display:block;font-size:14px;font-weight:600;margin-bottom:12px}
+.v2 .prc-stepr{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.v2 .prc-step{display:inline-flex;align-items:center;border:1px solid var(--bd);border-radius:999px;background:var(--surf)}
+.v2 .prc-step button{width:52px;height:52px;border:0;border-radius:999px;background:transparent;cursor:pointer;color:var(--ink);display:grid;place-items:center}
+.v2 .prc-step button:hover{background:var(--sub)}
+.v2 .prc-step .num{min-width:64px;text-align:center;font-size:26px;font-weight:600}
+.v2 .prc-quick{display:flex;gap:6px;flex-wrap:wrap}
+.v2 .prc-qb{height:36px;min-width:44px;padding:0 12px;border:1px solid var(--bd);border-radius:999px;background:var(--surf);cursor:pointer;color:var(--ink);font:500 14px var(--font-geist-mono),ui-monospace,monospace}
+.v2 .prc-qb[aria-pressed="true"]{background:var(--lime);border-color:var(--lime)}
+.v2 .prc-cp .seg{margin:0}
+.v2 .prc-cp .segb{font-family:var(--v2-sans)}
+.v2 .prc-dots{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:auto}
+.v2 .prc-dots i{width:18px;height:18px;border-radius:50%;background:var(--ink);box-shadow:inset 0 -4px 0 rgba(255,255,255,.12)}
+.v2 .prc-dots i:first-child{background:var(--lime);box-shadow:0 0 0 1px var(--ink)}
+.v2 .prc-dots .num{font-size:13px;color:var(--mut);margin-inline-start:4px}
+.v2 .prc-cnote{margin:0;font-size:14px;color:var(--mut)}
+.v2 .prc-rc{border-radius:var(--r3);background:var(--ink);color:var(--inv);padding:32px;display:flex;flex-direction:column;box-shadow:var(--shl)}
+.v2 .prc-rc .l{font-size:14px;color:#B9B8B0}
+.v2 .prc-tot{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:8px}
+.v2 .prc-tot .num{font-size:52px;font-weight:600;letter-spacing:-.04em}
+.v2 .prc-tot small{font-size:15px;color:#B9B8B0}
+.v2 .prc-rows{margin:24px 0 0;border-top:1px solid #2A2A26}
+.v2 .prc-rows div{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:13px 0;border-bottom:1px solid #2A2A26;font-size:15px}
+.v2 .prc-rows dt{color:#D6D5CE}
+.v2 .prc-rows dd{margin:0;font-weight:500;text-align:end}
+.v2 .prc-save{display:inline-flex;align-items:center;height:28px;padding:0 10px;border-radius:999px;background:var(--lime);color:var(--ink);font-weight:600}
+.v2 .prc-free{display:inline-flex;align-items:center;gap:6px}
+.v2 .prc-free .ico{color:var(--lime)}
+/* compare */
+.v2 .prc-cmp{padding:112px 0 0}
+.v2 .prc-tw{border:1px solid var(--bds);border-radius:var(--r3);background:var(--surf);overflow:hidden;box-shadow:var(--sh)}
+.v2 .prc-scroll{overflow-x:auto}
+.v2 .prc-t{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;font-size:15px}
+.v2 .prc-t col.f{width:34%}
+.v2 .prc-t th,.v2 .prc-t td{padding:14px 20px;text-align:start;vertical-align:top;border-bottom:1px solid var(--bds);line-height:1.45}
+.v2 .prc-t thead th{background:var(--page);font:600 16px var(--v2-sans);padding-top:18px;padding-bottom:18px}
+.v2 .prc-t thead th.f{font-family:inherit;font-size:13px;font-weight:500;color:var(--mut)}
+.v2 .prc-t tbody th{font-weight:500}
+.v2 .prc-t tr.g th{padding-top:26px;padding-bottom:10px;font:500 12px var(--font-geist-mono),ui-monospace,monospace;letter-spacing:.03em;text-transform:uppercase;color:var(--mut)}
+.v2:lang(ar) .prc-t tr.g th,.v2:lang(ur) .prc-t tr.g th{font-family:inherit;font-size:14px;letter-spacing:0}
+.v2 .prc-t [data-pro="yes"]{background:rgba(200,240,74,.14)}
+.v2 .prc-t thead th[data-pro="yes"]{background:var(--limes)}
+.v2 .prc-t .ico{width:18px;height:18px;vertical-align:-3px}
+.v2 .prc-no{color:var(--bdst)}
+.v2 .prc-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.v2 .prc-swipe{display:none}
+/* extras */
+.v2 .prc-xs{margin-top:112px;background:var(--surf);border-top:1px solid var(--bds);border-bottom:1px solid var(--bds)}
+.v2 .prc-xg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.v2 .prc-x{border:1px solid var(--bds);border-radius:var(--r3);background:var(--page);padding:24px;display:flex;flex-direction:column;gap:8px}
+.v2 .prc-x .ic{width:40px;height:40px;border-radius:var(--r2);background:var(--surf);border:1px solid var(--bds);display:grid;place-items:center;margin-bottom:8px}
+.v2 .prc-x[data-last="yes"]{background:var(--ink);color:var(--inv);border-color:var(--ink)}
+.v2 .prc-x[data-last="yes"] .ic{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.v2 .prc-x h3{font-size:18px;letter-spacing:-.02em}
+.v2 .prc-x p{margin:0;font-size:15px;color:var(--sec)}
+.v2 .prc-x[data-last="yes"] p{color:#D6D5CE}
+/* faq */
+.v2 .prc-fg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:start}
+.v2 .prc-fg .lead-p{margin-top:16px}
+.v2 .prc-fg .lead-p a{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.v2 .prc-fl{border-top:1px solid var(--ink)}
+.v2 .prc-q{border-bottom:1px solid var(--bds)}
+.v2 .prc-q h3{font-size:inherit;letter-spacing:0}
+.v2 .prc-qbtn{width:100%;min-height:64px;padding:18px 0;border:0;background:transparent;color:var(--ink);font-family:inherit;font-size:17px;font-weight:600;line-height:1.45;text-align:start;display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer}
+.v2 .prc-dot{flex:none;width:30px;height:30px;border-radius:999px;background:var(--sub);display:grid;place-items:center;font:500 18px var(--v2-sans)}
+.v2 .prc-dot[data-open="yes"]{background:var(--lime)}
+.v2 .prc-a{margin:0;padding:0 0 22px;padding-inline-end:48px;font-size:16px;color:var(--ink2)}
+.v2:lang(ur) .prc-qbtn{line-height:2}
+.v2.prc:lang(ar) .eyebrow,.v2.prc:lang(ur) .eyebrow{font-family:inherit;letter-spacing:0;font-size:14px;text-transform:none}
+.v2.prc:lang(ur) .lead-p{line-height:2}
+.v2.prc:lang(ur) .hero h1{margin-top:36px !important}
+.v2.prc:lang(ur) :where(p,li,td,th,dt,dd,label,small){line-height:1.95}
+@media (max-width:900px){
+  .v2 .prc-ctl{flex-direction:column;align-items:stretch;margin-top:32px}
+  .v2 .prc-ctl .seg{justify-content:center}
+  .v2 .prc-plans{padding-top:32px}
+  .v2 .prc-beta{padding-top:48px}
+  .v2 .prc-bcard{grid-template-columns:1fr;gap:24px;padding:24px}
+  .v2 .prc-bcard h2{font-size:24px}
+  .v2 .prc-bcard .btn{width:100%;justify-content:center}
+  .v2 .prc-tl{grid-template-columns:1fr}
+  .v2 .prc-calcs,.v2 .prc-cmp{padding-top:72px}
+  .v2 .prc-calc{grid-template-columns:1fr}
+  .v2 .prc-cp,.v2 .prc-rc{padding:22px}
+  .v2 .prc-tot .num{font-size:40px}
+  .v2 .prc-t{min-width:640px}
+  .v2 .prc-t col.f{width:150px}
+  .v2 .prc-t th,.v2 .prc-t td{padding:12px 14px;font-size:14px}
+  .v2 .prc-t th:first-child{position:sticky;inset-inline-start:0;z-index:2;background:var(--surf);border-inline-end:1px solid var(--bds)}
+  .v2 .prc-t thead th:first-child{background:var(--page)}
+  .v2 .prc-swipe{display:flex;align-items:center;gap:6px;margin:0 0 12px;font-size:14px;color:var(--mut)}
+  .v2 .prc-xs{margin-top:72px}
+  .v2 .prc-xg{grid-template-columns:1fr}
+  .v2 .prc-fg{grid-template-columns:1fr;gap:24px}
+  .v2 .prc-a{padding-inline-end:0}
+}
+/* real-site fix: the screen-reader-only cell texts are absolutely positioned; keep their containing
+   block inside the scroller, or on phones they push the whole page sideways */
+.v2 .prc-scroll{position:relative}

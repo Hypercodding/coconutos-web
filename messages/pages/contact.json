@@ -1,1 +1,467 @@
-{"en": {}, "ar": {}, "ur": {}, "es": {}, "fr": {}}
+{
+  "en": {
+    "meta": {
+      "title": "Contact",
+      "description": "Talk to the people building Coconut OS. Chat on WhatsApp, book a 20-minute call, or write to us. You will hear back from a person, usually one of the founders.",
+      "seoTitle": "Contact the founders"
+    },
+    "eyebrow": "Contact",
+    "h1a": "Talk to the people",
+    "h1b": "building it.",
+    "h1": "Talk to the people building it.",
+    "lead": "Questions before you sign up, help with your workspace, or an idea for us. You will hear back from a person, usually one of the founders.",
+    "facts": [
+      "A reply within 2 working hours",
+      "Monday to Friday"
+    ],
+    "mainLabel": "Ways to contact us",
+    "formEy": "Write to us",
+    "formH": "Tell us about your team",
+    "formP": "A few lines are enough. We read every message ourselves.",
+    "name": "Your name",
+    "email": "Work email",
+    "company": "Company",
+    "size": "Team size",
+    "optional": "(optional)",
+    "choose": "Choose one",
+    "sizes": [
+      "Just me",
+      "2–5 people",
+      "6–15 people",
+      "16–50 people",
+      "More than 50"
+    ],
+    "msg": "Message",
+    "msgHint": "What would you like to know, or what should we look at?",
+    "send": "Send message",
+    "replyNote": "We reply within 2 working hours.",
+    "reqNote": "Required fields",
+    "otherH": "Other ways to reach us",
+    "waK": "Fastest",
+    "waT": "Chat on WhatsApp",
+    "waD": "Ask anything. We reply within 2 working hours, Monday to Friday.",
+    "waCta": "Open WhatsApp",
+    "helpK": "Already a customer",
+    "helpT": "Get help",
+    "helpD": "Search the help centre, or message us from inside your workspace.",
+    "helpCta": "Open the help centre",
+    "mailK": "Email",
+    "mails": [
+      "General",
+      "Support",
+      "Security",
+      "Press"
+    ],
+    "nextEy": "What happens next",
+    "nextH": "From your message to a reply",
+    "nextP": "No sales sequence and no ticket numbers. A person reads it and answers.",
+    "steps": [
+      {
+        "t": "A person reads it",
+        "d": "Your message reaches the people building Coconut OS, usually one of the founders."
+      },
+      {
+        "t": "You get a reply",
+        "d": "Within 2 working hours, Monday to Friday. Messages sent at the weekend are answered on Monday."
+      },
+      {
+        "t": "If it helps, we show you",
+        "d": "We can book a 20-minute call and walk through Coconut OS with an example from your own kind of work."
+      }
+    ],
+    "demoEy": "See it working",
+    "demoH": "Book a 20-minute call",
+    "demoP": "We show you Coconut OS with an example from your own kind of work, from the first lead to the paid invoice.",
+    "demoL": [
+      "20 minutes, at a time that suits you",
+      "With the people building it",
+      "An example from your kind of work"
+    ],
+    "demoCta": "Pick a time",
+    "calT": "Coconut OS walkthrough",
+    "calS": "20 minutes",
+    "calSlots": "Choose a time",
+    "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "calNote": "Example times",
+    "calBtn": "Confirm",
+    "close": "Start with your next client."
+  },
+  "ar": {
+    "meta": {
+      "title": "تواصل معنا",
+      "description": "تحدّث مع من يبنون Coconut OS. راسلنا على WhatsApp، أو احجز مكالمة مدتها 20 دقيقة، أو اكتب إلينا. سيرد عليك شخص حقيقي، غالبًا أحد المؤسسين.",
+      "seoTitle": "تواصل مع المؤسسين"
+    },
+    "eyebrow": "تواصل معنا",
+    "h1a": "تحدّث مع من",
+    "h1b": "يبنونه.",
+    "h1": "تحدّث مع من يبنونه.",
+    "lead": "أسئلة قبل التسجيل، أو مساعدة في مساحة عملك، أو فكرة تشاركها معنا. سيصلك الرد من شخص حقيقي، غالبًا أحد المؤسسين.",
+    "facts": [
+      "ردّ خلال ساعتَي عمل",
+      "من الاثنين إلى الجمعة"
+    ],
+    "mainLabel": "طرق التواصل معنا",
+    "formEy": "راسلنا",
+    "formH": "أخبرنا عن فريقك",
+    "formP": "بضعة أسطر تكفي. نقرأ كل رسالة بأنفسنا.",
+    "name": "اسمك",
+    "email": "بريد العمل",
+    "company": "الشركة",
+    "size": "حجم الفريق",
+    "optional": "(اختياري)",
+    "choose": "اختر",
+    "sizes": [
+      "أنا فقط",
+      "2–5 أشخاص",
+      "6–15 شخصًا",
+      "16–50 شخصًا",
+      "أكثر من 50"
+    ],
+    "msg": "الرسالة",
+    "msgHint": "ماذا تريد أن تعرف، أو ما الذي تريدنا أن ننظر فيه؟",
+    "send": "أرسل الرسالة",
+    "replyNote": "نردّ خلال ساعتَي عمل.",
+    "reqNote": "حقول مطلوبة",
+    "otherH": "طرق أخرى للتواصل",
+    "waK": "الأسرع",
+    "waT": "تحدّث معنا على واتساب",
+    "waD": "اسأل عن أي شيء. نردّ خلال ساعتَي عمل، من الاثنين إلى الجمعة.",
+    "waCta": "افتح واتساب",
+    "helpK": "عميل حالي",
+    "helpT": "احصل على مساعدة",
+    "helpD": "ابحث في مركز المساعدة، أو راسلنا من داخل مساحة عملك.",
+    "helpCta": "افتح مركز المساعدة",
+    "mailK": "البريد الإلكتروني",
+    "mails": [
+      "عام",
+      "الدعم",
+      "الأمان",
+      "الصحافة"
+    ],
+    "nextEy": "ماذا يحدث بعد ذلك",
+    "nextH": "من رسالتك إلى الرد",
+    "nextP": "لا رسائل تسويقية متتابعة ولا أرقام تذاكر. شخص يقرأ رسالتك ويرد عليها.",
+    "steps": [
+      {
+        "t": "شخص يقرأ رسالتك",
+        "d": "تصل رسالتك إلى من يبنون Coconut OS، وغالبًا يقرؤها أحد المؤسسين."
+      },
+      {
+        "t": "يصلك الرد",
+        "d": "خلال ساعتَي عمل، من الاثنين إلى الجمعة. الرسائل المرسلة في عطلة نهاية الأسبوع نرد عليها يوم الاثنين."
+      },
+      {
+        "t": "وإن كان ذلك مفيدًا، نريك إياه",
+        "d": "يمكننا حجز مكالمة مدتها 20 دقيقة نعرض فيها Coconut OS بمثال من نوع عملك."
+      }
+    ],
+    "demoEy": "شاهده يعمل",
+    "demoH": "احجز مكالمة مدتها 20 دقيقة",
+    "demoP": "نعرض لك Coconut OS بمثال من نوع عملك، من أول عميل محتمل حتى الفاتورة المدفوعة.",
+    "demoL": [
+      "20 دقيقة، في وقت يناسبك",
+      "مع من يبنون المنتج",
+      "مثال من نوع عملك"
+    ],
+    "demoCta": "اختر موعدًا",
+    "calT": "جولة في Coconut OS",
+    "calS": "20 دقيقة",
+    "calSlots": "اختر وقتًا",
+    "days": [
+      "الاثنين",
+      "الثلاثاء",
+      "الأربعاء",
+      "الخميس",
+      "الجمعة"
+    ],
+    "calNote": "مواعيد للتوضيح",
+    "calBtn": "تأكيد",
+    "close": "ابدأ مع عميلك القادم."
+  },
+  "ur": {
+    "meta": {
+      "title": "رابطہ",
+      "description": "Coconut OS بنانے والوں سے بات کریں۔ WhatsApp پر چیٹ کریں، 20 منٹ کی کال بُک کریں، یا ہمیں لکھیں۔ جواب کوئی انسان دے گا، عموماً بانیان میں سے کوئی۔",
+      "seoTitle": "بانیان سے رابطہ کریں"
+    },
+    "eyebrow": "رابطہ",
+    "h1a": "ان لوگوں سے بات کریں",
+    "h1b": "جو اسے بنا رہے ہیں۔",
+    "h1": "ان لوگوں سے بات کریں جو اسے بنا رہے ہیں۔",
+    "lead": "سائن اپ سے پہلے سوالات، اپنی ورک اسپیس میں مدد، یا ہمارے لیے کوئی خیال۔ جواب ایک انسان دے گا، عموماً بانیوں میں سے کوئی ایک۔",
+    "facts": [
+      "2 کاروباری گھنٹوں میں جواب",
+      "پیر سے جمعہ"
+    ],
+    "mainLabel": "ہم سے رابطے کے طریقے",
+    "formEy": "ہمیں لکھیں",
+    "formH": "اپنی ٹیم کے بارے میں بتائیں",
+    "formP": "چند سطریں کافی ہیں۔ ہم ہر پیغام خود پڑھتے ہیں۔",
+    "name": "آپ کا نام",
+    "email": "کام کی ای میل",
+    "company": "کمپنی",
+    "size": "ٹیم کا سائز",
+    "optional": "(اختیاری)",
+    "choose": "ایک چنیں",
+    "sizes": [
+      "صرف میں",
+      "2–5 افراد",
+      "6–15 افراد",
+      "16–50 افراد",
+      "50 سے زیادہ"
+    ],
+    "msg": "پیغام",
+    "msgHint": "آپ کیا جاننا چاہتے ہیں، یا ہمیں کس چیز پر نظر ڈالنی چاہیے؟",
+    "send": "پیغام بھیجیں",
+    "replyNote": "ہم 2 کاروباری گھنٹوں میں جواب دیتے ہیں۔",
+    "reqNote": "لازمی خانے",
+    "otherH": "رابطے کے دوسرے طریقے",
+    "waK": "سب سے تیز",
+    "waT": "واٹس ایپ پر بات کریں",
+    "waD": "کچھ بھی پوچھیں۔ ہم پیر سے جمعہ، 2 کاروباری گھنٹوں میں جواب دیتے ہیں۔",
+    "waCta": "واٹس ایپ کھولیں",
+    "helpK": "پہلے سے کسٹمر ہیں",
+    "helpT": "مدد حاصل کریں",
+    "helpD": "ہیلپ سینٹر میں تلاش کریں، یا اپنی ورک اسپیس کے اندر سے ہمیں پیغام بھیجیں۔",
+    "helpCta": "ہیلپ سینٹر کھولیں",
+    "mailK": "ای میل",
+    "mails": [
+      "عمومی",
+      "سپورٹ",
+      "سیکیورٹی",
+      "میڈیا"
+    ],
+    "nextEy": "اس کے بعد کیا ہوتا ہے",
+    "nextH": "آپ کے پیغام سے جواب تک",
+    "nextP": "نہ سیلز ای میلز کا سلسلہ، نہ ٹکٹ نمبر۔ ایک انسان پیغام پڑھتا ہے اور جواب دیتا ہے۔",
+    "steps": [
+      {
+        "t": "ایک انسان اسے پڑھتا ہے",
+        "d": "آپ کا پیغام Coconut OS بنانے والوں تک پہنچتا ہے، عموماً بانیوں میں سے کسی ایک کے پاس۔"
+      },
+      {
+        "t": "آپ کو جواب ملتا ہے",
+        "d": "پیر سے جمعہ، 2 کاروباری گھنٹوں کے اندر۔ ویک اینڈ پر بھیجے گئے پیغامات کا جواب پیر کو دیا جاتا ہے۔"
+      },
+      {
+        "t": "ضرورت ہو تو ہم دکھاتے ہیں",
+        "d": "ہم 20 منٹ کی کال رکھ سکتے ہیں اور آپ کے کام جیسی مثال کے ساتھ Coconut OS دکھا سکتے ہیں۔"
+      }
+    ],
+    "demoEy": "اسے کام کرتے دیکھیں",
+    "demoH": "20 منٹ کی کال بُک کریں",
+    "demoP": "ہم آپ کے کام جیسی ایک مثال کے ساتھ Coconut OS دکھاتے ہیں، پہلی لیڈ سے ادا شدہ انوائس تک۔",
+    "demoL": [
+      "20 منٹ، آپ کی سہولت کے وقت پر",
+      "اسے بنانے والوں کے ساتھ",
+      "آپ کے کام جیسی مثال"
+    ],
+    "demoCta": "وقت چنیں",
+    "calT": "Coconut OS کا تعارف",
+    "calS": "20 منٹ",
+    "calSlots": "وقت چنیں",
+    "days": [
+      "پیر",
+      "منگل",
+      "بدھ",
+      "جمعرات",
+      "جمعہ"
+    ],
+    "calNote": "مثال کے اوقات",
+    "calBtn": "تصدیق کریں",
+    "close": "اپنے اگلے کلائنٹ سے شروع کریں۔"
+  },
+  "es": {
+    "meta": {
+      "title": "Contacto",
+      "description": "Habla con quienes construyen Coconut OS: por WhatsApp, en una llamada de 20 minutos o por escrito. Te responde una persona, normalmente un fundador.",
+      "seoTitle": "Contacta con los fundadores"
+    },
+    "eyebrow": "Contacto",
+    "h1a": "Habla con quienes",
+    "h1b": "lo están creando.",
+    "h1": "Habla con quienes lo están creando.",
+    "lead": "Dudas antes de registrarte, ayuda con tu espacio de trabajo o una idea para nosotros. Te responderá una persona, normalmente uno de los fundadores.",
+    "facts": [
+      "Respuesta en menos de 2 horas laborables",
+      "De lunes a viernes"
+    ],
+    "mainLabel": "Formas de contactarnos",
+    "formEy": "Escríbenos",
+    "formH": "Cuéntanos sobre tu equipo",
+    "formP": "Con unas líneas basta. Leemos cada mensaje nosotros mismos.",
+    "name": "Tu nombre",
+    "email": "Correo de trabajo",
+    "company": "Empresa",
+    "size": "Tamaño del equipo",
+    "optional": "(opcional)",
+    "choose": "Elige una opción",
+    "sizes": [
+      "Solo yo",
+      "2–5 personas",
+      "6–15 personas",
+      "16–50 personas",
+      "Más de 50"
+    ],
+    "msg": "Mensaje",
+    "msgHint": "¿Qué te gustaría saber o qué deberíamos revisar?",
+    "send": "Enviar mensaje",
+    "replyNote": "Respondemos en menos de 2 horas laborables.",
+    "reqNote": "Campos obligatorios",
+    "otherH": "Otras formas de contactarnos",
+    "waK": "Lo más rápido",
+    "waT": "Escríbenos por WhatsApp",
+    "waD": "Pregunta lo que quieras. Respondemos en menos de 2 horas laborables, de lunes a viernes.",
+    "waCta": "Abrir WhatsApp",
+    "helpK": "Ya eres cliente",
+    "helpT": "Consigue ayuda",
+    "helpD": "Busca en el centro de ayuda o escríbenos desde tu espacio de trabajo.",
+    "helpCta": "Abrir el centro de ayuda",
+    "mailK": "Correo",
+    "mails": [
+      "General",
+      "Soporte",
+      "Seguridad",
+      "Prensa"
+    ],
+    "nextEy": "Qué pasa después",
+    "nextH": "De tu mensaje a nuestra respuesta",
+    "nextP": "Sin secuencias de ventas ni números de ticket. Una persona lo lee y responde.",
+    "steps": [
+      {
+        "t": "Una persona lo lee",
+        "d": "Tu mensaje llega a quienes crean Coconut OS, normalmente a uno de los fundadores."
+      },
+      {
+        "t": "Recibes respuesta",
+        "d": "En menos de 2 horas laborables, de lunes a viernes. Los mensajes del fin de semana se responden el lunes."
+      },
+      {
+        "t": "Si ayuda, te lo mostramos",
+        "d": "Podemos agendar una llamada de 20 minutos y recorrer Coconut OS con un ejemplo de tu tipo de trabajo."
+      }
+    ],
+    "demoEy": "Míralo en marcha",
+    "demoH": "Reserva una llamada de 20 minutos",
+    "demoP": "Te mostramos Coconut OS con un ejemplo de tu tipo de trabajo, del primer contacto a la factura pagada.",
+    "demoL": [
+      "20 minutos, a la hora que te venga bien",
+      "Con quienes lo están creando",
+      "Un ejemplo de tu tipo de trabajo"
+    ],
+    "demoCta": "Elegir hora",
+    "calT": "Recorrido por Coconut OS",
+    "calS": "20 minutos",
+    "calSlots": "Elige una hora",
+    "days": [
+      "lun",
+      "mar",
+      "mié",
+      "jue",
+      "vie"
+    ],
+    "calNote": "Horarios de ejemplo",
+    "calBtn": "Confirmar",
+    "close": "Empieza con tu próximo cliente."
+  },
+  "fr": {
+    "meta": {
+      "title": "Contact",
+      "description": "Parlez à l’équipe qui construit Coconut OS, sur WhatsApp, lors d’un appel de 20 minutes ou par écrit. Une personne vous répond, souvent un fondateur.",
+      "seoTitle": "Contacter les fondateurs"
+    },
+    "eyebrow": "Contact",
+    "h1a": "Parlez à celles et ceux",
+    "h1b": "qui le construisent.",
+    "h1": "Parlez à celles et ceux qui le construisent.",
+    "lead": "Une question avant de vous inscrire, de l’aide sur votre espace de travail ou une idée à nous soumettre. Une personne vous répondra, le plus souvent l’un des fondateurs.",
+    "facts": [
+      "Réponse sous 2 heures ouvrées",
+      "Du lundi au vendredi"
+    ],
+    "mainLabel": "Comment nous contacter",
+    "formEy": "Écrivez-nous",
+    "formH": "Parlez-nous de votre équipe",
+    "formP": "Quelques lignes suffisent. Nous lisons chaque message nous-mêmes.",
+    "name": "Votre nom",
+    "email": "E-mail professionnel",
+    "company": "Entreprise",
+    "size": "Taille de l’équipe",
+    "optional": "(facultatif)",
+    "choose": "Choisissez",
+    "sizes": [
+      "Moi seul·e",
+      "2 à 5 personnes",
+      "6 à 15 personnes",
+      "16 à 50 personnes",
+      "Plus de 50"
+    ],
+    "msg": "Message",
+    "msgHint": "Que voulez-vous savoir, ou que devrions-nous regarder ?",
+    "send": "Envoyer le message",
+    "replyNote": "Nous répondons sous 2 heures ouvrées.",
+    "reqNote": "Champs obligatoires",
+    "otherH": "Autres moyens de nous joindre",
+    "waK": "Le plus rapide",
+    "waT": "Écrivez-nous sur WhatsApp",
+    "waD": "Posez-nous vos questions. Nous répondons sous 2 heures ouvrées, du lundi au vendredi.",
+    "waCta": "Ouvrir WhatsApp",
+    "helpK": "Déjà client",
+    "helpT": "Obtenir de l’aide",
+    "helpD": "Cherchez dans le centre d’aide, ou écrivez-nous depuis votre espace de travail.",
+    "helpCta": "Ouvrir le centre d’aide",
+    "mailK": "E-mail",
+    "mails": [
+      "Général",
+      "Support",
+      "Sécurité",
+      "Presse"
+    ],
+    "nextEy": "Et ensuite",
+    "nextH": "De votre message à notre réponse",
+    "nextP": "Pas de relances commerciales, pas de numéro de ticket. Une personne lit votre message et y répond.",
+    "steps": [
+      {
+        "t": "Une personne le lit",
+        "d": "Votre message arrive chez celles et ceux qui construisent Coconut OS, le plus souvent chez l’un des fondateurs."
+      },
+      {
+        "t": "Vous recevez une réponse",
+        "d": "Sous 2 heures ouvrées, du lundi au vendredi. Les messages envoyés le week-end reçoivent une réponse le lundi."
+      },
+      {
+        "t": "Si c’est utile, on vous montre",
+        "d": "Nous pouvons prévoir un appel de 20 minutes et parcourir Coconut OS avec un exemple tiré de votre métier."
+      }
+    ],
+    "demoEy": "Voir en action",
+    "demoH": "Réservez un appel de 20 minutes",
+    "demoP": "Nous vous montrons Coconut OS avec un exemple tiré de votre métier, du premier contact à la facture payée.",
+    "demoL": [
+      "20 minutes, au moment qui vous convient",
+      "Avec celles et ceux qui le construisent",
+      "Un exemple tiré de votre métier"
+    ],
+    "demoCta": "Choisir un créneau",
+    "calT": "Découverte de Coconut OS",
+    "calS": "20 minutes",
+    "calSlots": "Choisissez un créneau",
+    "days": [
+      "lun.",
+      "mar.",
+      "mer.",
+      "jeu.",
+      "ven."
+    ],
+    "calNote": "Créneaux d’exemple",
+    "calBtn": "Confirmer",
+    "close": "Commencez avec votre prochain client."
+  }
+}

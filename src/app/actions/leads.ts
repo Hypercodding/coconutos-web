@@ -57,7 +57,8 @@ export async function submitContact(input: unknown, locale: string): Promise<Act
     kind: 'contact',
     name: d.name,
     email: d.email,
-    fields: { Topic: d.topic, Message: d.message },
+    // Empty optional fields are left out of the email by sendLead.
+    fields: { Company: d.company, 'Team size': d.size, Topic: d.topic, Message: d.message },
   }));
 }
 

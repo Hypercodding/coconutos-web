@@ -130,8 +130,10 @@ test.describe('contact form', () => {
     await page.goto('/contact');
     await page.getByLabel('Your name').fill('Test Person');
     await page.getByLabel('Email').fill('test@example.com');
-    await page.getByLabel('What is it about?').selectOption({ index: 1 });
-    await page.getByLabel('Message').fill('Hello, this is an automated test message.');
+    await page.getByLabel('Team size').selectOption({ index: 2 });
+    await page
+      .getByRole('textbox', { name: 'Message' })
+      .fill('Hello, this is an automated test message.');
     await page.getByRole('button', { name: 'Send message' }).click();
     await expect(page.getByText(/Thank you\. Your message is on its way/)).toBeVisible({
       timeout: 15_000,
@@ -309,32 +311,43 @@ test.describe('home on a phone', () => {
   });
 });
 
-test.describe('pricing compare table', () => {
-  test('desktop: the plan row sticks under the header, with prices', async ({ page }) => {
+test.describe('pricing page', () => {
+  test('desktop: compare table with the highlighted plan and screen-reader text', async ({
+    page,
+  }) => {
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.goto('/pricing#compare');
     const head = page.locator('table[data-compare] thead th').nth(3);
-    await expect(head).toContainText('Pro');
-    await expect(head).toContainText('$35');
-    await expect(head).toHaveCSS('position', 'sticky');
-    // Scroll well into the table: the header cell stays just under the site header.
-    await page.locator('table[data-compare] tbody').last().scrollIntoViewIfNeeded();
-    const top = await head.evaluate((el) => el.getBoundingClientRect().top);
-    expect(top).toBeGreaterThanOrEqual(70);
-    expect(top).toBeLessThanOrEqual(100);
+    await expect(head).toHaveText('Pro');
+    await expect(head).toHaveAttribute('data-pro', 'yes');
     // "Not included" is a visible dash with screen-reader text.
     await expect(page.locator('[data-cell="no"]').first()).toContainText('Not included');
   });
 
-  test('phone: plan tabs above one column of features', async ({ page }) => {
+  test('phone: the table scrolls sideways inside its region, not the page', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto('/pricing#compare');
-    await expect(page.locator('table[data-compare]')).toBeHidden();
-    const tabs = page.getByRole('tablist', { name: 'Choose a plan to see its features' });
-    await expect(tabs).toBeVisible();
-    await expect(tabs.getByRole('tab')).toHaveCount(4);
-    await tabs.getByRole('tab', { name: /Free/ }).click();
-    await expect(page.getByRole('tabpanel')).toContainText('Not included');
+    await expect(page.locator('table[data-compare]')).toBeVisible();
+    const overflow = await page.evaluate(
+      () => document.documentElement.scrollWidth - window.innerWidth,
+    );
+    expect(overflow).toBeLessThanOrEqual(0);
+  });
+
+  test('billing, currency and the calculator', async ({ page }) => {
+    await page.goto('/pricing');
+    const pro = page.locator('article.plan2').nth(2);
+    await expect(pro).toContainText('$35');
+    await page.getByRole('radio', { name: /Yearly/ }).click();
+    await expect(pro).toContainText('$29');
+    await page.getByRole('radio', { name: 'USD' }).focus();
+    await page.keyboard.press('ArrowRight');
+    await expect(page.getByRole('radio', { name: 'PKR' })).toHaveAttribute('aria-checked', 'true');
+    await expect(pro).toContainText('Billed PKR 35,000 a year per person');
+    await page.getByRole('radio', { name: 'USD' }).click();
+    await page.getByRole('radio', { name: 'Monthly' }).click();
+    await page.getByRole('button', { name: '10', exact: true }).click();
+    await expect(page.locator('.prc-rc')).toContainText('$3,500');
   });
 
   test('home teaser links to the compare table', async ({ page }) => {

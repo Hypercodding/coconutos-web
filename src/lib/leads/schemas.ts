@@ -10,7 +10,10 @@ const email = z.string().trim().min(1, 'emailRequired').max(200, 'tooLong').emai
 export const contactSchema = z.object({
   name,
   email,
-  topic: z.string().trim().min(1, 'topicRequired').max(80, 'tooLong'),
+  /** Optional since the v2 contact page, which asks for company and team size instead. */
+  company: z.string().trim().max(160, 'tooLong').optional().or(z.literal('')),
+  size: z.string().trim().max(40, 'tooLong').optional().or(z.literal('')),
+  topic: z.string().trim().max(80, 'tooLong').optional().or(z.literal('')),
   message: z.string().trim().min(1, 'messageRequired').min(10, 'messageShort').max(5000, 'tooLong'),
   /** Honeypot: hidden from people; bots fill it. Checked in the Server Action. */
   website: z.string().optional(),

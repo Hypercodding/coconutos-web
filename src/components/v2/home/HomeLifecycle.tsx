@@ -8,6 +8,7 @@ import { tabKeys } from './useTabs';
 type Props = Pick<HomeT, 'lifeH' | 'lifeLead' | 'stagesAria' | 'stages' | 'stage'>;
 
 /** Where the pinned grid sticks (just under the floating header), and scroll per stage while pinned. */
+/** Space the floating header takes; the pinned grid centres in the viewport below it. */
 const PIN_TOP = 96;
 const PER_STAGE_VH = 30;
 
@@ -58,9 +59,20 @@ export function HomeLifecycle({ t }: { t: Props }) {
     const el = track.current;
     const g = grid.current;
     if (!el || !g) return { top: 0, span: 1 };
-    const top = el.getBoundingClientRect().top + window.scrollY - PIN_TOP;
+    const stick = parseFloat(getComputedStyle(g).top) || PIN_TOP;
+    const top = el.getBoundingClientRect().top + window.scrollY - stick;
     return { top, span: Math.max(1, el.offsetHeight - g.offsetHeight) };
   }, []);
+
+  // Pass the grid's height to CSS so the sticky offset can centre it below the header.
+  useEffect(() => {
+    const el = track.current;
+    const g = grid.current;
+    if (!pin || !el || !g) return;
+    const ro = new ResizeObserver(() => el.style.setProperty('--gh', `${g.offsetHeight}px`));
+    ro.observe(g);
+    return () => ro.disconnect();
+  }, [pin]);
 
   useEffect(() => {
     if (!pin) return;

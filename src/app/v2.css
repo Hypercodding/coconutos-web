@@ -457,7 +457,7 @@
 /* Home lifecycle on desktop: a pinned scroll story (HomeLifecycle). The grid sticks under the header
    while the page scrolls through a tall track; scroll progress picks the stage. */
 .v2 .life-track{position:relative}
-.v2 .life-track > .lifegrid{position:sticky;top:96px}
+.v2 .life-track > .lifegrid{position:sticky;top:max(96px,calc(96px + (100vh - 96px - var(--gh,0px)) / 2))}
 .v2 .life-track .ltabs{position:relative}
 .v2 .life-rail{position:absolute;inset-block:0;inset-inline-start:-14px;width:3px;border-radius:3px;background:var(--bds)}
 .v2 .life-rail > i{position:absolute;inset:0;border-radius:3px;background:var(--lime);transform-origin:top;transform:scaleY(var(--lp,0));transition:transform .2s linear}

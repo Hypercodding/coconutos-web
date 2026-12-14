@@ -1,1 +1,1107 @@
-{"en": {}, "ar": {}, "ur": {}, "es": {}, "fr": {}}
+{
+  "en": {
+    "meta": {
+      "title": "Pricing",
+      "description": "Coconut OS pricing: per person on your team, clients never pay. Free, Starter, Pro and Business plans. Try Pro free for 14 days, no card needed.",
+      "seoTitle": "Pricing: free plan, then from $18 per person"
+    },
+    "eyebrow": "Pricing",
+    "h1a": "Pay for your team.",
+    "h1b": "Your clients are free.",
+    "h1": "Pay for your team. Your clients are free.",
+    "lead": "Priced per person on your team, never per client. Every plan includes the client portal and two-step sign-in. Prices are being tested in the private beta and will be confirmed before launch.",
+    "cta": "Join the private beta",
+    "cmpCta": "Compare every plan",
+    "plansLabel": "Plans",
+    "billing": "Billing",
+    "monthly": "Monthly",
+    "yearly": "Yearly · 2 months free",
+    "currency": "Currency",
+    "popular": "Most teams pick this",
+    "per": "/ person / month",
+    "forever": "forever",
+    "noCard": "No card needed",
+    "billedM": "Billed monthly",
+    "billedY": "Billed {p} a year per person",
+    "plans": [
+      {
+        "who": "For trying it with your first clients.",
+        "lead": "Includes",
+        "features": [
+          "Up to 2 people and 10 active clients",
+          "Quotes and invoices",
+          "Client portal",
+          "Basic AI drafts"
+        ]
+      },
+      {
+        "who": "For small teams getting organised.",
+        "lead": "Everything in Free, plus",
+        "features": [
+          "Unlimited clients",
+          "Leads, deals and projects",
+          "Contracts with e-signature",
+          "WhatsApp sending and reminders"
+        ]
+      },
+      {
+        "who": "For teams that want the busywork done for them.",
+        "lead": "Everything in Starter, plus",
+        "features": [
+          "Automations and payment links",
+          "Custom pipelines and fields",
+          "Change requests and month close",
+          "More AI drafts, API access"
+        ]
+      },
+      {
+        "who": "For larger teams that need more control.",
+        "lead": "Everything in Pro, plus",
+        "features": [
+          "Custom roles and teams",
+          "Advanced reports",
+          "Priority support, named contact",
+          "Help moving from other tools"
+        ]
+      }
+    ],
+    "foot": "Prices per person on your team, per month, before tax. A person is anyone on your team who signs in. Clients, and anyone you only send links to, are free.",
+    "betaEy": "Dates",
+    "betaH": "Prices are being tested now and confirmed before launch.",
+    "betaP": "Teams in the private beta use Coconut OS on real client work while we settle the prices. We confirm them before the public launch.",
+    "steps": [
+      {
+        "k": "Private beta",
+        "d": "22 March – 30 April 2027",
+        "s": "Teams who join now use it first."
+      },
+      {
+        "k": "Public launch",
+        "d": "24 May 2027",
+        "s": "Prices confirmed. Open to everyone."
+      }
+    ],
+    "calcEy": "Calculator",
+    "calcH": "What your team would pay",
+    "calcP": "Pick a plan and your team size. Clients and portal users are never counted.",
+    "teamSize": "People on your team",
+    "fewer": "One person fewer",
+    "more": "One person more",
+    "planL": "Plan",
+    "calcNote": "Before tax. An estimate at today’s prices, which are confirmed before launch.",
+    "headM": "{n} people on {p}, billed monthly",
+    "headY": "{n} people on {p}, billed yearly",
+    "perMonth": "a month",
+    "perMonthY": "a month, on average",
+    "perPerson": "Per person, per month",
+    "monthlyBill": "Monthly bill",
+    "yearlyBill": "Yearly bill",
+    "saved": "Yearly saves you",
+    "clientsL": "Clients in the portal",
+    "clientsV": "Free, any number",
+    "compare": "Compare every plan",
+    "compareP": "Every feature, plan by plan. The highlighted column is the plan most teams pick.",
+    "swipe": "Swipe sideways to see every plan",
+    "feature": "Feature",
+    "included": "Included",
+    "notIncluded": "Not included",
+    "tableCap": "Features in each plan",
+    "groups": [
+      {
+        "title": "Sell",
+        "rows": [
+          "Leads and deals",
+          "Quotes with optional items",
+          "Contracts and e-signature",
+          "Custom pipelines and fields"
+        ]
+      },
+      {
+        "title": "Deliver",
+        "rows": [
+          "Projects, tasks and milestones",
+          "Client approvals in the portal",
+          "Time tracking and budgets",
+          "Change requests"
+        ]
+      },
+      {
+        "title": "Get paid",
+        "rows": [
+          "Invoices and statements",
+          "Automatic reminders",
+          "Payment links",
+          "Month close for your accountant"
+        ]
+      },
+      {
+        "title": "WhatsApp and AI",
+        "rows": [
+          "Send from your WhatsApp number",
+          "Shared WhatsApp inbox",
+          "AI drafts",
+          "Automations"
+        ]
+      },
+      {
+        "title": "Control and support",
+        "rows": [
+          "Two-step sign-in and audit log",
+          "Roles",
+          "API access",
+          "Support"
+        ]
+      }
+    ],
+    "vals": {
+      "Basic": "Basic",
+      "Standard": "Standard",
+      "Extended": "Extended",
+      "Fixed": "Fixed",
+      "Custom": "Custom",
+      "Help": "Help centre",
+      "EW": "Email and WhatsApp",
+      "Priority": "Priority, named contact"
+    },
+    "xEyebrow": "No surprises",
+    "xTitle": "What else you might pay for",
+    "xLead": "We would rather tell you now than on your first invoice.",
+    "extras": [
+      {
+        "t": "WhatsApp message fees",
+        "d": "Meta charges a small fee for some business messages. We pass it on at cost, with no mark-up, and show the amount before you send."
+      },
+      {
+        "t": "Card payment fees",
+        "d": "Your payment provider charges its usual fee when a client pays by card. Bank transfers have no Coconut OS fee."
+      },
+      {
+        "t": "Tax",
+        "d": "Prices are before tax. We add sales tax or VAT where the law says we must."
+      },
+      {
+        "t": "Nothing else",
+        "d": "No set-up fee, no fee per client, no charge for storage under normal use, and no contract. Cancel any time."
+      }
+    ],
+    "faqTitle": "Questions about pricing",
+    "faqPre": "Something else? ",
+    "faqLink": "Ask us on WhatsApp",
+    "faqPost": ". We reply within 2 working hours.",
+    "faq": [
+      {
+        "q": "Do my clients need to pay or sign up?",
+        "a": "No. Clients open links and use the portal free, always. They sign in with a one-time code sent by WhatsApp or email."
+      },
+      {
+        "q": "Who counts as a person?",
+        "a": "Anyone on your team who signs in to Coconut OS. Freelancers you add to a project count only while they have access."
+      },
+      {
+        "q": "What happens during the private beta?",
+        "a": "The private beta runs from 22 March to 30 April 2027. Prices are being tested with beta teams and will be confirmed before the public launch on 24 May 2027."
+      },
+      {
+        "q": "Can I try a paid plan first?",
+        "a": "Yes. Pro has a 14-day free trial, no card needed. When it ends, pick a plan or do nothing and drop to Free. Nothing is deleted; anything over the Free limits becomes read-only."
+      },
+      {
+        "q": "Can I change plan or cancel?",
+        "a": "Yes, at any time from Settings. Upgrades start straight away; downgrades and cancellations take effect at the end of the period you paid for."
+      },
+      {
+        "q": "How do I pay?",
+        "a": "By card, every month or every year. Business teams can also pay yearly by bank transfer against an invoice."
+      },
+      {
+        "q": "Can I take my data with me?",
+        "a": "Yes. Export everything to CSV or JSON whenever you like, including on the Free plan. If you close your account we delete your data within 30 days."
+      }
+    ],
+    "close": "Bring your client list. We will set up the rest with you."
+  },
+  "ar": {
+    "meta": {
+      "title": "الأسعار",
+      "description": "أسعار Coconut OS: السعر لكل فرد في فريقك، وعملاؤك لا يدفعون أبدًا. خطط Free وStarter وPro وBusiness. جرّب Pro مجانًا لمدة 14 يومًا دون بطاقة.",
+      "seoTitle": "الأسعار: خطة مجانية، ثم من $18 لكل فرد"
+    },
+    "eyebrow": "الأسعار",
+    "h1a": "ادفع مقابل فريقك.",
+    "h1b": "عملاؤك مجانًا.",
+    "h1": "ادفع مقابل فريقك. عملاؤك مجانًا.",
+    "lead": "السعر لكل فرد في فريقك، وليس لكل عميل. كل خطة تشمل بوابة العملاء وتسجيل الدخول بخطوتين. الأسعار قيد الاختبار في النسخة التجريبية الخاصة، وسيتم تأكيدها قبل الإطلاق.",
+    "cta": "انضم إلى النسخة التجريبية الخاصة",
+    "cmpCta": "قارن بين كل الخطط",
+    "plansLabel": "الخطط",
+    "billing": "الفوترة",
+    "monthly": "شهريًا",
+    "yearly": "سنويًا · شهران مجانًا",
+    "currency": "العملة",
+    "popular": "الخيار الأكثر شيوعًا",
+    "per": "/ للفرد / شهريًا",
+    "forever": "دائمًا",
+    "noCard": "لا حاجة إلى بطاقة",
+    "billedM": "تُدفع شهريًا",
+    "billedY": "تُدفع سنويًا: {p} للفرد",
+    "plans": [
+      {
+        "who": "لتجربته مع أول عملائك.",
+        "lead": "تشمل",
+        "features": [
+          "حتى شخصين و10 عملاء نشطين",
+          "عروض الأسعار والفواتير",
+          "بوابة العملاء",
+          "مسودات أساسية بالذكاء الاصطناعي"
+        ]
+      },
+      {
+        "who": "لفريق صغير يريد تنظيم عمله.",
+        "lead": "كل ما في Free، بالإضافة إلى",
+        "features": [
+          "عدد غير محدود من العملاء",
+          "العملاء المحتملون والصفقات والمشاريع",
+          "عقود مع توقيع إلكتروني",
+          "الإرسال عبر واتساب والتذكيرات"
+        ]
+      },
+      {
+        "who": "للفرق التي تريد التخلّص من الأعمال الروتينية.",
+        "lead": "كل ما في Starter، بالإضافة إلى",
+        "features": [
+          "الأتمتة وروابط الدفع",
+          "مراحل وحقول مخصّصة",
+          "طلبات التغيير وإقفال الشهر",
+          "مسودات أكثر بالذكاء الاصطناعي، وواجهة API"
+        ]
+      },
+      {
+        "who": "للفرق الأكبر التي تحتاج إلى تحكّم أكثر.",
+        "lead": "كل ما في Pro، بالإضافة إلى",
+        "features": [
+          "أدوار وفرق مخصّصة",
+          "تقارير متقدّمة",
+          "دعم ذو أولوية مع مسؤول مخصّص",
+          "مساعدة في الانتقال من أدوات أخرى"
+        ]
+      }
+    ],
+    "foot": "الأسعار لكل فرد في فريقك شهريًا، قبل الضريبة. الفرد هو أي شخص في فريقك يسجّل الدخول. العملاء، وكل من ترسل إليه روابط فقط، مجانًا.",
+    "betaEy": "المواعيد",
+    "betaH": "الأسعار قيد الاختبار الآن، وتُؤكَّد قبل الإطلاق.",
+    "betaP": "تستخدم الفرق المشاركة في النسخة التجريبية الخاصة Coconut OS في عمل حقيقي مع عملائها بينما نضبط الأسعار. ونؤكّدها قبل الإطلاق العام.",
+    "steps": [
+      {
+        "k": "النسخة التجريبية الخاصة",
+        "d": "22 مارس – 30 أبريل 2027",
+        "s": "الفرق التي تنضم الآن تستخدمه أولًا."
+      },
+      {
+        "k": "الإطلاق العام",
+        "d": "24 مايو 2027",
+        "s": "أسعار مؤكّدة، ومتاح للجميع."
+      }
+    ],
+    "calcEy": "الحاسبة",
+    "calcH": "كم سيدفع فريقك",
+    "calcP": "اختر خطة وحجم فريقك. العملاء ومستخدمو البوابة لا يُحتسبون أبدًا.",
+    "teamSize": "عدد أفراد فريقك",
+    "fewer": "فرد أقل",
+    "more": "فرد إضافي",
+    "planL": "الخطة",
+    "calcNote": "قبل الضريبة. تقدير بأسعار اليوم، وتُؤكَّد الأسعار قبل الإطلاق.",
+    "headM": "{n} أفراد على خطة {p}، فوترة شهرية",
+    "headY": "{n} أفراد على خطة {p}، فوترة سنوية",
+    "perMonth": "شهريًا",
+    "perMonthY": "شهريًا في المتوسط",
+    "perPerson": "للفرد شهريًا",
+    "monthlyBill": "الفاتورة الشهرية",
+    "yearlyBill": "الفاتورة السنوية",
+    "saved": "توفيرك مع الدفع السنوي",
+    "clientsL": "العملاء في البوابة",
+    "clientsV": "مجانًا، بلا حدّ",
+    "compare": "قارن بين كل الخطط",
+    "compareP": "كل ميزة، خطة بخطة. العمود المميّز هو الخطة التي تختارها معظم الفرق.",
+    "swipe": "اسحب جانبًا لرؤية كل الخطط",
+    "feature": "الميزة",
+    "included": "متضمَّنة",
+    "notIncluded": "غير متضمَّنة",
+    "tableCap": "ميزات كل خطة",
+    "groups": [
+      {
+        "title": "البيع",
+        "rows": [
+          "العملاء المحتملون والصفقات",
+          "عروض أسعار مع بنود اختيارية",
+          "العقود والتوقيع الإلكتروني",
+          "مراحل وحقول مخصّصة"
+        ]
+      },
+      {
+        "title": "التنفيذ",
+        "rows": [
+          "المشاريع والمهام والمراحل",
+          "موافقات العملاء في البوابة",
+          "تتبّع الوقت والميزانيات",
+          "طلبات التغيير"
+        ]
+      },
+      {
+        "title": "التحصيل",
+        "rows": [
+          "الفواتير وكشوف الحساب",
+          "تذكيرات تلقائية",
+          "روابط الدفع",
+          "إقفال الشهر لمحاسبك"
+        ]
+      },
+      {
+        "title": "واتساب والذكاء الاصطناعي",
+        "rows": [
+          "الإرسال من رقم واتساب الخاص بك",
+          "صندوق واتساب مشترك",
+          "مسودات بالذكاء الاصطناعي",
+          "الأتمتة"
+        ]
+      },
+      {
+        "title": "التحكّم والدعم",
+        "rows": [
+          "تسجيل الدخول بخطوتين وسجلّ التدقيق",
+          "الأدوار",
+          "واجهة API",
+          "الدعم"
+        ]
+      }
+    ],
+    "vals": {
+      "Basic": "أساسية",
+      "Standard": "قياسية",
+      "Extended": "موسّعة",
+      "Fixed": "ثابتة",
+      "Custom": "مخصّصة",
+      "Help": "مركز المساعدة",
+      "EW": "البريد وواتساب",
+      "Priority": "أولوية مع مسؤول مخصّص"
+    },
+    "xEyebrow": "بلا مفاجآت",
+    "xTitle": "ما قد تدفعه أيضًا",
+    "xLead": "نفضّل أن نخبرك الآن بدلًا من أول فاتورة.",
+    "extras": [
+      {
+        "t": "رسوم رسائل واتساب",
+        "d": "تفرض Meta رسومًا بسيطة على بعض رسائل الأعمال. ننقلها إليك بسعر التكلفة دون أي زيادة، ونعرض المبلغ قبل الإرسال."
+      },
+      {
+        "t": "رسوم الدفع بالبطاقة",
+        "d": "يفرض مزوّد الدفع رسومه المعتادة عندما يدفع العميل بالبطاقة. لا رسوم من Coconut OS على التحويلات البنكية."
+      },
+      {
+        "t": "الضريبة",
+        "d": "الأسعار قبل الضريبة. نضيف ضريبة المبيعات أو القيمة المضافة حيث يُلزمنا القانون."
+      },
+      {
+        "t": "لا شيء آخر",
+        "d": "لا رسوم إعداد، ولا رسوم لكل عميل، ولا رسوم تخزين في الاستخدام المعتاد، ولا عقد. ألغِ في أي وقت."
+      }
+    ],
+    "faqTitle": "أسئلة عن الأسعار",
+    "faqPre": "سؤال آخر؟ ",
+    "faqLink": "اسألنا على واتساب",
+    "faqPost": ". نردّ خلال ساعتَي عمل.",
+    "faq": [
+      {
+        "q": "هل يحتاج عملائي إلى الدفع أو التسجيل؟",
+        "a": "لا. يفتح العملاء الروابط ويستخدمون البوابة مجانًا دائمًا، ويسجّلون الدخول برمز لمرة واحدة يصلهم عبر واتساب أو البريد."
+      },
+      {
+        "q": "من يُحتسب فردًا؟",
+        "a": "أي شخص في فريقك يسجّل الدخول إلى Coconut OS. المستقلّون الذين تضيفهم إلى مشروع يُحتسبون فقط ما دام لديهم صلاحية الوصول."
+      },
+      {
+        "q": "ماذا يحدث خلال النسخة التجريبية الخاصة؟",
+        "a": "تمتد النسخة التجريبية الخاصة من 22 مارس إلى 30 أبريل 2027. نختبر الأسعار مع الفرق المشاركة، وسنؤكّدها قبل الإطلاق العام في 24 مايو 2027."
+      },
+      {
+        "q": "هل يمكنني تجربة خطة مدفوعة أولًا؟",
+        "a": "نعم. لخطة Pro تجربة مجانية لمدة 14 يومًا دون بطاقة. عند انتهائها اختر خطة، أو لا تفعل شيئًا لتنتقل إلى Free. لا يُحذف شيء؛ ما يتجاوز حدود Free يصبح للقراءة فقط."
+      },
+      {
+        "q": "هل يمكنني تغيير الخطة أو الإلغاء؟",
+        "a": "نعم، في أي وقت من الإعدادات. الترقية فورية، أما التخفيض والإلغاء فيسريان في نهاية الفترة المدفوعة."
+      },
+      {
+        "q": "كيف أدفع؟",
+        "a": "بالبطاقة شهريًا أو سنويًا. ويمكن لفرق Business الدفع سنويًا بتحويل بنكي مقابل فاتورة."
+      },
+      {
+        "q": "هل يمكنني أخذ بياناتي معي؟",
+        "a": "نعم. صدّر كل شيء بصيغة CSV أو JSON متى شئت، حتى في خطة Free. وإذا أغلقت حسابك نحذف بياناتك خلال 30 يومًا."
+      }
+    ],
+    "close": "أحضر قائمة عملائك، وسنُعدّ الباقي معك."
+  },
+  "ur": {
+    "meta": {
+      "title": "قیمتیں",
+      "description": "Coconut OS کی قیمتیں: ٹیم کے فی فرد کے حساب سے، کلائنٹس کبھی ادائیگی نہیں کرتے۔ Free، Starter، Pro اور Business پلانز۔ Pro کو 14 دن مفت آزمائیں۔",
+      "seoTitle": "قیمتیں: مفت پلان، پھر $18 فی فرد سے"
+    },
+    "eyebrow": "قیمتیں",
+    "h1a": "اپنی ٹیم کے لیے ادائیگی کریں۔",
+    "h1b": "آپ کے کلائنٹس مفت ہیں۔",
+    "h1": "اپنی ٹیم کے لیے ادائیگی کریں۔ آپ کے کلائنٹس مفت ہیں۔",
+    "lead": "قیمت آپ کی ٹیم کے ہر فرد کے حساب سے ہے، کلائنٹس کے حساب سے کبھی نہیں۔ ہر پلان میں کلائنٹ پورٹل اور دو مرحلوں والا سائن اِن شامل ہے۔ قیمتیں پرائیویٹ بیٹا میں آزمائی جا رہی ہیں اور لانچ سے پہلے طے کر دی جائیں گی۔",
+    "cta": "پرائیویٹ بیٹا میں شامل ہوں",
+    "cmpCta": "تمام پلانز کا موازنہ کریں",
+    "plansLabel": "پلانز",
+    "billing": "بلنگ",
+    "monthly": "ماہانہ",
+    "yearly": "سالانہ · دو مہینے مفت",
+    "currency": "کرنسی",
+    "popular": "زیادہ تر ٹیمیں یہی چنتی ہیں",
+    "per": "/ فی فرد / ماہانہ",
+    "forever": "ہمیشہ کے لیے",
+    "noCard": "کارڈ کی ضرورت نہیں",
+    "billedM": "ماہانہ بل",
+    "billedY": "سالانہ بل: {p} فی فرد",
+    "plans": [
+      {
+        "who": "اپنے پہلے کلائنٹس کے ساتھ آزمانے کے لیے۔",
+        "lead": "شامل ہے",
+        "features": [
+          "زیادہ سے زیادہ 2 افراد اور 10 فعال کلائنٹس",
+          "کوٹس اور انوائسز",
+          "کلائنٹ پورٹل",
+          "AI کے بنیادی ڈرافٹس"
+        ]
+      },
+      {
+        "who": "منظم ہونے والی چھوٹی ٹیموں کے لیے۔",
+        "lead": "Free کی ہر چیز، اور ساتھ میں",
+        "features": [
+          "لامحدود کلائنٹس",
+          "لیڈز، ڈیلز اور پروجیکٹس",
+          "ای-دستخط کے ساتھ کنٹریکٹس",
+          "واٹس ایپ پر بھیجنا اور یاد دہانیاں"
+        ]
+      },
+      {
+        "who": "ان ٹیموں کے لیے جو روزمرہ کا دہرایا جانے والا کام خودکار چاہتی ہیں۔",
+        "lead": "Starter کی ہر چیز، اور ساتھ میں",
+        "features": [
+          "آٹومیشنز اور پیمنٹ لنکس",
+          "اپنی مرضی کی پائپ لائنز اور فیلڈز",
+          "تبدیلی کی درخواستیں اور ماہانہ کلوزنگ",
+          "زیادہ AI ڈرافٹس، API رسائی"
+        ]
+      },
+      {
+        "who": "بڑی ٹیموں کے لیے جنہیں زیادہ کنٹرول چاہیے۔",
+        "lead": "Pro کی ہر چیز، اور ساتھ میں",
+        "features": [
+          "اپنی مرضی کے رولز اور ٹیمیں",
+          "تفصیلی رپورٹس",
+          "ترجیحی سپورٹ، مخصوص رابطہ فرد",
+          "دوسرے ٹولز سے منتقلی میں مدد"
+        ]
+      }
+    ],
+    "foot": "قیمتیں آپ کی ٹیم کے فی فرد، فی مہینہ اور ٹیکس کے بغیر ہیں۔ فرد سے مراد آپ کی ٹیم کا ہر وہ شخص ہے جو سائن اِن کرتا ہے۔ کلائنٹس، اور وہ سب جنہیں آپ صرف لنکس بھیجتے ہیں، مفت ہیں۔",
+    "betaEy": "تاریخیں",
+    "betaH": "قیمتیں ابھی آزمائی جا رہی ہیں اور لانچ سے پہلے طے ہوں گی۔",
+    "betaP": "پرائیویٹ بیٹا کی ٹیمیں Coconut OS کو کلائنٹس کے اصل کام پر استعمال کر رہی ہیں، اور اسی دوران ہم قیمتیں طے کر رہے ہیں۔ عام لانچ سے پہلے ہم انہیں حتمی کر دیں گے۔",
+    "steps": [
+      {
+        "k": "پرائیویٹ بیٹا",
+        "d": "22 مارچ – 30 اپریل 2027",
+        "s": "ابھی شامل ہونے والی ٹیمیں اسے سب سے پہلے استعمال کریں گی۔"
+      },
+      {
+        "k": "عام لانچ",
+        "d": "24 مئی 2027",
+        "s": "قیمتیں طے، سب کے لیے دستیاب۔"
+      }
+    ],
+    "calcEy": "کیلکولیٹر",
+    "calcH": "آپ کی ٹیم کتنی ادائیگی کرے گی",
+    "calcP": "پلان اور اپنی ٹیم کا سائز چنیں۔ کلائنٹس اور پورٹل استعمال کرنے والے کبھی شمار نہیں ہوتے۔",
+    "teamSize": "آپ کی ٹیم کے افراد",
+    "fewer": "ایک فرد کم",
+    "more": "ایک فرد زیادہ",
+    "planL": "پلان",
+    "calcNote": "ٹیکس کے بغیر۔ آج کی قیمتوں پر اندازہ؛ قیمتیں لانچ سے پہلے طے ہوں گی۔",
+    "headM": "{p} پر {n} افراد، ماہانہ بلنگ",
+    "headY": "{p} پر {n} افراد، سالانہ بلنگ",
+    "perMonth": "ماہانہ",
+    "perMonthY": "ماہانہ، اوسطاً",
+    "perPerson": "فی فرد، فی مہینہ",
+    "monthlyBill": "ماہانہ بل",
+    "yearlyBill": "سالانہ بل",
+    "saved": "سالانہ ادائیگی پر بچت",
+    "clientsL": "پورٹل میں کلائنٹس",
+    "clientsV": "مفت، جتنے بھی ہوں",
+    "compare": "تمام پلانز کا موازنہ",
+    "compareP": "ہر فیچر، پلان بہ پلان۔ نمایاں کالم وہ پلان ہے جو زیادہ تر ٹیمیں چنتی ہیں۔",
+    "swipe": "تمام پلانز دیکھنے کے لیے دائیں بائیں سوائپ کریں",
+    "feature": "فیچر",
+    "included": "شامل ہے",
+    "notIncluded": "شامل نہیں",
+    "tableCap": "ہر پلان کے فیچرز",
+    "groups": [
+      {
+        "title": "فروخت",
+        "rows": [
+          "لیڈز اور ڈیلز",
+          "اختیاری آئٹمز کے ساتھ کوٹس",
+          "کنٹریکٹس اور ای-دستخط",
+          "اپنی مرضی کی پائپ لائنز اور فیلڈز"
+        ]
+      },
+      {
+        "title": "کام کی فراہمی",
+        "rows": [
+          "پروجیکٹس، ٹاسکس اور مائل اسٹونز",
+          "پورٹل میں کلائنٹ کی منظوریاں",
+          "وقت کا حساب اور بجٹ",
+          "تبدیلی کی درخواستیں"
+        ]
+      },
+      {
+        "title": "ادائیگی کی وصولی",
+        "rows": [
+          "انوائسز اور اسٹیٹمنٹس",
+          "خودکار یاد دہانیاں",
+          "پیمنٹ لنکس",
+          "اکاؤنٹنٹ کے لیے ماہانہ کلوزنگ"
+        ]
+      },
+      {
+        "title": "واٹس ایپ اور AI",
+        "rows": [
+          "اپنے واٹس ایپ نمبر سے بھیجیں",
+          "مشترکہ واٹس ایپ اِن باکس",
+          "AI ڈرافٹس",
+          "آٹومیشنز"
+        ]
+      },
+      {
+        "title": "کنٹرول اور سپورٹ",
+        "rows": [
+          "دو مرحلوں والا سائن اِن اور آڈٹ لاگ",
+          "رولز",
+          "API رسائی",
+          "سپورٹ"
+        ]
+      }
+    ],
+    "vals": {
+      "Basic": "بنیادی",
+      "Standard": "معیاری",
+      "Extended": "وسیع",
+      "Fixed": "طے شدہ",
+      "Custom": "اپنی مرضی کے",
+      "Help": "ہیلپ سینٹر",
+      "EW": "ای میل اور واٹس ایپ",
+      "Priority": "ترجیحی، مخصوص رابطہ فرد"
+    },
+    "xEyebrow": "کوئی سرپرائز نہیں",
+    "xTitle": "اور کس چیز کی ادائیگی ہو سکتی ہے",
+    "xLead": "ہم آپ کو ابھی بتانا بہتر سمجھتے ہیں، پہلی انوائس پر نہیں۔",
+    "extras": [
+      {
+        "t": "واٹس ایپ پیغامات کی فیس",
+        "d": "Meta کچھ بزنس پیغامات پر معمولی فیس لیتا ہے۔ ہم یہ فیس بغیر کسی اضافے کے، لاگت پر آپ تک پہنچاتے ہیں اور بھیجنے سے پہلے رقم دکھاتے ہیں۔"
+      },
+      {
+        "t": "کارڈ ادائیگی کی فیس",
+        "d": "جب کلائنٹ کارڈ سے ادائیگی کرے تو آپ کا پیمنٹ پرووائیڈر اپنی معمول کی فیس لیتا ہے۔ بینک ٹرانسفر پر Coconut OS کی کوئی فیس نہیں۔"
+      },
+      {
+        "t": "ٹیکس",
+        "d": "قیمتیں ٹیکس کے بغیر ہیں۔ جہاں قانون تقاضا کرے، ہم سیلز ٹیکس یا VAT شامل کرتے ہیں۔"
+      },
+      {
+        "t": "اور کچھ نہیں",
+        "d": "کوئی سیٹ اپ فیس نہیں، فی کلائنٹ کوئی فیس نہیں، عام استعمال میں اسٹوریج کا کوئی چارج نہیں، اور کوئی کنٹریکٹ نہیں۔ جب چاہیں منسوخ کریں۔"
+      }
+    ],
+    "faqTitle": "قیمتوں کے بارے میں سوالات",
+    "faqPre": "کوئی اور سوال؟ ",
+    "faqLink": "واٹس ایپ پر ہم سے پوچھیں",
+    "faqPost": "۔ ہم 2 کاروباری گھنٹوں کے اندر جواب دیتے ہیں۔",
+    "faq": [
+      {
+        "q": "کیا میرے کلائنٹس کو ادائیگی یا سائن اپ کرنا ہوگا؟",
+        "a": "نہیں۔ کلائنٹس لنکس کھولتے ہیں اور پورٹل ہمیشہ مفت استعمال کرتے ہیں۔ وہ واٹس ایپ یا ای میل پر آنے والے ایک بار کے کوڈ سے سائن اِن کرتے ہیں۔"
+      },
+      {
+        "q": "فرد کسے شمار کیا جاتا ہے؟",
+        "a": "آپ کی ٹیم کا ہر وہ شخص جو Coconut OS میں سائن اِن کرتا ہے۔ کسی پروجیکٹ میں شامل کیے گئے فری لانسرز صرف اس وقت تک شمار ہوتے ہیں جب تک انہیں رسائی حاصل ہو۔"
+      },
+      {
+        "q": "پرائیویٹ بیٹا کے دوران کیا ہوتا ہے؟",
+        "a": "پرائیویٹ بیٹا 22 مارچ سے 30 اپریل 2027 تک چلے گا۔ قیمتیں بیٹا ٹیموں کے ساتھ آزمائی جا رہی ہیں اور 24 مئی 2027 کو عام لانچ سے پہلے طے کر دی جائیں گی۔"
+      },
+      {
+        "q": "کیا میں پہلے کوئی پیڈ پلان آزما سکتا ہوں؟",
+        "a": "جی ہاں۔ Pro کا 14 دن کا مفت ٹرائل ہے، کارڈ کی ضرورت نہیں۔ ٹرائل ختم ہونے پر کوئی پلان چنیں، یا کچھ نہ کریں اور Free پر آ جائیں۔ کچھ ڈیلیٹ نہیں ہوتا؛ Free کی حد سے زیادہ ہر چیز صرف پڑھنے کے لیے رہ جاتی ہے۔"
+      },
+      {
+        "q": "کیا میں پلان بدل یا منسوخ کر سکتا ہوں؟",
+        "a": "جی ہاں، کسی بھی وقت سیٹنگز سے۔ اپ گریڈ فوراً شروع ہوتا ہے؛ ڈاؤن گریڈ اور منسوخی ادا شدہ مدت کے اختتام پر لاگو ہوتے ہیں۔"
+      },
+      {
+        "q": "میں ادائیگی کیسے کروں؟",
+        "a": "کارڈ سے، ماہانہ یا سالانہ۔ Business ٹیمیں انوائس کے بدلے بینک ٹرانسفر سے سالانہ ادائیگی بھی کر سکتی ہیں۔"
+      },
+      {
+        "q": "کیا میں اپنا ڈیٹا ساتھ لے جا سکتا ہوں؟",
+        "a": "جی ہاں۔ جب چاہیں سب کچھ CSV یا JSON میں ایکسپورٹ کریں، Free پلان پر بھی۔ اگر آپ اکاؤنٹ بند کریں تو ہم 30 دن کے اندر آپ کا ڈیٹا ڈیلیٹ کر دیتے ہیں۔"
+      }
+    ],
+    "close": "اپنی کلائنٹ لسٹ لائیں۔ باقی سیٹ اپ ہم آپ کے ساتھ کریں گے۔"
+  },
+  "es": {
+    "meta": {
+      "title": "Precios",
+      "description": "Precios de Coconut OS: por persona de tu equipo, tus clientes nunca pagan. Planes Free, Starter, Pro y Business. Prueba Pro gratis durante 14 días, sin tarjeta.",
+      "seoTitle": "Precios: plan gratis y desde $18 por persona"
+    },
+    "eyebrow": "Precios",
+    "h1a": "Pagas por tu equipo.",
+    "h1b": "Tus clientes, gratis.",
+    "h1": "Pagas por tu equipo. Tus clientes, gratis.",
+    "lead": "El precio es por persona de tu equipo, nunca por cliente. Todos los planes incluyen el portal de clientes y el inicio de sesión en dos pasos. Estamos probando los precios en la beta privada y los confirmaremos antes del lanzamiento.",
+    "cta": "Únete a la beta privada",
+    "cmpCta": "Compara todos los planes",
+    "plansLabel": "Planes",
+    "billing": "Facturación",
+    "monthly": "Mensual",
+    "yearly": "Anual · 2 meses gratis",
+    "currency": "Moneda",
+    "popular": "El que elige la mayoría",
+    "per": "/ persona / mes",
+    "forever": "para siempre",
+    "noCard": "Sin tarjeta",
+    "billedM": "Facturación mensual",
+    "billedY": "Se factura {p} al año por persona",
+    "plans": [
+      {
+        "who": "Para probarlo con tus primeros clientes.",
+        "lead": "Incluye",
+        "features": [
+          "Hasta 2 personas y 10 clientes activos",
+          "Presupuestos y facturas",
+          "Portal de clientes",
+          "Borradores básicos con IA"
+        ]
+      },
+      {
+        "who": "Para equipos pequeños que quieren organizarse.",
+        "lead": "Todo lo de Free, y además",
+        "features": [
+          "Clientes ilimitados",
+          "Contactos, oportunidades y proyectos",
+          "Contratos con firma electrónica",
+          "Envíos por WhatsApp y recordatorios"
+        ]
+      },
+      {
+        "who": "Para equipos que quieren olvidarse del trabajo repetitivo.",
+        "lead": "Todo lo de Starter, y además",
+        "features": [
+          "Automatizaciones y enlaces de pago",
+          "Embudos y campos personalizados",
+          "Solicitudes de cambio y cierre mensual",
+          "Más borradores con IA y acceso a la API"
+        ]
+      },
+      {
+        "who": "Para equipos grandes que necesitan más control.",
+        "lead": "Todo lo de Pro, y además",
+        "features": [
+          "Roles y equipos personalizados",
+          "Informes avanzados",
+          "Soporte prioritario con contacto asignado",
+          "Ayuda para migrar desde otras herramientas"
+        ]
+      }
+    ],
+    "foot": "Precios por persona de tu equipo y por mes, sin impuestos. Una persona es cualquier miembro de tu equipo que inicia sesión. Los clientes, y cualquiera a quien solo envíes enlaces, son gratis.",
+    "betaEy": "Fechas",
+    "betaH": "Los precios se prueban ahora y se confirman antes del lanzamiento.",
+    "betaP": "Los equipos de la beta privada usan Coconut OS con trabajo real de clientes mientras ajustamos los precios. Los confirmaremos antes del lanzamiento público.",
+    "steps": [
+      {
+        "k": "Beta privada",
+        "d": "22 de marzo – 30 de abril de 2027",
+        "s": "Los equipos que se unan ahora lo usarán primero."
+      },
+      {
+        "k": "Lanzamiento público",
+        "d": "24 de mayo de 2027",
+        "s": "Precios confirmados. Abierto a todos."
+      }
+    ],
+    "calcEy": "Calculadora",
+    "calcH": "Lo que pagaría tu equipo",
+    "calcP": "Elige un plan y el tamaño de tu equipo. Los clientes y usuarios del portal nunca cuentan.",
+    "teamSize": "Personas en tu equipo",
+    "fewer": "Una persona menos",
+    "more": "Una persona más",
+    "planL": "Plan",
+    "calcNote": "Sin impuestos. Estimación con los precios actuales, que se confirman antes del lanzamiento.",
+    "headM": "{n} personas en {p}, facturación mensual",
+    "headY": "{n} personas en {p}, facturación anual",
+    "perMonth": "al mes",
+    "perMonthY": "al mes, de media",
+    "perPerson": "Por persona y mes",
+    "monthlyBill": "Factura mensual",
+    "yearlyBill": "Factura anual",
+    "saved": "Ahorro con el pago anual",
+    "clientsL": "Clientes en el portal",
+    "clientsV": "Gratis, sin límite",
+    "compare": "Compara todos los planes",
+    "compareP": "Cada función, plan por plan. La columna destacada es el plan que elige la mayoría.",
+    "swipe": "Desliza hacia los lados para ver todos los planes",
+    "feature": "Función",
+    "included": "Incluido",
+    "notIncluded": "No incluido",
+    "tableCap": "Funciones de cada plan",
+    "groups": [
+      {
+        "title": "Vender",
+        "rows": [
+          "Contactos y oportunidades",
+          "Presupuestos con opciones",
+          "Contratos y firma electrónica",
+          "Embudos y campos personalizados"
+        ]
+      },
+      {
+        "title": "Entregar",
+        "rows": [
+          "Proyectos, tareas e hitos",
+          "Aprobaciones del cliente en el portal",
+          "Control de horas y presupuestos",
+          "Solicitudes de cambio"
+        ]
+      },
+      {
+        "title": "Cobrar",
+        "rows": [
+          "Facturas y extractos",
+          "Recordatorios automáticos",
+          "Enlaces de pago",
+          "Cierre mensual para tu contable"
+        ]
+      },
+      {
+        "title": "WhatsApp e IA",
+        "rows": [
+          "Envíos desde tu número de WhatsApp",
+          "Bandeja de WhatsApp compartida",
+          "Borradores con IA",
+          "Automatizaciones"
+        ]
+      },
+      {
+        "title": "Control y soporte",
+        "rows": [
+          "Inicio de sesión en dos pasos y registro de auditoría",
+          "Roles",
+          "Acceso a la API",
+          "Soporte"
+        ]
+      }
+    ],
+    "vals": {
+      "Basic": "Básico",
+      "Standard": "Estándar",
+      "Extended": "Ampliado",
+      "Fixed": "Fijos",
+      "Custom": "Personalizados",
+      "Help": "Centro de ayuda",
+      "EW": "Correo y WhatsApp",
+      "Priority": "Prioritario, contacto asignado"
+    },
+    "xEyebrow": "Sin sorpresas",
+    "xTitle": "Qué más podrías pagar",
+    "xLead": "Preferimos contártelo ahora que en tu primera factura.",
+    "extras": [
+      {
+        "t": "Tarifas de mensajes de WhatsApp",
+        "d": "Meta cobra una pequeña tarifa por algunos mensajes de empresa. Te la trasladamos a precio de coste, sin margen, y te mostramos el importe antes de enviar."
+      },
+      {
+        "t": "Comisiones por pago con tarjeta",
+        "d": "Tu proveedor de pagos cobra su comisión habitual cuando un cliente paga con tarjeta. Las transferencias no tienen comisión de Coconut OS."
+      },
+      {
+        "t": "Impuestos",
+        "d": "Los precios no incluyen impuestos. Añadimos el IVA o impuesto sobre ventas cuando la ley lo exige."
+      },
+      {
+        "t": "Nada más",
+        "d": "Sin cuota de alta, sin cargo por cliente, sin coste de almacenamiento en un uso normal y sin permanencia. Cancela cuando quieras."
+      }
+    ],
+    "faqTitle": "Preguntas sobre precios",
+    "faqPre": "¿Otra duda? ",
+    "faqLink": "Pregúntanos por WhatsApp",
+    "faqPost": ". Respondemos en menos de 2 horas laborables.",
+    "faq": [
+      {
+        "q": "¿Mis clientes tienen que pagar o registrarse?",
+        "a": "No. Tus clientes abren los enlaces y usan el portal gratis, siempre. Inician sesión con un código de un solo uso que reciben por WhatsApp o correo."
+      },
+      {
+        "q": "¿Quién cuenta como persona?",
+        "a": "Cualquier miembro de tu equipo que inicie sesión en Coconut OS. Los freelancers que añadas a un proyecto solo cuentan mientras tengan acceso."
+      },
+      {
+        "q": "¿Qué pasa durante la beta privada?",
+        "a": "La beta privada va del 22 de marzo al 30 de abril de 2027. Estamos probando los precios con los equipos de la beta y los confirmaremos antes del lanzamiento público, el 24 de mayo de 2027."
+      },
+      {
+        "q": "¿Puedo probar un plan de pago primero?",
+        "a": "Sí. Pro tiene una prueba gratuita de 14 días, sin tarjeta. Cuando termine, elige un plan o no hagas nada y pasarás a Free. No se borra nada; lo que supere los límites de Free queda en solo lectura."
+      },
+      {
+        "q": "¿Puedo cambiar de plan o cancelar?",
+        "a": "Sí, cuando quieras desde Ajustes. Las mejoras se aplican al momento; las bajadas de plan y cancelaciones, al final del periodo pagado."
+      },
+      {
+        "q": "¿Cómo pago?",
+        "a": "Con tarjeta, cada mes o cada año. Los equipos Business también pueden pagar el año por transferencia contra factura."
+      },
+      {
+        "q": "¿Puedo llevarme mis datos?",
+        "a": "Sí. Exporta todo a CSV o JSON cuando quieras, también en el plan Free. Si cierras tu cuenta, borramos tus datos en un plazo de 30 días."
+      }
+    ],
+    "close": "Trae tu lista de clientes. Del resto nos encargamos contigo."
+  },
+  "fr": {
+    "meta": {
+      "title": "Tarifs",
+      "description": "Tarifs Coconut OS : par personne de votre équipe, vos clients ne paient jamais. Formules Free, Starter, Pro et Business. Pro gratuit 14 jours.",
+      "seoTitle": "Tarifs : gratuit, puis dès $18 par personne"
+    },
+    "eyebrow": "Tarifs",
+    "h1a": "Vous payez pour votre équipe.",
+    "h1b": "Vos clients, c’est gratuit.",
+    "h1": "Vous payez pour votre équipe. Vos clients, c’est gratuit.",
+    "lead": "Le prix est fixé par personne de votre équipe, jamais par client. Chaque formule inclut le portail client et la connexion en deux étapes. Les prix sont en test pendant la bêta privée et seront confirmés avant le lancement.",
+    "cta": "Rejoindre la bêta privée",
+    "cmpCta": "Comparer les formules",
+    "plansLabel": "Formules",
+    "billing": "Facturation",
+    "monthly": "Mensuel",
+    "yearly": "Annuel · 2 mois offerts",
+    "currency": "Devise",
+    "popular": "Le choix de la plupart",
+    "per": "/ personne / mois",
+    "forever": "pour toujours",
+    "noCard": "Sans carte bancaire",
+    "billedM": "Facturé chaque mois",
+    "billedY": "Facturé {p} par an et par personne",
+    "plans": [
+      {
+        "who": "Pour l’essayer avec vos premiers clients.",
+        "lead": "Inclus",
+        "features": [
+          "Jusqu’à 2 personnes et 10 clients actifs",
+          "Devis et factures",
+          "Portail client",
+          "Brouillons IA de base"
+        ]
+      },
+      {
+        "who": "Pour les petites équipes qui veulent s’organiser.",
+        "lead": "Tout Free, et en plus",
+        "features": [
+          "Clients illimités",
+          "Prospects, affaires et projets",
+          "Contrats avec signature électronique",
+          "Envois WhatsApp et relances"
+        ]
+      },
+      {
+        "who": "Pour les équipes qui veulent déléguer les tâches répétitives.",
+        "lead": "Tout Starter, et en plus",
+        "features": [
+          "Automatisations et liens de paiement",
+          "Pipelines et champs personnalisés",
+          "Demandes de modification et clôture mensuelle",
+          "Plus de brouillons IA, accès API"
+        ]
+      },
+      {
+        "who": "Pour les équipes plus grandes qui veulent plus de contrôle.",
+        "lead": "Tout Pro, et en plus",
+        "features": [
+          "Rôles et équipes personnalisés",
+          "Rapports avancés",
+          "Support prioritaire, contact dédié",
+          "Aide pour migrer depuis d’autres outils"
+        ]
+      }
+    ],
+    "foot": "Prix par personne de votre équipe et par mois, hors taxes. Une personne, c’est quiconque dans votre équipe se connecte. Les clients, et toute personne à qui vous envoyez seulement des liens, sont gratuits.",
+    "betaEy": "Dates",
+    "betaH": "Les prix sont en test et seront confirmés avant le lancement.",
+    "betaP": "Les équipes de la bêta privée utilisent Coconut OS sur de vrais dossiers clients pendant que nous ajustons les prix. Nous les confirmerons avant le lancement public.",
+    "steps": [
+      {
+        "k": "Bêta privée",
+        "d": "22 mars – 30 avril 2027",
+        "s": "Les équipes qui nous rejoignent maintenant l’utilisent en premier."
+      },
+      {
+        "k": "Lancement public",
+        "d": "24 mai 2027",
+        "s": "Prix confirmés. Ouvert à tous."
+      }
+    ],
+    "calcEy": "Calculateur",
+    "calcH": "Ce que paierait votre équipe",
+    "calcP": "Choisissez une formule et la taille de votre équipe. Les clients et les utilisateurs du portail ne comptent jamais.",
+    "teamSize": "Personnes dans votre équipe",
+    "fewer": "Une personne de moins",
+    "more": "Une personne de plus",
+    "planL": "Formule",
+    "calcNote": "Hors taxes. Estimation aux prix actuels, confirmés avant le lancement.",
+    "headM": "{n} personnes en {p}, facturation mensuelle",
+    "headY": "{n} personnes en {p}, facturation annuelle",
+    "perMonth": "par mois",
+    "perMonthY": "par mois en moyenne",
+    "perPerson": "Par personne et par mois",
+    "monthlyBill": "Facture mensuelle",
+    "yearlyBill": "Facture annuelle",
+    "saved": "Économie avec l’annuel",
+    "clientsL": "Clients dans le portail",
+    "clientsV": "Gratuit, sans limite",
+    "compare": "Comparer toutes les formules",
+    "compareP": "Chaque fonction, formule par formule. La colonne mise en avant est celle que choisissent la plupart des équipes.",
+    "swipe": "Faites défiler sur le côté pour voir toutes les formules",
+    "feature": "Fonction",
+    "included": "Inclus",
+    "notIncluded": "Non inclus",
+    "tableCap": "Fonctions de chaque formule",
+    "groups": [
+      {
+        "title": "Vendre",
+        "rows": [
+          "Prospects et affaires",
+          "Devis avec options",
+          "Contrats et signature électronique",
+          "Pipelines et champs personnalisés"
+        ]
+      },
+      {
+        "title": "Livrer",
+        "rows": [
+          "Projets, tâches et jalons",
+          "Validations client dans le portail",
+          "Suivi du temps et budgets",
+          "Demandes de modification"
+        ]
+      },
+      {
+        "title": "Être payé",
+        "rows": [
+          "Factures et relevés",
+          "Relances automatiques",
+          "Liens de paiement",
+          "Clôture mensuelle pour votre comptable"
+        ]
+      },
+      {
+        "title": "WhatsApp et IA",
+        "rows": [
+          "Envoi depuis votre numéro WhatsApp",
+          "Boîte WhatsApp partagée",
+          "Brouillons IA",
+          "Automatisations"
+        ]
+      },
+      {
+        "title": "Contrôle et support",
+        "rows": [
+          "Connexion en deux étapes et journal d’audit",
+          "Rôles",
+          "Accès API",
+          "Support"
+        ]
+      }
+    ],
+    "vals": {
+      "Basic": "Basique",
+      "Standard": "Standard",
+      "Extended": "Étendu",
+      "Fixed": "Fixes",
+      "Custom": "Personnalisés",
+      "Help": "Centre d’aide",
+      "EW": "E-mail et WhatsApp",
+      "Priority": "Prioritaire, contact dédié"
+    },
+    "xEyebrow": "Pas de surprise",
+    "xTitle": "Ce que vous pourriez payer en plus",
+    "xLead": "Nous préférons vous le dire maintenant plutôt que sur votre première facture.",
+    "extras": [
+      {
+        "t": "Frais des messages WhatsApp",
+        "d": "Meta facture de petits frais pour certains messages professionnels. Nous les répercutons au prix coûtant, sans marge, et affichons le montant avant l’envoi."
+      },
+      {
+        "t": "Frais de paiement par carte",
+        "d": "Votre prestataire de paiement prélève ses frais habituels quand un client paie par carte. Les virements n’ont aucun frais Coconut OS."
+      },
+      {
+        "t": "Taxes",
+        "d": "Les prix sont hors taxes. Nous ajoutons la TVA ou la taxe sur les ventes quand la loi l’impose."
+      },
+      {
+        "t": "Rien d’autre",
+        "d": "Pas de frais de mise en place, pas de frais par client, pas de frais de stockage en usage normal, et pas d’engagement. Résiliez quand vous voulez."
+      }
+    ],
+    "faqTitle": "Questions sur les tarifs",
+    "faqPre": "Une autre question ? ",
+    "faqLink": "Écrivez-nous sur WhatsApp",
+    "faqPost": ". Nous répondons sous 2 heures ouvrées.",
+    "faq": [
+      {
+        "q": "Mes clients doivent-ils payer ou s’inscrire ?",
+        "a": "Non. Vos clients ouvrent les liens et utilisent le portail gratuitement, toujours. Ils se connectent avec un code à usage unique reçu par WhatsApp ou e-mail."
+      },
+      {
+        "q": "Qui compte comme une personne ?",
+        "a": "Toute personne de votre équipe qui se connecte à Coconut OS. Les freelances ajoutés à un projet ne comptent que tant qu’ils ont accès."
+      },
+      {
+        "q": "Que se passe-t-il pendant la bêta privée ?",
+        "a": "La bêta privée a lieu du 22 mars au 30 avril 2027. Les prix sont testés avec les équipes de la bêta et seront confirmés avant le lancement public, le 24 mai 2027."
+      },
+      {
+        "q": "Puis-je d’abord essayer une formule payante ?",
+        "a": "Oui. Pro propose un essai gratuit de 14 jours, sans carte bancaire. À la fin, choisissez une formule, ou ne faites rien et passez à Free. Rien n’est supprimé ; ce qui dépasse les limites de Free passe en lecture seule."
+      },
+      {
+        "q": "Puis-je changer de formule ou résilier ?",
+        "a": "Oui, à tout moment depuis les Réglages. Une montée en gamme s’applique tout de suite ; une baisse ou une résiliation prend effet à la fin de la période payée."
+      },
+      {
+        "q": "Comment payer ?",
+        "a": "Par carte, chaque mois ou chaque année. Les équipes Business peuvent aussi payer à l’année par virement, sur facture."
+      },
+      {
+        "q": "Puis-je récupérer mes données ?",
+        "a": "Oui. Exportez tout en CSV ou JSON quand vous voulez, y compris avec Free. Si vous fermez votre compte, nous supprimons vos données sous 30 jours."
+      }
+    ],
+    "close": "Apportez votre liste de clients. Nous mettons le reste en place avec vous."
+  }
+}

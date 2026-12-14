@@ -2,7 +2,7 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://www.coconu
   /\/$/,
   '',
 );
-export const SITE_NAME = 'CoconutOS';
+export const SITE_NAME = 'Coconut OS';
 
 /**
  * Outbound links that are not decided yet are configurable. Defaults keep people on this site
@@ -30,7 +30,7 @@ const list = (v?: string) =>
 /**
  * Official profiles (LinkedIn company page, X, Instagram, Crunchbase…), comma-separated in
  * NEXT_PUBLIC_SOCIAL_LINKS. They become Organization.sameAs, which is how search engines and AI
- * assistants confirm which "CoconutOS" this is.
+ * assistants confirm which "Coconut OS" this is.
  */
 export const SOCIAL_LINKS = list(process.env.NEXT_PUBLIC_SOCIAL_LINKS);
 /** X handle without "@", for twitter:site. */

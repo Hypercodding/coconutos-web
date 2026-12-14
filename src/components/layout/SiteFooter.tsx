@@ -139,7 +139,7 @@ export async function SiteFooter({
           </div>
           <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line pt-3.5 text-[13px] text-muted-2">
             <span lang="en" dir="ltr">
-              © 2026 CoconutOS
+              © 2026 Coconut OS
             </span>
             <FooterLanguageLinks
               label={t('language')}

@@ -1,7 +1,7 @@
 {
   "Nav": {
     "skip": "Aller au contenu principal",
-    "home": "Accueil CoconutOS",
+    "home": "Accueil Coconut OS",
     "product": "Produit",
     "productPages": "Pages produit",
     "pricing": "Tarifs",
@@ -9,7 +9,7 @@
     "partners": "Partenaires",
     "contact": "Contact",
     "signin": "Connexion",
-    "start": "Essai gratuit",
+    "start": "Rejoindre la bêta privée",
     "how": "Fonctionnement",
     "howD": "Du prospect à la facture payée, étape par étape.",
     "wa": "WhatsApp",
@@ -22,10 +22,11 @@
     "blog": "Blog",
     "mainNav": "Principale",
     "languageSoon": "D’autres langues arrivent bientôt pour cette page.",
-    "englishOnly": "Cette page est pour l’instant en anglais."
+    "englishOnly": "Cette page est pour l’instant en anglais.",
+    "startShort": "Rejoindre la bêta"
   },
   "Footer": {
-    "lead": "Conçu par l’équipe de Coconut Studio, qui gère son propre travail client sur CoconutOS. Bêta privée de février à mars 2027, lancement public en avril 2027.",
+    "lead": "Conçu par l’équipe de Coconut Studio, qui gère son propre travail client sur Coconut OS. Bêta privée du 22 mars au 30 avril 2027, lancement public le 24 mai 2027.",
     "founders": "Fondateurs",
     "r1": "Fondateur et PDG",
     "r2": "Cofondateur et CTO",
@@ -56,8 +57,8 @@
     "pricing": "Tarifs",
     "partners": "Partenaires de conception",
     "security": "Sécurité",
-    "start": "Essai gratuit",
-    "home": "Accueil CoconutOS",
+    "start": "Rejoindre la bêta privée",
+    "home": "Accueil Coconut OS",
     "language": "Langue",
     "footerLabel": "Pied de page",
     "about": "À propos"
@@ -93,9 +94,9 @@
     "home": "Aller à l’accueil"
   },
   "Site": {
-    "name": "CoconutOS",
+    "name": "Coconut OS",
     "tagline": "Le travail client, du premier message au dernier paiement.",
-    "description": "CoconutOS réunit prospects, devis, contrats, projets et factures au même endroit, et les envoie à vos clients sous forme de liens WhatsApp en un geste. Vos clients n’ont jamais besoin de compte.",
+    "description": "Coconut OS réunit prospects, devis, contrats, projets et factures au même endroit, et les envoie à vos clients sous forme de liens WhatsApp en un geste. Vos clients n’ont jamais besoin de compte.",
     "founders": [
       {
         "name": "Tahir Bhatti",
@@ -115,19 +116,19 @@
     ],
     "breadcrumbHome": "Accueil",
     "skipLabel": "Aller au contenu principal",
-    "productScreenNote": "Données d’exemple de Coconut Studio, qui gère son propre travail client sur CoconutOS.",
-    "definition": "CoconutOS est un logiciel de gestion client pour les agences, studios et cabinets de conseil de 2 à 50 personnes. Il réunit prospects, devis, contrats, projets et factures au même endroit, et les envoie aux clients sous forme de liens WhatsApp qu’ils ouvrent sans compte."
+    "productScreenNote": "Données d’exemple de Coconut Studio, qui gère son propre travail client sur Coconut OS.",
+    "definition": "Coconut OS est un logiciel de gestion client pour les agences, studios et cabinets de conseil de 2 à 50 personnes. Il réunit prospects, devis, contrats, projets et factures au même endroit, et les envoie aux clients sous forme de liens WhatsApp qu’ils ouvrent sans compte."
   },
   "Home": {
     "meta": {
-      "title": "CoconutOS : envoyez le devis sur WhatsApp, soyez payé à temps",
+      "title": "Coconut OS : envoyez le devis sur WhatsApp, soyez payé à temps",
       "description": "Prospects, devis, contrats, projets et factures au même endroit, envoyés à vos clients en liens WhatsApp ouverts en un geste. Sans compte pour vos clients."
     },
     "hero": {
       "audience": "Pour les agences, studios et cabinets de conseil de 2 à 50 personnes",
       "h1a": "Envoyez le devis sur WhatsApp.",
       "h1b": "Soyez payé à temps.",
-      "lead": "CoconutOS réunit prospects, devis, contrats, projets et factures au même endroit, et les envoie à vos clients sous forme de liens WhatsApp en un geste. Vos clients n’ont jamais besoin de compte.",
+      "lead": "Coconut OS réunit prospects, devis, contrats, projets et factures au même endroit, et les envoie à vos clients sous forme de liens WhatsApp en un geste. Vos clients n’ont jamais besoin de compte.",
       "start": "Essai gratuit",
       "chat": "Écrivez-nous sur WhatsApp",
       "note": "Essai Pro de 14 jours, sans carte bancaire",
@@ -135,7 +136,7 @@
     },
     "moments": {
       "label": "Une affaire, trois moments",
-      "sample": "Données d’exemple de Coconut Studio, qui gère son propre travail client sur CoconutOS.",
+      "sample": "Données d’exemple de Coconut Studio, qui gère son propre travail client sur Coconut OS.",
       "m1": {
         "meta": "1 · Du lundi au mercredi",
         "title": "La demande et le devis, dans WhatsApp",
@@ -323,7 +324,7 @@
       "compare": "Comparer les fonctionnalités"
     },
     "closing": "Commencez avec votre prochain client.",
-    "closingLead": "Conçu par l’équipe de Coconut Studio, qui gère son propre travail client sur CoconutOS. Bêta privée de février à mars 2027, lancement public en avril 2027.",
+    "closingLead": "Conçu par l’équipe de Coconut Studio, qui gère son propre travail client sur Coconut OS. Bêta privée de février à mars 2027, lancement public en avril 2027.",
     "more": {
       "h2": "Tout le reste pour gérer votre travail client.",
       "lead": "Chaque module partage la même fiche client.",
@@ -373,14 +374,14 @@
       ]
     },
     "faq": {
-      "title": "Questions sur CoconutOS",
+      "title": "Questions sur Coconut OS",
       "items": [
         {
-          "q": "Qu’est-ce que CoconutOS ?",
-          "a": "CoconutOS est un logiciel de gestion client pour les agences, studios et cabinets de conseil de 2 à 50 personnes. Il réunit prospects, devis, contrats, projets et factures au même endroit, et les envoie aux clients sous forme de liens WhatsApp qu’ils ouvrent sans compte."
+          "q": "Qu’est-ce que Coconut OS ?",
+          "a": "Coconut OS est un logiciel de gestion client pour les agences, studios et cabinets de conseil de 2 à 50 personnes. Il réunit prospects, devis, contrats, projets et factures au même endroit, et les envoie aux clients sous forme de liens WhatsApp qu’ils ouvrent sans compte."
         },
         {
-          "q": "À qui s’adresse CoconutOS ?",
+          "q": "À qui s’adresse Coconut OS ?",
           "a": "Aux agences, studios et cabinets de conseil de 2 à 50 personnes qui envoient des devis et des factures presque chaque semaine, et dont les clients leur écrivent sur WhatsApp."
         },
         {
@@ -388,19 +389,19 @@
           "a": "Non. Vos clients ouvrent un lien depuis WhatsApp ou un e-mail et se connectent avec un code à six chiffres. Le portail client est gratuit pour tous vos clients, quelle que soit la formule."
         },
         {
-          "q": "CoconutOS utilise-t-il mon propre numéro WhatsApp ?",
-          "a": "Oui. CoconutOS utilise la plateforme officielle WhatsApp Business de Meta. Vous pouvez transférer votre numéro professionnel actuel ou commencer avec un nouveau."
+          "q": "Coconut OS utilise-t-il mon propre numéro WhatsApp ?",
+          "a": "Oui. Coconut OS utilise la plateforme officielle WhatsApp Business de Meta. Vous pouvez transférer votre numéro professionnel actuel ou commencer avec un nouveau."
         },
         {
           "q": "Puis-je toujours envoyer devis et factures par e-mail ?",
           "a": "Oui. Chaque client peut choisir WhatsApp, l’e-mail ou les deux. Les liens fonctionnent de la même façon."
         },
         {
-          "q": "Combien coûte CoconutOS ?",
+          "q": "Combien coûte Coconut OS ?",
           "a": "Il existe une formule gratuite. Les formules payantes coûtent $18, $35 et $60 par personne de votre équipe et par mois, et vos clients ne paient jamais. Vous pouvez essayer Pro gratuitement pendant 14 jours, sans carte bancaire."
         },
         {
-          "q": "Quand pourrai-je commencer à utiliser CoconutOS ?",
+          "q": "Quand pourrai-je commencer à utiliser Coconut OS ?",
           "a": "La bêta privée se déroule de février à mars 2027 avec 20 partenaires de conception, et le lancement public a lieu en avril 2027. Vous pouvez dès maintenant candidater pour devenir partenaire de conception."
         }
       ]
@@ -416,7 +417,7 @@
       "invoice": "Factures / INV-0161",
       "support": "Tickets / T-0318"
     },
-    "screenLabel": "Exemple d’écran CoconutOS : {stage}",
+    "screenLabel": "Exemple d’écran Coconut OS : {stage}",
     "lead": {
       "name": "Faisal Qureshi",
       "role": "Directeur · Margalla Properties",
@@ -693,7 +694,7 @@
     "closingLead": "Prêt en un après-midi, premier devis envoyé le jour même.",
     "stepOf": "Étape {n} sur {total}",
     "numbers": {
-      "label": "CoconutOS en chiffres",
+      "label": "Coconut OS en chiffres",
       "items": [
         {
           "v": "6",
@@ -908,15 +909,15 @@
       "items": [
         {
           "q": "Ai-je besoin de l’API WhatsApp Business ?",
-          "a": "CoconutOS fonctionne sur la plateforme officielle WhatsApp Business de Meta, le système qui fait tourner WhatsApp pour les entreprises. Vous connectez votre numéro professionnel dans CoconutOS : transférez votre numéro actuel, ou commencez avec un nouveau."
+          "a": "Coconut OS fonctionne sur la plateforme officielle WhatsApp Business de Meta, le système qui fait tourner WhatsApp pour les entreprises. Vous connectez votre numéro professionnel dans Coconut OS : transférez votre numéro actuel, ou commencez avec un nouveau."
         },
         {
           "q": "Mon numéro WhatsApp risque-t-il d’être bloqué ?",
-          "a": "CoconutOS utilise la plateforme officielle de Meta, pas une astuce qui peut faire bloquer les numéros. Les messages ne partent qu’aux clients qui vous ont donné leur numéro pour cela, chacun peut répondre STOP, et les messages envoyés plus de 24 heures après la dernière réponse d’un client utilisent des modèles approuvés par Meta."
+          "a": "Coconut OS utilise la plateforme officielle de Meta, pas une astuce qui peut faire bloquer les numéros. Les messages ne partent qu’aux clients qui vous ont donné leur numéro pour cela, chacun peut répondre STOP, et les messages envoyés plus de 24 heures après la dernière réponse d’un client utilisent des modèles approuvés par Meta."
         },
         {
           "q": "Combien coûtent les messages WhatsApp ?",
-          "a": "Meta facture de petits frais pour certains messages. CoconutOS les refacture à prix coûtant et les affiche avant l’envoi."
+          "a": "Meta facture de petits frais pour certains messages. Coconut OS les refacture à prix coûtant et les affiche avant l’envoi."
         },
         {
           "q": "Plusieurs personnes peuvent-elles répondre depuis un même numéro ?",
@@ -1069,7 +1070,7 @@
   "Security": {
     "meta": {
       "title": "Sécurité",
-      "description": "Comment CoconutOS protège vos données clients : espaces cloisonnés, chiffrement, connexion en deux étapes, audit, sauvegardes quotidiennes, IA jamais seule.",
+      "description": "Comment Coconut OS protège vos données clients : espaces cloisonnés, chiffrement, connexion en deux étapes, audit, sauvegardes quotidiennes, IA jamais seule.",
       "seoTitle": "Sécurité et protection des données clients"
     },
     "eyebrow": "Sécurité",
@@ -1112,7 +1113,7 @@
     },
     "ai": {
       "h2": "L’IA rédige. Les personnes décident.",
-      "lead": "Dans CoconutOS, l’IA rédige des premières versions et complète des informations. Elle n’agit jamais seule.",
+      "lead": "Dans Coconut OS, l’IA rédige des premières versions et complète des informations. Elle n’agit jamais seule.",
       "items": [
         {
           "n": "01",
@@ -1177,7 +1178,7 @@
           "a": "Oui, en transit et au repos, fichiers et sauvegardes compris."
         },
         {
-          "q": "CoconutOS utilise-t-il mes données pour entraîner l’IA ?",
+          "q": "Coconut OS utilise-t-il mes données pour entraîner l’IA ?",
           "a": "Non. Nous n’utilisons pas vos données pour entraîner des modèles d’IA, et les fournisseurs d’IA que nous utilisons n’en ont pas le droit non plus."
         },
         {
@@ -1189,11 +1190,11 @@
           "a": "Fermez votre compte et nous supprimons vos données sous 30 jours. Les sauvegardes expirent au bout de 35 jours."
         },
         {
-          "q": "CoconutOS est-il certifié SOC 2 ou ISO 27001 ?",
+          "q": "Coconut OS est-il certifié SOC 2 ou ISO 27001 ?",
           "a": "Pas encore. Nous l’indiquerons sur la page Sécurité quand ce sera le cas, et pas avant."
         },
         {
-          "q": "L’équipe CoconutOS peut-elle voir mon espace de travail ?",
+          "q": "L’équipe Coconut OS peut-elle voir mon espace de travail ?",
           "a": "Seulement si vous l’autorisez, pour une durée définie, et chaque consultation est journalisée et visible par vous."
         }
       ]
@@ -1202,12 +1203,12 @@
   "Partners": {
     "meta": {
       "title": "Partenaires de conception",
-      "description": "Nous choisissons 20 agences, studios et cabinets de conseil pour utiliser CoconutOS avec de vrais clients pendant la bêta privée, de février à mars 2027.",
+      "description": "Nous choisissons 20 agences, studios et cabinets de conseil pour utiliser Coconut OS avec de vrais clients pendant la bêta privée, de février à mars 2027.",
       "seoTitle": "Programme partenaires de conception pour agences"
     },
     "eyebrow": "Partenaires de conception",
-    "h1": "Gérez votre travail client sur CoconutOS avant tout le monde.",
-    "lead": "Nous choisissons 20 agences, studios et cabinets de conseil pour utiliser CoconutOS avec de vrais clients pendant la bêta privée, et pour orienter ce que nous construirons ensuite.",
+    "h1": "Gérez votre travail client sur Coconut OS avant tout le monde.",
+    "lead": "Nous choisissons 20 agences, studios et cabinets de conseil pour utiliser Coconut OS avec de vrais clients pendant la bêta privée, et pour orienter ce que nous construirons ensuite.",
     "apply": "Candidater",
     "ask": "Poser d’abord une question",
     "note": "20 places · bêta privée de février à mars 2027",
@@ -1224,7 +1225,7 @@
     "askUs": {
       "h2": "Ce que nous demandons",
       "points": [
-        "Utiliser CoconutOS pour au moins un vrai client pendant la bêta.",
+        "Utiliser Coconut OS pour au moins un vrai client pendant la bêta.",
         "Un appel de 30 minutes avec nous toutes les deux semaines.",
         "Nous dire franchement ce qui ne marche pas ou ce qui est lent.",
         "Si vous êtes satisfait, nous laisser raconter votre histoire au lancement. Facultatif."
@@ -1282,7 +1283,7 @@
       "toolsHint": "Par exemple : tableurs, un CRM, un outil de facturation, des groupes WhatsApp.",
       "wa": "Numéro WhatsApp",
       "waHint": "Pour vous répondre là où vous êtes déjà.",
-      "why": "Que voudriez-vous surtout que CoconutOS règle pour vous ?",
+      "why": "Que voudriez-vous surtout que Coconut OS règle pour vous ?",
       "submit": "Candidater",
       "reply": "Nous répondons à chaque candidature sous une semaine.",
       "success": "Merci. Votre candidature est bien reçue, nous vous répondrons sous une semaine."
@@ -1295,7 +1296,7 @@
   "Contact": {
     "meta": {
       "title": "Contact",
-      "description": "Parlez à l’équipe qui construit CoconutOS, sur WhatsApp, lors d’un appel de 20 minutes ou par écrit. Une personne vous répond, souvent un fondateur.",
+      "description": "Parlez à l’équipe qui construit Coconut OS, sur WhatsApp, lors d’un appel de 20 minutes ou par écrit. Une personne vous répond, souvent un fondateur.",
       "seoTitle": "Contacter les fondateurs"
     },
     "eyebrow": "Contact",
@@ -1311,7 +1312,7 @@
       },
       {
         "t": "Réserver un appel de 20 minutes",
-        "d": "Nous vous montrons CoconutOS avec un exemple tiré de votre type d’activité.",
+        "d": "Nous vous montrons Coconut OS avec un exemple tiré de votre type d’activité.",
         "cta": "Choisir un créneau",
         "href": "call",
         "primary": false
@@ -1380,11 +1381,11 @@
   "A11y": {
     "meta": {
       "title": "Déclaration d’accessibilité",
-      "description": "CoconutOS vise le WCAG 2.2 AA sur ce site, l’application et le portail client. Nos vérifications, les lacunes connues, et comment nous signaler un problème."
+      "description": "Coconut OS vise le WCAG 2.2 AA sur ce site, l’application et le portail client. Nos vérifications, les lacunes connues, et comment nous signaler un problème."
     },
     "eyebrow": "Accessibilité",
-    "h1": "CoconutOS doit fonctionner pour toutes les personnes qui l’utilisent.",
-    "lead": "Cela couvre coconutos.app, l’application CoconutOS et le portail client. Les clients qui ouvrent vos devis et vos factures sont inclus : ils n’ont pas choisi notre logiciel, il doit donc d’abord fonctionner pour eux.",
+    "h1": "Coconut OS doit fonctionner pour toutes les personnes qui l’utilisent.",
+    "lead": "Cela couvre coconutos.app, l’application Coconut OS et le portail client. Les clients qui ouvrent vos devis et vos factures sont inclus : ils n’ont pas choisi notre logiciel, il doit donc d’abord fonctionner pour eux.",
     "std": {
       "h2": "Nos objectifs",
       "items": [
@@ -1432,7 +1433,7 @@
       "items": [
         {
           "t": "Rien à signaler pour l’instant",
-          "d": "CoconutOS est en bêta privée jusqu’en avril 2027. Tout problème trouvé lors des tests sera listé ici, avec une date de correction."
+          "d": "Coconut OS est en bêta privée jusqu’en avril 2027. Tout problème trouvé lors des tests sera listé ici, avec une date de correction."
         },
         {
           "t": "Jamais uniquement en PDF",
@@ -1463,16 +1464,16 @@
     },
     "written": "Déclaration rédigée le 3 décembre 2026. Nous la révisons tous les six mois et à chaque version majeure.",
     "closing": "Conçu pour fonctionner pour chaque client.",
-    "closingLead": "Essayez CoconutOS avec votre prochain client, et dites-nous dès que quelque chose vous gêne."
+    "closingLead": "Essayez Coconut OS avec votre prochain client, et dites-nous dès que quelque chose vous gêne."
   },
   "Blog": {
     "meta": {
       "title": "Blog",
-      "description": "Les notes de l’équipe qui construit CoconutOS : gérer le travail client, être payé à temps, et ce que nous livrons.",
+      "description": "Les notes de l’équipe qui construit Coconut OS : gérer le travail client, être payé à temps, et ce que nous livrons.",
       "seoTitle": "Blog : travail client, devis et paiement"
     },
     "eyebrow": "Blog",
-    "h1": "Les notes de l’équipe qui construit CoconutOS.",
+    "h1": "Les notes de l’équipe qui construit Coconut OS.",
     "lead": "Gérer le travail client, être payé à temps, et ce que nous livrons ensuite.",
     "empty": "Les premiers articles arrivent. Laissez votre e-mail et nous vous préviendrons dès leur publication.",
     "readMore": "Lire",
@@ -1488,7 +1489,7 @@
     },
     "author": {
       "eyebrow": "Auteur",
-      "description": "Articles de {name}, de l’équipe qui construit CoconutOS.",
+      "description": "Articles de {name}, de l’équipe qui construit Coconut OS.",
       "posts": "Articles de {name}",
       "links": "Profils"
     }
@@ -1650,7 +1651,7 @@
       },
       {
         "t": "Frais de paiement par carte",
-        "d": "Votre prestataire de paiement prélève ses frais habituels quand un client paie par carte. Les virements n’entraînent aucun frais CoconutOS."
+        "d": "Votre prestataire de paiement prélève ses frais habituels quand un client paie par carte. Les virements n’entraînent aucun frais Coconut OS."
       },
       {
         "t": "Taxes",
@@ -1668,7 +1669,7 @@
       },
       {
         "q": "Qui compte comme une personne ?",
-        "a": "Tout membre de votre équipe qui se connecte à CoconutOS. Les freelances que vous ajoutez à un projet ne comptent que tant qu’ils y ont accès."
+        "a": "Tout membre de votre équipe qui se connecte à Coconut OS. Les freelances que vous ajoutez à un projet ne comptent que tant qu’ils y ont accès."
       },
       {
         "q": "Que se passe-t-il à la fin de l’essai ?",
@@ -1689,7 +1690,7 @@
     ],
     "meta": {
       "title": "Tarifs",
-      "description": "Tarifs CoconutOS : par personne de votre équipe, vos clients ne paient jamais. Formules Free, Starter, Pro et Business. Pro gratuit 14 jours.",
+      "description": "Tarifs Coconut OS : par personne de votre équipe, vos clients ne paient jamais. Formules Free, Starter, Pro et Business. Pro gratuit 14 jours.",
       "seoTitle": "Tarifs : gratuit, puis dès $18 par personne"
     },
     "closingLead": "Sans carte bancaire. À la fin de l’essai, choisissez une formule ou passez à Free ; rien n’est supprimé."
@@ -1704,7 +1705,7 @@
     "privacy": {
       "meta": {
         "title": "Politique de confidentialité",
-        "description": "Ce que CoconutOS collecte via coconutos.app et la bêta privée, pourquoi, qui le traite, combien de temps nous le conservons, et vos droits."
+        "description": "Ce que Coconut OS collecte via coconutos.app et la bêta privée, pourquoi, qui le traite, combien de temps nous le conservons, et vos droits."
       },
       "h1": "Politique de confidentialité",
       "lead": "Ce que nous collectons, pourquoi, qui nous aide à le traiter, combien de temps nous le conservons et ce que vous pouvez nous demander d’en faire. En termes simples.",
@@ -1712,14 +1713,14 @@
         {
           "h": "Qui nous sommes",
           "p": [
-            "CoconutOS est un logiciel qui permet aux agences, studios et cabinets de conseil de gérer leur travail client, du premier message au dernier paiement. Il est conçu par l’équipe de Coconut Studio. Dans cette politique, « nous » désigne CoconutOS.",
+            "Coconut OS est un logiciel qui permet aux agences, studios et cabinets de conseil de gérer leur travail client, du premier message au dernier paiement. Il est conçu par l’équipe de Coconut Studio. Dans cette politique, « nous » désigne Coconut OS.",
             "Pour toute question sur vos données personnelles, écrivez à privacy@coconutos.app. Chaque message est lu par une personne."
           ]
         },
         {
           "h": "Ce que couvre cette politique",
           "p": [
-            "Cette politique couvre coconutos.app et la bêta privée de CoconutOS. Lorsque vous utilisez CoconutOS pour vos propres clients, c’est vous qui décidez de ce que vous enregistrez à leur sujet, et nous traitons ces données pour votre compte, uniquement pour vous fournir le service."
+            "Cette politique couvre coconutos.app et la bêta privée de Coconut OS. Lorsque vous utilisez Coconut OS pour vos propres clients, c’est vous qui décidez de ce que vous enregistrez à leur sujet, et nous traitons ces données pour votre compte, uniquement pour vous fournir le service."
           ]
         },
         {
@@ -1783,7 +1784,7 @@
         {
           "h": "Enfants",
           "p": [
-            "CoconutOS s’adresse aux entreprises. Il n’est pas destiné aux personnes de moins de 16 ans, et nous ne collectons pas sciemment leurs données."
+            "Coconut OS s’adresse aux entreprises. Il n’est pas destiné aux personnes de moins de 16 ans, et nous ne collectons pas sciemment leurs données."
           ]
         },
         {
@@ -1803,45 +1804,45 @@
     "terms": {
       "meta": {
         "title": "Conditions",
-        "description": "Les conditions d’utilisation de coconutos.app et de la bêta privée de CoconutOS : ce qu’est la bêta, l’usage acceptable, les tarifs, la fermeture de votre compte et comment nous joindre."
+        "description": "Les conditions d’utilisation de coconutos.app et de la bêta privée de Coconut OS : ce qu’est la bêta, l’usage acceptable, les tarifs, la fermeture de votre compte et comment nous joindre."
       },
       "h1": "Conditions d’utilisation",
-      "lead": "Les règles d’utilisation de CoconutOS pendant la bêta privée, écrites pour être lues. Si quelque chose n’est pas clair, demandez-nous.",
+      "lead": "Les règles d’utilisation de Coconut OS pendant la bêta privée, écrites pour être lues. Si quelque chose n’est pas clair, demandez-nous.",
       "sections": [
         {
           "h": "À propos de ces conditions",
           "p": [
-            "Ces conditions s’appliquent lorsque vous utilisez coconutos.app ou le service CoconutOS pendant la bêta privée. En créant un espace de travail ou en utilisant le service, vous les acceptez. Si vous utilisez CoconutOS pour le compte d’une entreprise, vous confirmez être habilité à les accepter en son nom."
+            "Ces conditions s’appliquent lorsque vous utilisez coconutos.app ou le service Coconut OS pendant la bêta privée. En créant un espace de travail ou en utilisant le service, vous les acceptez. Si vous utilisez Coconut OS pour le compte d’une entreprise, vous confirmez être habilité à les accepter en son nom."
           ]
         },
         {
           "h": "La bêta privée",
           "p": [
-            "CoconutOS est en bêta privée jusqu’à son lancement public, prévu en avril 2027. Pendant la bêta, les fonctionnalités vont évoluer, certaines choses ne fonctionneront pas comme prévu et le service pourra parfois être indisponible. Conservez vos propres copies de tout ce que vous ne pouvez pas vous permettre de perdre ; vous pouvez exporter vos données à tout moment."
+            "Coconut OS est en bêta privée jusqu’à son lancement public, prévu en avril 2027. Pendant la bêta, les fonctionnalités vont évoluer, certaines choses ne fonctionneront pas comme prévu et le service pourra parfois être indisponible. Conservez vos propres copies de tout ce que vous ne pouvez pas vous permettre de perdre ; vous pouvez exporter vos données à tout moment."
           ]
         },
         {
           "h": "Fourni en l’état",
           "p": [
-            "Pendant la bêta, nous fournissons CoconutOS en l’état, sans garantie qu’il soit exempt d’erreurs ou toujours disponible, dans les limites permises par la loi. Nous ne sommes pas responsables des pertes indirectes, comme un manque à gagner ou une perte d’activité. Rien dans ces conditions ne limite les droits que la loi vous accorde et qui ne peuvent pas être limités."
+            "Pendant la bêta, nous fournissons Coconut OS en l’état, sans garantie qu’il soit exempt d’erreurs ou toujours disponible, dans les limites permises par la loi. Nous ne sommes pas responsables des pertes indirectes, comme un manque à gagner ou une perte d’activité. Rien dans ces conditions ne limite les droits que la loi vous accorde et qui ne peuvent pas être limités."
           ]
         },
         {
           "h": "Vos données",
           "p": [
-            "Ce que vous mettez dans CoconutOS vous appartient. Nous le traitons uniquement pour vous fournir le service, comme décrit dans notre politique de confidentialité. Vous pouvez tout exporter en CSV ou JSON à tout moment, quelle que soit votre formule."
+            "Ce que vous mettez dans Coconut OS vous appartient. Nous le traitons uniquement pour vous fournir le service, comme décrit dans notre politique de confidentialité. Vous pouvez tout exporter en CSV ou JSON à tout moment, quelle que soit votre formule."
           ]
         },
         {
           "h": "Usage acceptable",
           "p": [
-            "Utilisez CoconutOS pour un travail client licite. En particulier, vous ne devez pas :"
+            "Utilisez Coconut OS pour un travail client licite. En particulier, vous ne devez pas :"
           ],
           "list": [
             "envoyer des messages à des personnes qui ne s’attendent pas à être contactées par vous, ni enfreindre les règles de WhatsApp sur la messagerie professionnelle ;",
             "mettre en ligne des contenus illicites, ou que vous n’avez pas le droit de partager ;",
             "tenter d’accéder à d’autres espaces de travail, tester notre sécurité sans autorisation ou perturber le service ;",
-            "revendre CoconutOS ou le proposer sous votre propre marque sans notre accord écrit."
+            "revendre Coconut OS ou le proposer sous votre propre marque sans notre accord écrit."
           ],
           "p2": [
             "Si un contenu enfreint ces règles, nous pouvons le retirer ou suspendre le compte concerné. Nous vous en expliquerons la raison, sauf si la loi nous en empêche."
@@ -1856,7 +1857,7 @@
         {
           "h": "Fermeture de votre compte",
           "p": [
-            "Vous pouvez cesser d’utiliser CoconutOS et fermer votre espace de travail à tout moment. Nous pouvons fermer un espace de travail qui enfreint gravement ou de manière répétée ces conditions, ou mettre fin à la bêta, avec un préavis raisonnable lorsque c’est possible. Après la fermeture, vous disposez de 30 jours pour exporter vos données ; nous les supprimons ensuite."
+            "Vous pouvez cesser d’utiliser Coconut OS et fermer votre espace de travail à tout moment. Nous pouvons fermer un espace de travail qui enfreint gravement ou de manière répétée ces conditions, ou mettre fin à la bêta, avec un préavis raisonnable lorsque c’est possible. Après la fermeture, vous disposez de 30 jours pour exporter vos données ; nous les supprimons ensuite."
           ]
         },
         {
@@ -1884,20 +1885,20 @@
   "About": {
     "meta": {
       "title": "À propos",
-      "seoTitle": "CoconutOS : qui nous sommes, ce que nous créons",
+      "seoTitle": "Coconut OS : qui nous sommes, ce que nous créons",
       "description": "Logiciel de gestion client pour agences, studios et cabinets de conseil, conçu par l’équipe de Coconut Studio. Les fondateurs et notre façon de travailler."
     },
-    "eyebrow": "À propos de CoconutOS",
+    "eyebrow": "À propos de Coconut OS",
     "h1": "Nous construisons l’outil que nous voulions pour notre propre travail client.",
     "story": {
-      "h2": "Pourquoi CoconutOS existe",
+      "h2": "Pourquoi Coconut OS existe",
       "body": [
-        "CoconutOS est conçu par l’équipe de Coconut Studio, qui y gère son propre travail client.",
-        "Les clients écrivent sur WhatsApp, tandis que devis, contrats et factures vivent dans Excel, Word et les e-mails. Les informations sont recopiées de l’un à l’autre, et des choses se perdent. CoconutOS réunit chaque client dans une seule fiche, du premier message au dernier paiement, et envoie chaque étape au client sous forme de lien qu’il ouvre en un geste."
+        "Coconut OS est conçu par l’équipe de Coconut Studio, qui y gère son propre travail client.",
+        "Les clients écrivent sur WhatsApp, tandis que devis, contrats et factures vivent dans Excel, Word et les e-mails. Les informations sont recopiées de l’un à l’autre, et des choses se perdent. Coconut OS réunit chaque client dans une seule fiche, du premier message au dernier paiement, et envoie chaque étape au client sous forme de lien qu’il ouvre en un geste."
       ]
     },
     "facts": {
-      "h2": "CoconutOS en bref",
+      "h2": "Coconut OS en bref",
       "items": [
         {
           "t": "Ce que c’est",

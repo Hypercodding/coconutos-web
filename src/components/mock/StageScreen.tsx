@@ -26,7 +26,7 @@ const Title = ({ t, s }: { t: string; s: string }) => (
 );
 
 /**
- * One CoconutOS product screen per lifecycle stage (sample data). Rendered on the server and
+ * One Coconut OS product screen per lifecycle stage (sample data). Rendered on the server and
  * labelled as a figure, so screen readers get a short description rather than every cell.
  */
 export async function StageScreen({

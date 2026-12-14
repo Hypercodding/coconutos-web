@@ -18,7 +18,7 @@ export function GET() {
   const facts = en.About.facts.items.map((f) => `- ${f.t}: ${f.d}`).join('\n');
 
   const body = [
-    '# CoconutOS',
+    '# Coconut OS',
     '',
     `> ${en.Site.definition}`,
     '',

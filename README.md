@@ -1,6 +1,6 @@
-# CoconutOS marketing site
+# Coconut OS marketing site
 
-The public site for CoconutOS: home, product pages, pricing, security, design partners, contact, accessibility and a Sanity-powered blog, in English, Arabic, Urdu, Spanish and French.
+The public site for Coconut OS: home, product pages, pricing, security, design partners, contact, accessibility and a Sanity-powered blog, in English, Arabic, Urdu, Spanish and French.
 
 ## Stack
 
@@ -129,7 +129,7 @@ All are optional. See `.env.example` for the full annotated list. Set them on Ve
 | `NEXT_PUBLIC_BOOKING_URL`                                     | "Pick a time" target                                       | `/contact#write`                          |
 | `RESEND_API_KEY`                                              | Sends leads by email                                       | unset: dev logs; prod errors              |
 | `LEADS_TO_EMAIL`                                              | Lead recipient                                             | `hello@coconutos.app`                     |
-| `LEADS_FROM_EMAIL`                                            | Sender (verified Resend domain)                            | `CoconutOS website <leads@coconutos.app>` |
+| `LEADS_FROM_EMAIL`                                            | Sender (verified Resend domain)                            | `Coconut OS website <leads@coconutos.app>` |
 | `LEADS_DRY_RUN`                                               | `1` = log instead of send, even in production (tests only) | unset                                     |
 | `NEXT_PUBLIC_SANITY_PROJECT_ID`, `NEXT_PUBLIC_SANITY_DATASET` | Blog content source                                        | unset: empty blog / `production`          |
 | `SANITY_API_READ_TOKEN`                                       | Read token for private datasets                            | unset                                     |

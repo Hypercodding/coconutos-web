@@ -24,7 +24,7 @@ export function organizationLd(
     '@type': 'Organization',
     '@id': ORG_ID,
     name: SITE_NAME,
-    alternateName: ['Coconut OS', 'CoconutOS app'],
+    alternateName: ['Coconut OS', 'Coconut OS app'],
     url: SITE_URL,
     logo: {
       '@type': 'ImageObject',

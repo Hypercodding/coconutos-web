@@ -63,7 +63,7 @@ export function renderOg({ eyebrow, title }: { eyebrow?: string; title: string }
     >
       <div style={{ display: 'flex', alignItems: 'center', gap: 20 }}>
         <Mark />
-        <div style={{ fontSize: 44, fontWeight: 700, letterSpacing: -1 }}>CoconutOS</div>
+        <div style={{ fontSize: 44, fontWeight: 700, letterSpacing: -1 }}>Coconut OS</div>
         {eyebrow ? (
           <div
             style={{

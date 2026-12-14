@@ -416,11 +416,11 @@ test.describe('home lifecycle scroll story', () => {
 });
 
 test.describe('search and AI visibility', () => {
-  test('llms.txt describes CoconutOS in one line and links every page', async ({ request }) => {
+  test('llms.txt describes Coconut OS in one line and links every page', async ({ request }) => {
     const res = await request.get('/llms.txt');
     expect(res.status()).toBe(200);
     const body = await res.text();
-    expect(body).toMatch(/^# CoconutOS\n\n> CoconutOS is client-management software/);
+    expect(body).toMatch(/^# Coconut OS\n\n> Coconut OS is client-management software/);
     for (const path of ['/how-it-works', '/whatsapp', '/client-portal', '/pricing', '/about'])
       expect(body).toContain(path);
   });
@@ -475,7 +475,7 @@ test.describe('search and AI visibility', () => {
   test('About page names the company and its founders', async ({ page }) => {
     await page.goto('/about');
     await expect(page.locator('h1')).toHaveCount(1);
-    await expect(page.locator('main')).toContainText('CoconutOS is client-management software');
+    await expect(page.locator('main')).toContainText('Coconut OS is client-management software');
     for (const name of ['Tahir Bhatti', 'Muhammad Hammad', 'Khaleeq Marth'])
       await expect(page.locator('main')).toContainText(name);
   });

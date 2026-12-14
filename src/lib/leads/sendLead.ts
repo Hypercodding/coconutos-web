@@ -11,7 +11,7 @@ export type Lead = {
 };
 
 const TO = process.env.LEADS_TO_EMAIL || 'hello@coconutos.app';
-const FROM = process.env.LEADS_FROM_EMAIL || 'CoconutOS website <leads@coconutos.app>';
+const FROM = process.env.LEADS_FROM_EMAIL || 'Coconut OS website <leads@coconutos.app>';
 
 const escapeHtml = (s: string) =>
   s.replace(

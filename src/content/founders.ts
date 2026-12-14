@@ -11,7 +11,7 @@ export type Founder = {
   photo?: string;
   /**
    * Public profiles (LinkedIn first). They become Person.sameAs in the site's structured data,
-   * which helps search engines and AI assistants connect the founders to CoconutOS.
+   * which helps search engines and AI assistants connect the founders to Coconut OS.
    */
   links?: string[];
 };

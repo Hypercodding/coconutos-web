@@ -130,7 +130,7 @@ export default async function AuthorPage({ params }: Params) {
               <h1 id="h1" className="t-h1 m-0 text-h1">
                 {a.name}
               </h1>
-              {a.role ? <p className="m-0 mt-1 text-lg text-ink-2">{a.role}, CoconutOS</p> : null}
+              {a.role ? <p className="m-0 mt-1 text-lg text-ink-2">{a.role}, Coconut OS</p> : null}
             </div>
           </div>
           {a.bio ? <p className="t-body m-0 mb-6 max-w-[640px] text-body text-ink-2">{a.bio}</p> : null}

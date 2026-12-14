@@ -1,7 +1,7 @@
 import { SITE_NAME } from './site';
 import { breadcrumbLd, JsonLd } from './jsonld';
 
-/** BreadcrumbList JSON-LD for inner pages (CoconutOS › Page › ...). */
+/** BreadcrumbList JSON-LD for inner pages (Coconut OS › Page › ...). */
 export function Breadcrumbs({
   locale,
   trail,

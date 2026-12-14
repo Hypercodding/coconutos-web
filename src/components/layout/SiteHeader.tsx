@@ -16,6 +16,7 @@ export async function SiteHeader() {
     productPages: t('productPages'),
     signin: t('signin'),
     start: t('start'),
+    startShort: t('startShort'),
     openMenu: t('openMenu'),
     closeMenu: t('closeMenu'),
     language: t('language'),

@@ -11,11 +11,11 @@ import { FeatureGrid, type Feature } from '@/components/sections/FeatureGrid';
 import { Reveal } from '@/components/ui/Reveal';
 import { Section } from '@/components/ui/Section';
 
-// The SEO title already names CoconutOS in every language, so skip the " · CoconutOS" suffix.
+// The SEO title already names Coconut OS in every language, so skip the " · Coconut OS" suffix.
 export const generateMetadata = metadataFor('about', 'About', { absoluteTitle: true });
 
 /**
- * Who CoconutOS is: the page search engines and AI assistants use to pin down the entity.
+ * Who Coconut OS is: the page search engines and AI assistants use to pin down the entity.
  * The first sentence of the lead is the one-line definition (Site.definition).
  */
 export default async function AboutPage({ params }: LocaleParams) {

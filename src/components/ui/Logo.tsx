@@ -1,5 +1,5 @@
 /**
- * CoconutOS mark: the ring (current text colour) filled with brand lime, three ink dots. The favicon and app icons (public/) use the same mark. Decorative.
+ * Coconut OS mark: the ring (current text colour) filled with brand lime, three ink dots. The favicon and app icons (public/) use the same mark. Decorative.
  */
 export function LogoMark({ size = 30 }: { size?: number }) {
   return (
@@ -35,10 +35,10 @@ export function Wordmark({
       <strong
         lang="en"
         dir="ltr"
-        className={`font-semibold tracking-[-0.01em] ${textClassName ?? ''}`}
+        className={`font-semibold tracking-[-0.01em] whitespace-nowrap ${textClassName ?? ''}`}
         style={{ fontSize: text }}
       >
-        CoconutOS
+        Coconut OS
       </strong>
     </span>
   );

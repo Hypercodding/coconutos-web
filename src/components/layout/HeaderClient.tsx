@@ -37,6 +37,8 @@ export type HeaderStrings = {
   productPages: string;
   signin: string;
   start: string;
+  /** Shorter label for the phone header bar. */
+  startShort: string;
   openMenu: string;
   closeMenu: string;
   language: string;
@@ -369,7 +371,7 @@ export function HeaderClient({
               className="group flex min-h-11 flex-none items-center px-1 text-ink no-underline"
             >
               <span className="flex h-9 items-center rounded-full bg-lime px-3.5 text-sm font-semibold whitespace-nowrap transition-[background-color,transform] duration-[120ms] ease-out group-hover:bg-[#bde33c] group-active:scale-[0.97]">
-                {s.start}
+                {s.startShort}
               </span>
             </SmartLink>
             <Dialog.Trigger aria-label={s.openMenu} className={iconBtn}>

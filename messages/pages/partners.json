@@ -1,1 +1,572 @@
-{"en": {}, "ar": {}, "ur": {}, "es": {}, "fr": {}}
+{
+  "en": {
+    "meta": {
+      "title": "Design partners",
+      "seoTitle": "Design partner programme for agencies",
+      "description": "We are choosing 20 agencies, studios and consultancies to use Coconut OS with real clients during the private beta, and to shape what we build next."
+    },
+    "eyebrow": "Design partners",
+    "h1a": "Run your client work on Coconut OS",
+    "h1b": "before anyone else",
+    "h1c": ".",
+    "lead": "We are choosing 20 agencies, studios and consultancies to use Coconut OS with real clients during the private beta, and to shape what we build next.",
+    "apply": "Apply to join",
+    "askQ": "Ask a question first",
+    "places": "places",
+    "betaDates": "Private beta 22 March to 30 April 2027",
+    "offT": "Design partner offer",
+    "plan": "Pro plan",
+    "r1l": "Until public launch on 24 May 2027",
+    "r1s": "Free",
+    "r2l": "Your first year after launch",
+    "r2s": "Half price, per person per month",
+    "perks": [
+      "We move your clients, open quotes and projects in for you",
+      "A WhatsApp group with the founders",
+      "Your requests go to the top of the list"
+    ],
+    "status": "Applications open",
+    "fitEb": "Is it for you",
+    "fitH": "A good fit if most of these are true",
+    "fitLead": "Tick the ones that are true for you. Nothing is sent; it is just a quick check.",
+    "fit": [
+      "You are an agency, studio or consultancy of 2 to 50 people.",
+      "You send quotes and invoices most weeks.",
+      "Your clients message you on WhatsApp.",
+      "You are tired of copying the same details between tools and spreadsheets."
+    ],
+    "fitOf": "true for you",
+    "msg0": "Tick the ones that are true for you.",
+    "msg1": "Maybe not yet. Apply anyway and we will tell you honestly.",
+    "msg2": "Close. Apply and tell us how you work.",
+    "msg3": "Sounds like a good fit. Apply below.",
+    "fitGo": "Go to the application",
+    "ggEb": "Give and get",
+    "ggH": "What you get, and what we ask in return",
+    "getH": "What you get",
+    "askH": "What we ask",
+    "get": [
+      "Pro free until public launch, then half price for your first year.",
+      "We move your clients, open quotes and projects in for you.",
+      "A WhatsApp group with the founders, for anything, any time.",
+      "Your requests go to the top of the list, and you see them shipped."
+    ],
+    "ask": [
+      "Use Coconut OS for at least one real client during the beta.",
+      "A 30-minute call with us every two weeks.",
+      "Tell us plainly what is broken or slow.",
+      "If you are happy, let us share your story at launch. Optional."
+    ],
+    "tlEb": "Timeline",
+    "tlH": "What happens after you apply",
+    "steps": [
+      [
+        "Now",
+        "Applications open",
+        "Tell us about your team in the form below."
+      ],
+      [
+        "Before 22 March 2027",
+        "We choose 20 teams",
+        "A call to understand how you work, then we set up your workspace with you."
+      ],
+      [
+        "22 March to 30 April 2027",
+        "Private beta",
+        "You run real client work; we fix things fast."
+      ],
+      [
+        "24 May 2027",
+        "Public launch",
+        "You keep your founding price and your seat at the table."
+      ]
+    ],
+    "apEb": "Apply",
+    "apH": "Tell us about your team",
+    "apLead": "Takes about two minutes. If it is not a fit for the beta, we will tell you, and keep you posted for launch.",
+    "nextH": "What happens next",
+    "next": [
+      "A person reads every application.",
+      "If it is a fit, we book a call.",
+      "If not, we tell you and keep you posted."
+    ],
+    "fName": "Your name",
+    "fEmail": "Work email",
+    "fCo": "Company",
+    "fSize": "Team size",
+    "sizes": [
+      "Choose…",
+      "2 to 5 people",
+      "6 to 15 people",
+      "16 to 50 people",
+      "More than 50"
+    ],
+    "fTools": "What do you use today?",
+    "fToolsH": "For example: spreadsheets, a CRM, an invoicing tool, WhatsApp groups.",
+    "opt": "(optional)",
+    "fWa": "WhatsApp number",
+    "fWaH": "So we can reply where you already are.",
+    "fWhy": "What would you most like Coconut OS to fix?",
+    "submit": "Apply to join",
+    "reply": "We reply to every application within a week.",
+    "half": "17.50",
+    "success": "Thank you. Your application is in, and we will reply within a week.",
+    "closing": "Help us build the tool you want to use."
+  },
+  "ar": {
+    "meta": {
+      "title": "شركاء التصميم",
+      "seoTitle": "برنامج شركاء التصميم للوكالات",
+      "description": "نختار 20 وكالة واستوديو وشركة استشارات لاستخدام Coconut OS مع عملاء حقيقيين خلال النسخة التجريبية الخاصة، وللمساهمة في تحديد ما نبنيه بعد ذلك."
+    },
+    "eyebrow": "شركاء التصميم",
+    "h1a": "أدِر أعمال عملائك على Coconut OS",
+    "h1b": "قبل الجميع",
+    "h1c": ".",
+    "lead": "نختار 20 وكالة واستوديو وشركة استشارات لاستخدام Coconut OS مع عملاء حقيقيين خلال النسخة التجريبية الخاصة، وللمساهمة في تحديد ما نبنيه بعد ذلك.",
+    "apply": "قدِّم طلب الانضمام",
+    "askQ": "اطرح سؤالًا أولًا",
+    "places": "مكانًا",
+    "betaDates": "النسخة التجريبية الخاصة من 22 مارس إلى 30 أبريل 2027",
+    "offT": "عرض شركاء التصميم",
+    "plan": "خطة Pro",
+    "r1l": "حتى الإطلاق العام في 24 مايو 2027",
+    "r1s": "مجانًا",
+    "r2l": "سنتك الأولى بعد الإطلاق",
+    "r2s": "نصف السعر، لكل شخص شهريًا",
+    "perks": [
+      "ننقل عملاءك وعروض الأسعار المفتوحة والمشاريع نيابةً عنك",
+      "مجموعة واتساب مع المؤسسين",
+      "طلباتك في أعلى القائمة"
+    ],
+    "status": "باب التقديم مفتوح",
+    "fitEb": "هل يناسبك؟",
+    "fitH": "مناسب لك إذا انطبق عليك معظم ما يلي",
+    "fitLead": "ضع علامة على ما ينطبق عليك. لا يُرسَل شيء؛ إنه مجرد تحقق سريع.",
+    "fit": [
+      "أنت وكالة أو استوديو أو شركة استشارات تضم من 2 إلى 50 شخصًا.",
+      "ترسل عروض أسعار وفواتير في معظم الأسابيع.",
+      "يراسلك عملاؤك على واتساب.",
+      "سئمت نسخ التفاصيل نفسها بين الأدوات وجداول البيانات."
+    ],
+    "fitOf": "ينطبق عليك",
+    "msg0": "ضع علامة على ما ينطبق عليك.",
+    "msg1": "ربما ليس الآن. قدِّم على أي حال وسنخبرك بصراحة.",
+    "msg2": "قريب. قدِّم وأخبرنا كيف تعمل.",
+    "msg3": "يبدو أنك مناسب. قدِّم طلبك أدناه.",
+    "fitGo": "انتقل إلى نموذج الطلب",
+    "ggEb": "تبادل منصف",
+    "ggH": "ما تحصل عليه، وما نطلبه في المقابل",
+    "getH": "ما تحصل عليه",
+    "askH": "ما نطلبه",
+    "get": [
+      "خطة Pro مجانًا حتى الإطلاق العام، ثم بنصف السعر في سنتك الأولى.",
+      "ننقل عملاءك وعروض الأسعار المفتوحة والمشاريع نيابةً عنك.",
+      "مجموعة واتساب مع المؤسسين، لأي شيء وفي أي وقت.",
+      "تنتقل طلباتك إلى أعلى القائمة، وترى تنفيذها بنفسك."
+    ],
+    "ask": [
+      "استخدام Coconut OS مع عميل حقيقي واحد على الأقل خلال النسخة التجريبية.",
+      "مكالمة مدتها 30 دقيقة معنا كل أسبوعين.",
+      "أن تخبرنا بوضوح بما هو معطّل أو بطيء.",
+      "إن كنت راضيًا، نشارك قصتك عند الإطلاق. هذا اختياري."
+    ],
+    "tlEb": "الجدول الزمني",
+    "tlH": "ماذا يحدث بعد التقديم",
+    "steps": [
+      [
+        "الآن",
+        "باب التقديم مفتوح",
+        "أخبرنا عن فريقك في النموذج أدناه."
+      ],
+      [
+        "قبل 22 مارس 2027",
+        "نختار 20 فريقًا",
+        "مكالمة لفهم طريقة عملك، ثم نُعِدّ مساحة عملك معك."
+      ],
+      [
+        "من 22 مارس إلى 30 أبريل 2027",
+        "النسخة التجريبية الخاصة",
+        "تدير أعمالًا حقيقية لعملائك، ونصلح المشكلات بسرعة."
+      ],
+      [
+        "24 مايو 2027",
+        "الإطلاق العام",
+        "تحتفظ بسعرك التأسيسي وبمقعدك على الطاولة."
+      ]
+    ],
+    "apEb": "التقديم",
+    "apH": "أخبرنا عن فريقك",
+    "apLead": "يستغرق نحو دقيقتين. إن لم يكن فريقك مناسبًا للنسخة التجريبية فسنخبرك، ونبقيك على اطلاع حتى الإطلاق.",
+    "nextH": "ما الذي يحدث بعد ذلك",
+    "next": [
+      "يقرأ شخص من فريقنا كل طلب.",
+      "إن كان مناسبًا، نحدد موعد مكالمة.",
+      "وإن لم يكن، نخبرك بذلك ونبقيك على اطلاع."
+    ],
+    "fName": "اسمك",
+    "fEmail": "بريد العمل الإلكتروني",
+    "fCo": "الشركة",
+    "fSize": "حجم الفريق",
+    "sizes": [
+      "اختر…",
+      "من 2 إلى 5 أشخاص",
+      "من 6 إلى 15 شخصًا",
+      "من 16 إلى 50 شخصًا",
+      "أكثر من 50"
+    ],
+    "fTools": "ماذا تستخدم اليوم؟",
+    "fToolsH": "مثلًا: جداول بيانات، نظام CRM، أداة فواتير، مجموعات واتساب.",
+    "opt": "(اختياري)",
+    "fWa": "رقم واتساب",
+    "fWaH": "لنرد عليك حيث تتواصل أصلًا.",
+    "fWhy": "ما أكثر ما تريد أن يحلّه Coconut OS؟",
+    "submit": "قدِّم طلب الانضمام",
+    "reply": "نرد على كل طلب خلال أسبوع.",
+    "half": "17.50",
+    "success": "شكرًا لك. وصلنا طلبك، وسنرد عليك خلال أسبوع.",
+    "closing": "ساعدنا في بناء الأداة التي تريد استخدامها."
+  },
+  "ur": {
+    "meta": {
+      "title": "ڈیزائن پارٹنرز",
+      "seoTitle": "ایجنسیوں کے لیے ڈیزائن پارٹنر پروگرام",
+      "description": "ہم 20 ایجنسیاں، اسٹوڈیوز اور کنسلٹنسیاں چن رہے ہیں جو پرائیویٹ بیٹا کے دوران حقیقی کلائنٹس کے ساتھ Coconut OS استعمال کریں، اور یہ طے کرنے میں مدد دیں کہ ہم آگے کیا بنائیں۔"
+    },
+    "eyebrow": "ڈیزائن پارٹنرز",
+    "h1a": "اپنے کلائنٹس کا کام",
+    "h1b": "سب سے پہلے",
+    "h1c": " Coconut OS پر چلائیں۔",
+    "lead": "ہم 20 ایجنسیاں، اسٹوڈیوز اور کنسلٹنسیاں چن رہے ہیں جو پرائیویٹ بیٹا کے دوران حقیقی کلائنٹس کے ساتھ Coconut OS استعمال کریں، اور یہ طے کرنے میں مدد دیں کہ ہم آگے کیا بنائیں۔",
+    "apply": "شامل ہونے کے لیے درخواست دیں",
+    "askQ": "پہلے سوال پوچھیں",
+    "places": "جگہیں",
+    "betaDates": "پرائیویٹ بیٹا 22 مارچ سے 30 اپریل 2027 تک",
+    "offT": "ڈیزائن پارٹنر آفر",
+    "plan": "Pro پلان",
+    "r1l": "پبلک لانچ، 24 مئی 2027 تک",
+    "r1s": "مفت",
+    "r2l": "لانچ کے بعد آپ کا پہلا سال",
+    "r2s": "آدھی قیمت، فی فرد فی مہینہ",
+    "perks": [
+      "آپ کے کلائنٹس، کھلے کوٹس اور پروجیکٹس ہم خود منتقل کرتے ہیں",
+      "بانیوں کے ساتھ ایک واٹس ایپ گروپ",
+      "آپ کی درخواستیں فہرست میں سب سے اوپر"
+    ],
+    "status": "درخواستیں کھلی ہیں",
+    "fitEb": "کیا یہ آپ کے لیے ہے",
+    "fitH": "اگر ان میں سے زیادہ تر باتیں درست ہیں تو یہ آپ کے لیے ہے",
+    "fitLead": "جو باتیں آپ پر لاگو ہوتی ہیں ان پر نشان لگائیں۔ کچھ بھیجا نہیں جاتا، یہ صرف ایک فوری جانچ ہے۔",
+    "fit": [
+      "آپ 2 سے 50 افراد کی ایجنسی، اسٹوڈیو یا کنسلٹنسی ہیں۔",
+      "آپ زیادہ تر ہفتوں میں کوٹس اور انوائسز بھیجتے ہیں۔",
+      "آپ کے کلائنٹس آپ کو واٹس ایپ پر پیغام بھیجتے ہیں۔",
+      "آپ ایک ہی تفصیلات کو ٹولز اور اسپریڈشیٹس میں بار بار کاپی کرنے سے تنگ آ چکے ہیں۔"
+    ],
+    "fitOf": "آپ پر لاگو",
+    "msg0": "جو باتیں درست ہیں ان پر نشان لگائیں۔",
+    "msg1": "شاید ابھی نہیں۔ پھر بھی درخواست دیں، ہم آپ کو صاف بتا دیں گے۔",
+    "msg2": "کافی قریب۔ درخواست دیں اور بتائیں کہ آپ کیسے کام کرتے ہیں۔",
+    "msg3": "لگتا ہے آپ موزوں ہیں۔ نیچے درخواست دیں۔",
+    "fitGo": "درخواست فارم پر جائیں",
+    "ggEb": "لین دین",
+    "ggH": "آپ کو کیا ملتا ہے، اور ہم بدلے میں کیا مانگتے ہیں",
+    "getH": "آپ کو کیا ملتا ہے",
+    "askH": "ہم کیا مانگتے ہیں",
+    "get": [
+      "پبلک لانچ تک Pro مفت، پھر پہلے سال آدھی قیمت پر۔",
+      "آپ کے کلائنٹس، کھلے کوٹس اور پروجیکٹس ہم آپ کے لیے منتقل کرتے ہیں۔",
+      "بانیوں کے ساتھ ایک واٹس ایپ گروپ، کسی بھی بات کے لیے، کسی بھی وقت۔",
+      "آپ کی درخواستیں فہرست میں سب سے اوپر جاتی ہیں، اور آپ انہیں بنتے دیکھتے ہیں۔"
+    ],
+    "ask": [
+      "بیٹا کے دوران کم از کم ایک حقیقی کلائنٹ کے لیے Coconut OS استعمال کریں۔",
+      "ہر دو ہفتے بعد ہمارے ساتھ 30 منٹ کی کال۔",
+      "صاف بتائیں کہ کیا خراب یا سست ہے۔",
+      "اگر آپ مطمئن ہوں تو لانچ پر ہم آپ کی کہانی شیئر کریں۔ یہ اختیاری ہے۔"
+    ],
+    "tlEb": "ٹائم لائن",
+    "tlH": "درخواست دینے کے بعد کیا ہوتا ہے",
+    "steps": [
+      [
+        "ابھی",
+        "درخواستیں کھلی ہیں",
+        "نیچے دیے گئے فارم میں اپنی ٹیم کے بارے میں بتائیں۔"
+      ],
+      [
+        "22 مارچ 2027 سے پہلے",
+        "ہم 20 ٹیمیں چنتے ہیں",
+        "آپ کے کام کا طریقہ سمجھنے کے لیے ایک کال، پھر ہم آپ کے ساتھ آپ کا ورک اسپیس تیار کرتے ہیں۔"
+      ],
+      [
+        "22 مارچ سے 30 اپریل 2027",
+        "پرائیویٹ بیٹا",
+        "آپ کلائنٹس کا حقیقی کام چلاتے ہیں؛ ہم مسائل تیزی سے ٹھیک کرتے ہیں۔"
+      ],
+      [
+        "24 مئی 2027",
+        "پبلک لانچ",
+        "آپ کی ابتدائی قیمت اور مشاورت میں آپ کی جگہ برقرار رہتی ہے۔"
+      ]
+    ],
+    "apEb": "درخواست",
+    "apH": "اپنی ٹیم کے بارے میں بتائیں",
+    "apLead": "اس میں تقریباً دو منٹ لگتے ہیں۔ اگر آپ بیٹا کے لیے موزوں نہ ہوں تو ہم آپ کو بتا دیں گے، اور لانچ کی خبر دیتے رہیں گے۔",
+    "nextH": "اس کے بعد کیا ہوتا ہے",
+    "next": [
+      "ہر درخواست ایک انسان پڑھتا ہے۔",
+      "اگر موزوں ہو تو ہم کال کا وقت طے کرتے ہیں۔",
+      "اگر نہیں، تو ہم آپ کو بتا دیتے ہیں اور خبر دیتے رہتے ہیں۔"
+    ],
+    "fName": "آپ کا نام",
+    "fEmail": "کام کی ای میل",
+    "fCo": "کمپنی",
+    "fSize": "ٹیم کا سائز",
+    "sizes": [
+      "منتخب کریں…",
+      "2 سے 5 افراد",
+      "6 سے 15 افراد",
+      "16 سے 50 افراد",
+      "50 سے زیادہ"
+    ],
+    "fTools": "آپ آج کل کیا استعمال کرتے ہیں؟",
+    "fToolsH": "مثلاً: اسپریڈشیٹس، CRM، انوائسنگ ٹول، واٹس ایپ گروپس۔",
+    "opt": "(اختیاری)",
+    "fWa": "واٹس ایپ نمبر",
+    "fWaH": "تاکہ ہم وہیں جواب دیں جہاں آپ پہلے سے موجود ہیں۔",
+    "fWhy": "آپ سب سے زیادہ کیا چاہیں گے کہ Coconut OS ٹھیک کرے؟",
+    "submit": "شامل ہونے کے لیے درخواست دیں",
+    "reply": "ہم ہر درخواست کا جواب ایک ہفتے کے اندر دیتے ہیں۔",
+    "half": "17.50",
+    "success": "شکریہ۔ آپ کی درخواست موصول ہو گئی ہے، ہم ایک ہفتے کے اندر جواب دیں گے۔",
+    "closing": "وہ ٹول بنانے میں ہماری مدد کریں جو آپ استعمال کرنا چاہتے ہیں۔"
+  },
+  "es": {
+    "meta": {
+      "title": "Socios de diseño",
+      "seoTitle": "Programa de socios de diseño para agencias",
+      "description": "Estamos eligiendo 20 agencias, estudios y consultoras para usar Coconut OS con clientes reales durante la beta privada y ayudarnos a decidir qué construimos después."
+    },
+    "eyebrow": "Socios de diseño",
+    "h1a": "Lleva el trabajo de tus clientes en Coconut OS",
+    "h1b": "antes que nadie",
+    "h1c": ".",
+    "lead": "Estamos eligiendo 20 agencias, estudios y consultoras para usar Coconut OS con clientes reales durante la beta privada y ayudarnos a decidir qué construimos después.",
+    "apply": "Solicitar plaza",
+    "askQ": "Hacer una pregunta antes",
+    "places": "plazas",
+    "betaDates": "Beta privada del 22 de marzo al 30 de abril de 2027",
+    "offT": "Oferta para socios de diseño",
+    "plan": "Plan Pro",
+    "r1l": "Hasta el lanzamiento público, el 24 de mayo de 2027",
+    "r1s": "Gratis",
+    "r2l": "Tu primer año tras el lanzamiento",
+    "r2s": "A mitad de precio, por persona y mes",
+    "perks": [
+      "Migramos por ti tus clientes, presupuestos abiertos y proyectos",
+      "Un grupo de WhatsApp con los fundadores",
+      "Tus peticiones, primeras en la lista"
+    ],
+    "status": "Solicitudes abiertas",
+    "fitEb": "¿Es para ti?",
+    "fitH": "Encajas si la mayoría de esto es cierto",
+    "fitLead": "Marca lo que sea cierto en tu caso. No se envía nada; es solo una comprobación rápida.",
+    "fit": [
+      "Tienes una agencia, estudio o consultora de 2 a 50 personas.",
+      "Envías presupuestos y facturas casi todas las semanas.",
+      "Tus clientes te escriben por WhatsApp.",
+      "Estás cansado de copiar los mismos datos entre herramientas y hojas de cálculo."
+    ],
+    "fitOf": "se cumplen en tu caso",
+    "msg0": "Marca lo que sea cierto para ti.",
+    "msg1": "Quizá todavía no. Solicítalo igualmente y te lo diremos con franqueza.",
+    "msg2": "Te acercas. Solicítalo y cuéntanos cómo trabajas.",
+    "msg3": "Parece que encajas. Haz tu solicitud abajo.",
+    "fitGo": "Ir al formulario",
+    "ggEb": "El acuerdo",
+    "ggH": "Lo que recibes y lo que te pedimos a cambio",
+    "getH": "Lo que recibes",
+    "askH": "Lo que te pedimos",
+    "get": [
+      "Pro gratis hasta el lanzamiento público y a mitad de precio tu primer año.",
+      "Migramos por ti tus clientes, presupuestos abiertos y proyectos.",
+      "Un grupo de WhatsApp con los fundadores, para lo que sea, cuando sea.",
+      "Tus peticiones pasan al principio de la lista, y ves cómo se publican."
+    ],
+    "ask": [
+      "Usar Coconut OS con al menos un cliente real durante la beta.",
+      "Una llamada de 30 minutos con nosotros cada dos semanas.",
+      "Decirnos con claridad qué falla o va lento.",
+      "Si quedas contento, contar tu historia en el lanzamiento. Opcional."
+    ],
+    "tlEb": "Calendario",
+    "tlH": "Qué pasa después de solicitarlo",
+    "steps": [
+      [
+        "Ahora",
+        "Solicitudes abiertas",
+        "Cuéntanos sobre tu equipo en el formulario de abajo."
+      ],
+      [
+        "Antes del 22 de marzo de 2027",
+        "Elegimos 20 equipos",
+        "Una llamada para entender cómo trabajas y luego preparamos tu espacio de trabajo contigo."
+      ],
+      [
+        "Del 22 de marzo al 30 de abril de 2027",
+        "Beta privada",
+        "Llevas trabajo real de clientes; nosotros arreglamos lo que falle, rápido."
+      ],
+      [
+        "24 de mayo de 2027",
+        "Lanzamiento público",
+        "Conservas tu precio de fundador y tu sitio en la mesa."
+      ]
+    ],
+    "apEb": "Solicitud",
+    "apH": "Cuéntanos sobre tu equipo",
+    "apLead": "Lleva unos dos minutos. Si no encajas en la beta, te lo diremos y te avisaremos del lanzamiento.",
+    "nextH": "Qué pasa después",
+    "next": [
+      "Una persona lee cada solicitud.",
+      "Si encajas, agendamos una llamada.",
+      "Si no, te lo decimos y te mantenemos al tanto."
+    ],
+    "fName": "Tu nombre",
+    "fEmail": "Correo de trabajo",
+    "fCo": "Empresa",
+    "fSize": "Tamaño del equipo",
+    "sizes": [
+      "Elige…",
+      "De 2 a 5 personas",
+      "De 6 a 15 personas",
+      "De 16 a 50 personas",
+      "Más de 50"
+    ],
+    "fTools": "¿Qué usas hoy?",
+    "fToolsH": "Por ejemplo: hojas de cálculo, un CRM, una herramienta de facturación, grupos de WhatsApp.",
+    "opt": "(opcional)",
+    "fWa": "Número de WhatsApp",
+    "fWaH": "Para responderte donde ya estás.",
+    "fWhy": "¿Qué te gustaría que Coconut OS resolviera primero?",
+    "submit": "Solicitar plaza",
+    "reply": "Respondemos a todas las solicitudes en menos de una semana.",
+    "half": "17,50",
+    "success": "Gracias. Hemos recibido tu solicitud y te responderemos en una semana.",
+    "closing": "Ayúdanos a construir la herramienta que quieres usar."
+  },
+  "fr": {
+    "meta": {
+      "title": "Partenaires de conception",
+      "seoTitle": "Programme partenaires de conception pour agences",
+      "description": "Nous choisissons 20 agences, studios et cabinets de conseil pour utiliser Coconut OS avec de vrais clients pendant la bêta privée, et pour orienter ce que nous construirons ensuite."
+    },
+    "eyebrow": "Partenaires de conception",
+    "h1a": "Gérez le travail de vos clients sur Coconut OS",
+    "h1b": "avant tout le monde",
+    "h1c": ".",
+    "lead": "Nous choisissons 20 agences, studios et cabinets de conseil pour utiliser Coconut OS avec de vrais clients pendant la bêta privée, et pour orienter ce que nous construirons ensuite.",
+    "apply": "Postuler",
+    "askQ": "Poser une question d’abord",
+    "places": "places",
+    "betaDates": "Bêta privée du 22 mars au 30 avril 2027",
+    "offT": "Offre partenaires de conception",
+    "plan": "Offre Pro",
+    "r1l": "Jusqu’au lancement public, le 24 mai 2027",
+    "r1s": "Gratuit",
+    "r2l": "Votre première année après le lancement",
+    "r2s": "À moitié prix, par personne et par mois",
+    "perks": [
+      "Nous importons pour vous vos clients, devis en cours et projets",
+      "Un groupe WhatsApp avec les fondateurs",
+      "Vos demandes en haut de la liste"
+    ],
+    "status": "Candidatures ouvertes",
+    "fitEb": "Est-ce pour vous ?",
+    "fitH": "C’est pour vous si la plupart de ces points sont vrais",
+    "fitLead": "Cochez ce qui est vrai pour vous. Rien n’est envoyé : c’est juste une vérification rapide.",
+    "fit": [
+      "Vous êtes une agence, un studio ou un cabinet de conseil de 2 à 50 personnes.",
+      "Vous envoyez des devis et des factures presque chaque semaine.",
+      "Vos clients vous écrivent sur WhatsApp.",
+      "Vous en avez assez de recopier les mêmes informations entre outils et tableurs."
+    ],
+    "fitOf": "vrais pour vous",
+    "msg0": "Cochez ce qui est vrai pour vous.",
+    "msg1": "Peut-être pas encore. Postulez quand même, nous vous répondrons franchement.",
+    "msg2": "Presque. Postulez et dites-nous comment vous travaillez.",
+    "msg3": "Vous semblez correspondre. Postulez ci-dessous.",
+    "fitGo": "Aller au formulaire",
+    "ggEb": "L’échange",
+    "ggH": "Ce que vous recevez, et ce que nous demandons en retour",
+    "getH": "Ce que vous recevez",
+    "askH": "Ce que nous demandons",
+    "get": [
+      "Pro gratuit jusqu’au lancement public, puis à moitié prix la première année.",
+      "Nous importons pour vous vos clients, devis en cours et projets.",
+      "Un groupe WhatsApp avec les fondateurs, pour tout, à tout moment.",
+      "Vos demandes passent en haut de la liste, et vous les voyez livrées."
+    ],
+    "ask": [
+      "Utiliser Coconut OS pour au moins un vrai client pendant la bêta.",
+      "Un appel de 30 minutes avec nous toutes les deux semaines.",
+      "Nous dire franchement ce qui est cassé ou lent.",
+      "Si vous êtes satisfait, nous laisser raconter votre histoire au lancement. Facultatif."
+    ],
+    "tlEb": "Calendrier",
+    "tlH": "Ce qui se passe après votre candidature",
+    "steps": [
+      [
+        "Maintenant",
+        "Candidatures ouvertes",
+        "Parlez-nous de votre équipe dans le formulaire ci-dessous."
+      ],
+      [
+        "Avant le 22 mars 2027",
+        "Nous choisissons 20 équipes",
+        "Un appel pour comprendre votre façon de travailler, puis nous configurons votre espace avec vous."
+      ],
+      [
+        "Du 22 mars au 30 avril 2027",
+        "Bêta privée",
+        "Vous gérez de vrais dossiers clients ; nous corrigeons vite."
+      ],
+      [
+        "24 mai 2027",
+        "Lancement public",
+        "Vous gardez votre tarif fondateur et votre place à la table."
+      ]
+    ],
+    "apEb": "Candidature",
+    "apH": "Parlez-nous de votre équipe",
+    "apLead": "Cela prend environ deux minutes. Si vous ne correspondez pas à la bêta, nous vous le dirons et vous tiendrons informé pour le lancement.",
+    "nextH": "Et ensuite",
+    "next": [
+      "Une personne lit chaque candidature.",
+      "Si cela correspond, nous fixons un appel.",
+      "Sinon, nous vous le disons et vous tenons informé."
+    ],
+    "fName": "Votre nom",
+    "fEmail": "E-mail professionnel",
+    "fCo": "Entreprise",
+    "fSize": "Taille de l’équipe",
+    "sizes": [
+      "Choisir…",
+      "2 à 5 personnes",
+      "6 à 15 personnes",
+      "16 à 50 personnes",
+      "Plus de 50"
+    ],
+    "fTools": "Qu’utilisez-vous aujourd’hui ?",
+    "fToolsH": "Par exemple : tableurs, un CRM, un outil de facturation, des groupes WhatsApp.",
+    "opt": "(facultatif)",
+    "fWa": "Numéro WhatsApp",
+    "fWaH": "Pour vous répondre là où vous êtes déjà.",
+    "fWhy": "Que voudriez-vous le plus que Coconut OS règle ?",
+    "submit": "Postuler",
+    "reply": "Nous répondons à chaque candidature sous une semaine.",
+    "half": "17,50",
+    "success": "Merci. Votre candidature est bien reçue, nous vous répondrons sous une semaine.",
+    "closing": "Aidez-nous à construire l’outil que vous voulez utiliser."
+  }
+}

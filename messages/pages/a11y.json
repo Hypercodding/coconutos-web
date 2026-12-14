@@ -1,1 +1,622 @@
-{"en": {}, "ar": {}, "ur": {}, "es": {}, "fr": {}}
+{
+  "en": {
+    "meta": {
+      "title": "Accessibility statement",
+      "description": "Coconut OS aims for WCAG 2.2 AA on this website, the app and the client portal. How we check, the known gaps, and how to tell us when something does not work."
+    },
+    "eyebrow": "Accessibility statement",
+    "h1a": "Coconut OS should work for",
+    "h1b": "everyone",
+    "h1c": " who uses it.",
+    "lead": "This statement covers coconutos.app, the Coconut OS app and the client portal. Clients who open your quotes and invoices are included: they did not choose our software, so it has to work for them first.",
+    "glance": "At a glance",
+    "gl": [
+      [
+        "Target",
+        "WCAG 2.2 AA and EN 301 549"
+      ],
+      [
+        "Covers",
+        "Website, app and client portal"
+      ],
+      [
+        "Reply time",
+        "2 working days"
+      ],
+      [
+        "Written",
+        "3 December 2026"
+      ]
+    ],
+    "tocH": "On this page",
+    "stdH": "What we aim for",
+    "stdP": "We hold every page and screen, in every language we offer, to these standards.",
+    "std": [
+      [
+        "WCAG 2.2, level AA",
+        "The international standard for accessible websites and apps, and the basis of most laws."
+      ],
+      [
+        "EN 301 549",
+        "The European standard used by the European Accessibility Act."
+      ],
+      [
+        "Works with assistive technology",
+        "Screen readers (VoiceOver, TalkBack, NVDA, JAWS), voice control, switch access and screen magnifiers."
+      ],
+      [
+        "In every language we offer",
+        "Right-to-left languages and larger text sizes are tested, not just English at default size."
+      ]
+    ],
+    "chkH": "How we check",
+    "chkP": "Every release, before it ships.",
+    "chk": [
+      [
+        "Automated checks",
+        "Every change is scanned for contrast, labels, headings and structure before it can be released."
+      ],
+      [
+        "Keyboard only",
+        "We complete the main tasks with no mouse: sign up, send a quote, approve work, pay an invoice."
+      ],
+      [
+        "Screen readers and zoom",
+        "We test with VoiceOver and TalkBack on phones, NVDA on Windows, and at 200% and 400% zoom."
+      ]
+    ],
+    "expH": "What you can expect on this website",
+    "exp": [
+      "A “Skip to main content” link is the first thing you reach with Tab.",
+      "A clear 3 px focus ring on every link, button and field, never hidden under the sticky menu.",
+      "Buttons, menu items and toggles are at least 44 px; nothing is smaller than 24 px.",
+      "Menus open on click, not hover, and close with Escape.",
+      "Animations stop when your device asks for reduced motion. Nothing flashes.",
+      "Body text has at least 4.5:1 contrast; borders of buttons and fields at least 3:1.",
+      "Form errors are described in words, with an icon and a fix, never by colour alone. What you typed is kept.",
+      "Each page sets its language and direction, so Arabic and Urdu read right to left."
+    ],
+    "issH": "Known issues",
+    "issP": "No confirmed barriers yet. Coconut OS is in private beta until 30 April 2027. The table lists the checks we have not finished; anything they find will be added here with a date to fix it.",
+    "cap": "Known issues and open checks, updated 3 December 2026",
+    "cols": [
+      "Issue",
+      "Where",
+      "Status",
+      "Planned fix"
+    ],
+    "rows": [
+      [
+        "Pricing table on narrow screens",
+        "At 320 px wide or 400% zoom the full plan comparison is too wide. It turns into tabs, one plan at a time, so nothing scrolls sideways. This still needs testing.",
+        "Pricing page",
+        "Being tested",
+        "test",
+        "Before 24 May 2027"
+      ],
+      [
+        "Testing with people who use assistive technology",
+        "Our own checks run on every release. Sessions with people who use VoiceOver, TalkBack and NVDA, keyboard only and 400% zoom, in English and Arabic, are still to come.",
+        "Website, app and client portal",
+        "Planned",
+        "plan",
+        "Before 24 May 2027"
+      ]
+    ],
+    "pdfT": "Never PDF only",
+    "pdfD": "Every quote, contract and invoice is a web page first. The PDF is a copy, so nobody has to rely on it.",
+    "repH": "Something not working for you?",
+    "repP": "Tell us what you were trying to do and what got in the way. A person replies within 2 working days.",
+    "emailBtn": "Email the accessibility team",
+    "fmtP": "If you need a document in another format, such as large print or plain text, ask and we will send it.",
+    "rEmail": "Email",
+    "rWa": "WhatsApp",
+    "rPost": "Post",
+    "vWa": "Chat with us",
+    "vPost": "Ask us for our postal address",
+    "helpH": "It helps if you tell us",
+    "help": [
+      "The page or screen you were on",
+      "What you were trying to do",
+      "Your device, browser and any assistive technology"
+    ],
+    "written": "Statement written 3 December 2026. We review it every six months and with every major release.",
+    "closing": "Start with your next client."
+  },
+  "ar": {
+    "meta": {
+      "title": "بيان إمكانية الوصول",
+      "description": "يسعى Coconut OS إلى معيار WCAG 2.2 AA في هذا الموقع والتطبيق وبوابة العملاء. كيف نتحقق، والثغرات المعروفة، وكيف تخبرنا حين لا يعمل شيء."
+    },
+    "eyebrow": "بيان إمكانية الوصول",
+    "h1a": "يجب أن يناسب Coconut OS",
+    "h1b": "كل من يستخدمه",
+    "h1c": ".",
+    "lead": "يغطي هذا البيان موقع coconutos.app وتطبيق Coconut OS وبوابة العملاء. ويشمل العملاء الذين يفتحون عروض أسعارك وفواتيرك: هم لم يختاروا برنامجنا، لذا يجب أن يعمل لهم أولًا.",
+    "glance": "باختصار",
+    "gl": [
+      [
+        "المعيار المستهدف",
+        "WCAG 2.2 AA و EN 301 549"
+      ],
+      [
+        "النطاق",
+        "الموقع والتطبيق وبوابة العملاء"
+      ],
+      [
+        "مدة الرد",
+        "خلال يومي عمل"
+      ],
+      [
+        "تاريخ الكتابة",
+        "3 ديسمبر 2026"
+      ]
+    ],
+    "tocH": "في هذه الصفحة",
+    "stdH": "ما نسعى إليه",
+    "stdP": "نُلزم كل صفحة وشاشة، بكل لغة نقدمها، بهذه المعايير.",
+    "std": [
+      [
+        "WCAG 2.2، المستوى AA",
+        "المعيار الدولي لإتاحة المواقع والتطبيقات، وأساس معظم القوانين."
+      ],
+      [
+        "EN 301 549",
+        "المعيار الأوروبي الذي يعتمده القانون الأوروبي لإمكانية الوصول."
+      ],
+      [
+        "يعمل مع التقنيات المساعدة",
+        "قارئات الشاشة (VoiceOver وTalkBack وNVDA وJAWS)، والتحكم الصوتي، والتحكم بالمفاتيح البديلة، ومكبّرات الشاشة."
+      ],
+      [
+        "بكل لغة نقدمها",
+        "نختبر اللغات التي تُكتب من اليمين إلى اليسار وأحجام النص الأكبر، لا الإنجليزية بالحجم الافتراضي فقط."
+      ]
+    ],
+    "chkH": "كيف نتحقق",
+    "chkP": "في كل إصدار، قبل نشره.",
+    "chk": [
+      [
+        "فحوص آلية",
+        "يُفحص كل تغيير من حيث التباين والتسميات والعناوين والبنية قبل أن يُسمح بإصداره."
+      ],
+      [
+        "لوحة المفاتيح فقط",
+        "ننجز المهام الأساسية بلا فأرة: التسجيل، وإرسال عرض سعر، والموافقة على عمل، ودفع فاتورة."
+      ],
+      [
+        "قارئات الشاشة والتكبير",
+        "نختبر باستخدام VoiceOver وTalkBack على الهواتف، وNVDA على Windows، وبتكبير 200% و400%."
+      ]
+    ],
+    "expH": "ما يمكنك توقعه على هذا الموقع",
+    "exp": [
+      "رابط «تخطَّ إلى المحتوى الرئيسي» هو أول ما تصل إليه بمفتاح Tab.",
+      "إطار تركيز واضح بسماكة 3 بكسل على كل رابط وزر وحقل، ولا يختفي أبدًا تحت القائمة الثابتة.",
+      "لا يقل حجم الأزرار وعناصر القوائم ومفاتيح التبديل عن 44 بكسل، ولا شيء أصغر من 24 بكسل.",
+      "تُفتح القوائم بالنقر لا بمرور المؤشر، وتُغلق بمفتاح Escape.",
+      "تتوقف الحركات عندما يطلب جهازك تقليل الحركة. لا شيء يومض.",
+      "تباين النص الأساسي لا يقل عن 4.5:1، وحدود الأزرار والحقول لا تقل عن 3:1.",
+      "تُوصف أخطاء النماذج بالكلمات، مع أيقونة وطريقة للإصلاح، لا باللون وحده. ويبقى ما كتبته محفوظًا.",
+      "تحدد كل صفحة لغتها واتجاهها، فتُقرأ العربية والأردية من اليمين إلى اليسار."
+    ],
+    "issH": "المشكلات المعروفة",
+    "issP": "لا توجد عوائق مؤكدة حتى الآن. Coconut OS في نسخة تجريبية خاصة حتى 30 أبريل 2027. يسرد الجدول الفحوص التي لم ننهها بعد، وأي مشكلة تكشفها ستُضاف هنا مع موعد لإصلاحها.",
+    "cap": "المشكلات المعروفة والفحوص المفتوحة، محدّثة في 3 ديسمبر 2026",
+    "cols": [
+      "المشكلة",
+      "المكان",
+      "الحالة",
+      "الإصلاح المخطط"
+    ],
+    "rows": [
+      [
+        "جدول الأسعار على الشاشات الضيقة",
+        "بعرض 320 بكسل أو بتكبير 400% تصبح مقارنة الخطط الكاملة أعرض من الشاشة، لذا تتحول إلى تبويبات تعرض خطة واحدة في كل مرة، فلا يحتاج شيء إلى تمرير أفقي. لا يزال هذا بحاجة إلى اختبار.",
+        "صفحة الأسعار",
+        "قيد الاختبار",
+        "test",
+        "قبل 24 مايو 2027"
+      ],
+      [
+        "الاختبار مع أشخاص يستخدمون التقنيات المساعدة",
+        "تجري فحوصنا الخاصة مع كل إصدار. أما الجلسات مع أشخاص يستخدمون VoiceOver وTalkBack وNVDA، ولوحة المفاتيح فقط، وتكبير 400%، بالإنجليزية والعربية، فلم تُعقد بعد.",
+        "الموقع والتطبيق وبوابة العملاء",
+        "مخطط له",
+        "plan",
+        "قبل 24 مايو 2027"
+      ]
+    ],
+    "pdfT": "ليس بصيغة PDF فقط",
+    "pdfD": "كل عرض سعر وعقد وفاتورة هو صفحة ويب أولًا. ملف PDF مجرد نسخة، فلا يضطر أحد إلى الاعتماد عليه.",
+    "repH": "هل هناك ما لا يعمل معك؟",
+    "repP": "أخبرنا بما كنت تحاول فعله وما الذي أعاقك. يرد عليك شخص من فريقنا خلال يومي عمل.",
+    "emailBtn": "راسل فريق إمكانية الوصول",
+    "fmtP": "إن احتجت مستندًا بصيغة أخرى، مثل الطباعة الكبيرة أو النص العادي، فاطلبه وسنرسله إليك.",
+    "rEmail": "البريد الإلكتروني",
+    "rWa": "واتساب",
+    "rPost": "البريد العادي",
+    "vWa": "تحدث معنا",
+    "vPost": "اطلب منا عنواننا البريدي",
+    "helpH": "يساعدنا أن تخبرنا بما يلي",
+    "help": [
+      "الصفحة أو الشاشة التي كنت فيها",
+      "ما كنت تحاول فعله",
+      "جهازك ومتصفحك وأي تقنية مساعدة تستخدمها"
+    ],
+    "written": "كُتب هذا البيان في 3 ديسمبر 2026. نراجعه كل ستة أشهر ومع كل إصدار رئيسي.",
+    "closing": "ابدأ مع عميلك القادم."
+  },
+  "ur": {
+    "meta": {
+      "title": "رسائی کا بیان",
+      "description": "Coconut OS کا ہدف اس ویب سائٹ، ایپ اور کلائنٹ پورٹل پر WCAG 2.2 AA ہے۔ ہم کیسے جانچتے ہیں، معلوم خامیاں، اور کچھ کام نہ کرے تو ہمیں کیسے بتائیں۔"
+    },
+    "eyebrow": "رسائی کا بیان",
+    "h1a": "Coconut OS کو",
+    "h1b": "ہر استعمال کرنے والے",
+    "h1c": " کے لیے کام کرنا چاہیے۔",
+    "lead": "یہ بیان coconutos.app، Coconut OS ایپ اور کلائنٹ پورٹل پر لاگو ہوتا ہے۔ وہ کلائنٹس بھی اس میں شامل ہیں جو آپ کے کوٹس اور انوائسز کھولتے ہیں: انہوں نے ہمارا سافٹ ویئر نہیں چنا، اس لیے اسے سب سے پہلے ان کے لیے کام کرنا چاہیے۔",
+    "glance": "ایک نظر میں",
+    "gl": [
+      [
+        "ہدف",
+        "WCAG 2.2 AA اور EN 301 549"
+      ],
+      [
+        "دائرہ",
+        "ویب سائٹ، ایپ اور کلائنٹ پورٹل"
+      ],
+      [
+        "جواب کا وقت",
+        "2 کاروباری دن"
+      ],
+      [
+        "تحریر",
+        "3 دسمبر 2026"
+      ]
+    ],
+    "tocH": "اس صفحے پر",
+    "stdH": "ہمارا ہدف",
+    "stdP": "ہم ہر صفحے اور اسکرین کو، اپنی ہر زبان میں، ان معیارات پر پرکھتے ہیں۔",
+    "std": [
+      [
+        "WCAG 2.2، لیول AA",
+        "قابلِ رسائی ویب سائٹس اور ایپس کا بین الاقوامی معیار، اور زیادہ تر قوانین کی بنیاد۔"
+      ],
+      [
+        "EN 301 549",
+        "وہ یورپی معیار جو یورپی ایکسیسبلٹی ایکٹ میں استعمال ہوتا ہے۔"
+      ],
+      [
+        "معاون ٹیکنالوجی کے ساتھ کام کرتا ہے",
+        "اسکرین ریڈرز (VoiceOver، TalkBack، NVDA، JAWS)، آواز سے کنٹرول، سوئچ ایکسیس اور اسکرین میگنیفائر۔"
+      ],
+      [
+        "ہماری ہر زبان میں",
+        "دائیں سے بائیں لکھی جانے والی زبانوں اور بڑے متن کی بھی جانچ ہوتی ہے، صرف عام سائز کی انگریزی کی نہیں۔"
+      ]
+    ],
+    "chkH": "ہم کیسے جانچتے ہیں",
+    "chkP": "ہر ریلیز میں، جاری ہونے سے پہلے۔",
+    "chk": [
+      [
+        "خودکار جانچ",
+        "ہر تبدیلی کو ریلیز سے پہلے کنٹراسٹ، لیبلز، ہیڈنگز اور ساخت کے لیے اسکین کیا جاتا ہے۔"
+      ],
+      [
+        "صرف کی بورڈ",
+        "ہم بنیادی کام ماؤس کے بغیر مکمل کرتے ہیں: سائن اپ، کوٹ بھیجنا، کام کی منظوری، انوائس کی ادائیگی۔"
+      ],
+      [
+        "اسکرین ریڈرز اور زوم",
+        "ہم فونز پر VoiceOver اور TalkBack، Windows پر NVDA، اور 200% اور 400% زوم پر جانچ کرتے ہیں۔"
+      ]
+    ],
+    "expH": "اس ویب سائٹ پر آپ کیا توقع کر سکتے ہیں",
+    "exp": [
+      "Tab دبانے پر سب سے پہلے “مرکزی مواد پر جائیں” کا لنک آتا ہے۔",
+      "ہر لنک، بٹن اور فیلڈ پر 3 پکسل کا واضح فوکس رِنگ، جو اوپر رکے رہنے والے مینو کے نیچے کبھی نہیں چھپتا۔",
+      "بٹن، مینو آئٹمز اور ٹوگلز کم از کم 44 پکسل کے ہیں؛ کوئی چیز 24 پکسل سے چھوٹی نہیں۔",
+      "مینو ماؤس اوپر لانے سے نہیں بلکہ کلک سے کھلتے ہیں، اور Escape سے بند ہوتے ہیں۔",
+      "جب آپ کا آلہ کم حرکت کا کہے تو اینیمیشنز رک جاتی ہیں۔ کوئی چیز چمکتی نہیں۔",
+      "عام متن کا کنٹراسٹ کم از کم 4.5:1 ہے؛ بٹنوں اور فیلڈز کے کناروں کا کم از کم 3:1۔",
+      "فارم کی غلطیاں الفاظ میں، آئیکن اور حل کے ساتھ بتائی جاتی ہیں، صرف رنگ سے کبھی نہیں۔ آپ کا لکھا ہوا محفوظ رہتا ہے۔",
+      "ہر صفحہ اپنی زبان اور سمت طے کرتا ہے، اس لیے عربی اور اردو دائیں سے بائیں پڑھی جاتی ہیں۔"
+    ],
+    "issH": "معلوم مسائل",
+    "issP": "ابھی تک کوئی تصدیق شدہ رکاوٹ نہیں۔ Coconut OS 30 اپریل 2027 تک پرائیویٹ بیٹا میں ہے۔ جدول میں وہ جانچ درج ہے جو ابھی مکمل نہیں ہوئی؛ اس میں جو بھی مسئلہ ملے گا وہ یہاں ٹھیک کرنے کی تاریخ کے ساتھ درج کیا جائے گا۔",
+    "cap": "معلوم مسائل اور باقی جانچ، 3 دسمبر 2026 کو اپ ڈیٹ کیا گیا",
+    "cols": [
+      "مسئلہ",
+      "کہاں",
+      "صورتحال",
+      "متوقع حل"
+    ],
+    "rows": [
+      [
+        "تنگ اسکرینوں پر قیمتوں کا جدول",
+        "320 پکسل چوڑائی یا 400% زوم پر پلانز کا مکمل موازنہ اسکرین سے چوڑا ہو جاتا ہے۔ اس لیے یہ ٹیبز میں بدل جاتا ہے، ایک وقت میں ایک پلان، تاکہ کچھ بھی دائیں بائیں اسکرول نہ ہو۔ اس کی جانچ ابھی باقی ہے۔",
+        "قیمتوں کا صفحہ",
+        "جانچ جاری ہے",
+        "test",
+        "24 مئی 2027 سے پہلے"
+      ],
+      [
+        "معاون ٹیکنالوجی استعمال کرنے والوں کے ساتھ جانچ",
+        "ہماری اپنی جانچ ہر ریلیز پر ہوتی ہے۔ VoiceOver، TalkBack اور NVDA، صرف کی بورڈ اور 400% زوم استعمال کرنے والے افراد کے ساتھ، انگریزی اور عربی میں، سیشنز ابھی ہونے ہیں۔",
+        "ویب سائٹ، ایپ اور کلائنٹ پورٹل",
+        "منصوبہ بند",
+        "plan",
+        "24 مئی 2027 سے پہلے"
+      ]
+    ],
+    "pdfT": "صرف PDF کبھی نہیں",
+    "pdfD": "ہر کوٹ، معاہدہ اور انوائس پہلے ایک ویب صفحہ ہوتا ہے۔ PDF صرف ایک کاپی ہے، اس لیے کسی کو اس پر انحصار نہیں کرنا پڑتا۔",
+    "repH": "کیا کچھ آپ کے لیے کام نہیں کر رہا؟",
+    "repP": "ہمیں بتائیں کہ آپ کیا کرنے کی کوشش کر رہے تھے اور کس چیز نے رکاوٹ ڈالی۔ ایک انسان 2 کاروباری دنوں کے اندر جواب دیتا ہے۔",
+    "emailBtn": "رسائی ٹیم کو ای میل کریں",
+    "fmtP": "اگر آپ کو کوئی دستاویز کسی اور شکل میں چاہیے، جیسے بڑے حروف یا سادہ متن، تو بتائیں، ہم بھیج دیں گے۔",
+    "rEmail": "ای میل",
+    "rWa": "واٹس ایپ",
+    "rPost": "ڈاک",
+    "vWa": "ہم سے بات کریں",
+    "vPost": "ہمارا ڈاک کا پتہ مانگیں",
+    "helpH": "یہ بتانا مددگار ہوتا ہے",
+    "help": [
+      "آپ کس صفحے یا اسکرین پر تھے",
+      "آپ کیا کرنا چاہ رہے تھے",
+      "آپ کا آلہ، براؤزر اور کوئی بھی معاون ٹیکنالوجی"
+    ],
+    "written": "یہ بیان 3 دسمبر 2026 کو لکھا گیا۔ ہم ہر چھ ماہ بعد اور ہر بڑی ریلیز کے ساتھ اس کا جائزہ لیتے ہیں۔",
+    "closing": "اپنے اگلے کلائنٹ سے شروع کریں۔"
+  },
+  "es": {
+    "meta": {
+      "title": "Declaración de accesibilidad",
+      "description": "Coconut OS aspira a WCAG 2.2 AA en este sitio, la app y el portal de clientes. Cómo lo comprobamos, carencias conocidas y cómo avisarnos si algo no funciona."
+    },
+    "eyebrow": "Declaración de accesibilidad",
+    "h1a": "Coconut OS debe funcionar para",
+    "h1b": "todas las personas",
+    "h1c": " que lo usan.",
+    "lead": "Esta declaración cubre coconutos.app, la aplicación Coconut OS y el portal de clientes. Incluye a los clientes que abren tus presupuestos y facturas: ellos no eligieron nuestro software, así que tiene que funcionarles a ellos primero.",
+    "glance": "En resumen",
+    "gl": [
+      [
+        "Objetivo",
+        "WCAG 2.2 AA y EN 301 549"
+      ],
+      [
+        "Alcance",
+        "Web, aplicación y portal de clientes"
+      ],
+      [
+        "Respuesta",
+        "2 días hábiles"
+      ],
+      [
+        "Redactada",
+        "3 de diciembre de 2026"
+      ]
+    ],
+    "tocH": "En esta página",
+    "stdH": "Nuestro objetivo",
+    "stdP": "Aplicamos estas normas a cada página y pantalla, en todos los idiomas que ofrecemos.",
+    "std": [
+      [
+        "WCAG 2.2, nivel AA",
+        "La norma internacional de accesibilidad para webs y aplicaciones, y la base de la mayoría de las leyes."
+      ],
+      [
+        "EN 301 549",
+        "La norma europea que utiliza la Ley Europea de Accesibilidad."
+      ],
+      [
+        "Compatible con tecnologías de apoyo",
+        "Lectores de pantalla (VoiceOver, TalkBack, NVDA, JAWS), control por voz, acceso por conmutador y ampliadores de pantalla."
+      ],
+      [
+        "En todos nuestros idiomas",
+        "Probamos los idiomas de derecha a izquierda y los tamaños de texto grandes, no solo el inglés al tamaño predeterminado."
+      ]
+    ],
+    "chkH": "Cómo lo comprobamos",
+    "chkP": "En cada versión, antes de publicarla.",
+    "chk": [
+      [
+        "Comprobaciones automáticas",
+        "Cada cambio se analiza en contraste, etiquetas, encabezados y estructura antes de poder publicarse."
+      ],
+      [
+        "Solo con teclado",
+        "Hacemos las tareas principales sin ratón: registrarse, enviar un presupuesto, aprobar un trabajo, pagar una factura."
+      ],
+      [
+        "Lectores de pantalla y zoom",
+        "Probamos con VoiceOver y TalkBack en móviles, NVDA en Windows, y con zoom al 200% y al 400%."
+      ]
+    ],
+    "expH": "Qué puedes esperar en esta web",
+    "exp": [
+      "Lo primero que alcanzas con Tab es un enlace «Saltar al contenido principal».",
+      "Un indicador de foco claro de 3 px en cada enlace, botón y campo, que nunca queda oculto bajo el menú fijo.",
+      "Botones, elementos de menú e interruptores miden al menos 44 px; nada mide menos de 24 px.",
+      "Los menús se abren al hacer clic, no al pasar el ratón, y se cierran con Escape.",
+      "Las animaciones se detienen si tu dispositivo pide reducir el movimiento. Nada parpadea.",
+      "El texto tiene un contraste de al menos 4.5:1; los bordes de botones y campos, de al menos 3:1.",
+      "Los errores de formulario se explican con palabras, un icono y cómo corregirlos, nunca solo con color. Lo que escribiste se conserva.",
+      "Cada página indica su idioma y su dirección, así el árabe y el urdu se leen de derecha a izquierda."
+    ],
+    "issH": "Problemas conocidos",
+    "issP": "Todavía no hay barreras confirmadas. Coconut OS está en beta privada hasta el 30 de abril de 2027. La tabla recoge las comprobaciones que aún no hemos terminado; cualquier problema que aparezca se añadirá aquí con una fecha para corregirlo.",
+    "cap": "Problemas conocidos y comprobaciones pendientes, actualizado el 3 de diciembre de 2026",
+    "cols": [
+      "Problema",
+      "Dónde",
+      "Estado",
+      "Solución prevista"
+    ],
+    "rows": [
+      [
+        "Tabla de precios en pantallas estrechas",
+        "Con 320 px de ancho o zoom al 400%, la comparación completa de planes es demasiado ancha. Se convierte en pestañas, un plan cada vez, para que nada se desplace en horizontal. Aún falta probarlo.",
+        "Página de precios",
+        "En pruebas",
+        "test",
+        "Antes del 24 de mayo de 2027"
+      ],
+      [
+        "Pruebas con personas que usan tecnologías de apoyo",
+        "Nuestras propias comprobaciones se hacen en cada versión. Faltan las sesiones con personas que usan VoiceOver, TalkBack y NVDA, solo teclado y zoom al 400%, en inglés y árabe.",
+        "Web, aplicación y portal de clientes",
+        "Prevista",
+        "plan",
+        "Antes del 24 de mayo de 2027"
+      ]
+    ],
+    "pdfT": "Nunca solo en PDF",
+    "pdfD": "Cada presupuesto, contrato y factura es primero una página web. El PDF es una copia, así nadie depende de él.",
+    "repH": "¿Algo no te funciona?",
+    "repP": "Cuéntanos qué intentabas hacer y qué te lo impidió. Una persona te responde en 2 días hábiles.",
+    "emailBtn": "Escribir al equipo de accesibilidad",
+    "fmtP": "Si necesitas un documento en otro formato, como letra grande o texto sin formato, pídenoslo y te lo enviamos.",
+    "rEmail": "Correo electrónico",
+    "rWa": "WhatsApp",
+    "rPost": "Correo postal",
+    "vWa": "Escríbenos",
+    "vPost": "Pídenos nuestra dirección postal",
+    "helpH": "Nos ayuda saber",
+    "help": [
+      "La página o pantalla en la que estabas",
+      "Qué intentabas hacer",
+      "Tu dispositivo, navegador y cualquier tecnología de apoyo"
+    ],
+    "written": "Declaración redactada el 3 de diciembre de 2026. La revisamos cada seis meses y con cada versión importante.",
+    "closing": "Empieza con tu próximo cliente."
+  },
+  "fr": {
+    "meta": {
+      "title": "Déclaration d’accessibilité",
+      "description": "Coconut OS vise le WCAG 2.2 AA sur ce site, l’application et le portail client. Nos vérifications, les lacunes connues, et comment nous signaler un problème."
+    },
+    "eyebrow": "Déclaration d’accessibilité",
+    "h1a": "Coconut OS doit fonctionner pour",
+    "h1b": "toutes les personnes",
+    "h1c": " qui l’utilisent.",
+    "lead": "Cette déclaration couvre coconutos.app, l’application Coconut OS et le portail client. Elle inclut les clients qui ouvrent vos devis et vos factures : ils n’ont pas choisi notre logiciel, il doit donc d’abord fonctionner pour eux.",
+    "glance": "En bref",
+    "gl": [
+      [
+        "Objectif",
+        "WCAG 2.2 AA et EN 301 549"
+      ],
+      [
+        "Périmètre",
+        "Site, application et portail client"
+      ],
+      [
+        "Délai de réponse",
+        "2 jours ouvrés"
+      ],
+      [
+        "Rédigée le",
+        "3 décembre 2026"
+      ]
+    ],
+    "tocH": "Sur cette page",
+    "stdH": "Notre objectif",
+    "stdP": "Chaque page et chaque écran, dans chaque langue proposée, doit respecter ces normes.",
+    "std": [
+      [
+        "WCAG 2.2, niveau AA",
+        "La norme internationale d’accessibilité des sites et applications, et la base de la plupart des lois."
+      ],
+      [
+        "EN 301 549",
+        "La norme européenne utilisée par l’Acte européen sur l’accessibilité."
+      ],
+      [
+        "Compatible avec les technologies d’assistance",
+        "Lecteurs d’écran (VoiceOver, TalkBack, NVDA, JAWS), commande vocale, contacteurs et loupes d’écran."
+      ],
+      [
+        "Dans chaque langue proposée",
+        "Les langues de droite à gauche et les grandes tailles de texte sont testées, pas seulement l’anglais à la taille par défaut."
+      ]
+    ],
+    "chkH": "Comment nous vérifions",
+    "chkP": "À chaque version, avant sa mise en ligne.",
+    "chk": [
+      [
+        "Contrôles automatiques",
+        "Chaque modification est analysée (contraste, libellés, titres, structure) avant de pouvoir être publiée."
+      ],
+      [
+        "Clavier seul",
+        "Nous réalisons les tâches principales sans souris : inscription, envoi d’un devis, validation d’un travail, paiement d’une facture."
+      ],
+      [
+        "Lecteurs d’écran et zoom",
+        "Nous testons avec VoiceOver et TalkBack sur téléphone, NVDA sous Windows, et avec un zoom à 200 % et à 400 %."
+      ]
+    ],
+    "expH": "Ce que vous trouverez sur ce site",
+    "exp": [
+      "Le premier élément atteint avec Tab est un lien « Aller au contenu principal ».",
+      "Un contour de focus net de 3 px sur chaque lien, bouton et champ, jamais caché sous le menu fixe.",
+      "Les boutons, éléments de menu et interrupteurs font au moins 44 px ; rien ne fait moins de 24 px.",
+      "Les menus s’ouvrent au clic, pas au survol, et se ferment avec Échap.",
+      "Les animations s’arrêtent quand votre appareil demande moins de mouvement. Rien ne clignote.",
+      "Le texte a un contraste d’au moins 4,5:1 ; les bordures des boutons et des champs, d’au moins 3:1.",
+      "Les erreurs de formulaire sont décrites en mots, avec une icône et une solution, jamais par la couleur seule. Ce que vous avez saisi est conservé.",
+      "Chaque page indique sa langue et son sens de lecture, pour que l’arabe et l’ourdou se lisent de droite à gauche."
+    ],
+    "issH": "Problèmes connus",
+    "issP": "Aucun obstacle confirmé pour l’instant. Coconut OS est en bêta privée jusqu’au 30 avril 2027. Le tableau liste les vérifications que nous n’avons pas terminées ; tout ce qu’elles révéleront sera ajouté ici avec une date de correction.",
+    "cap": "Problèmes connus et vérifications en cours, mis à jour le 3 décembre 2026",
+    "cols": [
+      "Problème",
+      "Où",
+      "Statut",
+      "Correction prévue"
+    ],
+    "rows": [
+      [
+        "Tableau des tarifs sur écran étroit",
+        "À 320 px de large ou avec un zoom à 400 %, la comparaison complète des offres est trop large. Elle devient des onglets, une offre à la fois, pour que rien ne défile horizontalement. Cela reste à tester.",
+        "Page Tarifs",
+        "En test",
+        "test",
+        "Avant le 24 mai 2027"
+      ],
+      [
+        "Tests avec des personnes utilisant des technologies d’assistance",
+        "Nos propres vérifications ont lieu à chaque version. Les sessions avec des personnes utilisant VoiceOver, TalkBack et NVDA, le clavier seul et un zoom à 400 %, en anglais et en arabe, restent à organiser.",
+        "Site, application et portail client",
+        "Prévu",
+        "plan",
+        "Avant le 24 mai 2027"
+      ]
+    ],
+    "pdfT": "Jamais uniquement en PDF",
+    "pdfD": "Chaque devis, contrat et facture est d’abord une page web. Le PDF n’est qu’une copie : personne n’a à en dépendre.",
+    "repH": "Quelque chose ne fonctionne pas pour vous ?",
+    "repP": "Dites-nous ce que vous essayiez de faire et ce qui vous en a empêché. Une personne vous répond sous 2 jours ouvrés.",
+    "emailBtn": "Écrire à l’équipe accessibilité",
+    "fmtP": "Si vous avez besoin d’un document dans un autre format, comme en gros caractères ou en texte brut, demandez-le et nous vous l’enverrons.",
+    "rEmail": "E-mail",
+    "rWa": "WhatsApp",
+    "rPost": "Courrier",
+    "vWa": "Écrivez-nous",
+    "vPost": "Demandez-nous notre adresse postale",
+    "helpH": "Ce qui nous aide",
+    "help": [
+      "La page ou l’écran où vous étiez",
+      "Ce que vous essayiez de faire",
+      "Votre appareil, votre navigateur et toute technologie d’assistance"
+    ],
+    "written": "Déclaration rédigée le 3 décembre 2026. Nous la révisons tous les six mois et à chaque version majeure.",
+    "closing": "Commencez avec votre prochain client."
+  }
+}

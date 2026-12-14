@@ -12,6 +12,7 @@ import { JsonLd, organizationLd, websiteLd } from '@/lib/jsonld';
 import { consentBootstrapScript } from '@/lib/analytics/consent';
 import { SiteHeader } from '@/components/layout/SiteHeader';
 import { MotionProvider } from '@/components/ui/MotionProvider';
+import { V2Motion } from '@/components/v2/V2Motion';
 import { ConsentBanner } from '@/components/consent/ConsentBanner';
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
@@ -125,6 +126,7 @@ export default async function LocaleLayout({
             <ConsentBanner strings={consent} autoShow={Boolean(GA_ID)} dir={dirFor(locale)} />
             <SiteHeader />
             {children}
+            <V2Motion />
           </MotionProvider>
         </NextIntlClientProvider>
         <JsonLd data={[organizationLd(founders, ts('definition')), websiteLd(locale)]} />

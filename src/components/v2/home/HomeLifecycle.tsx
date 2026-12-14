@@ -1,18 +1,100 @@
 'use client';
 
-import { useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { HomeStage, STAGES, type StageKey } from './HomeStage';
 import { Glass, type HomeT } from './text';
 import { tabKeys } from './useTabs';
 
 type Props = Pick<HomeT, 'lifeH' | 'lifeLead' | 'stagesAria' | 'stages' | 'stage'>;
 
+/** Where the pinned grid sticks (just under the floating header), and scroll per stage while pinned. */
+const PIN_TOP = 96;
+const PER_STAGE_VH = 30;
+
+/**
+ * Desktop scroll story: true on wide, tall screens with motion allowed. Phones, tablets, short
+ * screens and reduced motion keep plain tabs (a pinned section on a phone traps the thumb).
+ */
+function usePin() {
+  const [pin, setPin] = useState(false);
+  useEffect(() => {
+    const mq = window.matchMedia(
+      '(min-width: 1024px) and (min-height: 760px) and (prefers-reduced-motion: no-preference)',
+    );
+    const on = () => setPin(mq.matches);
+    on();
+    mq.addEventListener('change', on);
+    return () => mq.removeEventListener('change', on);
+  }, []);
+  return pin;
+}
+
 /**
  * Lifecycle: six stages of one client record. Desktop has a vertical list of tabs beside the
  * product screen; phones get a row of chips above it. Both control the same panel.
+ *
+ * On large screens the grid pins under the header while the page scrolls through a tall track, and
+ * scroll progress picks the stage (native scroll, no wheel hijacking); a lime rail fills beside the
+ * list. Clicking or arrowing to a stage scrolls the page to that stage's slot.
  */
 export function HomeLifecycle({ t }: { t: Props }) {
-  const [stage, setStage] = useState<StageKey>('quote');
+  const [stage, setStageRaw] = useState<StageKey>('quote');
+  const [back, setBack] = useState(false);
+  const pin = usePin();
+  const track = useRef<HTMLDivElement>(null);
+  const grid = useRef<HTMLDivElement>(null);
+  const n = STAGES.length;
+
+  const curKey = useRef<StageKey>('quote');
+  const go = useCallback((k: StageKey) => {
+    if (curKey.current === k) return;
+    setBack(STAGES.indexOf(k) < STAGES.indexOf(curKey.current));
+    curKey.current = k;
+    setStageRaw(k);
+  }, []);
+
+  // Track geometry: where pinning starts and how far it runs.
+  const geo = useCallback(() => {
+    const el = track.current;
+    const g = grid.current;
+    if (!el || !g) return { top: 0, span: 1 };
+    const top = el.getBoundingClientRect().top + window.scrollY - PIN_TOP;
+    return { top, span: Math.max(1, el.offsetHeight - g.offsetHeight) };
+  }, []);
+
+  useEffect(() => {
+    if (!pin) return;
+    let raf = 0;
+    const onScroll = () => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => {
+        const { top, span } = geo();
+        const p = Math.min(1, Math.max(0, (window.scrollY - top) / span));
+        track.current?.style.setProperty('--lp', p.toFixed(4));
+        go(STAGES[Math.min(n - 1, Math.floor(p * n))]!);
+      });
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    return () => {
+      cancelAnimationFrame(raf);
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+    };
+  }, [pin, geo, go, n]);
+
+  // Picking a stage while pinned scrolls to the middle of its slot (the scroll then selects it).
+  const setStage = useCallback(
+    (k: StageKey) => {
+      if (!pin) return go(k);
+      const { top, span } = geo();
+      window.scrollTo({ top: top + ((STAGES.indexOf(k) + 0.5) / n) * span, behavior: 'smooth' });
+      go(k);
+    },
+    [pin, geo, go, n],
+  );
+
   const si = STAGES.indexOf(stage);
   const cur = t.stages[si]!;
   const onKey = tabKeys(STAGES, stage, setStage, 'vertical');
@@ -52,50 +134,60 @@ export function HomeLifecycle({ t }: { t: Props }) {
             );
           })}
         </div>
-        <div className="lifegrid">
-          <div className="ltabs">
-            <ol role="tablist" aria-label={t.stagesAria} aria-orientation="vertical">
-              {STAGES.map((k, i) => {
-                const sel = k === stage;
-                const [title, desc] = t.stages[i]!;
-                return (
-                  <li key={k} role="presentation">
-                    <button
-                      id={`life-tab-${k}`}
-                      type="button"
-                      role="tab"
-                      className="ltab"
-                      aria-selected={sel}
-                      aria-controls="life-panel"
-                      tabIndex={sel ? 0 : -1}
-                      onClick={() => setStage(k)}
-                      onKeyDown={onKey}
-                    >
-                      {sel ? <Glass /> : null}
-                      <span className="ln" style={{ color: sel ? '#0B0B0A' : '#6B6A64' }}>
-                        0{i + 1}
-                      </span>
-                      <span className="lt">
-                        <strong style={{ color: sel ? '#0B0B0A' : '#3A3935' }}>{title}</strong>
-                        {sel ? <span className="ld">{desc}</span> : null}
-                      </span>
-                    </button>
-                  </li>
-                );
-              })}
-            </ol>
+        <div ref={track} className={pin ? 'life-track' : undefined} data-pin={pin ? '' : undefined}>
+          <div className="lifegrid" ref={grid}>
+            <div className="ltabs">
+              {pin ? (
+                <span className="life-rail" aria-hidden="true">
+                  <i />
+                </span>
+              ) : null}
+              <ol role="tablist" aria-label={t.stagesAria} aria-orientation="vertical">
+                {STAGES.map((k, i) => {
+                  const sel = k === stage;
+                  const [title, desc] = t.stages[i]!;
+                  return (
+                    <li key={k} role="presentation">
+                      <button
+                        id={`life-tab-${k}`}
+                        type="button"
+                        role="tab"
+                        className="ltab"
+                        aria-selected={sel}
+                        aria-controls="life-panel"
+                        tabIndex={sel ? 0 : -1}
+                        onClick={() => setStage(k)}
+                        onKeyDown={onKey}
+                      >
+                        {sel ? <Glass /> : null}
+                        <span className="ln" style={{ color: sel ? '#0B0B0A' : '#6B6A64' }}>
+                          0{i + 1}
+                        </span>
+                        <span className="lt">
+                          <strong style={{ color: sel ? '#0B0B0A' : '#3A3935' }}>{title}</strong>
+                          {sel ? <span className="ld">{desc}</span> : null}
+                        </span>
+                      </button>
+                    </li>
+                  );
+                })}
+              </ol>
+            </div>
+            <div
+              className="lstage"
+              data-nosnippet=""
+              id="life-panel"
+              role="tabpanel"
+              aria-labelledby={`life-tab-${stage}`}
+            >
+              <p className="lptext">{cur[1]}</p>
+              <div key={stage} className={back ? 'lscreen-in back' : 'lscreen-in'}>
+                <HomeStage stage={stage} s={t.stage} />
+              </div>
+              <span className="lnote">{cur[2]}</span>
+            </div>
           </div>
-          <div
-            className="lstage"
-            data-nosnippet=""
-            id="life-panel"
-            role="tabpanel"
-            aria-labelledby={`life-tab-${stage}`}
-          >
-            <p className="lptext">{cur[1]}</p>
-            <HomeStage stage={stage} s={t.stage} />
-            <span className="lnote">{cur[2]}</span>
-          </div>
+          {pin ? <div aria-hidden="true" style={{ height: `${n * PER_STAGE_VH}vh` }} /> : null}
         </div>
       </div>
     </section>

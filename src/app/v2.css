@@ -418,3 +418,53 @@
 .v2:lang(ar) .eyebrow,.v2:lang(ur) .eyebrow{font-family:inherit;letter-spacing:0;text-transform:none;font-size:14px}
 .v2 [dir=rtl] .ico.flip,.v2[dir=rtl] .ico.flip,[dir=rtl] .v2 .ico.flip{transform:scaleX(-1)}
 .v2 .num,.v2 .mono{direction:ltr;unicode-bidi:isolate}
+
+/* ---------------------------------------------------------------------------------------------
+ * Motion (with src/components/v2/V2Motion.tsx). All of it is off with reduced motion.
+ * ------------------------------------------------------------------------------------------- */
+@media (prefers-reduced-motion:no-preference){
+  /* Hero: a staggered entrance in CSS, so it plays before the page is interactive. The h1 only
+     rises (it stays opaque, so it paints at once); the lines around it fade up; the product screen
+     or card beside or under the copy follows. */
+  .v2 .hero :has(> h1) > *{animation:v2-up .5s cubic-bezier(.22,1,.36,1) both}
+  .v2 .hero :has(> h1) > h1{animation-name:v2-rise}
+  .v2 .hero :has(> h1) > :nth-child(2){animation-delay:.06s}
+  .v2 .hero :has(> h1) > :nth-child(3){animation-delay:.12s}
+  .v2 .hero :has(> h1) > :nth-child(4){animation-delay:.18s}
+  .v2 .hero :has(> h1) > :nth-child(n+5){animation-delay:.24s}
+  .v2 .hero :has(> h1) ~ *,.v2 .hero .wrap:not(:has(> h1)) > :not(:has(h1)){animation:v2-up-far .8s .22s cubic-bezier(.22,1,.36,1) both}
+  /* The lime highlight in the hero heading draws in from the start edge. */
+  .v2 .hero h1 .hl{background-repeat:no-repeat;background-size:100% 100%;background-position:left;animation:v2-hl .7s .35s cubic-bezier(.22,1,.36,1) both}
+  [dir=rtl] .v2 .hero h1 .hl{background-position:right}
+
+  /* Reveal on scroll: V2Motion adds data-r to blocks below the fold and .r-in when they come in. */
+  .v2 [data-r]{opacity:0;translate:0 22px;transition:opacity .6s cubic-bezier(.22,1,.36,1),translate .7s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--ri,0) * 70ms)}
+  .v2 [data-r].r-in{opacity:1;translate:none}
+  /* Cards in a revealed row lift a little on hover (after they have come in). */
+  @media (hover:hover){
+    .v2 .r-lift.r-in{transition:opacity .6s cubic-bezier(.22,1,.36,1),translate .25s cubic-bezier(.22,1,.36,1),box-shadow .25s ease}
+    .v2 .r-lift.r-in:hover{translate:0 -4px;box-shadow:var(--shl)}
+  }
+  /* Buttons press in. */
+  .v2 .btn{transition:background-color .15s ease,border-color .15s ease,transform .12s ease}
+  .v2 .btn:active{transform:scale(.97)}
+}
+@keyframes v2-up{from{opacity:0;translate:0 12px}to{opacity:1;translate:none}}
+@keyframes v2-rise{from{translate:0 14px}to{translate:none}}
+@keyframes v2-up-far{from{opacity:0;translate:0 40px}to{opacity:1;translate:none}}
+@keyframes v2-hl{from{background-size:0 100%}to{background-size:100% 100%}}
+
+/* Home lifecycle on desktop: a pinned scroll story (HomeLifecycle). The grid sticks under the header
+   while the page scrolls through a tall track; scroll progress picks the stage. */
+.v2 .life-track{position:relative}
+.v2 .life-track > .lifegrid{position:sticky;top:96px}
+.v2 .life-track .ltabs{position:relative}
+.v2 .life-rail{position:absolute;inset-block:0;inset-inline-start:-14px;width:3px;border-radius:3px;background:var(--bds)}
+.v2 .life-rail > i{position:absolute;inset:0;border-radius:3px;background:var(--lime);transform-origin:top;transform:scaleY(var(--lp,0));transition:transform .2s linear}
+.v2 .life-track .lstage{animation:none}
+@media (prefers-reduced-motion:no-preference){
+  .v2 .lscreen-in{animation:v2-screen .45s cubic-bezier(.22,1,.36,1) both}
+  .v2 .lscreen-in.back{animation-name:v2-screen-back}
+}
+@keyframes v2-screen{from{opacity:0;translate:0 24px}to{opacity:1;translate:none}}
+@keyframes v2-screen-back{from{opacity:0;translate:0 -24px}to{opacity:1;translate:none}}

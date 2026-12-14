@@ -1,1 +1,1407 @@
-{"en": {}, "ar": {}, "ur": {}, "es": {}, "fr": {}}
+{
+  "en": {
+    "meta": {
+      "title": "WhatsApp",
+      "description": "Send quotes, contracts, invoices and updates from your business number as one-tap links. Replies land in one shared inbox, on the right client.",
+      "seoTitle": "Send quotes and invoices on WhatsApp"
+    },
+    "eyebrow": "WhatsApp",
+    "h1a": "Your clients already reply on WhatsApp. Now your quotes and invoices",
+    "h1b": "can too.",
+    "h1": "Your clients already reply on WhatsApp. Now your quotes and invoices can too.",
+    "lead": "Send quotes, contracts, invoices and updates from your business number as one-tap links. Replies land in a shared inbox, on the right client, for the whole team.",
+    "cta": "Join the private beta",
+    "cta2": "See pricing",
+    "note": "Official WhatsApp Business Platform · your own number",
+    "figLabel": "Example chat: a quote and a payment reminder sent to a client in her language, next to her record in Coconut OS",
+    "bizNo": "Business number",
+    "langLabel": "Client writes in",
+    "sample": "Sample data",
+    "langNames": {
+      "en": "English",
+      "ur": "Urdu",
+      "ar": "Arabic",
+      "es": "Spanish",
+      "fr": "French"
+    },
+    "recPath": "Clients / Harbour Properties",
+    "recSrc": "Came from",
+    "recSrcV": "WhatsApp",
+    "recCh": "Sends to",
+    "recChV": "WhatsApp and email",
+    "recLang": "Reminders in",
+    "tl": [
+      [
+        "New lead from a WhatsApp message",
+        "",
+        "Tue",
+        "10:04"
+      ],
+      [
+        "Quote sent, opened and accepted",
+        "Q-0092",
+        "Tue",
+        "16:02"
+      ],
+      [
+        "Deposit invoice sent, reminder in her language",
+        "INV-0170",
+        "Fri",
+        "09:12"
+      ],
+      [
+        "Paid by card, invoice marked as paid",
+        "USD 3,360",
+        "Fri",
+        "09:40"
+      ]
+    ],
+    "recAi": "The assistant drafted the reminder. Ayesha checked it and pressed Send.",
+    "sendEy": "What you can send",
+    "sendH": "Everything a client needs, as a link they can open with one tap.",
+    "sendP": "Each message carries a secure link to the real document, so nothing gets lost as a blurry screenshot.",
+    "send": [
+      [
+        "Quotes",
+        "Clients see the price, tick optional items and accept."
+      ],
+      [
+        "Contracts",
+        "Read and sign with a one-time code."
+      ],
+      [
+        "Invoices and receipts",
+        "Pay by card, bank transfer or local payment apps."
+      ],
+      [
+        "Payment reminders",
+        "Polite, on a schedule you set, and they stop when the client pays."
+      ],
+      [
+        "Updates and approvals",
+        "Designs and drafts to approve, with comments kept on the work."
+      ],
+      [
+        "Bookings",
+        "Confirmations and reminders, so fewer calls are missed."
+      ]
+    ],
+    "leadEy": "Shared inbox",
+    "leadH": "How a WhatsApp message becomes a lead",
+    "leadP": "One number for the whole team. Every conversation is linked to a client, so anyone can pick it up without scrolling back through someone else’s phone.",
+    "steps": [
+      [
+        "A message arrives",
+        "It lands in one shared inbox for your business number, not on someone’s personal phone."
+      ],
+      [
+        "It finds its client",
+        "A number you know goes to that client’s record. A new number becomes a new lead, marked as coming from WhatsApp."
+      ],
+      [
+        "Someone owns it",
+        "Assign the chat to a person, or let it rotate across the sales team. Add private notes your client never sees."
+      ],
+      [
+        "A person replies",
+        "The assistant drafts a reply from the client’s history and a person presses Send. Reply-time targets mean nobody waits a day."
+      ]
+    ],
+    "inboxT": "WhatsApp inbox",
+    "unassigned": "unassigned",
+    "mine": "mine",
+    "inbox": [
+      [
+        "JL",
+        "Julia Lane",
+        "Hi, we need a website for our clinic. Can you send a quote?",
+        "09:51",
+        "New lead",
+        "new"
+      ],
+      [
+        "NR",
+        "Nadia Rahman · Harbour Properties",
+        "Paid by card just now. Thank you.",
+        "09:40",
+        "Paid",
+        "paid"
+      ],
+      [
+        "OK",
+        "Omar Khalil · Lumen Clinic",
+        "Will the homepage be ready this week?",
+        "09:22",
+        "Ayesha",
+        "person"
+      ],
+      [
+        "SB",
+        "Samir B. · Northfield Foods",
+        "Sent: invoice INV-0168",
+        "Yesterday",
+        "Sara",
+        "person"
+      ]
+    ],
+    "draftL": "Drafted by the assistant · check before sending",
+    "draftP": "Hi Omar, yes, the homepage designs will be in your portal by Thursday. I will message you here as soon as they are ready.",
+    "sendB": "Send",
+    "editB": "Edit",
+    "rulesEy": "Done properly",
+    "rulesH": "We follow WhatsApp’s rules, so your number stays safe.",
+    "rulesP": "Two rules matter most. Clients choose to hear from you. And once a client has been quiet for a day, you can only send messages Meta has approved.",
+    "winK1": "START",
+    "winA": "The client’s last message",
+    "winAs": "The clock restarts every time they reply.",
+    "winB": "Reply in your own words: quotes, files, questions.",
+    "winC": "Only approved templates, such as a payment reminder.",
+    "winTpl": "Payment reminder · approved",
+    "opt1": "Gave their number for this",
+    "opt2": "Replies STOP and messages stop",
+    "opt3": "Can choose email instead",
+    "rules": [
+      [
+        "Official WhatsApp Business Platform",
+        "We use Meta’s official platform, not a workaround that can get your number banned."
+      ],
+      [
+        "Clients choose to hear from you",
+        "Messages go only to clients who gave you their number for this. Anyone can reply STOP."
+      ],
+      [
+        "Approved message templates",
+        "Messages sent more than 24 hours after a client’s last reply use templates Meta has approved."
+      ],
+      [
+        "Keep your number",
+        "Move your existing business number across, or start with a new one."
+      ],
+      [
+        "Email when they prefer it",
+        "Each client can choose WhatsApp, email or both. The links work the same."
+      ],
+      [
+        "Fees shown upfront",
+        "Meta charges a small fee for some messages. We pass it on at cost and show it before you send."
+      ]
+    ],
+    "chat": {
+      "en": {
+        "name": "English",
+        "day1": "Tuesday",
+        "day2": "Friday",
+        "c1": "Hi! Can you quote for a new website with a booking form?",
+        "s1": "Hi Nadia, here is the quote we discussed.",
+        "c2": "Looks good. I added the booking form and accepted.",
+        "s2": "A gentle reminder: the deposit invoice is due today. You can pay from this link.",
+        "c3": "Paid by card just now. Thank you.",
+        "qL": "QUOTE",
+        "qT": "Website redesign",
+        "qM": "optional items",
+        "qB": "View and accept",
+        "iL": "INVOICE",
+        "iT": "Deposit",
+        "iM": "due today",
+        "iB": "Pay now"
+      },
+      "ur": {
+        "name": "اردو",
+        "day1": "منگل",
+        "day2": "جمعہ",
+        "c1": "السلام علیکم! کیا آپ بکنگ فارم والی نئی ویب سائٹ کا کوٹیشن بھیج سکتے ہیں؟",
+        "s1": "نادیہ صاحبہ، یہ رہا وہ کوٹیشن جس پر ہماری بات ہوئی تھی۔",
+        "c2": "ٹھیک ہے۔ میں نے بکنگ فارم شامل کر کے منظور کر دیا ہے۔",
+        "s2": "یاد دہانی: پیشگی رقم کی انوائس آج واجب الادا ہے۔ آپ اس لنک سے ادائیگی کر سکتی ہیں۔",
+        "c3": "ابھی کارڈ سے ادائیگی کر دی ہے۔ شکریہ۔",
+        "qL": "کوٹیشن",
+        "qT": "ویب سائٹ ری ڈیزائن",
+        "qM": "اختیاری آئٹم",
+        "qB": "دیکھیں اور منظور کریں",
+        "iL": "انوائس",
+        "iT": "پیشگی رقم",
+        "iM": "آج واجب الادا",
+        "iB": "ابھی ادا کریں"
+      },
+      "ar": {
+        "name": "العربية",
+        "day1": "الثلاثاء",
+        "day2": "الجمعة",
+        "c1": "مرحبًا! هل يمكنكم إرسال عرض سعر لموقع جديد مع نموذج حجز؟",
+        "s1": "أهلًا نادية، هذا عرض السعر الذي تحدثنا عنه.",
+        "c2": "يبدو جيدًا. أضفت نموذج الحجز ووافقت على العرض.",
+        "s2": "تذكير لطيف: فاتورة الدفعة المقدمة مستحقة اليوم. يمكنك الدفع من هذا الرابط.",
+        "c3": "دفعت بالبطاقة الآن. شكرًا لكم.",
+        "qL": "عرض سعر",
+        "qT": "إعادة تصميم الموقع",
+        "qM": "بنود اختيارية",
+        "qB": "عرض وقبول",
+        "iL": "فاتورة",
+        "iT": "دفعة مقدمة",
+        "iM": "مستحقة اليوم",
+        "iB": "ادفع الآن"
+      },
+      "es": {
+        "name": "Español",
+        "day1": "Martes",
+        "day2": "Viernes",
+        "c1": "Hola, ¿nos pueden pasar un presupuesto para una web nueva con formulario de reservas?",
+        "s1": "Hola Nadia, aquí tienes el presupuesto que comentamos.",
+        "c2": "Se ve bien. Añadí el formulario de reservas y lo acepté.",
+        "s2": "Un recordatorio amable: la factura del anticipo vence hoy. Puedes pagar desde este enlace.",
+        "c3": "Acabo de pagar con tarjeta. Gracias.",
+        "qL": "PRESUPUESTO",
+        "qT": "Rediseño web",
+        "qM": "opciones adicionales",
+        "qB": "Ver y aceptar",
+        "iL": "FACTURA",
+        "iT": "Anticipo",
+        "iM": "vence hoy",
+        "iB": "Pagar ahora"
+      },
+      "fr": {
+        "name": "Français",
+        "day1": "Mardi",
+        "day2": "Vendredi",
+        "c1": "Bonjour ! Pouvez-vous nous faire un devis pour un nouveau site avec formulaire de réservation ?",
+        "s1": "Bonjour Nadia, voici le devis dont nous avons parlé.",
+        "c2": "Parfait. J’ai ajouté le formulaire de réservation et accepté.",
+        "s2": "Petit rappel : la facture d’acompte est à régler aujourd’hui. Vous pouvez payer depuis ce lien.",
+        "c3": "Payé par carte à l’instant. Merci.",
+        "qL": "DEVIS",
+        "qT": "Refonte du site",
+        "qM": "options facultatives",
+        "qB": "Voir et accepter",
+        "iL": "FACTURE",
+        "iT": "Acompte",
+        "iM": "à régler aujourd’hui",
+        "iB": "Payer maintenant"
+      }
+    },
+    "closing": "Send your next quote on WhatsApp."
+  },
+  "ar": {
+    "meta": {
+      "title": "WhatsApp",
+      "description": "أرسل عروض الأسعار والعقود والفواتير والتحديثات من رقم عملك كروابط تُفتح بلمسة واحدة. تصل الردود إلى صندوق وارد مشترك، على ملف العميل الصحيح، ليراها الفريق كله.",
+      "seoTitle": "أرسل عروض الأسعار والفواتير على WhatsApp"
+    },
+    "eyebrow": "واتساب",
+    "h1a": "عملاؤك يردّون على واتساب أصلًا. والآن يمكن لعروض الأسعار والفواتير",
+    "h1b": "أن تصلهم هناك أيضًا.",
+    "h1": "عملاؤك يردّون على واتساب أصلًا. والآن يمكن لعروض الأسعار والفواتير أن تصلهم هناك أيضًا.",
+    "lead": "أرسل عروض الأسعار والعقود والفواتير والتحديثات من رقم عملك كروابط تُفتح بلمسة واحدة. وتصل الردود إلى صندوق وارد مشترك، على ملف العميل الصحيح، ليراها فريقك كله.",
+    "cta": "انضم إلى النسخة التجريبية الخاصة",
+    "cta2": "اطّلع على الأسعار",
+    "note": "منصة واتساب للأعمال الرسمية · رقمك أنت",
+    "figLabel": "محادثة مثال: عرض سعر وتذكير بالدفع أُرسلا إلى عميلة بلغتها، بجانب ملفها في Coconut OS",
+    "bizNo": "رقم العمل",
+    "langLabel": "العميل يكتب بـ",
+    "sample": "بيانات تجريبية",
+    "langNames": {
+      "en": "الإنجليزية",
+      "ur": "الأردية",
+      "ar": "العربية",
+      "es": "الإسبانية",
+      "fr": "الفرنسية"
+    },
+    "recPath": "العملاء / Harbour Properties",
+    "recSrc": "المصدر",
+    "recSrcV": "واتساب",
+    "recCh": "يُرسل عبر",
+    "recChV": "واتساب والبريد الإلكتروني",
+    "recLang": "التذكيرات بـ",
+    "tl": [
+      [
+        "عميل محتمل جديد من رسالة واتساب",
+        "",
+        "الثلاثاء",
+        "10:04"
+      ],
+      [
+        "أُرسل عرض السعر وفُتح وقُبل",
+        "Q-0092",
+        "الثلاثاء",
+        "16:02"
+      ],
+      [
+        "أُرسلت فاتورة الدفعة المقدمة، والتذكير بلغتها",
+        "INV-0170",
+        "الجمعة",
+        "09:12"
+      ],
+      [
+        "دُفعت بالبطاقة، وعُلّمت الفاتورة مدفوعة",
+        "USD 3,360",
+        "الجمعة",
+        "09:40"
+      ]
+    ],
+    "recAi": "كتب المساعد مسودة التذكير. راجعتها عائشة ثم ضغطت «إرسال».",
+    "sendEy": "ما يمكنك إرساله",
+    "sendH": "كل ما يحتاجه العميل، في رابط يفتحه بلمسة واحدة.",
+    "sendP": "كل رسالة تحمل رابطًا آمنًا إلى المستند الحقيقي، فلا يضيع شيء في لقطة شاشة غير واضحة.",
+    "send": [
+      [
+        "عروض الأسعار",
+        "يرى العميل السعر، ويختار البنود الاختيارية، ثم يوافق."
+      ],
+      [
+        "العقود",
+        "يقرأ ويوقّع برمز يُستخدم مرة واحدة."
+      ],
+      [
+        "الفواتير والإيصالات",
+        "الدفع بالبطاقة أو التحويل البنكي أو تطبيقات الدفع المحلية."
+      ],
+      [
+        "تذكيرات الدفع",
+        "مهذبة، وفق جدول تحدده أنت، وتتوقف عندما يدفع العميل."
+      ],
+      [
+        "التحديثات والموافقات",
+        "تصاميم ومسودات للموافقة عليها، مع بقاء التعليقات على العمل نفسه."
+      ],
+      [
+        "الحجوزات",
+        "تأكيدات وتذكيرات، فتقلّ المكالمات الفائتة."
+      ]
+    ],
+    "leadEy": "صندوق وارد مشترك",
+    "leadH": "كيف تتحول رسالة واتساب إلى عميل محتمل",
+    "leadP": "رقم واحد للفريق كله. كل محادثة مرتبطة بعميل، فيستطيع أي شخص متابعتها دون التمرير في هاتف زميله.",
+    "steps": [
+      [
+        "تصل رسالة",
+        "تصل إلى صندوق وارد مشترك لرقم عملك، لا إلى الهاتف الشخصي لأحدهم."
+      ],
+      [
+        "تجد عميلها",
+        "الرقم المعروف يذهب إلى ملف ذلك العميل. والرقم الجديد يصبح عميلًا محتملًا جديدًا، مع تسجيل أنه جاء من واتساب."
+      ],
+      [
+        "يتولاها شخص",
+        "أسند المحادثة إلى شخص، أو دعها تتناوب بين فريق المبيعات. وأضف ملاحظات خاصة لا يراها العميل أبدًا."
+      ],
+      [
+        "يردّ شخص",
+        "يكتب المساعد مسودة رد من سجل العميل، ويضغط شخص «إرسال». ومع أهداف زمنية للرد لا ينتظر أحد يومًا كاملًا."
+      ]
+    ],
+    "inboxT": "صندوق واتساب",
+    "unassigned": "غير مُسندة",
+    "mine": "لي",
+    "inbox": [
+      [
+        "JL",
+        "Julia Lane",
+        "مرحبًا، نحتاج موقعًا لعيادتنا. هل يمكنكم إرسال عرض سعر؟",
+        "09:51",
+        "عميل جديد",
+        "new"
+      ],
+      [
+        "NR",
+        "Nadia Rahman · Harbour Properties",
+        "دفعت بالبطاقة الآن. شكرًا لكم.",
+        "09:40",
+        "مدفوعة",
+        "paid"
+      ],
+      [
+        "OK",
+        "Omar Khalil · Lumen Clinic",
+        "هل ستكون الصفحة الرئيسية جاهزة هذا الأسبوع؟",
+        "09:22",
+        "عائشة",
+        "person"
+      ],
+      [
+        "SB",
+        "Samir B. · Northfield Foods",
+        "أُرسلت: الفاتورة INV-0168",
+        "أمس",
+        "سارة",
+        "person"
+      ]
+    ],
+    "draftL": "مسودة من المساعد · راجعها قبل الإرسال",
+    "draftP": "مرحبًا عمر، نعم، ستكون تصاميم الصفحة الرئيسية في بوابتك يوم الخميس. سأراسلك هنا فور جاهزيتها.",
+    "sendB": "إرسال",
+    "editB": "تعديل",
+    "rulesEy": "بالطريقة الصحيحة",
+    "rulesH": "نلتزم بقواعد واتساب، فيبقى رقمك في أمان.",
+    "rulesP": "أهم قاعدتين: العملاء يختارون تلقي رسائلك. وإذا مرّ يوم دون رد من العميل، فلا يمكنك إرسال إلا رسائل وافقت عليها Meta.",
+    "winK1": "البداية",
+    "winA": "آخر رسالة من العميل",
+    "winAs": "يبدأ العدّ من جديد مع كل رد منه.",
+    "winB": "ردّ بكلماتك: عروض أسعار وملفات وأسئلة.",
+    "winC": "قوالب معتمدة فقط، مثل تذكير بالدفع.",
+    "winTpl": "تذكير بالدفع · معتمد",
+    "opt1": "أعطى رقمه لهذا الغرض",
+    "opt2": "يرد بـ STOP فتتوقف الرسائل",
+    "opt3": "يمكنه اختيار البريد بدلًا منه",
+    "rules": [
+      [
+        "منصة واتساب للأعمال الرسمية",
+        "نستخدم منصة Meta الرسمية، لا حلًا التفافيًا قد يؤدي إلى حظر رقمك."
+      ],
+      [
+        "العملاء يختارون تلقي رسائلك",
+        "تُرسل الرسائل فقط إلى العملاء الذين أعطوك رقمهم لهذا الغرض. ويمكن لأي شخص الرد بـ STOP."
+      ],
+      [
+        "قوالب رسائل معتمدة",
+        "الرسائل المرسلة بعد أكثر من 24 ساعة من آخر رد للعميل تستخدم قوالب وافقت عليها Meta."
+      ],
+      [
+        "احتفظ برقمك",
+        "انقل رقم عملك الحالي، أو ابدأ برقم جديد."
+      ],
+      [
+        "البريد لمن يفضّله",
+        "يختار كل عميل واتساب أو البريد الإلكتروني أو كليهما. والروابط تعمل بالطريقة نفسها."
+      ],
+      [
+        "الرسوم معروضة مسبقًا",
+        "تفرض Meta رسومًا صغيرة على بعض الرسائل. نمررها بسعر التكلفة ونعرضها قبل الإرسال."
+      ]
+    ],
+    "chat": {
+      "en": {
+        "name": "English",
+        "day1": "Tuesday",
+        "day2": "Friday",
+        "c1": "Hi! Can you quote for a new website with a booking form?",
+        "s1": "Hi Nadia, here is the quote we discussed.",
+        "c2": "Looks good. I added the booking form and accepted.",
+        "s2": "A gentle reminder: the deposit invoice is due today. You can pay from this link.",
+        "c3": "Paid by card just now. Thank you.",
+        "qL": "QUOTE",
+        "qT": "Website redesign",
+        "qM": "optional items",
+        "qB": "View and accept",
+        "iL": "INVOICE",
+        "iT": "Deposit",
+        "iM": "due today",
+        "iB": "Pay now"
+      },
+      "ur": {
+        "name": "اردو",
+        "day1": "منگل",
+        "day2": "جمعہ",
+        "c1": "السلام علیکم! کیا آپ بکنگ فارم والی نئی ویب سائٹ کا کوٹیشن بھیج سکتے ہیں؟",
+        "s1": "نادیہ صاحبہ، یہ رہا وہ کوٹیشن جس پر ہماری بات ہوئی تھی۔",
+        "c2": "ٹھیک ہے۔ میں نے بکنگ فارم شامل کر کے منظور کر دیا ہے۔",
+        "s2": "یاد دہانی: پیشگی رقم کی انوائس آج واجب الادا ہے۔ آپ اس لنک سے ادائیگی کر سکتی ہیں۔",
+        "c3": "ابھی کارڈ سے ادائیگی کر دی ہے۔ شکریہ۔",
+        "qL": "کوٹیشن",
+        "qT": "ویب سائٹ ری ڈیزائن",
+        "qM": "اختیاری آئٹم",
+        "qB": "دیکھیں اور منظور کریں",
+        "iL": "انوائس",
+        "iT": "پیشگی رقم",
+        "iM": "آج واجب الادا",
+        "iB": "ابھی ادا کریں"
+      },
+      "ar": {
+        "name": "العربية",
+        "day1": "الثلاثاء",
+        "day2": "الجمعة",
+        "c1": "مرحبًا! هل يمكنكم إرسال عرض سعر لموقع جديد مع نموذج حجز؟",
+        "s1": "أهلًا نادية، هذا عرض السعر الذي تحدثنا عنه.",
+        "c2": "يبدو جيدًا. أضفت نموذج الحجز ووافقت على العرض.",
+        "s2": "تذكير لطيف: فاتورة الدفعة المقدمة مستحقة اليوم. يمكنك الدفع من هذا الرابط.",
+        "c3": "دفعت بالبطاقة الآن. شكرًا لكم.",
+        "qL": "عرض سعر",
+        "qT": "إعادة تصميم الموقع",
+        "qM": "بنود اختيارية",
+        "qB": "عرض وقبول",
+        "iL": "فاتورة",
+        "iT": "دفعة مقدمة",
+        "iM": "مستحقة اليوم",
+        "iB": "ادفع الآن"
+      },
+      "es": {
+        "name": "Español",
+        "day1": "Martes",
+        "day2": "Viernes",
+        "c1": "Hola, ¿nos pueden pasar un presupuesto para una web nueva con formulario de reservas?",
+        "s1": "Hola Nadia, aquí tienes el presupuesto que comentamos.",
+        "c2": "Se ve bien. Añadí el formulario de reservas y lo acepté.",
+        "s2": "Un recordatorio amable: la factura del anticipo vence hoy. Puedes pagar desde este enlace.",
+        "c3": "Acabo de pagar con tarjeta. Gracias.",
+        "qL": "PRESUPUESTO",
+        "qT": "Rediseño web",
+        "qM": "opciones adicionales",
+        "qB": "Ver y aceptar",
+        "iL": "FACTURA",
+        "iT": "Anticipo",
+        "iM": "vence hoy",
+        "iB": "Pagar ahora"
+      },
+      "fr": {
+        "name": "Français",
+        "day1": "Mardi",
+        "day2": "Vendredi",
+        "c1": "Bonjour ! Pouvez-vous nous faire un devis pour un nouveau site avec formulaire de réservation ?",
+        "s1": "Bonjour Nadia, voici le devis dont nous avons parlé.",
+        "c2": "Parfait. J’ai ajouté le formulaire de réservation et accepté.",
+        "s2": "Petit rappel : la facture d’acompte est à régler aujourd’hui. Vous pouvez payer depuis ce lien.",
+        "c3": "Payé par carte à l’instant. Merci.",
+        "qL": "DEVIS",
+        "qT": "Refonte du site",
+        "qM": "options facultatives",
+        "qB": "Voir et accepter",
+        "iL": "FACTURE",
+        "iT": "Acompte",
+        "iM": "à régler aujourd’hui",
+        "iB": "Payer maintenant"
+      }
+    },
+    "closing": "أرسل عرض سعرك التالي على واتساب."
+  },
+  "ur": {
+    "meta": {
+      "title": "WhatsApp",
+      "description": "کوٹیشنز، کنٹریکٹس اور انوائسز اپنے بزنس نمبر سے ایک ٹیپ والے لنکس کی صورت میں بھیجیں۔ جوابات مشترکہ اِن باکس میں، صحیح کلائنٹ کے ساتھ آتے ہیں۔",
+      "seoTitle": "کوٹیشنز اور انوائسز WhatsApp پر بھیجیں"
+    },
+    "eyebrow": "واٹس ایپ",
+    "h1a": "آپ کے کلائنٹ پہلے ہی واٹس ایپ پر جواب دیتے ہیں۔ اب آپ کے کوٹیشن اور انوائس بھی",
+    "h1b": "وہیں پہنچ سکتے ہیں۔",
+    "h1": "آپ کے کلائنٹ پہلے ہی واٹس ایپ پر جواب دیتے ہیں۔ اب آپ کے کوٹیشن اور انوائس بھی وہیں پہنچ سکتے ہیں۔",
+    "lead": "کوٹیشن، معاہدے، انوائس اور اپ ڈیٹس اپنے بزنس نمبر سے ایک ٹیپ والے لنک کی صورت میں بھیجیں۔ جواب ایک مشترکہ اِن باکس میں، درست کلائنٹ کے ریکارڈ پر، پوری ٹیم کے سامنے آتے ہیں۔",
+    "cta": "پرائیویٹ بیٹا میں شامل ہوں",
+    "cta2": "قیمتیں دیکھیں",
+    "note": "سرکاری واٹس ایپ بزنس پلیٹ فارم · آپ کا اپنا نمبر",
+    "figLabel": "مثالی چیٹ: کلائنٹ کو اس کی زبان میں بھیجا گیا کوٹیشن اور ادائیگی کی یاد دہانی، ساتھ Coconut OS میں اس کا ریکارڈ",
+    "bizNo": "بزنس نمبر",
+    "langLabel": "کلائنٹ کی زبان",
+    "sample": "نمونے کا ڈیٹا",
+    "langNames": {
+      "en": "انگریزی",
+      "ur": "اردو",
+      "ar": "عربی",
+      "es": "ہسپانوی",
+      "fr": "فرانسیسی"
+    },
+    "recPath": "کلائنٹس / Harbour Properties",
+    "recSrc": "کہاں سے آئیں",
+    "recSrcV": "واٹس ایپ",
+    "recCh": "بھیجنے کا ذریعہ",
+    "recChV": "واٹس ایپ اور ای میل",
+    "recLang": "یاد دہانیاں",
+    "tl": [
+      [
+        "واٹس ایپ پیغام سے نئی لِیڈ",
+        "",
+        "منگل",
+        "10:04"
+      ],
+      [
+        "کوٹیشن بھیجا، کھولا گیا اور منظور ہوا",
+        "Q-0092",
+        "منگل",
+        "16:02"
+      ],
+      [
+        "پیشگی رقم کی انوائس بھیجی، یاد دہانی ان کی زبان میں",
+        "INV-0170",
+        "جمعہ",
+        "09:12"
+      ],
+      [
+        "کارڈ سے ادائیگی، انوائس ادا شدہ",
+        "USD 3,360",
+        "جمعہ",
+        "09:40"
+      ]
+    ],
+    "recAi": "یاد دہانی کا مسودہ اسسٹنٹ نے لکھا۔ عائشہ نے اسے دیکھا اور «بھیجیں» دبایا۔",
+    "sendEy": "آپ کیا بھیج سکتے ہیں",
+    "sendH": "کلائنٹ کو جو کچھ چاہیے، ایک لنک میں جو ایک ٹیپ سے کھل جائے۔",
+    "sendP": "ہر پیغام میں اصل دستاویز کا محفوظ لنک ہوتا ہے، اس لیے کچھ بھی دھندلے اسکرین شاٹ میں گم نہیں ہوتا۔",
+    "send": [
+      [
+        "کوٹیشن",
+        "کلائنٹ قیمت دیکھتا ہے، اختیاری آئٹم چنتا ہے اور منظور کرتا ہے۔"
+      ],
+      [
+        "معاہدے",
+        "پڑھیں اور ایک بار کے کوڈ سے دستخط کریں۔"
+      ],
+      [
+        "انوائس اور رسیدیں",
+        "کارڈ، بینک ٹرانسفر یا مقامی پیمنٹ ایپس سے ادائیگی۔"
+      ],
+      [
+        "ادائیگی کی یاد دہانیاں",
+        "شائستہ، آپ کے طے کردہ شیڈول پر، اور کلائنٹ کے ادا کرتے ہی بند۔"
+      ],
+      [
+        "اپ ڈیٹس اور منظوریاں",
+        "منظوری کے لیے ڈیزائن اور مسودے، تبصرے کام کے ساتھ محفوظ۔"
+      ],
+      [
+        "بکنگز",
+        "تصدیق اور یاد دہانیاں، تاکہ کم کالیں چھوٹیں۔"
+      ]
+    ],
+    "leadEy": "مشترکہ اِن باکس",
+    "leadH": "واٹس ایپ پیغام لِیڈ کیسے بنتا ہے",
+    "leadP": "پوری ٹیم کے لیے ایک نمبر۔ ہر گفتگو کسی کلائنٹ سے جڑی ہوتی ہے، اس لیے کوئی بھی اسے سنبھال سکتا ہے، کسی اور کا فون کھنگالے بغیر۔",
+    "steps": [
+      [
+        "پیغام آتا ہے",
+        "یہ آپ کے بزنس نمبر کے مشترکہ اِن باکس میں آتا ہے، کسی کے ذاتی فون پر نہیں۔"
+      ],
+      [
+        "اپنے کلائنٹ تک پہنچتا ہے",
+        "جانا پہچانا نمبر اسی کلائنٹ کے ریکارڈ میں جاتا ہے۔ نیا نمبر نئی لِیڈ بنتا ہے، اس نشان کے ساتھ کہ یہ واٹس ایپ سے آئی۔"
+      ],
+      [
+        "کوئی ذمہ داری لیتا ہے",
+        "چیٹ کسی ایک شخص کو دیں، یا سیلز ٹیم میں باری باری چلنے دیں۔ نجی نوٹس لکھیں جو کلائنٹ کبھی نہیں دیکھتا۔"
+      ],
+      [
+        "ایک انسان جواب دیتا ہے",
+        "اسسٹنٹ کلائنٹ کی ہسٹری سے جواب کا مسودہ لکھتا ہے اور ایک انسان «بھیجیں» دباتا ہے۔ جواب کے وقت کے اہداف سے کسی کو دن بھر انتظار نہیں کرنا پڑتا۔"
+      ]
+    ],
+    "inboxT": "واٹس ایپ اِن باکس",
+    "unassigned": "بغیر ذمہ دار",
+    "mine": "میرے",
+    "inbox": [
+      [
+        "JL",
+        "Julia Lane",
+        "ہمیں اپنے کلینک کے لیے ویب سائٹ چاہیے۔ کیا آپ کوٹیشن بھیج سکتے ہیں؟",
+        "09:51",
+        "نئی لِیڈ",
+        "new"
+      ],
+      [
+        "NR",
+        "Nadia Rahman · Harbour Properties",
+        "ابھی کارڈ سے ادائیگی کر دی ہے۔ شکریہ۔",
+        "09:40",
+        "ادا شدہ",
+        "paid"
+      ],
+      [
+        "OK",
+        "Omar Khalil · Lumen Clinic",
+        "کیا ہوم پیج اس ہفتے تیار ہو جائے گا؟",
+        "09:22",
+        "عائشہ",
+        "person"
+      ],
+      [
+        "SB",
+        "Samir B. · Northfield Foods",
+        "بھیجا گیا: انوائس INV-0168",
+        "کل",
+        "سارہ",
+        "person"
+      ]
+    ],
+    "draftL": "اسسٹنٹ کا مسودہ · بھیجنے سے پہلے دیکھیں",
+    "draftP": "عمر صاحب، جی ہاں، ہوم پیج کے ڈیزائن جمعرات تک آپ کے پورٹل میں ہوں گے۔ تیار ہوتے ہی میں آپ کو یہیں پیغام کروں گی۔",
+    "sendB": "بھیجیں",
+    "editB": "ترمیم",
+    "rulesEy": "درست طریقے سے",
+    "rulesH": "ہم واٹس ایپ کے قواعد پر چلتے ہیں، تاکہ آپ کا نمبر محفوظ رہے۔",
+    "rulesP": "دو قواعد سب سے اہم ہیں۔ کلائنٹ خود چنتے ہیں کہ وہ آپ کے پیغامات لیں۔ اور اگر کلائنٹ ایک دن سے خاموش ہو تو آپ صرف وہی پیغامات بھیج سکتے ہیں جو Meta نے منظور کیے ہوں۔",
+    "winK1": "آغاز",
+    "winA": "کلائنٹ کا آخری پیغام",
+    "winAs": "ہر جواب پر گھڑی دوبارہ شروع ہوتی ہے۔",
+    "winB": "اپنے الفاظ میں جواب دیں: کوٹیشن، فائلیں، سوالات۔",
+    "winC": "صرف منظور شدہ ٹیمپلیٹ، جیسے ادائیگی کی یاد دہانی۔",
+    "winTpl": "ادائیگی کی یاد دہانی · منظور شدہ",
+    "opt1": "اسی مقصد کے لیے نمبر دیا",
+    "opt2": "STOP لکھیں تو پیغامات بند",
+    "opt3": "چاہیں تو ای میل چن سکتے ہیں",
+    "rules": [
+      [
+        "سرکاری واٹس ایپ بزنس پلیٹ فارم",
+        "ہم Meta کا سرکاری پلیٹ فارم استعمال کرتے ہیں، کوئی جگاڑ نہیں جس سے آپ کا نمبر بند ہو جائے۔"
+      ],
+      [
+        "کلائنٹ خود اجازت دیتے ہیں",
+        "پیغامات صرف ان کلائنٹس کو جاتے ہیں جنہوں نے اسی کام کے لیے اپنا نمبر دیا ہو۔ کوئی بھی STOP لکھ کر جواب دے سکتا ہے۔"
+      ],
+      [
+        "منظور شدہ پیغام ٹیمپلیٹ",
+        "کلائنٹ کے آخری جواب کے 24 گھنٹے بعد بھیجے گئے پیغامات Meta کے منظور شدہ ٹیمپلیٹ استعمال کرتے ہیں۔"
+      ],
+      [
+        "اپنا نمبر رکھیں",
+        "اپنا موجودہ بزنس نمبر منتقل کریں، یا نئے نمبر سے شروع کریں۔"
+      ],
+      [
+        "جو ای میل پسند کریں",
+        "ہر کلائنٹ واٹس ایپ، ای میل یا دونوں چن سکتا ہے۔ لنک ایک ہی طرح کام کرتے ہیں۔"
+      ],
+      [
+        "فیس پہلے سے واضح",
+        "Meta کچھ پیغامات پر معمولی فیس لیتا ہے۔ ہم اسے لاگت پر آگے بڑھاتے ہیں اور بھیجنے سے پہلے دکھاتے ہیں۔"
+      ]
+    ],
+    "chat": {
+      "en": {
+        "name": "English",
+        "day1": "Tuesday",
+        "day2": "Friday",
+        "c1": "Hi! Can you quote for a new website with a booking form?",
+        "s1": "Hi Nadia, here is the quote we discussed.",
+        "c2": "Looks good. I added the booking form and accepted.",
+        "s2": "A gentle reminder: the deposit invoice is due today. You can pay from this link.",
+        "c3": "Paid by card just now. Thank you.",
+        "qL": "QUOTE",
+        "qT": "Website redesign",
+        "qM": "optional items",
+        "qB": "View and accept",
+        "iL": "INVOICE",
+        "iT": "Deposit",
+        "iM": "due today",
+        "iB": "Pay now"
+      },
+      "ur": {
+        "name": "اردو",
+        "day1": "منگل",
+        "day2": "جمعہ",
+        "c1": "السلام علیکم! کیا آپ بکنگ فارم والی نئی ویب سائٹ کا کوٹیشن بھیج سکتے ہیں؟",
+        "s1": "نادیہ صاحبہ، یہ رہا وہ کوٹیشن جس پر ہماری بات ہوئی تھی۔",
+        "c2": "ٹھیک ہے۔ میں نے بکنگ فارم شامل کر کے منظور کر دیا ہے۔",
+        "s2": "یاد دہانی: پیشگی رقم کی انوائس آج واجب الادا ہے۔ آپ اس لنک سے ادائیگی کر سکتی ہیں۔",
+        "c3": "ابھی کارڈ سے ادائیگی کر دی ہے۔ شکریہ۔",
+        "qL": "کوٹیشن",
+        "qT": "ویب سائٹ ری ڈیزائن",
+        "qM": "اختیاری آئٹم",
+        "qB": "دیکھیں اور منظور کریں",
+        "iL": "انوائس",
+        "iT": "پیشگی رقم",
+        "iM": "آج واجب الادا",
+        "iB": "ابھی ادا کریں"
+      },
+      "ar": {
+        "name": "العربية",
+        "day1": "الثلاثاء",
+        "day2": "الجمعة",
+        "c1": "مرحبًا! هل يمكنكم إرسال عرض سعر لموقع جديد مع نموذج حجز؟",
+        "s1": "أهلًا نادية، هذا عرض السعر الذي تحدثنا عنه.",
+        "c2": "يبدو جيدًا. أضفت نموذج الحجز ووافقت على العرض.",
+        "s2": "تذكير لطيف: فاتورة الدفعة المقدمة مستحقة اليوم. يمكنك الدفع من هذا الرابط.",
+        "c3": "دفعت بالبطاقة الآن. شكرًا لكم.",
+        "qL": "عرض سعر",
+        "qT": "إعادة تصميم الموقع",
+        "qM": "بنود اختيارية",
+        "qB": "عرض وقبول",
+        "iL": "فاتورة",
+        "iT": "دفعة مقدمة",
+        "iM": "مستحقة اليوم",
+        "iB": "ادفع الآن"
+      },
+      "es": {
+        "name": "Español",
+        "day1": "Martes",
+        "day2": "Viernes",
+        "c1": "Hola, ¿nos pueden pasar un presupuesto para una web nueva con formulario de reservas?",
+        "s1": "Hola Nadia, aquí tienes el presupuesto que comentamos.",
+        "c2": "Se ve bien. Añadí el formulario de reservas y lo acepté.",
+        "s2": "Un recordatorio amable: la factura del anticipo vence hoy. Puedes pagar desde este enlace.",
+        "c3": "Acabo de pagar con tarjeta. Gracias.",
+        "qL": "PRESUPUESTO",
+        "qT": "Rediseño web",
+        "qM": "opciones adicionales",
+        "qB": "Ver y aceptar",
+        "iL": "FACTURA",
+        "iT": "Anticipo",
+        "iM": "vence hoy",
+        "iB": "Pagar ahora"
+      },
+      "fr": {
+        "name": "Français",
+        "day1": "Mardi",
+        "day2": "Vendredi",
+        "c1": "Bonjour ! Pouvez-vous nous faire un devis pour un nouveau site avec formulaire de réservation ?",
+        "s1": "Bonjour Nadia, voici le devis dont nous avons parlé.",
+        "c2": "Parfait. J’ai ajouté le formulaire de réservation et accepté.",
+        "s2": "Petit rappel : la facture d’acompte est à régler aujourd’hui. Vous pouvez payer depuis ce lien.",
+        "c3": "Payé par carte à l’instant. Merci.",
+        "qL": "DEVIS",
+        "qT": "Refonte du site",
+        "qM": "options facultatives",
+        "qB": "Voir et accepter",
+        "iL": "FACTURE",
+        "iT": "Acompte",
+        "iM": "à régler aujourd’hui",
+        "iB": "Payer maintenant"
+      }
+    },
+    "closing": "اپنا اگلا کوٹیشن واٹس ایپ پر بھیجیں۔"
+  },
+  "es": {
+    "meta": {
+      "title": "WhatsApp",
+      "description": "Envía presupuestos, contratos y facturas desde tu número de empresa como enlaces de un toque. Las respuestas llegan a una bandeja compartida.",
+      "seoTitle": "Envía presupuestos y facturas por WhatsApp"
+    },
+    "eyebrow": "WhatsApp",
+    "h1a": "Tus clientes ya responden por WhatsApp. Ahora tus presupuestos y facturas",
+    "h1b": "también pueden llegar ahí.",
+    "h1": "Tus clientes ya responden por WhatsApp. Ahora tus presupuestos y facturas también pueden llegar ahí.",
+    "lead": "Envía presupuestos, contratos, facturas y novedades desde tu número de empresa como enlaces que se abren con un toque. Las respuestas llegan a una bandeja compartida, en el cliente correcto, para todo el equipo.",
+    "cta": "Únete a la beta privada",
+    "cta2": "Ver precios",
+    "note": "Plataforma oficial de WhatsApp Business · tu propio número",
+    "figLabel": "Chat de ejemplo: un presupuesto y un recordatorio de pago enviados a una clienta en su idioma, junto a su ficha en Coconut OS",
+    "bizNo": "Número de empresa",
+    "langLabel": "El cliente escribe en",
+    "sample": "Datos de ejemplo",
+    "langNames": {
+      "en": "Inglés",
+      "ur": "Urdu",
+      "ar": "Árabe",
+      "es": "Español",
+      "fr": "Francés"
+    },
+    "recPath": "Clientes / Harbour Properties",
+    "recSrc": "Origen",
+    "recSrcV": "WhatsApp",
+    "recCh": "Envíos por",
+    "recChV": "WhatsApp y correo",
+    "recLang": "Recordatorios en",
+    "tl": [
+      [
+        "Nuevo lead desde un mensaje de WhatsApp",
+        "",
+        "Mar",
+        "10:04"
+      ],
+      [
+        "Presupuesto enviado, abierto y aceptado",
+        "Q-0092",
+        "Mar",
+        "16:02"
+      ],
+      [
+        "Factura del anticipo enviada, recordatorio en su idioma",
+        "INV-0170",
+        "Vie",
+        "09:12"
+      ],
+      [
+        "Pagado con tarjeta, factura marcada como pagada",
+        "USD 3,360",
+        "Vie",
+        "09:40"
+      ]
+    ],
+    "recAi": "El asistente redactó el recordatorio. Ayesha lo revisó y pulsó Enviar.",
+    "sendEy": "Qué puedes enviar",
+    "sendH": "Todo lo que un cliente necesita, en un enlace que abre con un toque.",
+    "sendP": "Cada mensaje lleva un enlace seguro al documento real, así nada se pierde en una captura borrosa.",
+    "send": [
+      [
+        "Presupuestos",
+        "El cliente ve el precio, marca las opciones adicionales y acepta."
+      ],
+      [
+        "Contratos",
+        "Se leen y se firman con un código de un solo uso."
+      ],
+      [
+        "Facturas y recibos",
+        "Pago con tarjeta, transferencia bancaria o apps de pago locales."
+      ],
+      [
+        "Recordatorios de pago",
+        "Amables, con el calendario que tú decidas, y se detienen cuando el cliente paga."
+      ],
+      [
+        "Novedades y aprobaciones",
+        "Diseños y borradores para aprobar, con los comentarios sobre el propio trabajo."
+      ],
+      [
+        "Reservas",
+        "Confirmaciones y recordatorios, para que se pierdan menos llamadas."
+      ]
+    ],
+    "leadEy": "Bandeja compartida",
+    "leadH": "Cómo un mensaje de WhatsApp se convierte en un lead",
+    "leadP": "Un número para todo el equipo. Cada conversación está vinculada a un cliente, así cualquiera puede retomarla sin revisar el teléfono de otra persona.",
+    "steps": [
+      [
+        "Llega un mensaje",
+        "Entra en una bandeja compartida de tu número de empresa, no en el teléfono personal de alguien."
+      ],
+      [
+        "Encuentra a su cliente",
+        "Un número conocido va a la ficha de ese cliente. Un número nuevo se convierte en un lead nuevo, marcado como llegado por WhatsApp."
+      ],
+      [
+        "Alguien se encarga",
+        "Asigna el chat a una persona o deja que rote entre el equipo de ventas. Añade notas privadas que el cliente nunca ve."
+      ],
+      [
+        "Responde una persona",
+        "El asistente redacta una respuesta a partir del historial del cliente y una persona pulsa Enviar. Con objetivos de tiempo de respuesta, nadie espera un día."
+      ]
+    ],
+    "inboxT": "Bandeja de WhatsApp",
+    "unassigned": "sin asignar",
+    "mine": "míos",
+    "inbox": [
+      [
+        "JL",
+        "Julia Lane",
+        "Hola, necesitamos una web para nuestra clínica. ¿Nos envían un presupuesto?",
+        "09:51",
+        "Lead nuevo",
+        "new"
+      ],
+      [
+        "NR",
+        "Nadia Rahman · Harbour Properties",
+        "Acabo de pagar con tarjeta. Gracias.",
+        "09:40",
+        "Pagado",
+        "paid"
+      ],
+      [
+        "OK",
+        "Omar Khalil · Lumen Clinic",
+        "¿Estará lista la página de inicio esta semana?",
+        "09:22",
+        "Ayesha",
+        "person"
+      ],
+      [
+        "SB",
+        "Samir B. · Northfield Foods",
+        "Enviado: factura INV-0168",
+        "Ayer",
+        "Sara",
+        "person"
+      ]
+    ],
+    "draftL": "Redactado por el asistente · revísalo antes de enviar",
+    "draftP": "Hola Omar, sí, los diseños de la página de inicio estarán en tu portal el jueves. Te escribo aquí en cuanto estén listos.",
+    "sendB": "Enviar",
+    "editB": "Editar",
+    "rulesEy": "Bien hecho",
+    "rulesH": "Seguimos las reglas de WhatsApp, para que tu número esté a salvo.",
+    "rulesP": "Hay dos reglas clave. Los clientes eligen recibir tus mensajes. Y cuando un cliente lleva un día sin escribir, solo puedes enviar mensajes aprobados por Meta.",
+    "winK1": "INICIO",
+    "winA": "El último mensaje del cliente",
+    "winAs": "El reloj vuelve a empezar cada vez que responde.",
+    "winB": "Responde con tus palabras: presupuestos, archivos, preguntas.",
+    "winC": "Solo plantillas aprobadas, como un recordatorio de pago.",
+    "winTpl": "Recordatorio de pago · aprobada",
+    "opt1": "Dio su número para esto",
+    "opt2": "Responde STOP y dejan de llegar",
+    "opt3": "Puede elegir correo",
+    "rules": [
+      [
+        "Plataforma oficial de WhatsApp Business",
+        "Usamos la plataforma oficial de Meta, no un atajo que pueda hacer que bloqueen tu número."
+      ],
+      [
+        "Los clientes eligen recibir tus mensajes",
+        "Los mensajes solo llegan a clientes que te dieron su número para esto. Cualquiera puede responder STOP."
+      ],
+      [
+        "Plantillas de mensaje aprobadas",
+        "Los mensajes enviados más de 24 horas después de la última respuesta del cliente usan plantillas aprobadas por Meta."
+      ],
+      [
+        "Conserva tu número",
+        "Trae tu número de empresa actual o empieza con uno nuevo."
+      ],
+      [
+        "Correo si lo prefieren",
+        "Cada cliente puede elegir WhatsApp, correo o ambos. Los enlaces funcionan igual."
+      ],
+      [
+        "Tarifas a la vista",
+        "Meta cobra una pequeña tarifa por algunos mensajes. La trasladamos al costo y la mostramos antes de enviar."
+      ]
+    ],
+    "chat": {
+      "en": {
+        "name": "English",
+        "day1": "Tuesday",
+        "day2": "Friday",
+        "c1": "Hi! Can you quote for a new website with a booking form?",
+        "s1": "Hi Nadia, here is the quote we discussed.",
+        "c2": "Looks good. I added the booking form and accepted.",
+        "s2": "A gentle reminder: the deposit invoice is due today. You can pay from this link.",
+        "c3": "Paid by card just now. Thank you.",
+        "qL": "QUOTE",
+        "qT": "Website redesign",
+        "qM": "optional items",
+        "qB": "View and accept",
+        "iL": "INVOICE",
+        "iT": "Deposit",
+        "iM": "due today",
+        "iB": "Pay now"
+      },
+      "ur": {
+        "name": "اردو",
+        "day1": "منگل",
+        "day2": "جمعہ",
+        "c1": "السلام علیکم! کیا آپ بکنگ فارم والی نئی ویب سائٹ کا کوٹیشن بھیج سکتے ہیں؟",
+        "s1": "نادیہ صاحبہ، یہ رہا وہ کوٹیشن جس پر ہماری بات ہوئی تھی۔",
+        "c2": "ٹھیک ہے۔ میں نے بکنگ فارم شامل کر کے منظور کر دیا ہے۔",
+        "s2": "یاد دہانی: پیشگی رقم کی انوائس آج واجب الادا ہے۔ آپ اس لنک سے ادائیگی کر سکتی ہیں۔",
+        "c3": "ابھی کارڈ سے ادائیگی کر دی ہے۔ شکریہ۔",
+        "qL": "کوٹیشن",
+        "qT": "ویب سائٹ ری ڈیزائن",
+        "qM": "اختیاری آئٹم",
+        "qB": "دیکھیں اور منظور کریں",
+        "iL": "انوائس",
+        "iT": "پیشگی رقم",
+        "iM": "آج واجب الادا",
+        "iB": "ابھی ادا کریں"
+      },
+      "ar": {
+        "name": "العربية",
+        "day1": "الثلاثاء",
+        "day2": "الجمعة",
+        "c1": "مرحبًا! هل يمكنكم إرسال عرض سعر لموقع جديد مع نموذج حجز؟",
+        "s1": "أهلًا نادية، هذا عرض السعر الذي تحدثنا عنه.",
+        "c2": "يبدو جيدًا. أضفت نموذج الحجز ووافقت على العرض.",
+        "s2": "تذكير لطيف: فاتورة الدفعة المقدمة مستحقة اليوم. يمكنك الدفع من هذا الرابط.",
+        "c3": "دفعت بالبطاقة الآن. شكرًا لكم.",
+        "qL": "عرض سعر",
+        "qT": "إعادة تصميم الموقع",
+        "qM": "بنود اختيارية",
+        "qB": "عرض وقبول",
+        "iL": "فاتورة",
+        "iT": "دفعة مقدمة",
+        "iM": "مستحقة اليوم",
+        "iB": "ادفع الآن"
+      },
+      "es": {
+        "name": "Español",
+        "day1": "Martes",
+        "day2": "Viernes",
+        "c1": "Hola, ¿nos pueden pasar un presupuesto para una web nueva con formulario de reservas?",
+        "s1": "Hola Nadia, aquí tienes el presupuesto que comentamos.",
+        "c2": "Se ve bien. Añadí el formulario de reservas y lo acepté.",
+        "s2": "Un recordatorio amable: la factura del anticipo vence hoy. Puedes pagar desde este enlace.",
+        "c3": "Acabo de pagar con tarjeta. Gracias.",
+        "qL": "PRESUPUESTO",
+        "qT": "Rediseño web",
+        "qM": "opciones adicionales",
+        "qB": "Ver y aceptar",
+        "iL": "FACTURA",
+        "iT": "Anticipo",
+        "iM": "vence hoy",
+        "iB": "Pagar ahora"
+      },
+      "fr": {
+        "name": "Français",
+        "day1": "Mardi",
+        "day2": "Vendredi",
+        "c1": "Bonjour ! Pouvez-vous nous faire un devis pour un nouveau site avec formulaire de réservation ?",
+        "s1": "Bonjour Nadia, voici le devis dont nous avons parlé.",
+        "c2": "Parfait. J’ai ajouté le formulaire de réservation et accepté.",
+        "s2": "Petit rappel : la facture d’acompte est à régler aujourd’hui. Vous pouvez payer depuis ce lien.",
+        "c3": "Payé par carte à l’instant. Merci.",
+        "qL": "DEVIS",
+        "qT": "Refonte du site",
+        "qM": "options facultatives",
+        "qB": "Voir et accepter",
+        "iL": "FACTURE",
+        "iT": "Acompte",
+        "iM": "à régler aujourd’hui",
+        "iB": "Payer maintenant"
+      }
+    },
+    "closing": "Envía tu próximo presupuesto por WhatsApp."
+  },
+  "fr": {
+    "meta": {
+      "title": "WhatsApp",
+      "description": "Envoyez devis, contrats et factures depuis votre numéro professionnel, en liens ouverts en un geste. Les réponses arrivent dans une boîte partagée.",
+      "seoTitle": "Envoyez devis et factures sur WhatsApp"
+    },
+    "eyebrow": "WhatsApp",
+    "h1a": "Vos clients répondent déjà sur WhatsApp. Désormais, vos devis et factures",
+    "h1b": "aussi.",
+    "h1": "Vos clients répondent déjà sur WhatsApp. Désormais, vos devis et factures aussi.",
+    "lead": "Envoyez devis, contrats, factures et nouvelles depuis votre numéro professionnel, sous forme de liens qui s’ouvrent d’un geste. Les réponses arrivent dans une boîte partagée, sur la bonne fiche client, pour toute l’équipe.",
+    "cta": "Rejoindre la bêta privée",
+    "cta2": "Voir les tarifs",
+    "note": "Plateforme officielle WhatsApp Business · votre propre numéro",
+    "figLabel": "Exemple de conversation : un devis et un rappel de paiement envoyés à une cliente dans sa langue, à côté de sa fiche dans Coconut OS",
+    "bizNo": "Numéro pro",
+    "langLabel": "Le client écrit en",
+    "sample": "Données d’exemple",
+    "langNames": {
+      "en": "Anglais",
+      "ur": "Ourdou",
+      "ar": "Arabe",
+      "es": "Espagnol",
+      "fr": "Français"
+    },
+    "recPath": "Clients / Harbour Properties",
+    "recSrc": "Origine",
+    "recSrcV": "WhatsApp",
+    "recCh": "Envois par",
+    "recChV": "WhatsApp et e-mail",
+    "recLang": "Rappels en",
+    "tl": [
+      [
+        "Nouveau prospect via un message WhatsApp",
+        "",
+        "Mar.",
+        "10:04"
+      ],
+      [
+        "Devis envoyé, ouvert et accepté",
+        "Q-0092",
+        "Mar.",
+        "16:02"
+      ],
+      [
+        "Facture d’acompte envoyée, rappel dans sa langue",
+        "INV-0170",
+        "Ven.",
+        "09:12"
+      ],
+      [
+        "Payé par carte, facture marquée payée",
+        "USD 3,360",
+        "Ven.",
+        "09:40"
+      ]
+    ],
+    "recAi": "L’assistant a rédigé le rappel. Ayesha l’a relu et a cliqué sur Envoyer.",
+    "sendEy": "Ce que vous pouvez envoyer",
+    "sendH": "Tout ce dont un client a besoin, dans un lien qui s’ouvre d’un geste.",
+    "sendP": "Chaque message contient un lien sécurisé vers le vrai document : rien ne se perd dans une capture d’écran floue.",
+    "send": [
+      [
+        "Devis",
+        "Le client voit le prix, coche les options et accepte."
+      ],
+      [
+        "Contrats",
+        "À lire et à signer avec un code à usage unique."
+      ],
+      [
+        "Factures et reçus",
+        "Paiement par carte, virement ou applications de paiement locales."
+      ],
+      [
+        "Rappels de paiement",
+        "Courtois, selon le calendrier que vous fixez, et ils s’arrêtent dès que le client paie."
+      ],
+      [
+        "Nouvelles et validations",
+        "Maquettes et brouillons à valider, avec les commentaires gardés sur le travail."
+      ],
+      [
+        "Rendez-vous",
+        "Confirmations et rappels, pour moins d’appels manqués."
+      ]
+    ],
+    "leadEy": "Boîte partagée",
+    "leadH": "Comment un message WhatsApp devient un prospect",
+    "leadP": "Un seul numéro pour toute l’équipe. Chaque conversation est liée à un client : n’importe qui peut la reprendre sans fouiller le téléphone d’un collègue.",
+    "steps": [
+      [
+        "Un message arrive",
+        "Il entre dans une boîte partagée pour votre numéro professionnel, pas sur le téléphone personnel de quelqu’un."
+      ],
+      [
+        "Il trouve son client",
+        "Un numéro connu rejoint la fiche de ce client. Un nouveau numéro devient un nouveau prospect, marqué comme venant de WhatsApp."
+      ],
+      [
+        "Quelqu’un s’en charge",
+        "Attribuez la conversation à une personne, ou faites-la tourner dans l’équipe commerciale. Ajoutez des notes privées que le client ne voit jamais."
+      ],
+      [
+        "Une personne répond",
+        "L’assistant rédige une réponse à partir de l’historique du client, et une personne clique sur Envoyer. Avec des délais de réponse cibles, personne n’attend une journée."
+      ]
+    ],
+    "inboxT": "Boîte WhatsApp",
+    "unassigned": "non attribuées",
+    "mine": "à moi",
+    "inbox": [
+      [
+        "JL",
+        "Julia Lane",
+        "Bonjour, il nous faut un site pour notre clinique. Pouvez-vous envoyer un devis ?",
+        "09:51",
+        "Nouveau prospect",
+        "new"
+      ],
+      [
+        "NR",
+        "Nadia Rahman · Harbour Properties",
+        "Payé par carte à l’instant. Merci.",
+        "09:40",
+        "Payé",
+        "paid"
+      ],
+      [
+        "OK",
+        "Omar Khalil · Lumen Clinic",
+        "La page d’accueil sera-t-elle prête cette semaine ?",
+        "09:22",
+        "Ayesha",
+        "person"
+      ],
+      [
+        "SB",
+        "Samir B. · Northfield Foods",
+        "Envoyé : facture INV-0168",
+        "Hier",
+        "Sara",
+        "person"
+      ]
+    ],
+    "draftL": "Rédigé par l’assistant · à relire avant l’envoi",
+    "draftP": "Bonjour Omar, oui, les maquettes de la page d’accueil seront dans votre portail jeudi. Je vous écris ici dès qu’elles sont prêtes.",
+    "sendB": "Envoyer",
+    "editB": "Modifier",
+    "rulesEy": "Dans les règles",
+    "rulesH": "Nous suivons les règles de WhatsApp, pour que votre numéro reste protégé.",
+    "rulesP": "Deux règles comptent le plus. Les clients choisissent de recevoir vos messages. Et quand un client n’a pas écrit depuis un jour, vous ne pouvez envoyer que des messages approuvés par Meta.",
+    "winK1": "DÉPART",
+    "winA": "Le dernier message du client",
+    "winAs": "Le compteur repart à chaque réponse.",
+    "winB": "Répondez avec vos mots : devis, fichiers, questions.",
+    "winC": "Uniquement des modèles approuvés, comme un rappel de paiement.",
+    "winTpl": "Rappel de paiement · approuvé",
+    "opt1": "A donné son numéro pour cela",
+    "opt2": "Répond STOP et les messages cessent",
+    "opt3": "Peut choisir l’e-mail",
+    "rules": [
+      [
+        "Plateforme officielle WhatsApp Business",
+        "Nous utilisons la plateforme officielle de Meta, pas une astuce qui pourrait faire bloquer votre numéro."
+      ],
+      [
+        "Les clients choisissent de vous lire",
+        "Les messages ne vont qu’aux clients qui vous ont donné leur numéro pour cela. Chacun peut répondre STOP."
+      ],
+      [
+        "Modèles de message approuvés",
+        "Les messages envoyés plus de 24 heures après la dernière réponse d’un client utilisent des modèles approuvés par Meta."
+      ],
+      [
+        "Gardez votre numéro",
+        "Transférez votre numéro professionnel actuel, ou commencez avec un nouveau."
+      ],
+      [
+        "L’e-mail s’ils le préfèrent",
+        "Chaque client peut choisir WhatsApp, l’e-mail ou les deux. Les liens fonctionnent de la même façon."
+      ],
+      [
+        "Frais affichés d’avance",
+        "Meta facture de petits frais pour certains messages. Nous les répercutons au prix coûtant et les affichons avant l’envoi."
+      ]
+    ],
+    "chat": {
+      "en": {
+        "name": "English",
+        "day1": "Tuesday",
+        "day2": "Friday",
+        "c1": "Hi! Can you quote for a new website with a booking form?",
+        "s1": "Hi Nadia, here is the quote we discussed.",
+        "c2": "Looks good. I added the booking form and accepted.",
+        "s2": "A gentle reminder: the deposit invoice is due today. You can pay from this link.",
+        "c3": "Paid by card just now. Thank you.",
+        "qL": "QUOTE",
+        "qT": "Website redesign",
+        "qM": "optional items",
+        "qB": "View and accept",
+        "iL": "INVOICE",
+        "iT": "Deposit",
+        "iM": "due today",
+        "iB": "Pay now"
+      },
+      "ur": {
+        "name": "اردو",
+        "day1": "منگل",
+        "day2": "جمعہ",
+        "c1": "السلام علیکم! کیا آپ بکنگ فارم والی نئی ویب سائٹ کا کوٹیشن بھیج سکتے ہیں؟",
+        "s1": "نادیہ صاحبہ، یہ رہا وہ کوٹیشن جس پر ہماری بات ہوئی تھی۔",
+        "c2": "ٹھیک ہے۔ میں نے بکنگ فارم شامل کر کے منظور کر دیا ہے۔",
+        "s2": "یاد دہانی: پیشگی رقم کی انوائس آج واجب الادا ہے۔ آپ اس لنک سے ادائیگی کر سکتی ہیں۔",
+        "c3": "ابھی کارڈ سے ادائیگی کر دی ہے۔ شکریہ۔",
+        "qL": "کوٹیشن",
+        "qT": "ویب سائٹ ری ڈیزائن",
+        "qM": "اختیاری آئٹم",
+        "qB": "دیکھیں اور منظور کریں",
+        "iL": "انوائس",
+        "iT": "پیشگی رقم",
+        "iM": "آج واجب الادا",
+        "iB": "ابھی ادا کریں"
+      },
+      "ar": {
+        "name": "العربية",
+        "day1": "الثلاثاء",
+        "day2": "الجمعة",
+        "c1": "مرحبًا! هل يمكنكم إرسال عرض سعر لموقع جديد مع نموذج حجز؟",
+        "s1": "أهلًا نادية، هذا عرض السعر الذي تحدثنا عنه.",
+        "c2": "يبدو جيدًا. أضفت نموذج الحجز ووافقت على العرض.",
+        "s2": "تذكير لطيف: فاتورة الدفعة المقدمة مستحقة اليوم. يمكنك الدفع من هذا الرابط.",
+        "c3": "دفعت بالبطاقة الآن. شكرًا لكم.",
+        "qL": "عرض سعر",
+        "qT": "إعادة تصميم الموقع",
+        "qM": "بنود اختيارية",
+        "qB": "عرض وقبول",
+        "iL": "فاتورة",
+        "iT": "دفعة مقدمة",
+        "iM": "مستحقة اليوم",
+        "iB": "ادفع الآن"
+      },
+      "es": {
+        "name": "Español",
+        "day1": "Martes",
+        "day2": "Viernes",
+        "c1": "Hola, ¿nos pueden pasar un presupuesto para una web nueva con formulario de reservas?",
+        "s1": "Hola Nadia, aquí tienes el presupuesto que comentamos.",
+        "c2": "Se ve bien. Añadí el formulario de reservas y lo acepté.",
+        "s2": "Un recordatorio amable: la factura del anticipo vence hoy. Puedes pagar desde este enlace.",
+        "c3": "Acabo de pagar con tarjeta. Gracias.",
+        "qL": "PRESUPUESTO",
+        "qT": "Rediseño web",
+        "qM": "opciones adicionales",
+        "qB": "Ver y aceptar",
+        "iL": "FACTURA",
+        "iT": "Anticipo",
+        "iM": "vence hoy",
+        "iB": "Pagar ahora"
+      },
+      "fr": {
+        "name": "Français",
+        "day1": "Mardi",
+        "day2": "Vendredi",
+        "c1": "Bonjour ! Pouvez-vous nous faire un devis pour un nouveau site avec formulaire de réservation ?",
+        "s1": "Bonjour Nadia, voici le devis dont nous avons parlé.",
+        "c2": "Parfait. J’ai ajouté le formulaire de réservation et accepté.",
+        "s2": "Petit rappel : la facture d’acompte est à régler aujourd’hui. Vous pouvez payer depuis ce lien.",
+        "c3": "Payé par carte à l’instant. Merci.",
+        "qL": "DEVIS",
+        "qT": "Refonte du site",
+        "qM": "options facultatives",
+        "qB": "Voir et accepter",
+        "iL": "FACTURE",
+        "iT": "Acompte",
+        "iM": "à régler aujourd’hui",
+        "iB": "Payer maintenant"
+      }
+    },
+    "closing": "Envoyez votre prochain devis sur WhatsApp."
+  }
+}

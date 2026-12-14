@@ -1,1 +1,1092 @@
-{"en": {}, "ar": {}, "ur": {}, "es": {}, "fr": {}}
+{
+  "en": {
+    "meta": {
+      "title": "Security",
+      "description": "How Coconut OS protects client data, in plain words: separated workspaces, encryption, two-step sign-in, audit logs, daily backups, and AI that never acts alone.",
+      "seoTitle": "Security and client data protection"
+    },
+    "eyebrow": "Security",
+    "h1a": "Your clients’ data,",
+    "h1b": "handled plainly.",
+    "h1": "Your clients’ data, handled plainly.",
+    "lead": "No jargon and no badges we have not earned. This is what we do with your data, and what we do not.",
+    "cta": "Join the private beta",
+    "cta2": "Ask us a question",
+    "pills": [
+      "Each workspace kept apart",
+      "Encrypted in transit and at rest",
+      "A person always presses Send"
+    ],
+    "setLabel": "Example security settings for a workspace in Coconut OS",
+    "setPath": "Settings / Security",
+    "setTitle": "Security",
+    "setSub": "Coconut Studio workspace",
+    "on": "On",
+    "off": "Off",
+    "set": [
+      [
+        "Two-step sign-in",
+        "Required for owners and finance. Available to everyone.",
+        "on"
+      ],
+      [
+        "Client sign-in",
+        "One-time codes, not passwords.",
+        "on"
+      ],
+      [
+        "Staff access to this workspace",
+        "Only if you allow it, for a set time. Every view is logged.",
+        "off"
+      ],
+      [
+        "Backups",
+        "Daily, with point-in-time recovery.",
+        "on"
+      ],
+      [
+        "Audit log",
+        "Every change, with who made it and when.",
+        "btn:Open"
+      ],
+      [
+        "Export your data",
+        "Everything as CSV or JSON.",
+        "btn:Export"
+      ]
+    ],
+    "mxEy": "Who can see what",
+    "mxH": "Each role sees only what it needs.",
+    "mxP": "An example setup for a small studio. You decide what each role can see, and every screen, search and assistant answer follows the same rules.",
+    "mxData": "Data",
+    "viewAs": "View as",
+    "roles": [
+      "Owner",
+      "Sales",
+      "Project manager",
+      "Finance",
+      "Team member",
+      "Client",
+      "Our staff"
+    ],
+    "rows": [
+      "Leads and deals",
+      "Projects and tasks",
+      "Invoices and payments",
+      "Cash and expenses",
+      "Hours and workload"
+    ],
+    "lgY": "Full access",
+    "lgO": "Only their own",
+    "lgN": "No access",
+    "lgS": "Only if you allow it, for a set time, and logged",
+    "shY": "Full",
+    "shO": "Their own",
+    "shN": "None",
+    "shS": "If you allow",
+    "mxAi": "The assistant answers with the same access as the person asking. It never sees more than they do.",
+    "prEy": "How we protect it",
+    "prH": "Six things we do for every workspace, on every plan.",
+    "prP": "No add-ons and no higher tier needed. These are the defaults.",
+    "practice": [
+      [
+        "Each workspace kept apart",
+        "Your data is separated from every other company’s at the database level, and every request is checked against your workspace."
+      ],
+      [
+        "Encrypted",
+        "In transit and at rest, including files and backups."
+      ],
+      [
+        "Two-step sign-in",
+        "Required for owners and finance; available to everyone. Clients sign in with one-time codes, not passwords."
+      ],
+      [
+        "Roles and an audit log",
+        "Decide who sees money and margins. Every change is recorded with who made it and when."
+      ],
+      [
+        "Daily backups",
+        "Point-in-time recovery, with a restore tested every month."
+      ],
+      [
+        "Our staff stay out",
+        "We can only look inside your workspace if you allow it, for a set time, and every view is logged for you to see."
+      ]
+    ],
+    "flEy": "Your data",
+    "flH": "It is yours, and you can take it with you.",
+    "flP": "What happens to it, from the day you add it to the day you leave.",
+    "flow": [
+      [
+        "You add it",
+        "Clients, quotes, invoices, files and messages go into your own workspace."
+      ],
+      [
+        "Kept apart",
+        "Separated from every other company at the database level. Every request is checked against your workspace."
+      ],
+      [
+        "Protected",
+        "Encrypted in transit and at rest, including files and backups. Backed up every day."
+      ],
+      [
+        "Yours to take",
+        "Export everything from Settings, any time, on every plan, including Free."
+      ],
+      [
+        "Gone when you leave",
+        "Close your account and we delete your data. Backups expire soon after."
+      ]
+    ],
+    "st1": "days to delete your data",
+    "st2": "days until backups expire",
+    "y1t": "Clients can ask too",
+    "y1d": "We help you answer a client’s request to see or delete what you hold about them.",
+    "y2t": "No selling, no ads",
+    "y2d": "We make money from subscriptions. We never sell your data or use it for advertising.",
+    "aiEy": "The assistant",
+    "aiH": "The assistant drafts. People decide.",
+    "aiP": "The assistant in Coconut OS writes first drafts and fills in details. It never acts on its own.",
+    "ai": [
+      [
+        "Send is always a person",
+        "Nothing reaches a client until someone on your team presses Send."
+      ],
+      [
+        "Same permissions as you",
+        "The assistant only sees what the signed-in person is allowed to see."
+      ],
+      [
+        "Marked and recorded",
+        "Every drafted message is marked, with who sent it and when."
+      ],
+      [
+        "Not used for training",
+        "We do not use your data to train AI models, and the AI providers we use are not allowed to either."
+      ]
+    ],
+    "dLabel": "Drafted by the assistant",
+    "dNot": "Not sent",
+    "dTo": "To Dr. Sana, Crescent Clinics · WhatsApp",
+    "dText": "Hi Dr. Sana, a quick reminder that your invoice is now due. You can pay by card or bank transfer from this link.",
+    "dSend": "Send",
+    "dEdit": "Edit",
+    "dHint": "Waiting for a person",
+    "log": [
+      [
+        "AI",
+        "Coconut AI",
+        "drafted the reminder",
+        "14:00",
+        "ai"
+      ],
+      [
+        "AY",
+        "Ayesha",
+        "checked and edited it",
+        "14:01",
+        "me"
+      ],
+      [
+        "AY",
+        "Ayesha",
+        "pressed Send",
+        "14:02",
+        "me"
+      ]
+    ],
+    "trainNote": "Your data is not used to train AI models.",
+    "hvEy": "Honest list",
+    "hvH": "What we have, and what we do not claim yet.",
+    "hvP": "No jargon and no badges we have not earned.",
+    "haveT": "What we have today",
+    "have": [
+      "Each workspace kept apart at the database level",
+      "Encryption in transit and at rest",
+      "Two-step sign-in",
+      "Roles and an audit log",
+      "Daily backups, restore tested monthly",
+      "Staff access only with your permission",
+      "Export as CSV or JSON",
+      "No training on your data"
+    ],
+    "notT": "Not claimed yet",
+    "notD": "We do not hold security certifications such as SOC 2 or ISO 27001 yet. We will say so here when we have them, and not before.",
+    "bugT": "Found a problem?",
+    "bugD": "Email us. A person replies within one working day, and we will tell you what we fixed.",
+    "closing": "Questions about security? Ask the founders."
+  },
+  "ar": {
+    "meta": {
+      "title": "الأمان",
+      "description": "كيف يحمي Coconut OS بيانات عملائك بوضوح: مساحات عمل منفصلة، وتشفير، ودخول بخطوتين، وسجلات تدقيق، ونسخ احتياطية يومية، وذكاء اصطناعي لا يتصرف وحده.",
+      "seoTitle": "الأمان وحماية بيانات العملاء"
+    },
+    "eyebrow": "الأمان",
+    "h1a": "بيانات عملائك،",
+    "h1b": "نتعامل معها بوضوح.",
+    "h1": "بيانات عملائك، نتعامل معها بوضوح.",
+    "lead": "بلا مصطلحات معقدة، وبلا شارات لم نستحقها. هذا ما نفعله ببياناتك، وما لا نفعله.",
+    "cta": "انضم إلى النسخة التجريبية الخاصة",
+    "cta2": "اسألنا سؤالًا",
+    "pills": [
+      "كل مساحة عمل منفصلة",
+      "مشفّرة أثناء النقل والتخزين",
+      "شخص يضغط «إرسال» دائمًا"
+    ],
+    "setLabel": "مثال على إعدادات الأمان لمساحة عمل في Coconut OS",
+    "setPath": "الإعدادات / الأمان",
+    "setTitle": "الأمان",
+    "setSub": "مساحة عمل Coconut Studio",
+    "on": "مفعّل",
+    "off": "متوقف",
+    "set": [
+      [
+        "تسجيل الدخول بخطوتين",
+        "إلزامي للمالكين والمالية، ومتاح للجميع.",
+        "on"
+      ],
+      [
+        "دخول العملاء",
+        "رموز تُستخدم مرة واحدة، لا كلمات مرور.",
+        "on"
+      ],
+      [
+        "وصول فريقنا إلى مساحة العمل",
+        "فقط إذا سمحت بذلك، لمدة محددة. وكل اطلاع مسجّل.",
+        "off"
+      ],
+      [
+        "النسخ الاحتياطية",
+        "يومية، مع استعادة إلى أي نقطة زمنية.",
+        "on"
+      ],
+      [
+        "سجل التدقيق",
+        "كل تغيير، مع من أجراه ومتى.",
+        "btn:فتح"
+      ],
+      [
+        "تصدير بياناتك",
+        "كل شيء بصيغة CSV أو JSON.",
+        "btn:تصدير"
+      ]
+    ],
+    "mxEy": "من يرى ماذا",
+    "mxH": "كل دور يرى ما يحتاجه فقط.",
+    "mxP": "مثال لإعداد استوديو صغير. أنت تقرر ما يراه كل دور، وكل شاشة وبحث وإجابة من المساعد تتبع القواعد نفسها.",
+    "mxData": "البيانات",
+    "viewAs": "اعرض بصفة",
+    "roles": [
+      "المالك",
+      "المبيعات",
+      "مدير المشروع",
+      "المالية",
+      "عضو الفريق",
+      "العميل",
+      "فريقنا"
+    ],
+    "rows": [
+      "العملاء المحتملون والصفقات",
+      "المشاريع والمهام",
+      "الفواتير والمدفوعات",
+      "النقد والمصروفات",
+      "الساعات وعبء العمل"
+    ],
+    "lgY": "وصول كامل",
+    "lgO": "ما يخصّه فقط",
+    "lgN": "لا وصول",
+    "lgS": "فقط إذا سمحت، لمدة محددة، ومع تسجيل",
+    "shY": "كامل",
+    "shO": "ما يخصّه",
+    "shN": "لا شيء",
+    "shS": "إذا سمحت",
+    "mxAi": "يجيب المساعد بصلاحيات الشخص الذي يسأل نفسها، ولا يرى أكثر مما يراه.",
+    "prEy": "كيف نحميها",
+    "prH": "ستة أمور نطبقها على كل مساحة عمل، في كل الخطط.",
+    "prP": "بلا إضافات وبلا حاجة إلى خطة أعلى. هذه هي الإعدادات الافتراضية.",
+    "practice": [
+      [
+        "كل مساحة عمل منفصلة",
+        "بياناتك مفصولة عن بيانات كل شركة أخرى على مستوى قاعدة البيانات، وكل طلب يُتحقق منه مقابل مساحة عملك."
+      ],
+      [
+        "مشفّرة",
+        "أثناء النقل وأثناء التخزين، بما في ذلك الملفات والنسخ الاحتياطية."
+      ],
+      [
+        "تسجيل الدخول بخطوتين",
+        "إلزامي للمالكين والمالية، ومتاح للجميع. ويدخل العملاء برموز تُستخدم مرة واحدة، لا بكلمات مرور."
+      ],
+      [
+        "أدوار وسجل تدقيق",
+        "قرّر من يرى الأموال والهوامش. وكل تغيير يُسجَّل مع من أجراه ومتى."
+      ],
+      [
+        "نسخ احتياطية يومية",
+        "استعادة إلى أي نقطة زمنية، مع اختبار للاستعادة كل شهر."
+      ],
+      [
+        "فريقنا يبقى خارجها",
+        "لا يمكننا الاطلاع داخل مساحة عملك إلا إذا سمحت بذلك، لمدة محددة، وكل اطلاع مسجّل لتراه."
+      ]
+    ],
+    "flEy": "بياناتك",
+    "flH": "إنها لك، ويمكنك أخذها معك.",
+    "flP": "ما يحدث لها، من يوم إضافتها إلى يوم مغادرتك.",
+    "flow": [
+      [
+        "تضيفها أنت",
+        "العملاء وعروض الأسعار والفواتير والملفات والرسائل تدخل مساحة عملك الخاصة."
+      ],
+      [
+        "منفصلة",
+        "مفصولة عن كل شركة أخرى على مستوى قاعدة البيانات. وكل طلب يُتحقق منه مقابل مساحة عملك."
+      ],
+      [
+        "محمية",
+        "مشفّرة أثناء النقل والتخزين، بما في ذلك الملفات والنسخ الاحتياطية. ونسخة احتياطية كل يوم."
+      ],
+      [
+        "لك أن تأخذها",
+        "صدّر كل شيء من الإعدادات، في أي وقت، وفي كل الخطط، بما فيها الخطة المجانية."
+      ],
+      [
+        "تُحذف عند مغادرتك",
+        "أغلق حسابك فنحذف بياناتك. وتنتهي النسخ الاحتياطية بعد ذلك بقليل."
+      ]
+    ],
+    "st1": "يومًا لحذف بياناتك",
+    "st2": "يومًا حتى تنتهي النسخ الاحتياطية",
+    "y1t": "العملاء يمكنهم الطلب أيضًا",
+    "y1d": "نساعدك على الرد على طلب عميل يريد الاطلاع على ما تحتفظ به عنه أو حذفه.",
+    "y2t": "لا بيع ولا إعلانات",
+    "y2d": "نكسب من الاشتراكات. لا نبيع بياناتك أبدًا ولا نستخدمها للإعلانات.",
+    "aiEy": "المساعد",
+    "aiH": "المساعد يكتب المسودات. والناس يقررون.",
+    "aiP": "يكتب المساعد في Coconut OS المسودات الأولى ويملأ التفاصيل. ولا يتصرف من تلقاء نفسه أبدًا.",
+    "ai": [
+      [
+        "الإرسال دائمًا بيد شخص",
+        "لا يصل شيء إلى العميل حتى يضغط أحد أعضاء فريقك «إرسال»."
+      ],
+      [
+        "الصلاحيات نفسها",
+        "لا يرى المساعد إلا ما يُسمح للشخص المسجّل دخوله برؤيته."
+      ],
+      [
+        "مُعلَّمة ومسجّلة",
+        "كل رسالة كُتبت مسودتها تُعلَّم، مع من أرسلها ومتى."
+      ],
+      [
+        "لا تُستخدم للتدريب",
+        "لا نستخدم بياناتك لتدريب نماذج الذكاء الاصطناعي، ولا يُسمح بذلك لمزوّدي الذكاء الاصطناعي الذين نتعامل معهم."
+      ]
+    ],
+    "dLabel": "مسودة من المساعد",
+    "dNot": "لم تُرسل",
+    "dTo": "إلى د. سناء، Crescent Clinics · واتساب",
+    "dText": "مرحبًا د. سناء، تذكير سريع بأن فاتورتك مستحقة الآن. يمكنك الدفع بالبطاقة أو التحويل البنكي من هذا الرابط.",
+    "dSend": "إرسال",
+    "dEdit": "تعديل",
+    "dHint": "بانتظار شخص",
+    "log": [
+      [
+        "AI",
+        "Coconut AI",
+        "كتب مسودة التذكير",
+        "14:00",
+        "ai"
+      ],
+      [
+        "AY",
+        "عائشة",
+        "راجعتها وعدّلتها",
+        "14:01",
+        "me"
+      ],
+      [
+        "AY",
+        "عائشة",
+        "ضغطت «إرسال»",
+        "14:02",
+        "me"
+      ]
+    ],
+    "trainNote": "لا تُستخدم بياناتك لتدريب نماذج الذكاء الاصطناعي.",
+    "hvEy": "قائمة صريحة",
+    "hvH": "ما لدينا، وما لا ندّعيه بعد.",
+    "hvP": "بلا مصطلحات معقدة، وبلا شارات لم نستحقها.",
+    "haveT": "ما لدينا اليوم",
+    "have": [
+      "كل مساحة عمل منفصلة على مستوى قاعدة البيانات",
+      "تشفير أثناء النقل والتخزين",
+      "تسجيل الدخول بخطوتين",
+      "أدوار وسجل تدقيق",
+      "نسخ احتياطية يومية واختبار استعادة شهري",
+      "وصول فريقنا بإذنك فقط",
+      "تصدير بصيغة CSV أو JSON",
+      "لا تدريب على بياناتك"
+    ],
+    "notT": "لا ندّعيه بعد",
+    "notD": "لا نحمل حتى الآن شهادات أمان مثل SOC 2 أو ISO 27001. سنذكر ذلك هنا عندما نحصل عليها، وليس قبل ذلك.",
+    "bugT": "وجدت مشكلة؟",
+    "bugD": "راسلنا بالبريد. يرد عليك شخص خلال يوم عمل واحد، وسنخبرك بما أصلحناه.",
+    "closing": "أسئلة عن الأمان؟ اسأل المؤسسين."
+  },
+  "ur": {
+    "meta": {
+      "title": "سیکیورٹی",
+      "description": "Coconut OS کلائنٹ ڈیٹا کیسے محفوظ رکھتا ہے، سادہ الفاظ میں: الگ ورک اسپیسز، انکرپشن، دو مرحلہ سائن اِن، آڈٹ لاگز، روزانہ بیک اپس، اور AI جو خود کچھ نہیں کرتا۔",
+      "seoTitle": "سیکیورٹی اور کلائنٹ ڈیٹا کا تحفظ"
+    },
+    "eyebrow": "سیکیورٹی",
+    "h1a": "آپ کے کلائنٹس کا ڈیٹا،",
+    "h1b": "صاف اور سیدھے طریقے سے۔",
+    "h1": "آپ کے کلائنٹس کا ڈیٹا، صاف اور سیدھے طریقے سے۔",
+    "lead": "نہ مشکل اصطلاحات، نہ ایسے بیج جو ہم نے حاصل نہیں کیے۔ یہ ہے جو ہم آپ کے ڈیٹا کے ساتھ کرتے ہیں، اور جو نہیں کرتے۔",
+    "cta": "پرائیویٹ بیٹا میں شامل ہوں",
+    "cta2": "ہم سے سوال پوچھیں",
+    "pills": [
+      "ہر ورک اسپیس الگ",
+      "منتقلی اور محفوظ حالت میں انکرپٹڈ",
+      "بھیجیں ہمیشہ ایک انسان دباتا ہے"
+    ],
+    "setLabel": "Coconut OS میں ایک ورک اسپیس کی سیکیورٹی سیٹنگز کی مثال",
+    "setPath": "سیٹنگز / سیکیورٹی",
+    "setTitle": "سیکیورٹی",
+    "setSub": "Coconut Studio ورک اسپیس",
+    "on": "آن",
+    "off": "آف",
+    "set": [
+      [
+        "دو مرحلوں میں سائن اِن",
+        "مالکان اور فنانس کے لیے لازمی، باقی سب کے لیے دستیاب۔",
+        "on"
+      ],
+      [
+        "کلائنٹ سائن اِن",
+        "ایک بار کے کوڈ، پاس ورڈ نہیں۔",
+        "on"
+      ],
+      [
+        "ہمارے عملے کی رسائی",
+        "صرف آپ کی اجازت سے، مقررہ وقت کے لیے۔ ہر بار دیکھنا ریکارڈ ہوتا ہے۔",
+        "off"
+      ],
+      [
+        "بیک اپ",
+        "روزانہ، کسی بھی وقت کے مقام پر بحالی کے ساتھ۔",
+        "on"
+      ],
+      [
+        "آڈٹ لاگ",
+        "ہر تبدیلی، کس نے کی اور کب۔",
+        "btn:کھولیں"
+      ],
+      [
+        "اپنا ڈیٹا ایکسپورٹ کریں",
+        "سب کچھ CSV یا JSON میں۔",
+        "btn:ایکسپورٹ"
+      ]
+    ],
+    "mxEy": "کون کیا دیکھ سکتا ہے",
+    "mxH": "ہر رول صرف وہی دیکھتا ہے جو اسے چاہیے۔",
+    "mxP": "ایک چھوٹے اسٹوڈیو کے سیٹ اپ کی مثال۔ آپ طے کرتے ہیں کہ ہر رول کیا دیکھے، اور ہر اسکرین، تلاش اور اسسٹنٹ کا ہر جواب انہی قواعد پر چلتا ہے۔",
+    "mxData": "ڈیٹا",
+    "viewAs": "اس طرح دیکھیں",
+    "roles": [
+      "مالک",
+      "سیلز",
+      "پراجیکٹ مینیجر",
+      "فنانس",
+      "ٹیم ممبر",
+      "کلائنٹ",
+      "ہمارا عملہ"
+    ],
+    "rows": [
+      "لِیڈز اور ڈیلز",
+      "پراجیکٹس اور کام",
+      "انوائس اور ادائیگیاں",
+      "نقدی اور اخراجات",
+      "گھنٹے اور کام کا بوجھ"
+    ],
+    "lgY": "مکمل رسائی",
+    "lgO": "صرف اپنا",
+    "lgN": "کوئی رسائی نہیں",
+    "lgS": "صرف آپ کی اجازت سے، مقررہ وقت کے لیے، اور ریکارڈ کے ساتھ",
+    "shY": "مکمل",
+    "shO": "صرف اپنا",
+    "shN": "نہیں",
+    "shS": "اجازت سے",
+    "mxAi": "اسسٹنٹ اسی رسائی کے ساتھ جواب دیتا ہے جو پوچھنے والے کی ہو۔ وہ اس سے زیادہ کبھی نہیں دیکھتا۔",
+    "prEy": "ہم اسے کیسے محفوظ رکھتے ہیں",
+    "prH": "چھ کام جو ہم ہر ورک اسپیس کے لیے، ہر پلان پر کرتے ہیں۔",
+    "prP": "نہ کوئی ایڈ آن، نہ بڑا پلان ضروری۔ یہ سب پہلے سے شامل ہے۔",
+    "practice": [
+      [
+        "ہر ورک اسپیس الگ",
+        "آپ کا ڈیٹا ڈیٹا بیس کی سطح پر ہر دوسری کمپنی کے ڈیٹا سے الگ ہے، اور ہر درخواست آپ کی ورک اسپیس کے مطابق جانچی جاتی ہے۔"
+      ],
+      [
+        "انکرپٹڈ",
+        "منتقلی کے دوران اور محفوظ حالت میں، فائلوں اور بیک اپ سمیت۔"
+      ],
+      [
+        "دو مرحلوں میں سائن اِن",
+        "مالکان اور فنانس کے لیے لازمی؛ سب کے لیے دستیاب۔ کلائنٹ ایک بار کے کوڈ سے سائن اِن کرتے ہیں، پاس ورڈ سے نہیں۔"
+      ],
+      [
+        "رولز اور آڈٹ لاگ",
+        "طے کریں کہ پیسے اور منافع کون دیکھے۔ ہر تبدیلی ریکارڈ ہوتی ہے، کس نے کی اور کب۔"
+      ],
+      [
+        "روزانہ بیک اپ",
+        "کسی بھی وقت کے مقام پر بحالی، اور ہر مہینے بحالی کی جانچ۔"
+      ],
+      [
+        "ہمارا عملہ باہر رہتا ہے",
+        "ہم آپ کی ورک اسپیس میں صرف آپ کی اجازت سے، مقررہ وقت کے لیے دیکھ سکتے ہیں، اور ہر بار دیکھنا آپ کے لیے ریکارڈ ہوتا ہے۔"
+      ]
+    ],
+    "flEy": "آپ کا ڈیٹا",
+    "flH": "یہ آپ کا ہے، اور آپ اسے ساتھ لے جا سکتے ہیں۔",
+    "flP": "اس کے ساتھ کیا ہوتا ہے، جس دن آپ اسے شامل کریں اس دن سے لے کر جس دن آپ جائیں۔",
+    "flow": [
+      [
+        "آپ شامل کرتے ہیں",
+        "کلائنٹس، کوٹیشن، انوائس، فائلیں اور پیغامات آپ کی اپنی ورک اسپیس میں جاتے ہیں۔"
+      ],
+      [
+        "الگ رکھا جاتا ہے",
+        "ڈیٹا بیس کی سطح پر ہر دوسری کمپنی سے الگ۔ ہر درخواست آپ کی ورک اسپیس کے مطابق جانچی جاتی ہے۔"
+      ],
+      [
+        "محفوظ",
+        "منتقلی اور محفوظ حالت میں انکرپٹڈ، فائلوں اور بیک اپ سمیت۔ ہر روز بیک اپ۔"
+      ],
+      [
+        "لے جانا آپ کا حق",
+        "سیٹنگز سے سب کچھ ایکسپورٹ کریں، کسی بھی وقت، مفت پلان سمیت ہر پلان پر۔"
+      ],
+      [
+        "جانے پر ختم",
+        "اکاؤنٹ بند کریں تو ہم آپ کا ڈیٹا حذف کر دیتے ہیں۔ بیک اپ کچھ دیر بعد ختم ہو جاتے ہیں۔"
+      ]
+    ],
+    "st1": "دن میں آپ کا ڈیٹا حذف",
+    "st2": "دن میں بیک اپ ختم",
+    "y1t": "کلائنٹ بھی کہہ سکتے ہیں",
+    "y1d": "اگر کوئی کلائنٹ اپنے بارے میں آپ کا رکھا ہوا ڈیٹا دیکھنا یا حذف کروانا چاہے تو ہم جواب دینے میں آپ کی مدد کرتے ہیں۔",
+    "y2t": "نہ فروخت، نہ اشتہار",
+    "y2d": "ہم سبسکرپشن سے کماتے ہیں۔ ہم آپ کا ڈیٹا نہ کبھی بیچتے ہیں نہ اشتہارات کے لیے استعمال کرتے ہیں۔",
+    "aiEy": "اسسٹنٹ",
+    "aiH": "اسسٹنٹ مسودہ لکھتا ہے۔ فیصلہ انسان کرتے ہیں۔",
+    "aiP": "Coconut OS کا اسسٹنٹ پہلا مسودہ لکھتا ہے اور تفصیلات بھرتا ہے۔ وہ کبھی خود سے کوئی قدم نہیں اٹھاتا۔",
+    "ai": [
+      [
+        "بھیجتا ہمیشہ انسان ہے",
+        "جب تک آپ کی ٹیم کا کوئی فرد «بھیجیں» نہ دبائے، کلائنٹ تک کچھ نہیں پہنچتا۔"
+      ],
+      [
+        "آپ جیسی ہی اجازتیں",
+        "اسسٹنٹ صرف وہی دیکھتا ہے جو سائن اِن شخص کو دیکھنے کی اجازت ہو۔"
+      ],
+      [
+        "نشان زدہ اور ریکارڈ شدہ",
+        "ہر مسودہ شدہ پیغام پر نشان ہوتا ہے، کس نے بھیجا اور کب۔"
+      ],
+      [
+        "تربیت کے لیے استعمال نہیں",
+        "ہم آپ کا ڈیٹا AI ماڈلز کی تربیت کے لیے استعمال نہیں کرتے، اور جن AI فراہم کنندگان کو ہم استعمال کرتے ہیں انہیں بھی اس کی اجازت نہیں۔"
+      ]
+    ],
+    "dLabel": "اسسٹنٹ کا مسودہ",
+    "dNot": "نہیں بھیجا گیا",
+    "dTo": "ڈاکٹر ثنا، Crescent Clinics کے لیے · واٹس ایپ",
+    "dText": "ڈاکٹر ثنا، یاد دہانی ہے کہ آپ کی انوائس کی ادائیگی کا وقت ہو گیا ہے۔ آپ اس لنک سے کارڈ یا بینک ٹرانسفر کے ذریعے ادا کر سکتی ہیں۔",
+    "dSend": "بھیجیں",
+    "dEdit": "ترمیم",
+    "dHint": "انسان کا انتظار",
+    "log": [
+      [
+        "AI",
+        "Coconut AI",
+        "یاد دہانی کا مسودہ لکھا",
+        "14:00",
+        "ai"
+      ],
+      [
+        "AY",
+        "عائشہ",
+        "دیکھا اور ترمیم کی",
+        "14:01",
+        "me"
+      ],
+      [
+        "AY",
+        "عائشہ",
+        "«بھیجیں» دبایا",
+        "14:02",
+        "me"
+      ]
+    ],
+    "trainNote": "آپ کا ڈیٹا AI ماڈلز کی تربیت کے لیے استعمال نہیں ہوتا۔",
+    "hvEy": "سچی فہرست",
+    "hvH": "ہمارے پاس کیا ہے، اور ہم ابھی کیا دعویٰ نہیں کرتے۔",
+    "hvP": "نہ مشکل اصطلاحات، نہ ایسے بیج جو ہم نے حاصل نہیں کیے۔",
+    "haveT": "آج ہمارے پاس کیا ہے",
+    "have": [
+      "ڈیٹا بیس کی سطح پر ہر ورک اسپیس الگ",
+      "منتقلی اور محفوظ حالت میں انکرپشن",
+      "دو مرحلوں میں سائن اِن",
+      "رولز اور آڈٹ لاگ",
+      "روزانہ بیک اپ، ہر مہینے بحالی کی جانچ",
+      "عملے کی رسائی صرف آپ کی اجازت سے",
+      "CSV یا JSON میں ایکسپورٹ",
+      "آپ کے ڈیٹا پر کوئی تربیت نہیں"
+    ],
+    "notT": "ابھی دعویٰ نہیں",
+    "notD": "ہمارے پاس ابھی SOC 2 یا ISO 27001 جیسی سیکیورٹی سرٹیفیکیشنز نہیں ہیں۔ جب ملیں گی تو یہاں بتائیں گے، اس سے پہلے نہیں۔",
+    "bugT": "کوئی مسئلہ ملا؟",
+    "bugD": "ہمیں ای میل کریں۔ ایک کام کے دن کے اندر ایک انسان جواب دے گا، اور ہم بتائیں گے کہ کیا ٹھیک کیا۔",
+    "closing": "سیکیورٹی کے بارے میں سوال؟ بانیوں سے پوچھیں۔"
+  },
+  "es": {
+    "meta": {
+      "title": "Seguridad",
+      "description": "Cómo protege Coconut OS los datos de clientes, sin jerga: espacios separados, cifrado, acceso en dos pasos, auditoría, copias diarias e IA que no actúa sola.",
+      "seoTitle": "Seguridad y protección de datos de clientes"
+    },
+    "eyebrow": "Seguridad",
+    "h1a": "Los datos de tus clientes,",
+    "h1b": "tratados con claridad.",
+    "h1": "Los datos de tus clientes, tratados con claridad.",
+    "lead": "Sin jerga y sin sellos que no nos hayamos ganado. Esto es lo que hacemos con tus datos, y lo que no.",
+    "cta": "Únete a la beta privada",
+    "cta2": "Haznos una pregunta",
+    "pills": [
+      "Cada espacio de trabajo aislado",
+      "Cifrado en tránsito y en reposo",
+      "Siempre envía una persona"
+    ],
+    "setLabel": "Ejemplo de ajustes de seguridad de un espacio de trabajo en Coconut OS",
+    "setPath": "Ajustes / Seguridad",
+    "setTitle": "Seguridad",
+    "setSub": "Espacio de trabajo Coconut Studio",
+    "on": "Activado",
+    "off": "Desactivado",
+    "set": [
+      [
+        "Verificación en dos pasos",
+        "Obligatoria para propietarios y finanzas. Disponible para todos.",
+        "on"
+      ],
+      [
+        "Acceso de clientes",
+        "Códigos de un solo uso, no contraseñas.",
+        "on"
+      ],
+      [
+        "Acceso de nuestro equipo",
+        "Solo si tú lo permites, por un tiempo fijo. Cada vista queda registrada.",
+        "off"
+      ],
+      [
+        "Copias de seguridad",
+        "Diarias, con recuperación a un momento concreto.",
+        "on"
+      ],
+      [
+        "Registro de auditoría",
+        "Cada cambio, con quién lo hizo y cuándo.",
+        "btn:Abrir"
+      ],
+      [
+        "Exportar tus datos",
+        "Todo en CSV o JSON.",
+        "btn:Exportar"
+      ]
+    ],
+    "mxEy": "Quién ve qué",
+    "mxH": "Cada rol ve solo lo que necesita.",
+    "mxP": "Un ejemplo de configuración para un estudio pequeño. Tú decides qué ve cada rol, y cada pantalla, búsqueda y respuesta del asistente sigue las mismas reglas.",
+    "mxData": "Datos",
+    "viewAs": "Ver como",
+    "roles": [
+      "Propietario",
+      "Ventas",
+      "Jefe de proyecto",
+      "Finanzas",
+      "Miembro del equipo",
+      "Cliente",
+      "Nuestro equipo"
+    ],
+    "rows": [
+      "Leads y oportunidades",
+      "Proyectos y tareas",
+      "Facturas y pagos",
+      "Caja y gastos",
+      "Horas y carga de trabajo"
+    ],
+    "lgY": "Acceso completo",
+    "lgO": "Solo lo suyo",
+    "lgN": "Sin acceso",
+    "lgS": "Solo si tú lo permites, por un tiempo fijo y con registro",
+    "shY": "Completo",
+    "shO": "Lo suyo",
+    "shN": "Nada",
+    "shS": "Si lo permites",
+    "mxAi": "El asistente responde con el mismo acceso que la persona que pregunta. Nunca ve más que ella.",
+    "prEy": "Cómo los protegemos",
+    "prH": "Seis cosas que hacemos en cada espacio de trabajo, en todos los planes.",
+    "prP": "Sin complementos ni planes superiores. Esto viene de serie.",
+    "practice": [
+      [
+        "Cada espacio de trabajo aislado",
+        "Tus datos están separados de los de cualquier otra empresa a nivel de base de datos, y cada solicitud se comprueba contra tu espacio de trabajo."
+      ],
+      [
+        "Cifrado",
+        "En tránsito y en reposo, incluidos archivos y copias de seguridad."
+      ],
+      [
+        "Verificación en dos pasos",
+        "Obligatoria para propietarios y finanzas; disponible para todos. Los clientes entran con códigos de un solo uso, no con contraseñas."
+      ],
+      [
+        "Roles y registro de auditoría",
+        "Decide quién ve el dinero y los márgenes. Cada cambio queda registrado con quién lo hizo y cuándo."
+      ],
+      [
+        "Copias diarias",
+        "Recuperación a un momento concreto, con una restauración probada cada mes."
+      ],
+      [
+        "Nuestro equipo se queda fuera",
+        "Solo podemos mirar dentro de tu espacio de trabajo si lo permites, por un tiempo fijo, y cada vista queda registrada para que la veas."
+      ]
+    ],
+    "flEy": "Tus datos",
+    "flH": "Son tuyos, y puedes llevártelos.",
+    "flP": "Qué pasa con ellos, desde el día en que los añades hasta el día en que te vas.",
+    "flow": [
+      [
+        "Los añades",
+        "Clientes, presupuestos, facturas, archivos y mensajes entran en tu propio espacio de trabajo."
+      ],
+      [
+        "Aislados",
+        "Separados de cualquier otra empresa a nivel de base de datos. Cada solicitud se comprueba contra tu espacio de trabajo."
+      ],
+      [
+        "Protegidos",
+        "Cifrados en tránsito y en reposo, incluidos archivos y copias. Copia de seguridad cada día."
+      ],
+      [
+        "Tuyos para llevar",
+        "Exporta todo desde Ajustes, cuando quieras, en todos los planes, incluido el gratuito."
+      ],
+      [
+        "Borrados al irte",
+        "Cierra tu cuenta y borramos tus datos. Las copias caducan poco después."
+      ]
+    ],
+    "st1": "días para borrar tus datos",
+    "st2": "días hasta que caducan las copias",
+    "y1t": "Tus clientes también pueden pedirlo",
+    "y1d": "Te ayudamos a responder cuando un cliente pide ver o borrar lo que guardas sobre él.",
+    "y2t": "Sin venta, sin anuncios",
+    "y2d": "Ganamos dinero con las suscripciones. Nunca vendemos tus datos ni los usamos para publicidad.",
+    "aiEy": "El asistente",
+    "aiH": "El asistente redacta. Las personas deciden.",
+    "aiP": "El asistente de Coconut OS escribe primeros borradores y completa detalles. Nunca actúa por su cuenta.",
+    "ai": [
+      [
+        "Envía siempre una persona",
+        "Nada llega a un cliente hasta que alguien de tu equipo pulsa Enviar."
+      ],
+      [
+        "Los mismos permisos que tú",
+        "El asistente solo ve lo que la persona conectada puede ver."
+      ],
+      [
+        "Marcado y registrado",
+        "Cada mensaje redactado queda marcado, con quién lo envió y cuándo."
+      ],
+      [
+        "No se usa para entrenar",
+        "No usamos tus datos para entrenar modelos de IA, y los proveedores de IA que usamos tampoco pueden hacerlo."
+      ]
+    ],
+    "dLabel": "Redactado por el asistente",
+    "dNot": "No enviado",
+    "dTo": "Para la Dra. Sana, Crescent Clinics · WhatsApp",
+    "dText": "Hola Dra. Sana, un recordatorio rápido: su factura ya está pendiente de pago. Puede pagar con tarjeta o transferencia desde este enlace.",
+    "dSend": "Enviar",
+    "dEdit": "Editar",
+    "dHint": "Esperando a una persona",
+    "log": [
+      [
+        "AI",
+        "Coconut AI",
+        "redactó el recordatorio",
+        "14:00",
+        "ai"
+      ],
+      [
+        "AY",
+        "Ayesha",
+        "lo revisó y lo editó",
+        "14:01",
+        "me"
+      ],
+      [
+        "AY",
+        "Ayesha",
+        "pulsó Enviar",
+        "14:02",
+        "me"
+      ]
+    ],
+    "trainNote": "Tus datos no se usan para entrenar modelos de IA.",
+    "hvEy": "Lista honesta",
+    "hvH": "Lo que tenemos, y lo que aún no afirmamos.",
+    "hvP": "Sin jerga y sin sellos que no nos hayamos ganado.",
+    "haveT": "Lo que tenemos hoy",
+    "have": [
+      "Cada espacio de trabajo aislado a nivel de base de datos",
+      "Cifrado en tránsito y en reposo",
+      "Verificación en dos pasos",
+      "Roles y registro de auditoría",
+      "Copias diarias, restauración probada cada mes",
+      "Acceso de nuestro equipo solo con tu permiso",
+      "Exportación en CSV o JSON",
+      "Sin entrenamiento con tus datos"
+    ],
+    "notT": "Aún no lo afirmamos",
+    "notD": "Todavía no tenemos certificaciones de seguridad como SOC 2 o ISO 27001. Lo diremos aquí cuando las tengamos, y no antes.",
+    "bugT": "¿Encontraste un problema?",
+    "bugD": "Escríbenos. Una persona responde en un día hábil, y te contaremos qué arreglamos.",
+    "closing": "¿Preguntas sobre seguridad? Pregunta a los fundadores."
+  },
+  "fr": {
+    "meta": {
+      "title": "Sécurité",
+      "description": "Comment Coconut OS protège vos données clients : espaces cloisonnés, chiffrement, connexion en deux étapes, audit, sauvegardes quotidiennes, IA jamais seule.",
+      "seoTitle": "Sécurité et protection des données clients"
+    },
+    "eyebrow": "Sécurité",
+    "h1a": "Les données de vos clients,",
+    "h1b": "traitées en toute clarté.",
+    "h1": "Les données de vos clients, traitées en toute clarté.",
+    "lead": "Pas de jargon, pas de badges que nous n’avons pas mérités. Voici ce que nous faisons de vos données, et ce que nous n’en faisons pas.",
+    "cta": "Rejoindre la bêta privée",
+    "cta2": "Nous poser une question",
+    "pills": [
+      "Chaque espace de travail isolé",
+      "Chiffré en transit et au repos",
+      "Une personne clique toujours sur Envoyer"
+    ],
+    "setLabel": "Exemple de réglages de sécurité d’un espace de travail dans Coconut OS",
+    "setPath": "Réglages / Sécurité",
+    "setTitle": "Sécurité",
+    "setSub": "Espace de travail Coconut Studio",
+    "on": "Activé",
+    "off": "Désactivé",
+    "set": [
+      [
+        "Connexion en deux étapes",
+        "Obligatoire pour les propriétaires et la finance. Disponible pour tous.",
+        "on"
+      ],
+      [
+        "Connexion des clients",
+        "Codes à usage unique, pas de mots de passe.",
+        "on"
+      ],
+      [
+        "Accès de notre équipe",
+        "Seulement si vous l’autorisez, pour une durée fixée. Chaque consultation est journalisée.",
+        "off"
+      ],
+      [
+        "Sauvegardes",
+        "Quotidiennes, avec restauration à un instant précis.",
+        "on"
+      ],
+      [
+        "Journal d’audit",
+        "Chaque modification, avec son auteur et sa date.",
+        "btn:Ouvrir"
+      ],
+      [
+        "Exporter vos données",
+        "Tout en CSV ou JSON.",
+        "btn:Exporter"
+      ]
+    ],
+    "mxEy": "Qui voit quoi",
+    "mxH": "Chaque rôle ne voit que ce dont il a besoin.",
+    "mxP": "Un exemple de configuration pour un petit studio. Vous décidez de ce que voit chaque rôle, et chaque écran, recherche et réponse de l’assistant suit les mêmes règles.",
+    "mxData": "Données",
+    "viewAs": "Voir en tant que",
+    "roles": [
+      "Propriétaire",
+      "Ventes",
+      "Chef de projet",
+      "Finance",
+      "Membre de l’équipe",
+      "Client",
+      "Notre équipe"
+    ],
+    "rows": [
+      "Prospects et affaires",
+      "Projets et tâches",
+      "Factures et paiements",
+      "Trésorerie et dépenses",
+      "Heures et charge de travail"
+    ],
+    "lgY": "Accès complet",
+    "lgO": "Uniquement les siens",
+    "lgN": "Aucun accès",
+    "lgS": "Seulement si vous l’autorisez, pour une durée fixée, et journalisé",
+    "shY": "Complet",
+    "shO": "Les siens",
+    "shN": "Aucun",
+    "shS": "Si vous l’autorisez",
+    "mxAi": "L’assistant répond avec les mêmes droits que la personne qui pose la question. Il n’en voit jamais plus qu’elle.",
+    "prEy": "Comment nous les protégeons",
+    "prH": "Six choses que nous faisons pour chaque espace de travail, sur toutes les offres.",
+    "prP": "Sans option payante ni offre supérieure. C’est le réglage par défaut.",
+    "practice": [
+      [
+        "Chaque espace de travail isolé",
+        "Vos données sont séparées de celles de toute autre entreprise au niveau de la base de données, et chaque requête est vérifiée par rapport à votre espace de travail."
+      ],
+      [
+        "Chiffrées",
+        "En transit et au repos, y compris les fichiers et les sauvegardes."
+      ],
+      [
+        "Connexion en deux étapes",
+        "Obligatoire pour les propriétaires et la finance ; disponible pour tous. Les clients se connectent avec des codes à usage unique, pas des mots de passe."
+      ],
+      [
+        "Rôles et journal d’audit",
+        "Décidez qui voit l’argent et les marges. Chaque modification est enregistrée avec son auteur et sa date."
+      ],
+      [
+        "Sauvegardes quotidiennes",
+        "Restauration à un instant précis, avec une restauration testée chaque mois."
+      ],
+      [
+        "Notre équipe reste dehors",
+        "Nous ne pouvons regarder dans votre espace de travail que si vous l’autorisez, pour une durée fixée, et chaque consultation est journalisée pour que vous la voyiez."
+      ]
+    ],
+    "flEy": "Vos données",
+    "flH": "Elles sont à vous, et vous pouvez les emporter.",
+    "flP": "Ce qu’il advient d’elles, du jour où vous les ajoutez au jour où vous partez.",
+    "flow": [
+      [
+        "Vous les ajoutez",
+        "Clients, devis, factures, fichiers et messages entrent dans votre propre espace de travail."
+      ],
+      [
+        "Isolées",
+        "Séparées de toute autre entreprise au niveau de la base de données. Chaque requête est vérifiée par rapport à votre espace."
+      ],
+      [
+        "Protégées",
+        "Chiffrées en transit et au repos, fichiers et sauvegardes compris. Sauvegardées chaque jour."
+      ],
+      [
+        "À emporter",
+        "Exportez tout depuis les Réglages, à tout moment, sur toutes les offres, y compris l’offre gratuite."
+      ],
+      [
+        "Effacées à votre départ",
+        "Fermez votre compte et nous supprimons vos données. Les sauvegardes expirent peu après."
+      ]
+    ],
+    "st1": "jours pour supprimer vos données",
+    "st2": "jours avant l’expiration des sauvegardes",
+    "y1t": "Vos clients peuvent aussi demander",
+    "y1d": "Nous vous aidons à répondre à un client qui demande à voir ou à supprimer ce que vous détenez sur lui.",
+    "y2t": "Ni revente, ni publicité",
+    "y2d": "Nous gagnons notre vie avec les abonnements. Nous ne vendons jamais vos données et ne les utilisons pas pour la publicité.",
+    "aiEy": "L’assistant",
+    "aiH": "L’assistant rédige. Les personnes décident.",
+    "aiP": "L’assistant de Coconut OS rédige les premiers jets et complète les détails. Il n’agit jamais de lui-même.",
+    "ai": [
+      [
+        "Toujours envoyé par une personne",
+        "Rien n’atteint un client tant que quelqu’un de votre équipe n’a pas cliqué sur Envoyer."
+      ],
+      [
+        "Les mêmes droits que vous",
+        "L’assistant ne voit que ce que la personne connectée a le droit de voir."
+      ],
+      [
+        "Signalé et enregistré",
+        "Chaque message rédigé est signalé, avec qui l’a envoyé et quand."
+      ],
+      [
+        "Pas d’entraînement",
+        "Nous n’utilisons pas vos données pour entraîner des modèles d’IA, et nos fournisseurs d’IA n’y sont pas autorisés non plus."
+      ]
+    ],
+    "dLabel": "Rédigé par l’assistant",
+    "dNot": "Non envoyé",
+    "dTo": "À Dr Sana, Crescent Clinics · WhatsApp",
+    "dText": "Bonjour Dr Sana, petit rappel : votre facture est maintenant à régler. Vous pouvez payer par carte ou par virement depuis ce lien.",
+    "dSend": "Envoyer",
+    "dEdit": "Modifier",
+    "dHint": "En attente d’une personne",
+    "log": [
+      [
+        "AI",
+        "Coconut AI",
+        "a rédigé le rappel",
+        "14:00",
+        "ai"
+      ],
+      [
+        "AY",
+        "Ayesha",
+        "l’a relu et modifié",
+        "14:01",
+        "me"
+      ],
+      [
+        "AY",
+        "Ayesha",
+        "a cliqué sur Envoyer",
+        "14:02",
+        "me"
+      ]
+    ],
+    "trainNote": "Vos données ne servent pas à entraîner des modèles d’IA.",
+    "hvEy": "En toute franchise",
+    "hvH": "Ce que nous avons, et ce que nous ne revendiquons pas encore.",
+    "hvP": "Pas de jargon, pas de badges que nous n’avons pas mérités.",
+    "haveT": "Ce que nous avons aujourd’hui",
+    "have": [
+      "Chaque espace isolé au niveau de la base de données",
+      "Chiffrement en transit et au repos",
+      "Connexion en deux étapes",
+      "Rôles et journal d’audit",
+      "Sauvegardes quotidiennes, restauration testée chaque mois",
+      "Accès de notre équipe seulement avec votre accord",
+      "Export en CSV ou JSON",
+      "Aucun entraînement sur vos données"
+    ],
+    "notT": "Pas encore revendiqué",
+    "notD": "Nous ne détenons pas encore de certifications de sécurité comme SOC 2 ou ISO 27001. Nous le dirons ici quand nous les aurons, et pas avant.",
+    "bugT": "Vous avez trouvé un problème ?",
+    "bugD": "Écrivez-nous. Une personne répond sous un jour ouvré, et nous vous dirons ce que nous avons corrigé.",
+    "closing": "Des questions sur la sécurité ? Demandez aux fondateurs."
+  }
+}

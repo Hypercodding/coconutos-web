@@ -266,11 +266,11 @@ test.describe('phone chat: the newest message is fully visible', () => {
   for (const width of [390, 768, 1024, 1440]) {
     test(`at ${width} px`, async ({ page }) => {
       await page.setViewportSize({ width, height: 900 });
-      for (const path of ['/', '/whatsapp']) {
+      // /whatsapp (v2) shows the chat in a card next to the client record, not in a phone frame.
+      for (const path of ['/']) {
         await page.goto(path);
         const screens = page.locator('[data-phone-screen]');
         const n = await screens.count();
-        let checked = 0;
         for (let i = 0; i < n; i++) {
           const screen = screens.nth(i);
           if (!(await screen.isVisible())) continue;
@@ -283,9 +283,7 @@ test.describe('phone chat: the newest message is fully visible', () => {
           });
           expect(box.lastBottom).toBeLessThanOrEqual(box.bottom + 0.5);
           expect(box.lastTop).toBeGreaterThanOrEqual(box.top);
-          checked++;
         }
-        if (path === '/whatsapp') expect(checked).toBeGreaterThan(0);
       }
     });
   }
@@ -438,7 +436,8 @@ test.describe('search and AI visibility', () => {
   });
 
   test('every FAQ answer is in the HTML and matches the FAQPage data', async ({ request }) => {
-    for (const path of ['/', '/whatsapp', '/security', '/pricing']) {
+    // The v2 WhatsApp, Security and Client portal pages have no FAQ section, so they emit no FAQPage data.
+    for (const path of ['/', '/pricing']) {
       const html = await (await request.get(path)).text();
       const visible = html.replace(/<script[\s\S]*?<\/script>/g, '');
       const lds = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]

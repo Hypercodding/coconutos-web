@@ -111,7 +111,8 @@
     "reply": "We reply to every application within a week.",
     "half": "17.50",
     "success": "Thank you. Your application is in, and we will reply within a week.",
-    "closing": "Help us build the tool you want to use."
+    "closing": "Help us build the tool you want to use.",
+    "h1": "Run your client work on Coconut OS before anyone else."
   },
   "ar": {
     "meta": {
@@ -225,7 +226,8 @@
     "reply": "نرد على كل طلب خلال أسبوع.",
     "half": "17.50",
     "success": "شكرًا لك. وصلنا طلبك، وسنرد عليك خلال أسبوع.",
-    "closing": "ساعدنا في بناء الأداة التي تريد استخدامها."
+    "closing": "ساعدنا في بناء الأداة التي تريد استخدامها.",
+    "h1": "أدِر أعمال عملائك على Coconut OS قبل الجميع."
   },
   "ur": {
     "meta": {
@@ -339,7 +341,8 @@
     "reply": "ہم ہر درخواست کا جواب ایک ہفتے کے اندر دیتے ہیں۔",
     "half": "17.50",
     "success": "شکریہ۔ آپ کی درخواست موصول ہو گئی ہے، ہم ایک ہفتے کے اندر جواب دیں گے۔",
-    "closing": "وہ ٹول بنانے میں ہماری مدد کریں جو آپ استعمال کرنا چاہتے ہیں۔"
+    "closing": "وہ ٹول بنانے میں ہماری مدد کریں جو آپ استعمال کرنا چاہتے ہیں۔",
+    "h1": "اپنے کلائنٹس کا کام سب سے پہلے Coconut OS پر چلائیں۔"
   },
   "es": {
     "meta": {
@@ -453,7 +456,8 @@
     "reply": "Respondemos a todas las solicitudes en menos de una semana.",
     "half": "17,50",
     "success": "Gracias. Hemos recibido tu solicitud y te responderemos en una semana.",
-    "closing": "Ayúdanos a construir la herramienta que quieres usar."
+    "closing": "Ayúdanos a construir la herramienta que quieres usar.",
+    "h1": "Lleva el trabajo de tus clientes en Coconut OS antes que nadie."
   },
   "fr": {
     "meta": {
@@ -567,6 +571,7 @@
     "reply": "Nous répondons à chaque candidature sous une semaine.",
     "half": "17,50",
     "success": "Merci. Votre candidature est bien reçue, nous vous répondrons sous une semaine.",
-    "closing": "Aidez-nous à construire l’outil que vous voulez utiliser."
+    "closing": "Aidez-nous à construire l’outil que vous voulez utiliser.",
+    "h1": "Gérez le travail de vos clients sur Coconut OS avant tout le monde."
   }
 }

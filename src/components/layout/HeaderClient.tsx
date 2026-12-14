@@ -370,7 +370,7 @@ export function HeaderClient({
               href={signUp}
               className="group flex min-h-11 flex-none items-center px-1 text-ink no-underline"
             >
-              <span className="flex h-9 items-center rounded-full bg-lime px-3.5 text-sm font-semibold whitespace-nowrap transition-[background-color,transform] duration-[120ms] ease-out group-hover:bg-[#bde33c] group-active:scale-[0.97]">
+              <span className="flex min-h-9 items-center rounded-full bg-lime px-3.5 py-0.5 text-sm font-semibold whitespace-nowrap transition-[background-color,transform] duration-[120ms] ease-out group-hover:bg-[#bde33c] group-active:scale-[0.97]">
                 {s.startShort}
               </span>
             </SmartLink>

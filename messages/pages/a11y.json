@@ -121,7 +121,8 @@
       "Your device, browser and any assistive technology"
     ],
     "written": "Statement written 3 December 2026. We review it every six months and with every major release.",
-    "closing": "Start with your next client."
+    "closing": "Start with your next client.",
+    "h1": "Coconut OS should work for everyone who uses it."
   },
   "ar": {
     "meta": {
@@ -245,7 +246,8 @@
       "جهازك ومتصفحك وأي تقنية مساعدة تستخدمها"
     ],
     "written": "كُتب هذا البيان في 3 ديسمبر 2026. نراجعه كل ستة أشهر ومع كل إصدار رئيسي.",
-    "closing": "ابدأ مع عميلك القادم."
+    "closing": "ابدأ مع عميلك القادم.",
+    "h1": "يجب أن يناسب Coconut OS كل من يستخدمه."
   },
   "ur": {
     "meta": {
@@ -369,7 +371,8 @@
       "آپ کا آلہ، براؤزر اور کوئی بھی معاون ٹیکنالوجی"
     ],
     "written": "یہ بیان 3 دسمبر 2026 کو لکھا گیا۔ ہم ہر چھ ماہ بعد اور ہر بڑی ریلیز کے ساتھ اس کا جائزہ لیتے ہیں۔",
-    "closing": "اپنے اگلے کلائنٹ سے شروع کریں۔"
+    "closing": "اپنے اگلے کلائنٹ سے شروع کریں۔",
+    "h1": "Coconut OS کو ہر استعمال کرنے والے کے لیے کام کرنا چاہیے۔"
   },
   "es": {
     "meta": {
@@ -493,7 +496,8 @@
       "Tu dispositivo, navegador y cualquier tecnología de apoyo"
     ],
     "written": "Declaración redactada el 3 de diciembre de 2026. La revisamos cada seis meses y con cada versión importante.",
-    "closing": "Empieza con tu próximo cliente."
+    "closing": "Empieza con tu próximo cliente.",
+    "h1": "Coconut OS debe funcionar para todas las personas que lo usan."
   },
   "fr": {
     "meta": {
@@ -617,6 +621,7 @@
       "Votre appareil, votre navigateur et toute technologie d’assistance"
     ],
     "written": "Déclaration rédigée le 3 décembre 2026. Nous la révisons tous les six mois et à chaque version majeure.",
-    "closing": "Commencez avec votre prochain client."
+    "closing": "Commencez avec votre prochain client.",
+    "h1": "Coconut OS doit fonctionner pour toutes les personnes qui l’utilisent."
   }
 }

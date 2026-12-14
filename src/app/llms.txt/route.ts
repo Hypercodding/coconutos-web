@@ -1,4 +1,12 @@
 import en from '../../../messages/en.json';
+import home from '../../../messages/pages/home.json';
+import how from '../../../messages/pages/how.json';
+import whatsapp from '../../../messages/pages/whatsapp.json';
+import portal from '../../../messages/pages/portal.json';
+import pricing from '../../../messages/pages/pricing.json';
+import security from '../../../messages/pages/security.json';
+import partners from '../../../messages/pages/partners.json';
+import contact from '../../../messages/pages/contact.json';
 import { PLAN_NAMES, PRICES } from '@/content/pricing';
 import { CONTACT_EMAIL, SITE_URL } from '@/lib/site';
 
@@ -25,32 +33,23 @@ export function GET() {
     facts,
     '',
     '## Product',
-    `- [How it works](${u('/how-it-works')}): ${en.How.meta.description}`,
-    `- [WhatsApp](${u('/whatsapp')}): ${en.WhatsApp.meta.description}`,
-    `- [Client portal](${u('/client-portal')}): ${en.Portal.meta.description}`,
-    `- [Pricing](${u('/pricing')}): ${price} per person per month. ${en.Pricing.meta.description}`,
-    `- [Security](${u('/security')}): ${en.Security.meta.description}`,
+    `- [How it works](${u('/how-it-works')}): ${how.en.meta.description}`,
+    `- [WhatsApp](${u('/whatsapp')}): ${whatsapp.en.meta.description}`,
+    `- [Client portal](${u('/client-portal')}): ${portal.en.meta.description}`,
+    `- [Pricing](${u('/pricing')}): ${price} per person per month. ${pricing.en.meta.description}`,
+    `- [Security](${u('/security')}): ${security.en.meta.description}`,
     '',
     '## Company',
     `- [About](${u('/about')}): ${en.About.meta.description}`,
-    `- [Design partners](${u('/design-partners')}): ${en.Partners.meta.description}`,
-    `- [Contact](${u('/contact')}): ${CONTACT_EMAIL}. ${en.Contact.meta.description}`,
+    `- [Design partners](${u('/design-partners')}): ${partners.en.meta.description}`,
+    `- [Contact](${u('/contact')}): ${CONTACT_EMAIL}. ${contact.en.meta.description}`,
     `- [Blog](${u('/blog')}): ${en.Blog.meta.description}`,
     '',
     '## Questions',
-    faq(en.Home.faq.items),
+    faq(home.en.faq.items),
     '',
     '### Pricing',
-    faq(en.Pricing.faq as QA[]),
-    '',
-    '### WhatsApp',
-    faq(en.WhatsApp.faq.items),
-    '',
-    '### Client portal',
-    faq(en.Portal.faq.items),
-    '',
-    '### Security',
-    faq(en.Security.faq.items),
+    faq(pricing.en.faq as QA[]),
     '',
     '## Languages',
     `The site is also in Arabic (${u('/ar')}), Urdu (${u('/ur')}), Spanish (${u('/es')}) and French (${u('/fr')}).`,

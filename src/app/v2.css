@@ -404,9 +404,17 @@
 .v2:lang(ar){font-family:var(--v2-sans),system-ui,sans-serif}
 .v2:lang(ur){font-family:var(--v2-sans),serif;line-height:1.9}
 .v2:lang(ar) h1,.v2:lang(ar) h2,.v2:lang(ar) h3,.v2:lang(ur) h1,.v2:lang(ur) h2,.v2:lang(ur) h3{letter-spacing:0}
-.v2:lang(ur) h1{line-height:1.55}
-.v2:lang(ur) .h2,.v2:lang(ur) h2{line-height:1.6}
-.v2:lang(ur) h3{line-height:1.7}
-.v2:lang(ur) .btn,.v2:lang(ur) .segb,.v2:lang(ur) .cb,.v2:lang(ur) .lchip,.v2:lang(ur) .pcta{line-height:1.2}
+/* Urdu: measured with the real Noto Nastaliq Urdu (the canvas could not load it). Nastaliq needs far
+   more line height than Latin, and fixed-height pills and buttons must be allowed to grow. */
+.v2:lang(ur) h1{line-height:1.65}
+.v2:lang(ur) .h2,.v2:lang(ur) h2{line-height:1.75}
+.v2:lang(ur) h3{line-height:1.8}
+.v2:lang(ur) .lead-p{line-height:2}
+.v2:lang(ur) :where(p,li,dd,td,th,label,small){line-height:1.95}
+.v2:lang(ur) .btn{height:auto;min-height:44px;padding-block:6px;line-height:1.6}
+.v2:lang(ur) .segb,.v2:lang(ur) .cb,.v2:lang(ur) .pcta{line-height:1.6}
+.v2:lang(ur) .mini,.v2:lang(ur) .chip,.v2:lang(ur) .pb2,.v2:lang(ur) .lchip{height:auto;min-height:30px;padding-block:3px;line-height:1.7}
+/* Mono, letter-spaced, uppercase eyebrows break Arabic letter joining: use the page font instead. */
+.v2:lang(ar) .eyebrow,.v2:lang(ur) .eyebrow{font-family:inherit;letter-spacing:0;text-transform:none;font-size:14px}
 .v2 [dir=rtl] .ico.flip,.v2[dir=rtl] .ico.flip,[dir=rtl] .v2 .ico.flip{transform:scaleX(-1)}
 .v2 .num,.v2 .mono{direction:ltr;unicode-bidi:isolate}

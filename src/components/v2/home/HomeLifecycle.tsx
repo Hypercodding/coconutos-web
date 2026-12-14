@@ -61,15 +61,23 @@ export function HomeLifecycle({ t }: { t: Props }) {
     if (!el || !g) return { top: 0, span: 1 };
     const stick = parseFloat(getComputedStyle(g).top) || PIN_TOP;
     const top = el.getBoundingClientRect().top + window.scrollY - stick;
-    return { top, span: Math.max(1, el.offsetHeight - g.offsetHeight) };
-  }, []);
+    // The scroll run is the spacer after the grid, so it never depends on the grid's height.
+    return { top, span: Math.max(1, (window.innerHeight * n * PER_STAGE_VH) / 100) };
+  }, [n]);
 
   // Pass the grid's height to CSS so the sticky offset can centre it below the header.
   useEffect(() => {
     const el = track.current;
     const g = grid.current;
     if (!pin || !el || !g) return;
-    const ro = new ResizeObserver(() => el.style.setProperty('--gh', `${g.offsetHeight}px`));
+    // Only ever grows: the grid keeps the tallest stage's height (CSS min-height), so switching
+    // stages never moves the pinned grid, which would shift the scroll mapping and flip it back.
+    let max = 0;
+    const ro = new ResizeObserver(() => {
+      if (g.offsetHeight <= max) return;
+      max = g.offsetHeight;
+      el.style.setProperty('--gh', `${max}px`);
+    });
     ro.observe(g);
     return () => ro.disconnect();
   }, [pin]);

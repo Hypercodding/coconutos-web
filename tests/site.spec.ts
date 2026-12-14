@@ -438,7 +438,7 @@ test.describe('search and AI visibility', () => {
   });
 
   test('every FAQ answer is in the HTML and matches the FAQPage data', async ({ request }) => {
-    for (const path of ['/', '/whatsapp', '/client-portal', '/security', '/pricing']) {
+    for (const path of ['/', '/whatsapp', '/security', '/pricing']) {
       const html = await (await request.get(path)).text();
       const visible = html.replace(/<script[\s\S]*?<\/script>/g, '');
       const lds = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]

@@ -1,1 +1,1037 @@
-{"en": {}, "ar": {}, "ur": {}, "es": {}, "fr": {}}
+{
+  "en": {
+    "meta": {
+      "title": "Client portal",
+      "description": "One link per client, no passwords. Work to approve, contracts to sign, invoices to pay and requests to raise, in one branded portal.",
+      "seoTitle": "Client portal with no passwords"
+    },
+    "closing": "Give your next client one link.",
+    "eyebrow": "Client portal",
+    "h1a": "One link per client.",
+    "h1b": "No passwords.",
+    "lead": "Each client gets one page for everything with you: work to approve, contracts to sign, invoices to pay and requests to raise. They sign in with a code, never an account.",
+    "cta": "Join the private beta",
+    "cta2": "Chat with us on WhatsApp",
+    "note": "Free for every client, on every plan. Clients never pay.",
+    "mockLabel": "Example client portal for Margalla Properties",
+    "via": "Opened from a WhatsApp link",
+    "nopw": "no password",
+    "brandSub": "Client portal · Margalla Properties",
+    "nav": [
+      "Home",
+      "Approvals",
+      "Files",
+      "Invoices",
+      "Support"
+    ],
+    "hi": "Hi Faisal, 2 things need you.",
+    "tiles": [
+      [
+        "Needs you",
+        "2 approvals",
+        "Due Thursday"
+      ],
+      [
+        "Contract",
+        "C-0036 signed",
+        "Tue 15:10"
+      ],
+      [
+        "Invoices",
+        "Nothing due",
+        "Last paid Thu"
+      ],
+      [
+        "Requests",
+        "1 open",
+        "Reply within 4 h"
+      ]
+    ],
+    "rowT": "Homepage designs, round 2",
+    "rowS": "Website redesign · 4 screens",
+    "review": "Review",
+    "row2T": "INV-0157 · Deposit",
+    "row2S": "Paid by bank transfer · receipt sent",
+    "row2C": "Paid",
+    "sample": "Sample data",
+    "facts": [
+      [
+        "One link",
+        "Sent on WhatsApp or by email."
+      ],
+      [
+        "No password",
+        "A six-digit code instead."
+      ],
+      [
+        "Approvals",
+        "Comments on the work itself."
+      ],
+      [
+        "Files",
+        "Always the latest version."
+      ],
+      [
+        "Invoices",
+        "Card, transfer or local apps."
+      ],
+      [
+        "Support",
+        "Requests with a visible reply time."
+      ]
+    ],
+    "signK": "Signing in",
+    "signH": "Three taps, and they are in.",
+    "signP": "No account to create, no password to forget, and nothing to install.",
+    "sign": [
+      [
+        "Open the link",
+        "From WhatsApp, email or a bookmark. It works on any phone or computer."
+      ],
+      [
+        "Type the code",
+        "A six-digit code arrives by WhatsApp or email. No password to forget."
+      ],
+      [
+        "Stay signed in",
+        "For 30 days on that device, unless they sign out. They can see every device in settings."
+      ]
+    ],
+    "waMsg": "Your homepage designs are ready to review.",
+    "codeL": "Code sent by WhatsApp",
+    "devices": [
+      [
+        "iPhone · Islamabad",
+        "This device"
+      ],
+      [
+        "Chrome on Windows",
+        "Last week"
+      ]
+    ],
+    "signedFor": "Signed in for 30 days on this phone",
+    "seeK": "What your client sees",
+    "seeH": "Everything they used to email you about.",
+    "seeP": "One page on their phone for the whole relationship with you, built for phones first because that is where clients open links.",
+    "phoneLabel": "Example portal screen on a phone: approving a homepage design",
+    "pTitle": "Approvals",
+    "pItem": "Homepage design, version 3",
+    "pPin": "Can the logo be a little larger?",
+    "pApprove": "Approve version 3",
+    "pChanges": "Ask for changes",
+    "pNext": "Also waiting",
+    "pNext1": "About page, version 2",
+    "can": [
+      [
+        "Approve work",
+        "Designs, drafts and milestones, with comments on the work itself."
+      ],
+      [
+        "Ask for changes",
+        "Changes outside the scope are priced before anyone starts."
+      ],
+      [
+        "Sign contracts",
+        "Read and sign on a phone with a one-time code."
+      ],
+      [
+        "Pay invoices",
+        "Card, bank transfer or local payment apps, with receipts."
+      ],
+      [
+        "Raise a request",
+        "Support requests with a reply-time target they can see."
+      ],
+      [
+        "Find files",
+        "Every file you have shared, in one place, always the latest version."
+      ]
+    ],
+    "helpT": "Portal helper · answers from their own records",
+    "helpQ": "Where is my project?",
+    "helpA": "Milestone 2 of 3. Seven of twelve designs are approved; three are waiting for you.",
+    "flowK": "Approve, sign, pay",
+    "flowH": "The three things clients do most, in a tap.",
+    "flowP": "Each one starts from a link and ends with a record on both sides. No attachments, no printing, no chasing.",
+    "fa": {
+      "k": "Approve",
+      "t": "Homepage design, version 3",
+      "d": "Comments sit on the work itself. Changes outside the scope are priced before anyone starts.",
+      "btn": "Approve version 3",
+      "done": "Approved by Faisal, 11:20"
+    },
+    "fs": {
+      "k": "Sign",
+      "t": "Contract C-0036",
+      "d": "They read it on their phone and sign with a one-time code. Both sides get the signed PDF.",
+      "done": "Signed, PDF sent to both sides"
+    },
+    "fp": {
+      "k": "Pay",
+      "d": "Card, bank transfer or local payment apps, with a receipt the moment it is paid.",
+      "pays": [
+        "Raast",
+        "Bank transfer",
+        "Card"
+      ],
+      "done": "Paid, receipt sent"
+    },
+    "privK": "Privacy",
+    "privH": "Only what they should see.",
+    "privP": "Each client sees only their own work, and you choose which projects they see. Everything internal stays with your team.",
+    "inT": "In their portal",
+    "inL": [
+      "Their own projects and files",
+      "Their quotes, contracts and invoices",
+      "Their support requests"
+    ],
+    "outT": "Never in the portal",
+    "outL": [
+      "Internal notes and comments",
+      "Costs and margins",
+      "Every other client"
+    ],
+    "brandK": "Your brand",
+    "brandH": "It looks like yours, not ours.",
+    "brandP": "Your logo and colours on every page, link and PDF. Messages and emails come from your name.",
+    "pts": [
+      "Free for every client, on every plan. Clients never pay.",
+      "Each client only sees their own work; you choose which projects they see.",
+      "Built for phones first, because that is where clients open links.",
+      "Available in English now; more languages will follow."
+    ],
+    "bWa": "WhatsApp message",
+    "bWaMsg": "Hi Faisal, your contract is ready to sign.",
+    "bPdf": "Contract C-0036",
+    "bPdfSub": "Coconut Studio · Islamabad",
+    "bFree": "Free for clients"
+  },
+  "ar": {
+    "meta": {
+      "title": "بوابة العملاء",
+      "description": "رابط واحد لكل عميل، بلا كلمات مرور. أعمال للموافقة، وعقود للتوقيع، وفواتير للدفع، وطلبات لتقديمها، في بوابة واحدة تحمل علامتك.",
+      "seoTitle": "بوابة العملاء بلا كلمات مرور"
+    },
+    "closing": "امنح عميلك القادم رابطًا واحدًا.",
+    "eyebrow": "بوابة العميل",
+    "h1a": "رابط واحد لكل عميل.",
+    "h1b": "بلا كلمات مرور.",
+    "lead": "يحصل كل عميل على صفحة واحدة لكل ما بينكما: أعمال للاعتماد، وعقود للتوقيع، وفواتير للدفع، وطلبات للتقديم. يدخل برمز، لا بحساب.",
+    "cta": "انضم إلى النسخة التجريبية الخاصة",
+    "cta2": "تحدّث معنا على واتساب",
+    "note": "مجانية لكل عميل، في كل الباقات. العملاء لا يدفعون شيئًا.",
+    "mockLabel": "مثال على بوابة عميل لشركة Margalla Properties",
+    "via": "فُتحت من رابط على واتساب",
+    "nopw": "بلا كلمة مرور",
+    "brandSub": "بوابة العميل · Margalla Properties",
+    "nav": [
+      "الرئيسية",
+      "الاعتمادات",
+      "الملفات",
+      "الفواتير",
+      "الدعم"
+    ],
+    "hi": "مرحبًا فيصل، أمران بانتظارك.",
+    "tiles": [
+      [
+        "بانتظارك",
+        "اعتمادان",
+        "قبل الخميس"
+      ],
+      [
+        "العقد",
+        "C-0036 موقّع",
+        "الثلاثاء 15:10"
+      ],
+      [
+        "الفواتير",
+        "لا شيء مستحق",
+        "آخر دفعة الخميس"
+      ],
+      [
+        "الطلبات",
+        "طلب مفتوح",
+        "الرد خلال 4 ساعات"
+      ]
+    ],
+    "rowT": "تصاميم الصفحة الرئيسية، الجولة 2",
+    "rowS": "إعادة تصميم الموقع · 4 شاشات",
+    "review": "مراجعة",
+    "row2T": "INV-0157 · دفعة مقدمة",
+    "row2S": "دُفعت بتحويل بنكي · أُرسل الإيصال",
+    "row2C": "مدفوعة",
+    "sample": "بيانات توضيحية",
+    "facts": [
+      [
+        "رابط واحد",
+        "يُرسل عبر واتساب أو البريد الإلكتروني."
+      ],
+      [
+        "بلا كلمة مرور",
+        "رمز من ستة أرقام بدلًا منها."
+      ],
+      [
+        "الاعتمادات",
+        "تعليقات على العمل نفسه."
+      ],
+      [
+        "الملفات",
+        "دائمًا أحدث نسخة."
+      ],
+      [
+        "الفواتير",
+        "بطاقة أو تحويل أو تطبيقات محلية."
+      ],
+      [
+        "الدعم",
+        "طلبات بوقت رد واضح."
+      ]
+    ],
+    "signK": "تسجيل الدخول",
+    "signH": "ثلاث لمسات، ويدخل.",
+    "signP": "لا حساب يُنشأ، ولا كلمة مرور تُنسى، ولا شيء يُثبَّت.",
+    "sign": [
+      [
+        "يفتح الرابط",
+        "من واتساب أو البريد أو الإشارات المرجعية. يعمل على أي هاتف أو حاسوب."
+      ],
+      [
+        "يكتب الرمز",
+        "يصله رمز من ستة أرقام عبر واتساب أو البريد. لا كلمة مرور تُنسى."
+      ],
+      [
+        "يبقى متصلًا",
+        "لمدة 30 يومًا على ذلك الجهاز، ما لم يسجّل الخروج. ويرى كل أجهزته في الإعدادات."
+      ]
+    ],
+    "waMsg": "تصاميم صفحتك الرئيسية جاهزة للمراجعة.",
+    "codeL": "رمز أُرسل عبر واتساب",
+    "devices": [
+      [
+        "iPhone · إسلام آباد",
+        "هذا الجهاز"
+      ],
+      [
+        "Chrome على Windows",
+        "الأسبوع الماضي"
+      ]
+    ],
+    "signedFor": "متصل لمدة 30 يومًا على هذا الهاتف",
+    "seeK": "ما يراه عميلك",
+    "seeH": "كل ما كان يراسلك بشأنه.",
+    "seeP": "صفحة واحدة على هاتفه لكل تعاملاته معك، مصممة للهاتف أولًا لأن العملاء يفتحون الروابط عليه.",
+    "phoneLabel": "مثال على شاشة البوابة في الهاتف: اعتماد تصميم الصفحة الرئيسية",
+    "pTitle": "الاعتمادات",
+    "pItem": "تصميم الصفحة الرئيسية، النسخة 3",
+    "pPin": "هل يمكن تكبير الشعار قليلًا؟",
+    "pApprove": "اعتمد النسخة 3",
+    "pChanges": "اطلب تعديلات",
+    "pNext": "بانتظارك أيضًا",
+    "pNext1": "صفحة «من نحن»، النسخة 2",
+    "can": [
+      [
+        "اعتماد الأعمال",
+        "التصاميم والمسودات والمراحل، مع تعليقات على العمل نفسه."
+      ],
+      [
+        "طلب تعديلات",
+        "التعديلات خارج النطاق تُسعَّر قبل أن يبدأ أحد بها."
+      ],
+      [
+        "توقيع العقود",
+        "قراءة وتوقيع على الهاتف برمز لمرة واحدة."
+      ],
+      [
+        "دفع الفواتير",
+        "بطاقة أو تحويل بنكي أو تطبيقات دفع محلية، مع إيصالات."
+      ],
+      [
+        "تقديم طلب",
+        "طلبات دعم بهدف لوقت الرد يراه العميل."
+      ],
+      [
+        "العثور على الملفات",
+        "كل ملف شاركته، في مكان واحد، وبأحدث نسخة دائمًا."
+      ]
+    ],
+    "helpT": "مساعد البوابة · يجيب من سجلات العميل نفسه",
+    "helpQ": "أين وصل مشروعي؟",
+    "helpA": "المرحلة 2 من 3. اعتُمد سبعة من اثني عشر تصميمًا، وثلاثة بانتظارك.",
+    "flowK": "اعتماد، توقيع، دفع",
+    "flowH": "أكثر ثلاثة أشياء يفعلها العملاء، بلمسة.",
+    "flowP": "كل واحد منها يبدأ برابط وينتهي بسجل لدى الطرفين. بلا مرفقات ولا طباعة ولا ملاحقة.",
+    "fa": {
+      "k": "اعتماد",
+      "t": "تصميم الصفحة الرئيسية، النسخة 3",
+      "d": "التعليقات على العمل نفسه. والتعديلات خارج النطاق تُسعَّر قبل أن يبدأ أحد بها.",
+      "btn": "اعتمد النسخة 3",
+      "done": "اعتمده فيصل، 11:20"
+    },
+    "fs": {
+      "k": "توقيع",
+      "t": "العقد C-0036",
+      "d": "يقرؤه على هاتفه ويوقّع برمز لمرة واحدة. ويحصل الطرفان على ملف PDF موقّع.",
+      "done": "وُقّع، وأُرسل PDF إلى الطرفين"
+    },
+    "fp": {
+      "k": "دفع",
+      "d": "بطاقة أو تحويل بنكي أو تطبيقات دفع محلية، مع إيصال لحظة الدفع.",
+      "pays": [
+        "Raast",
+        "تحويل بنكي",
+        "بطاقة"
+      ],
+      "done": "دُفعت، وأُرسل الإيصال"
+    },
+    "privK": "الخصوصية",
+    "privH": "فقط ما يجب أن يراه.",
+    "privP": "كل عميل يرى عمله فقط، وأنت تختار المشاريع التي تظهر له. كل ما هو داخلي يبقى مع فريقك.",
+    "inT": "في بوابته",
+    "inL": [
+      "مشاريعه وملفاته",
+      "عروض أسعاره وعقوده وفواتيره",
+      "طلبات الدعم الخاصة به"
+    ],
+    "outT": "لا يظهر في البوابة أبدًا",
+    "outL": [
+      "الملاحظات والتعليقات الداخلية",
+      "التكاليف والهوامش",
+      "أي عميل آخر"
+    ],
+    "brandK": "علامتك التجارية",
+    "brandH": "تبدو بوابتك أنت، لا بوابتنا.",
+    "brandP": "شعارك وألوانك على كل صفحة ورابط وملف PDF. والرسائل والبريد يصلان باسمك.",
+    "pts": [
+      "مجانية لكل عميل، في كل الباقات. العملاء لا يدفعون شيئًا.",
+      "كل عميل يرى عمله فقط، وأنت تختار المشاريع التي يراها.",
+      "مصممة للهاتف أولًا، لأن العملاء يفتحون الروابط عليه.",
+      "متاحة بالإنجليزية الآن، وستتبعها لغات أخرى."
+    ],
+    "bWa": "رسالة واتساب",
+    "bWaMsg": "مرحبًا فيصل، عقدك جاهز للتوقيع.",
+    "bPdf": "العقد C-0036",
+    "bPdfSub": "Coconut Studio · إسلام آباد",
+    "bFree": "مجانية للعملاء"
+  },
+  "ur": {
+    "meta": {
+      "title": "کلائنٹ پورٹل",
+      "description": "ہر کلائنٹ کے لیے ایک لنک، کوئی پاس ورڈ نہیں۔ منظوری کے لیے کام، دستخط کے لیے کنٹریکٹس، ادائیگی کے لیے انوائسز، سب آپ کی برانڈنگ والے ایک پورٹل میں۔",
+      "seoTitle": "کلائنٹ پورٹل، بغیر پاس ورڈ کے"
+    },
+    "closing": "اپنے اگلے کلائنٹ کو ایک لنک دیں۔",
+    "eyebrow": "کلائنٹ پورٹل",
+    "h1a": "ہر کلائنٹ کے لیے ایک لنک۔",
+    "h1b": "کوئی پاس ورڈ نہیں۔",
+    "lead": "ہر کلائنٹ کو آپ کے ساتھ ہر کام کے لیے ایک صفحہ ملتا ہے: منظوری کے لیے کام، دستخط کے لیے معاہدے، ادائیگی کے لیے انوائس اور درخواستیں۔ وہ کوڈ سے داخل ہوتے ہیں، اکاؤنٹ سے کبھی نہیں۔",
+    "cta": "پرائیویٹ بیٹا میں شامل ہوں",
+    "cta2": "واٹس ایپ پر ہم سے بات کریں",
+    "note": "ہر پلان میں ہر کلائنٹ کے لیے مفت۔ کلائنٹ کبھی ادائیگی نہیں کرتے۔",
+    "mockLabel": "Margalla Properties کے کلائنٹ پورٹل کی مثال",
+    "via": "واٹس ایپ لنک سے کھولا گیا",
+    "nopw": "کوئی پاس ورڈ نہیں",
+    "brandSub": "کلائنٹ پورٹل · Margalla Properties",
+    "nav": [
+      "ہوم",
+      "منظوریاں",
+      "فائلیں",
+      "انوائس",
+      "سپورٹ"
+    ],
+    "hi": "فیصل صاحب، 2 کام آپ کے منتظر ہیں۔",
+    "tiles": [
+      [
+        "آپ کے منتظر",
+        "2 منظوریاں",
+        "جمعرات تک"
+      ],
+      [
+        "معاہدہ",
+        "C-0036 دستخط شدہ",
+        "منگل 15:10"
+      ],
+      [
+        "انوائس",
+        "کچھ واجب نہیں",
+        "آخری ادائیگی جمعرات"
+      ],
+      [
+        "درخواستیں",
+        "1 کھلی",
+        "4 گھنٹے میں جواب"
+      ]
+    ],
+    "rowT": "ہوم پیج ڈیزائن، دوسرا راؤنڈ",
+    "rowS": "ویب سائٹ کی نئی ڈیزائننگ · 4 اسکرینیں",
+    "review": "دیکھیں",
+    "row2T": "INV-0157 · ایڈوانس",
+    "row2S": "بینک ٹرانسفر سے ادا · رسید بھیج دی گئی",
+    "row2C": "ادا شدہ",
+    "sample": "نمونے کا ڈیٹا",
+    "facts": [
+      [
+        "ایک لنک",
+        "واٹس ایپ یا ای میل پر بھیجا جاتا ہے۔"
+      ],
+      [
+        "کوئی پاس ورڈ نہیں",
+        "اس کی جگہ چھ ہندسوں کا کوڈ۔"
+      ],
+      [
+        "منظوریاں",
+        "کام پر ہی تبصرے۔"
+      ],
+      [
+        "فائلیں",
+        "ہمیشہ تازہ ترین ورژن۔"
+      ],
+      [
+        "انوائس",
+        "کارڈ، ٹرانسفر یا مقامی ایپس۔"
+      ],
+      [
+        "سپورٹ",
+        "جواب کے واضح وقت کے ساتھ درخواستیں۔"
+      ]
+    ],
+    "signK": "سائن اِن",
+    "signH": "تین ٹیپ، اور وہ اندر۔",
+    "signP": "نہ اکاؤنٹ بنانا، نہ پاس ورڈ یاد رکھنا، نہ کچھ انسٹال کرنا۔",
+    "sign": [
+      [
+        "لنک کھولیں",
+        "واٹس ایپ، ای میل یا بُک مارک سے۔ کسی بھی فون یا کمپیوٹر پر چلتا ہے۔"
+      ],
+      [
+        "کوڈ لکھیں",
+        "چھ ہندسوں کا کوڈ واٹس ایپ یا ای میل پر آتا ہے۔ کوئی پاس ورڈ یاد نہیں رکھنا۔"
+      ],
+      [
+        "سائن اِن رہیں",
+        "اس ڈیوائس پر 30 دن تک، جب تک وہ سائن آؤٹ نہ کریں۔ سیٹنگز میں ہر ڈیوائس نظر آتی ہے۔"
+      ]
+    ],
+    "waMsg": "آپ کے ہوم پیج کے ڈیزائن دیکھنے کے لیے تیار ہیں۔",
+    "codeL": "کوڈ واٹس ایپ پر بھیجا گیا",
+    "devices": [
+      [
+        "iPhone · اسلام آباد",
+        "یہ ڈیوائس"
+      ],
+      [
+        "Chrome، Windows پر",
+        "پچھلے ہفتے"
+      ]
+    ],
+    "signedFor": "اس فون پر 30 دن کے لیے سائن اِن",
+    "seeK": "آپ کے کلائنٹ کو کیا نظر آتا ہے",
+    "seeH": "ہر وہ چیز جس کے لیے وہ آپ کو ای میل کرتے تھے۔",
+    "seeP": "آپ کے ساتھ پورے تعلق کے لیے ان کے فون پر ایک صفحہ، پہلے فون کے لیے بنا ہوا کیونکہ کلائنٹ لنک فون پر ہی کھولتے ہیں۔",
+    "phoneLabel": "فون پر پورٹل اسکرین کی مثال: ہوم پیج ڈیزائن کی منظوری",
+    "pTitle": "منظوریاں",
+    "pItem": "ہوم پیج ڈیزائن، ورژن 3",
+    "pPin": "کیا لوگو تھوڑا بڑا ہو سکتا ہے؟",
+    "pApprove": "ورژن 3 منظور کریں",
+    "pChanges": "تبدیلیاں مانگیں",
+    "pNext": "یہ بھی منتظر ہے",
+    "pNext1": "تعارف کا صفحہ، ورژن 2",
+    "can": [
+      [
+        "کام منظور کریں",
+        "ڈیزائن، ڈرافٹ اور مراحل، کام پر ہی تبصروں کے ساتھ۔"
+      ],
+      [
+        "تبدیلیاں مانگیں",
+        "اسکوپ سے باہر تبدیلیوں کی قیمت کام شروع ہونے سے پہلے طے ہوتی ہے۔"
+      ],
+      [
+        "معاہدوں پر دستخط",
+        "فون پر پڑھیں اور ایک بار کے کوڈ سے دستخط کریں۔"
+      ],
+      [
+        "انوائس ادا کریں",
+        "کارڈ، بینک ٹرانسفر یا مقامی ادائیگی ایپس، رسید کے ساتھ۔"
+      ],
+      [
+        "درخواست دیں",
+        "سپورٹ کی درخواستیں، جواب کے ایسے ہدف کے ساتھ جو انہیں نظر آئے۔"
+      ],
+      [
+        "فائلیں ڈھونڈیں",
+        "آپ کی شیئر کی ہوئی ہر فائل، ایک جگہ، ہمیشہ تازہ ترین ورژن۔"
+      ]
+    ],
+    "helpT": "پورٹل ہیلپر · ان کے اپنے ریکارڈ سے جواب",
+    "helpQ": "میرا پروجیکٹ کہاں تک پہنچا؟",
+    "helpA": "مرحلہ 2 از 3۔ بارہ میں سے سات ڈیزائن منظور ہو چکے ہیں؛ تین آپ کے منتظر ہیں۔",
+    "flowK": "منظوری، دستخط، ادائیگی",
+    "flowH": "کلائنٹس کے تین سب سے عام کام، ایک ٹیپ میں۔",
+    "flowP": "ہر ایک لنک سے شروع ہوتا ہے اور دونوں طرف ریکارڈ پر ختم ہوتا ہے۔ نہ اٹیچمنٹ، نہ پرنٹ، نہ پیچھا۔",
+    "fa": {
+      "k": "منظوری",
+      "t": "ہوم پیج ڈیزائن، ورژن 3",
+      "d": "تبصرے کام پر ہی ہوتے ہیں۔ اسکوپ سے باہر تبدیلیوں کی قیمت کام شروع ہونے سے پہلے طے ہوتی ہے۔",
+      "btn": "ورژن 3 منظور کریں",
+      "done": "فیصل نے منظور کیا، 11:20"
+    },
+    "fs": {
+      "k": "دستخط",
+      "t": "معاہدہ C-0036",
+      "d": "وہ اسے فون پر پڑھتے ہیں اور ایک بار کے کوڈ سے دستخط کرتے ہیں۔ دونوں فریقوں کو دستخط شدہ PDF ملتی ہے۔",
+      "done": "دستخط ہو گئے، PDF دونوں کو بھیج دی گئی"
+    },
+    "fp": {
+      "k": "ادائیگی",
+      "d": "کارڈ، بینک ٹرانسفر یا مقامی ادائیگی ایپس، اور ادائیگی ہوتے ہی رسید۔",
+      "pays": [
+        "Raast",
+        "بینک ٹرانسفر",
+        "کارڈ"
+      ],
+      "done": "ادا ہو گئی، رسید بھیج دی گئی"
+    },
+    "privK": "رازداری",
+    "privH": "صرف وہی جو انہیں دیکھنا چاہیے۔",
+    "privP": "ہر کلائنٹ صرف اپنا کام دیکھتا ہے، اور آپ چنتے ہیں کہ کون سے پروجیکٹ نظر آئیں۔ اندرونی سب کچھ آپ کی ٹیم کے پاس رہتا ہے۔",
+    "inT": "ان کے پورٹل میں",
+    "inL": [
+      "ان کے اپنے پروجیکٹ اور فائلیں",
+      "ان کی کوٹیشن، معاہدے اور انوائس",
+      "ان کی سپورٹ درخواستیں"
+    ],
+    "outT": "پورٹل میں کبھی نہیں",
+    "outL": [
+      "اندرونی نوٹس اور تبصرے",
+      "لاگت اور منافع",
+      "کوئی دوسرا کلائنٹ"
+    ],
+    "brandK": "آپ کا برانڈ",
+    "brandH": "یہ آپ کا لگتا ہے، ہمارا نہیں۔",
+    "brandP": "ہر صفحے، لنک اور PDF پر آپ کا لوگو اور رنگ۔ پیغامات اور ای میلز آپ کے نام سے جاتی ہیں۔",
+    "pts": [
+      "ہر پلان میں ہر کلائنٹ کے لیے مفت۔ کلائنٹ کبھی ادائیگی نہیں کرتے۔",
+      "ہر کلائنٹ صرف اپنا کام دیکھتا ہے؛ آپ چنتے ہیں کہ کون سے پروجیکٹ نظر آئیں۔",
+      "پہلے فون کے لیے بنا، کیونکہ کلائنٹ لنک وہیں کھولتے ہیں۔",
+      "ابھی انگریزی میں دستیاب؛ مزید زبانیں بعد میں آئیں گی۔"
+    ],
+    "bWa": "واٹس ایپ پیغام",
+    "bWaMsg": "فیصل صاحب، آپ کا معاہدہ دستخط کے لیے تیار ہے۔",
+    "bPdf": "معاہدہ C-0036",
+    "bPdfSub": "Coconut Studio · اسلام آباد",
+    "bFree": "کلائنٹس کے لیے مفت"
+  },
+  "es": {
+    "meta": {
+      "title": "Portal de clientes",
+      "description": "Un enlace por cliente, sin contraseñas. Trabajo por aprobar, contratos por firmar, facturas por pagar y solicitudes, en un portal con tu marca.",
+      "seoTitle": "Portal de clientes sin contraseñas"
+    },
+    "closing": "Dale a tu próximo cliente un solo enlace.",
+    "eyebrow": "Portal del cliente",
+    "h1a": "Un enlace por cliente.",
+    "h1b": "Sin contraseñas.",
+    "lead": "Cada cliente tiene una sola página para todo lo que hace contigo: trabajo que aprobar, contratos que firmar, facturas que pagar y solicitudes que abrir. Entra con un código, nunca con una cuenta.",
+    "cta": "Únete a la beta privada",
+    "cta2": "Escríbenos por WhatsApp",
+    "note": "Gratis para todos tus clientes, en todos los planes. Los clientes nunca pagan.",
+    "mockLabel": "Ejemplo de portal del cliente para Margalla Properties",
+    "via": "Abierto desde un enlace de WhatsApp",
+    "nopw": "sin contraseña",
+    "brandSub": "Portal del cliente · Margalla Properties",
+    "nav": [
+      "Inicio",
+      "Aprobaciones",
+      "Archivos",
+      "Facturas",
+      "Soporte"
+    ],
+    "hi": "Hola, Faisal: tienes 2 cosas pendientes.",
+    "tiles": [
+      [
+        "Pendiente",
+        "2 aprobaciones",
+        "Antes del jueves"
+      ],
+      [
+        "Contrato",
+        "C-0036 firmado",
+        "mar 15:10"
+      ],
+      [
+        "Facturas",
+        "Nada pendiente",
+        "Último pago el jueves"
+      ],
+      [
+        "Solicitudes",
+        "1 abierta",
+        "Respuesta en 4 h"
+      ]
+    ],
+    "rowT": "Diseños de la portada, ronda 2",
+    "rowS": "Rediseño del sitio web · 4 pantallas",
+    "review": "Revisar",
+    "row2T": "INV-0157 · Anticipo",
+    "row2S": "Pagada por transferencia · recibo enviado",
+    "row2C": "Pagada",
+    "sample": "Datos de ejemplo",
+    "facts": [
+      [
+        "Un enlace",
+        "Enviado por WhatsApp o por correo."
+      ],
+      [
+        "Sin contraseña",
+        "Un código de seis dígitos."
+      ],
+      [
+        "Aprobaciones",
+        "Comentarios sobre el propio trabajo."
+      ],
+      [
+        "Archivos",
+        "Siempre la última versión."
+      ],
+      [
+        "Facturas",
+        "Tarjeta, transferencia o apps locales."
+      ],
+      [
+        "Soporte",
+        "Solicitudes con tiempo de respuesta visible."
+      ]
+    ],
+    "signK": "Acceso",
+    "signH": "Tres toques y ya está dentro.",
+    "signP": "Sin crear cuentas, sin contraseñas que olvidar y sin nada que instalar.",
+    "sign": [
+      [
+        "Abre el enlace",
+        "Desde WhatsApp, el correo o un marcador. Funciona en cualquier móvil u ordenador."
+      ],
+      [
+        "Escribe el código",
+        "Un código de seis dígitos llega por WhatsApp o por correo. Ninguna contraseña que olvidar."
+      ],
+      [
+        "Sigue conectado",
+        "Durante 30 días en ese dispositivo, salvo que cierre sesión. Puede ver todos sus dispositivos en ajustes."
+      ]
+    ],
+    "waMsg": "Los diseños de tu portada están listos para revisar.",
+    "codeL": "Código enviado por WhatsApp",
+    "devices": [
+      [
+        "iPhone · Islamabad",
+        "Este dispositivo"
+      ],
+      [
+        "Chrome en Windows",
+        "La semana pasada"
+      ]
+    ],
+    "signedFor": "Sesión iniciada 30 días en este móvil",
+    "seeK": "Lo que ve tu cliente",
+    "seeH": "Todo lo que antes te pedía por correo.",
+    "seeP": "Una página en su móvil para toda la relación contigo, pensada primero para el móvil porque ahí es donde los clientes abren los enlaces.",
+    "phoneLabel": "Ejemplo de pantalla del portal en un móvil: aprobar el diseño de la portada",
+    "pTitle": "Aprobaciones",
+    "pItem": "Diseño de la portada, versión 3",
+    "pPin": "¿Se puede hacer el logo un poco más grande?",
+    "pApprove": "Aprobar la versión 3",
+    "pChanges": "Pedir cambios",
+    "pNext": "También pendiente",
+    "pNext1": "Página Nosotros, versión 2",
+    "can": [
+      [
+        "Aprobar trabajo",
+        "Diseños, borradores e hitos, con comentarios sobre el propio trabajo."
+      ],
+      [
+        "Pedir cambios",
+        "Los cambios fuera del alcance se presupuestan antes de empezar."
+      ],
+      [
+        "Firmar contratos",
+        "Leer y firmar en el móvil con un código de un solo uso."
+      ],
+      [
+        "Pagar facturas",
+        "Tarjeta, transferencia o apps de pago locales, con recibo."
+      ],
+      [
+        "Abrir una solicitud",
+        "Solicitudes de soporte con un tiempo de respuesta que pueden ver."
+      ],
+      [
+        "Encontrar archivos",
+        "Todo lo que has compartido, en un lugar, siempre en su última versión."
+      ]
+    ],
+    "helpT": "Ayudante del portal · responde con sus propios datos",
+    "helpQ": "¿Cómo va mi proyecto?",
+    "helpA": "Hito 2 de 3. Siete de doce diseños están aprobados; tres esperan tu revisión.",
+    "flowK": "Aprobar, firmar, pagar",
+    "flowH": "Lo que más hacen los clientes, con un toque.",
+    "flowP": "Cada acción empieza con un enlace y termina con un registro en ambos lados. Sin adjuntos, sin imprimir, sin perseguir a nadie.",
+    "fa": {
+      "k": "Aprobar",
+      "t": "Diseño de la portada, versión 3",
+      "d": "Los comentarios van sobre el propio trabajo. Los cambios fuera del alcance se presupuestan antes de empezar.",
+      "btn": "Aprobar la versión 3",
+      "done": "Aprobado por Faisal, 11:20"
+    },
+    "fs": {
+      "k": "Firmar",
+      "t": "Contrato C-0036",
+      "d": "Lo lee en su móvil y firma con un código de un solo uso. Ambas partes reciben el PDF firmado.",
+      "done": "Firmado, PDF enviado a ambas partes"
+    },
+    "fp": {
+      "k": "Pagar",
+      "d": "Tarjeta, transferencia o apps de pago locales, con recibo en cuanto se paga.",
+      "pays": [
+        "Raast",
+        "Transferencia",
+        "Tarjeta"
+      ],
+      "done": "Pagada, recibo enviado"
+    },
+    "privK": "Privacidad",
+    "privH": "Solo lo que debe ver.",
+    "privP": "Cada cliente ve solo su propio trabajo, y tú eliges qué proyectos ve. Todo lo interno se queda en tu equipo.",
+    "inT": "En su portal",
+    "inL": [
+      "Sus propios proyectos y archivos",
+      "Sus presupuestos, contratos y facturas",
+      "Sus solicitudes de soporte"
+    ],
+    "outT": "Nunca en el portal",
+    "outL": [
+      "Notas y comentarios internos",
+      "Costes y márgenes",
+      "Cualquier otro cliente"
+    ],
+    "brandK": "Tu marca",
+    "brandH": "Parece tuyo, no nuestro.",
+    "brandP": "Tu logotipo y tus colores en cada página, enlace y PDF. Los mensajes y correos salen con tu nombre.",
+    "pts": [
+      "Gratis para todos tus clientes, en todos los planes. Los clientes nunca pagan.",
+      "Cada cliente solo ve su propio trabajo; tú eliges qué proyectos ve.",
+      "Pensado primero para el móvil, porque ahí abren los enlaces.",
+      "Disponible en inglés por ahora; llegarán más idiomas."
+    ],
+    "bWa": "Mensaje de WhatsApp",
+    "bWaMsg": "Hola, Faisal: tu contrato está listo para firmar.",
+    "bPdf": "Contrato C-0036",
+    "bPdfSub": "Coconut Studio · Islamabad",
+    "bFree": "Gratis para clientes"
+  },
+  "fr": {
+    "meta": {
+      "title": "Portail client",
+      "description": "Un lien par client, sans mot de passe. Travaux à valider, contrats à signer, factures à régler et demandes à envoyer, dans un portail à vos couleurs.",
+      "seoTitle": "Portail client sans mot de passe"
+    },
+    "closing": "Donnez un seul lien à votre prochain client.",
+    "eyebrow": "Portail client",
+    "h1a": "Un lien par client.",
+    "h1b": "Aucun mot de passe.",
+    "lead": "Chaque client dispose d'une seule page pour tout ce qu'il fait avec vous : travaux à valider, contrats à signer, factures à régler et demandes à envoyer. Il se connecte avec un code, jamais avec un compte.",
+    "cta": "Rejoindre la bêta privée",
+    "cta2": "Écrivez-nous sur WhatsApp",
+    "note": "Gratuit pour tous vos clients, avec toutes les offres. Les clients ne paient jamais.",
+    "mockLabel": "Exemple de portail client pour Margalla Properties",
+    "via": "Ouvert depuis un lien WhatsApp",
+    "nopw": "sans mot de passe",
+    "brandSub": "Portail client · Margalla Properties",
+    "nav": [
+      "Accueil",
+      "Validations",
+      "Fichiers",
+      "Factures",
+      "Support"
+    ],
+    "hi": "Bonjour Faisal, 2 choses vous attendent.",
+    "tiles": [
+      [
+        "À faire",
+        "2 validations",
+        "Avant jeudi"
+      ],
+      [
+        "Contrat",
+        "C-0036 signé",
+        "mar. 15:10"
+      ],
+      [
+        "Factures",
+        "Rien à payer",
+        "Dernier paiement jeudi"
+      ],
+      [
+        "Demandes",
+        "1 ouverte",
+        "Réponse sous 4 h"
+      ]
+    ],
+    "rowT": "Maquettes de la page d'accueil, tour 2",
+    "rowS": "Refonte du site web · 4 écrans",
+    "review": "Voir",
+    "row2T": "INV-0157 · Acompte",
+    "row2S": "Payée par virement · reçu envoyé",
+    "row2C": "Payée",
+    "sample": "Données d'exemple",
+    "facts": [
+      [
+        "Un lien",
+        "Envoyé sur WhatsApp ou par e-mail."
+      ],
+      [
+        "Sans mot de passe",
+        "Un code à six chiffres à la place."
+      ],
+      [
+        "Validations",
+        "Commentaires sur le travail lui-même."
+      ],
+      [
+        "Fichiers",
+        "Toujours la dernière version."
+      ],
+      [
+        "Factures",
+        "Carte, virement ou applis locales."
+      ],
+      [
+        "Support",
+        "Des demandes avec un délai de réponse visible."
+      ]
+    ],
+    "signK": "Connexion",
+    "signH": "Trois gestes, et il est connecté.",
+    "signP": "Aucun compte à créer, aucun mot de passe à retenir, rien à installer.",
+    "sign": [
+      [
+        "Ouvrir le lien",
+        "Depuis WhatsApp, un e-mail ou un favori. Fonctionne sur tout téléphone ou ordinateur."
+      ],
+      [
+        "Saisir le code",
+        "Un code à six chiffres arrive par WhatsApp ou par e-mail. Aucun mot de passe à retenir."
+      ],
+      [
+        "Rester connecté",
+        "Pendant 30 jours sur cet appareil, sauf déconnexion. Il voit tous ses appareils dans les réglages."
+      ]
+    ],
+    "waMsg": "Vos maquettes de page d'accueil sont prêtes à être relues.",
+    "codeL": "Code envoyé par WhatsApp",
+    "devices": [
+      [
+        "iPhone · Islamabad",
+        "Cet appareil"
+      ],
+      [
+        "Chrome sous Windows",
+        "La semaine dernière"
+      ]
+    ],
+    "signedFor": "Connecté 30 jours sur ce téléphone",
+    "seeK": "Ce que voit votre client",
+    "seeH": "Tout ce pour quoi il vous écrivait par e-mail.",
+    "seeP": "Une page sur son téléphone pour toute votre relation, pensée d'abord pour le mobile, car c'est là que les clients ouvrent les liens.",
+    "phoneLabel": "Exemple d'écran du portail sur téléphone : validation de la page d'accueil",
+    "pTitle": "Validations",
+    "pItem": "Page d'accueil, version 3",
+    "pPin": "Le logo peut-il être un peu plus grand ?",
+    "pApprove": "Valider la version 3",
+    "pChanges": "Demander des modifications",
+    "pNext": "En attente aussi",
+    "pNext1": "Page À propos, version 2",
+    "can": [
+      [
+        "Valider le travail",
+        "Maquettes, brouillons et jalons, avec des commentaires sur le travail lui-même."
+      ],
+      [
+        "Demander des modifications",
+        "Les modifications hors périmètre sont chiffrées avant de commencer."
+      ],
+      [
+        "Signer les contrats",
+        "Lire et signer sur téléphone avec un code à usage unique."
+      ],
+      [
+        "Régler les factures",
+        "Carte, virement ou applications de paiement locales, avec reçu."
+      ],
+      [
+        "Envoyer une demande",
+        "Des demandes de support avec un délai de réponse qu'il voit."
+      ],
+      [
+        "Retrouver les fichiers",
+        "Tout ce que vous avez partagé, au même endroit, toujours à jour."
+      ]
+    ],
+    "helpT": "Aide du portail · répond à partir de ses propres données",
+    "helpQ": "Où en est mon projet ?",
+    "helpA": "Jalon 2 sur 3. Sept maquettes sur douze sont validées ; trois vous attendent.",
+    "flowK": "Valider, signer, payer",
+    "flowH": "Ce que les clients font le plus, d'un seul geste.",
+    "flowP": "Chaque action part d'un lien et se termine par une trace des deux côtés. Sans pièce jointe, sans impression, sans relance.",
+    "fa": {
+      "k": "Valider",
+      "t": "Page d'accueil, version 3",
+      "d": "Les commentaires se placent sur le travail lui-même. Les modifications hors périmètre sont chiffrées avant de commencer.",
+      "btn": "Valider la version 3",
+      "done": "Validé par Faisal, 11:20"
+    },
+    "fs": {
+      "k": "Signer",
+      "t": "Contrat C-0036",
+      "d": "Il le lit sur son téléphone et signe avec un code à usage unique. Les deux parties reçoivent le PDF signé.",
+      "done": "Signé, PDF envoyé aux deux parties"
+    },
+    "fp": {
+      "k": "Payer",
+      "d": "Carte, virement ou applications de paiement locales, avec un reçu dès le paiement.",
+      "pays": [
+        "Raast",
+        "Virement",
+        "Carte"
+      ],
+      "done": "Payée, reçu envoyé"
+    },
+    "privK": "Confidentialité",
+    "privH": "Seulement ce qu'il doit voir.",
+    "privP": "Chaque client ne voit que son propre travail, et vous choisissez les projets qui apparaissent. Tout ce qui est interne reste dans votre équipe.",
+    "inT": "Dans son portail",
+    "inL": [
+      "Ses propres projets et fichiers",
+      "Ses devis, contrats et factures",
+      "Ses demandes de support"
+    ],
+    "outT": "Jamais dans le portail",
+    "outL": [
+      "Notes et commentaires internes",
+      "Coûts et marges",
+      "Tous les autres clients"
+    ],
+    "brandK": "Votre marque",
+    "brandH": "Il vous ressemble, pas à nous.",
+    "brandP": "Votre logo et vos couleurs sur chaque page, lien et PDF. Les messages et e-mails partent à votre nom.",
+    "pts": [
+      "Gratuit pour tous vos clients, avec toutes les offres. Les clients ne paient jamais.",
+      "Chaque client ne voit que son propre travail ; vous choisissez les projets visibles.",
+      "Pensé d'abord pour le téléphone, car c'est là que les clients ouvrent les liens.",
+      "Disponible en anglais pour l'instant ; d'autres langues suivront."
+    ],
+    "bWa": "Message WhatsApp",
+    "bWaMsg": "Bonjour Faisal, votre contrat est prêt à être signé.",
+    "bPdf": "Contrat C-0036",
+    "bPdfSub": "Coconut Studio · Islamabad",
+    "bFree": "Gratuit pour les clients"
+  }
+}

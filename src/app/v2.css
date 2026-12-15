@@ -220,14 +220,6 @@
 .v2 .pb{grid-template-columns:1fr}}
 
 .v2 .wrap{max-width:1296px}
-.v2 .lifegrid{display:grid;grid-template-columns:360px minmax(0,1fr);gap:40px;align-items:start}
-.v2 .ltabs ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;border-top:1px solid var(--bds)}
-.v2 .ltabs li{border-bottom:1px solid var(--bds)}
-.v2 .ltab{position:relative;isolation:isolate;width:100%;padding:16px 14px;border:0;background:transparent;text-align:start;display:grid;grid-template-columns:36px minmax(0,1fr);gap:6px;cursor:pointer;font:inherit;color:inherit;border-radius:22px}
-.v2 .ltab .ln{font:500 13px var(--font-geist-mono),ui-monospace,monospace;padding-top:3px}
-.v2 .ltab strong{font-size:18px;font-weight:600}
-.v2 .ltab .lt{display:flex;flex-direction:column;gap:4px}
-.v2 .ltab .ld{font-size:14px;line-height:1.5;color:var(--ink2)}
 .v2 .lglow{position:absolute;inset:-6px -10px;z-index:-2;border-radius:28px;pointer-events:none;
   background:radial-gradient(45% 70% at 12% 20%,rgba(200,240,74,.85),transparent 70%),radial-gradient(40% 80% at 88% 85%,rgba(120,214,180,.55),transparent 70%),radial-gradient(30% 60% at 60% 10%,rgba(255,236,150,.45),transparent 70%);
   filter:blur(16px);transform:scale(.94)}
@@ -241,19 +233,7 @@
 @keyframes glass-wobble{0%{scale:1.035 .9}35%{scale:.985 1.04}65%{scale:1.01 .985}100%{scale:1}}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.v2 .glass{background:#F3F3EF}}
 @media (prefers-reduced-transparency:reduce){.v2 .glass{background:#F3F3EF;backdrop-filter:none;-webkit-backdrop-filter:none}}
-.v2 .lstage{display:flex;flex-direction:column;gap:14px}
-.v2 .lnote{font-size:14px;color:var(--mut)}
-.v2 .lchips{display:none}
 @media (max-width:900px){
-  .v2 .life{padding:64px 0}
-  .v2 .lifegrid{display:block}
-  .v2 .ltabs{display:none}
-  .v2 .lchips{display:flex;gap:6px;overflow-x:auto;padding:8px 4px 10px;margin:0 -4px;scrollbar-width:none}
-  .v2 .lchip{position:relative;isolation:isolate;flex:none;height:44px;padding:0 15px;border:1px solid var(--bd);border-radius:999px;background:var(--surf);font:600 14px var(--v2-sans),sans-serif;display:flex;align-items:center;gap:6px;cursor:pointer;color:var(--ink)}
-  .v2 .lchip .ln{font:500 11px var(--font-geist-mono),monospace;opacity:.7}
-  .v2 .lchip .glass{inset:0;border-radius:999px}
-  .v2 .lchip .lglow{inset:-6px -10px;border-radius:999px;filter:blur(10px)}
-  .v2 .lchip[aria-selected="true"]{border-color:transparent}
   .v2 .lptext{margin:6px 0 12px;font-size:15px;line-height:1.55;color:var(--ink2)}
 }
 /* parallax: scroll-driven, only where supported and motion is welcome */
@@ -413,7 +393,7 @@
 .v2:lang(ur) :where(p,li,dd,td,th,label,small){line-height:1.95}
 .v2:lang(ur) .btn{height:auto;min-height:44px;padding-block:6px;line-height:1.6}
 .v2:lang(ur) .segb,.v2:lang(ur) .cb,.v2:lang(ur) .pcta{line-height:1.6}
-.v2:lang(ur) .mini,.v2:lang(ur) .chip,.v2:lang(ur) .pb2,.v2:lang(ur) .lchip{height:auto;min-height:30px;padding-block:3px;line-height:1.7}
+.v2:lang(ur) .mini,.v2:lang(ur) .chip,.v2:lang(ur) .pb2{height:auto;min-height:30px;padding-block:3px;line-height:1.7}
 /* Mono, letter-spaced, uppercase eyebrows break Arabic letter joining: use the page font instead. */
 .v2:lang(ar) .eyebrow,.v2:lang(ur) .eyebrow{font-family:inherit;letter-spacing:0;text-transform:none;font-size:14px}
 .v2 [dir=rtl] .ico.flip,.v2[dir=rtl] .ico.flip,[dir=rtl] .v2 .ico.flip{transform:scaleX(-1)}
@@ -454,20 +434,6 @@
 @keyframes v2-up-far{from{opacity:0;translate:0 40px}to{opacity:1;translate:none}}
 @keyframes v2-hl{from{background-size:0 100%}to{background-size:100% 100%}}
 
-/* Home lifecycle on desktop: a pinned scroll story (HomeLifecycle). The grid sticks under the header
-   while the page scrolls through a tall track; scroll progress picks the stage. */
-.v2 .life-track{position:relative}
-.v2 .life-track > .lifegrid{position:sticky;top:max(96px,calc(96px + (100vh - 96px - var(--gh,0px)) / 2));min-height:var(--gh,auto)}
-.v2 .life-track .ltabs{position:relative}
-.v2 .life-rail{position:absolute;inset-block:0;inset-inline-start:-14px;width:3px;border-radius:3px;background:var(--bds)}
-.v2 .life-rail > i{position:absolute;inset:0;border-radius:3px;background:var(--lime);transform-origin:top;transform:scaleY(var(--lp,0));transition:transform .2s linear}
-.v2 .life-track .lstage{animation:none}
-@media (prefers-reduced-motion:no-preference){
-  .v2 .lscreen-in{animation:v2-screen .35s cubic-bezier(.22,1,.36,1) both}
-  .v2 .lscreen-in.back{animation-name:v2-screen-back}
-}
-@keyframes v2-screen{from{opacity:.35;translate:0 24px}to{opacity:1;translate:none}}
-@keyframes v2-screen-back{from{opacity:.35;translate:0 -24px}to{opacity:1;translate:none}}
 
 /* Narrow phones: the mock browser bar's address never pushes the page wider than the screen. */
 @media (max-width:480px){

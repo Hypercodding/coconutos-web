@@ -3,7 +3,6 @@ import type home from '../../../../messages/pages/home.json';
 
 /** The HomeV2 namespace (messages/pages/home.json), shaped like its English entry. */
 export type HomeT = (typeof home)['en'];
-export type StageT = HomeT['stage'];
 
 /** Plain text: drops the [[ ]] markers that flag number runs. */
 export const strip = (s: string) => s.replace(/\[\[|\]\]/g, '');

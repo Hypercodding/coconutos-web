@@ -291,25 +291,6 @@ test.describe('phone chat: the newest message is fully visible', () => {
   }
 });
 
-test.describe('home on a phone', () => {
-  test.use({ viewport: { width: 390, height: 844 }, hasTouch: true });
-
-  test('the stage chips switch the lifecycle screen', async ({ page }) => {
-    await page.goto('/');
-    const chips = page.getByRole('tablist', { name: 'Stages' }).first();
-    await expect(chips).toBeVisible();
-    await chips.getByRole('tab', { name: /Contract/ }).click();
-    await expect(chips.getByRole('tab', { name: /Contract/ })).toHaveAttribute(
-      'aria-selected',
-      'true',
-    );
-    await expect(page.locator('#life-panel')).toContainText('C-0036');
-    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(
-      390,
-    );
-  });
-});
-
 test.describe('pricing page', () => {
   test('desktop: compare table with the highlighted plan and screen-reader text', async ({
     page,
@@ -358,24 +339,7 @@ test.describe('pricing page', () => {
   });
 });
 
-test.describe('home lifecycle tabs', () => {
-  test('desktop: tabs switch the screen, with arrow keys too', async ({ page }) => {
-    await page.setViewportSize({ width: 1440, height: 900 });
-    await page.goto('/');
-    const list = page.locator('.ltabs [role="tablist"]');
-    const panel = page.locator('#life-panel');
-    await expect(list.getByRole('tab', { name: /Quote/ })).toHaveAttribute('aria-selected', 'true');
-    await expect(panel).toContainText('Q-0087');
-    await list.getByRole('tab', { name: /Invoice/ }).click();
-    await expect(panel).toContainText('INV-0161');
-    await page.keyboard.press('ArrowDown');
-    await expect(list.getByRole('tab', { name: /Support/ })).toBeFocused();
-    await expect(panel).toContainText('T-0318');
-    await page.keyboard.press('Home');
-    await expect(list.getByRole('tab', { name: /Lead/ })).toHaveAttribute('aria-selected', 'true');
-    await expect(panel).toContainText('L-0418');
-  });
-
+test.describe('home switches', () => {
   test('the role, country and billing switches change what is shown', async ({ page }) => {
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.goto('/');

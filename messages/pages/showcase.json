@@ -2,7 +2,7 @@
   "en": {
     "eyebrow": "Meet your new workspace",
     "h2": "Everything works better together.",
-    "lead": "From the first client enquiry to the final payment, see how your whole business works together in one connected workspace.",
+    "lead": "From the first client enquiry to the final payment, see how your whole business runs in one connected workspace.",
     "label": "Interactive demo · Sample data",
     "reset": "Reset demo",
     "resetDone": "Demo reset to the start.",
@@ -45,7 +45,7 @@
         ],
         [
           "Project delivery",
-          "Signing creates project P-0058, with milestones from the quote. Sara is project manager; Ryan and Lena join the team."
+          "Signing creates project P-0058, with milestones from the quote. Sara is the project manager; Ryan and Lena join the team."
         ],
         [
           "Invoice",
@@ -53,7 +53,7 @@
         ],
         [
           "Payment received",
-          "Daniel pays by bank transfer. The receipt is matched to INV-0161, Nina confirms it, and the reminders stop."
+          "Daniel pays by bank transfer. The transfer is matched to INV-0161, Nina confirms it, and the reminders stop."
         ],
         [
           "Ongoing support",
@@ -104,9 +104,9 @@
         "quote": "Harborview Properties has opened quote Q-0087 three times.",
         "clientSigned": "Harborview Properties signed their contract overnight. Once you countersign, their project is set up and the deposit invoice is drafted for review.",
         "signed": "Harborview Properties is fully signed: project P-0058 is set up and deposit invoice INV-0161 is waiting for review.",
-        "sent": "Harborview Properties' deposit invoice INV-0161 is sent and due on 21 December.",
+        "sent": "Harborview Properties' deposit invoice INV-0161 has been sent and is due on 21 December.",
         "paid": "Harborview Properties paid their deposit; project P-0058 is under way.",
-        "rest": "Crescent Clinics is 7 days late on INV-0158, and two website leads have waited more than 2 hours."
+        "rest": "Crescent Clinics is 7 days late on INV-0158, and two website leads have been waiting more than 2 hours."
       },
       "tasks": {
         "discount": [
@@ -128,12 +128,12 @@
         "reminderOk": "Reminder approved · goes out at 10:00",
         "ticket": [
           "Reply to ticket T-0231 · \"Login page not loading\"",
-          "Halcyon Retail · first reply due in 1 h 12 min"
+          "Halcyon Retail · first reply due in 1h 12m"
         ],
         "sla": "Due soon",
         "leads": [
           "Two new website leads to assign",
-          "From your contact form · waiting 2 h 10 min"
+          "From your contact form · waiting 2h 10m"
         ],
         "leadsBtn": "Take both",
         "leadsOk": "Assigned to you"
@@ -204,7 +204,7 @@
         "margalla": [
           "Website redesign",
           "About 140 listings",
-          "Not said yet"
+          "Not given yet"
         ],
         "saffron": [
           "Booking website",
@@ -214,7 +214,7 @@
         "zara": [
           "Online store",
           "About 300 products",
-          "Not said yet"
+          "Not given yet"
         ],
         "nimbus": [
           "Patient booking app",
@@ -246,7 +246,7 @@
       "quoteSentOk": "Quote Q-0087 sent to Daniel",
       "moveOk": "Moved to {stage}",
       "takeOk": "Lead assigned to you",
-      "noBudget": "Not said yet"
+      "noBudget": "Not given yet"
     },
     "projects": {
       "h": "Projects",
@@ -334,7 +334,7 @@
       "remSchedule": "Approve and schedule for 10:00",
       "reminders": "Reminders",
       "remStopped": "Stopped when paid",
-      "remOn": "Next reminder 3 days after due date"
+      "remOn": "Next reminder 3 days after the due date"
     },
     "support": {
       "h": "Support",
@@ -386,7 +386,7 @@
       },
       "replies": {
         "t231": "Hi Kenji, sorry about this. We've found the cause: a security certificate expired overnight. It's renewed now, so please try signing in again. I'll keep this ticket open until you confirm it works.",
-        "t318": "Hi Daniel, yes, we can. It's outside the agreed scope, so I'll send a change request for the Arabic listings page to approve in your portal. It won't move the launch date.",
+        "t318": "Hi Daniel, yes, we can. It's outside the agreed scope, so I'll send a change request for the Arabic listings page for you to approve in your portal. It won't move the launch date.",
         "t229": "Hello Mrs Bennett, happy to help. Send us the 40 names and emails as a spreadsheet and we'll have the accounts ready by Friday, before term starts."
       }
     },

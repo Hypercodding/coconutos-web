@@ -2,7 +2,7 @@
   "en": {
     "meta": {
       "title": "Pricing",
-      "description": "Coconut OS pricing: per person on your team, clients never pay. Free, Starter, Pro and Business plans. Try Pro free for 14 days, no card needed.",
+      "description": "Coconut OS pricing: per person on your team, and clients never pay. Free, Starter, Pro and Business plans. Try Pro free for 14 days, no card needed.",
       "seoTitle": "Pricing: free plan, then from $18 per person"
     },
     "eyebrow": "Pricing",
@@ -88,7 +88,7 @@
     "fewer": "One person fewer",
     "more": "One person more",
     "planL": "Plan",
-    "calcNote": "Before tax. An estimate at today’s prices, which are confirmed before launch.",
+    "calcNote": "Before tax. An estimate at today’s prices, which will be confirmed before launch.",
     "headM": "{n} people on {p}, billed monthly",
     "headY": "{n} people on {p}, billed yearly",
     "perMonth": "a month",
@@ -215,7 +215,7 @@
       },
       {
         "q": "Can I take my data with me?",
-        "a": "Yes. Export everything to CSV or JSON whenever you like, including on the Free plan. If you close your account we delete your data within 30 days."
+        "a": "Yes. Export everything to CSV or JSON whenever you like, including on the Free plan. If you close your account, we delete your data within 30 days."
       }
     ],
     "close": "Bring your client list. We will set up the rest with you."

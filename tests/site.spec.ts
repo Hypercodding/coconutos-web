@@ -230,7 +230,7 @@ test('privacy and terms are real, draft-marked and noindex', async ({ page }) =>
       .click();
     await expect(page).toHaveURL(new RegExp(`${path}$`));
     await expect(page.locator('h1')).toHaveText(h1);
-    await expect(page.locator('[data-legal-draft]')).toContainText('Draft – pending legal review');
+    await expect(page.locator('[data-legal-draft]')).toContainText('Draft: pending legal review');
     // Check the HTML the server sends, which is what crawlers read. (After a client-side
     // navigation the previous page's robots tag can linger in the live DOM.)
     const html = await (await page.request.get(path)).text();

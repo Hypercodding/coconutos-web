@@ -78,7 +78,7 @@
     "settings": "Settings",
     "save": "Save choices",
     "necessary": "Necessary",
-    "necessaryD": "Keep the site working and remember this choice. Always on.",
+    "necessaryD": "Keeps the site working and remembers this choice. Always on.",
     "analytics": "Analytics",
     "analyticsD": "Google Analytics counts visits and pages, without ads.",
     "ads": "Advertising",
@@ -89,7 +89,7 @@
   },
   "NotFound": {
     "title": "Page not found",
-    "h1": "This page is not here.",
+    "h1": "We could not find this page.",
     "lead": "The link may be old, or the address may have a typo. Try one of these instead.",
     "home": "Go to the home page"
   },
@@ -199,7 +199,7 @@
     }
   },
   "Legal": {
-    "draft": "Draft – pending legal review",
+    "draft": "Draft: pending legal review",
     "draftNote": "This is a plain-language draft for the private beta. It has not been reviewed by a lawyer yet, and it may change before public launch.",
     "englishPrevails": "This is a translation. If it differs from the English version, the English version applies.",
     "updated": "Last updated 3 December 2026",
@@ -216,7 +216,7 @@
         {
           "h": "Who we are",
           "p": [
-            "Coconut OS is software for agencies, studios and consultancies to run client work, from the first message to the final payment. It is built by the team behind Coconut Studio. In this policy, “we” and “us” means Coconut OS.",
+            "Coconut OS is software for agencies, studios and consultancies to run client work, from the first message to the final payment. It is built by the team behind Coconut Studio. In this policy, “we” and “us” mean Coconut OS.",
             "For anything about your personal data, email privacy@coconutos.app. A person reads every message."
           ]
         },
@@ -321,7 +321,7 @@
         {
           "h": "The private beta",
           "p": [
-            "Coconut OS is in private beta until public launch, planned for April 2027. During the beta, features will change, some things will not work as they should, and the service may sometimes be unavailable. Please keep your own copies of anything you cannot afford to lose; you can export your data at any time."
+            "Coconut OS is in private beta until public launch, planned for 24 May 2027. During the beta, features will change, some things will not work as they should, and the service may sometimes be unavailable. Please keep your own copies of anything you cannot afford to lose; you can export your data at any time."
           ]
         },
         {
@@ -425,7 +425,7 @@
         },
         {
           "t": "Status",
-          "d": "Private beta from February to March 2027, public launch in April 2027."
+          "d": "Private beta from 22 March to 30 April 2027, public launch on 24 May 2027."
         }
       ]
     },

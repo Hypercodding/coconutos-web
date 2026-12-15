@@ -120,7 +120,7 @@ export default function Portal() {
                   </em>
                 </li>
               ))}
-            {!quoteOut && s.contract === 'none' ? <li className="sc-ghost">—</li> : null}
+            {!quoteOut && s.contract === 'none' ? <li className="sc-ghost">–</li> : null}
           </ul>
         </section>
 

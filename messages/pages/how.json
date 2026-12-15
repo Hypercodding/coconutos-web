@@ -17,7 +17,7 @@
     "note": "Private beta 22 March to 30 April 2027 · Public launch 24 May 2027",
     "jobK": "Follow one job",
     "jobT": "Harborview Properties · Website redesign",
-    "jobD": "A property developer in Dubai asks for a new website on WhatsApp. This is everything that happens next, step by step.",
+    "jobD": "A property developer in Dubai asks on WhatsApp for a new website. This is everything that happens next, step by step.",
     "sample": "Sample data",
     "now": "Now",
     "track": [
@@ -81,7 +81,7 @@
       {
         "short": "Quote",
         "t": "Quotes priced from your own list.",
-        "d": "Pick services from your catalogue, add optional items, and tax is worked out for you. Send it as a link the client can open on any phone.",
+        "d": "Pick services from your catalogue and add optional items; tax is worked out for you. Send it as a link the client can open on any phone.",
         "you": [
           "Choose the services and set the price.",
           "Approve any discount above your limit."
@@ -100,12 +100,12 @@
         "d": "Your template, filled in with the scope, price and payment schedule from the quote. The client signs on their phone with a one-time code.",
         "you": [
           "Read the draft and countersign.",
-          "Change the template once, and use it everywhere."
+          "Change the template once and use it everywhere."
         ],
         "os": [
           "Fills in scope, price and payment schedule.",
           "Gives both sides a signed PDF.",
-          "Reminds the client if it is not signed in three days."
+          "Reminds the client if it is still unsigned after three days."
         ],
         "client": "One link to read and sign. No printing, no scanning.",
         "ai": "Drafts the short message that goes with the signing link. It waits for your OK."
@@ -135,7 +135,7 @@
           "Close the month with statements for your accountant."
         ],
         "os": [
-          "Takes card, bank transfer and local payment apps.",
+          "Accepts card, bank transfer and local payment apps.",
           "Matches each payment to the right invoice.",
           "Stops reminders the moment the client pays."
         ],
@@ -163,7 +163,7 @@
       "lead": {
         "title": "Leads",
         "sub": "3 new today",
-        "reply": "Reply within 1 h",
+        "reply": "Reply within 1h",
         "score": "Score",
         "owner": "Suggested owner: Leo",
         "dup": "1 duplicate merged",
@@ -258,7 +258,7 @@
         ],
         "hours": "Budget",
         "warn": "75% used",
-        "hoursV": "154 / 205 h",
+        "hoursV": "154 / 205h",
         "load": "Workload this week",
         "ppl": [
           [

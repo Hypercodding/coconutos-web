@@ -30,7 +30,7 @@
     "greet": "Good morning, Maya",
     "sub": "Monday 14 December · 7 things need you today",
     "briefT": "Your brief · written at 07:30",
-    "briefP": "Harborview Properties signed overnight, so their project is set up and the deposit invoice is ready for review. Crescent Clinics has not paid [[INV-0158]] for 7 days. Two leads from your website are waiting more than 2 hours.",
+    "briefP": "Harborview Properties signed overnight, so their project is set up and the deposit invoice is ready for review. Crescent Clinics has not paid [[INV-0158]] for 7 days. Two leads from your website have been waiting more than 2 hours.",
     "a1": "Approve 18% discount on Q-0092 · Atlas Foods",
     "a1k": "Asked by Leo (Sales) · above your 15% limit",
     "decline": "Decline",
@@ -45,7 +45,7 @@
     "a4k": "Routed to you by rule · scored by AI",
     "open": "Open",
     "a5": "Countersign contract C-0036 · Harborview Properties",
-    "a5k": "Client signed Sun 22:14 · deposit invoice waits for this",
+    "a5k": "Client signed Sun 22:14 · deposit invoice is waiting on this",
     "k1l": "Cash collected · December",
     "k1d": "of [[USD 52K]] invoiced",
     "k2l": "Weighted pipeline",
@@ -65,12 +65,12 @@
     "ai2h": "First drafts everywhere",
     "ai2p": "Follow-ups, proposal text, payment reminders and ticket replies, in your tone and your client's language.",
     "ai2t": "Draft reply · checked before sending",
-    "ai2w": "Hi Dr. Elena, a quick reminder that invoice INV-0158 for [[USD 4,120]] was due last Monday. You can pay by card or bank transfer from this link.",
+    "ai2w": "Hi Dr Elena, a quick reminder that invoice INV-0158 for [[USD 4,120]] was due last Monday. You can pay by card or bank transfer from this link.",
     "send": "Send",
     "edit": "Edit",
     "shorter": "Make it shorter",
     "ai3h": "Ask anything about your business",
-    "ai3p": "Plain questions, answers from your own data, limited to what you are allowed to see.",
+    "ai3p": "Ask plain questions and get answers from your own data, limited to what you are allowed to see.",
     "ai3q": "Which clients owe us for more than 30 days?",
     "ai4h": "Set up from your old spreadsheets",
     "ai4p": "Upload your client list, price list and old invoices. The AI maps the columns and builds your workspace.",
@@ -103,7 +103,7 @@
     "pc4k": "Signed by both sides",
     "pc5l": "Support",
     "pc5v": "1 open request",
-    "pc5k": "Replied today 10:02",
+    "pc5k": "Replied today at 10:02",
     "rolesH": "Each role sees only what it needs",
     "rolesLead": "Pick a role and watch the same screen change. Every screen, search and AI answer follows the same rules.",
     "viewAs": "View as",
@@ -191,7 +191,7 @@
           "Every other client"
         ],
         "q": "\"Where is my project?\"",
-        "a": "Milestone 2 of 3. Seven of twelve designs are approved; three wait for you."
+        "a": "Milestone 2 of 3. Seven of twelve designs are approved; three are waiting for you."
       }
     },
     "hidden": {
@@ -239,7 +239,7 @@
         "by": {
           "client": [
             "Milestone 2 of 3",
-            "3 designs wait for your approval"
+            "3 designs awaiting your approval"
           ],
           "finance": [
             "Milestone 2 of 3",
@@ -304,7 +304,7 @@
     "billTo": "Bill to",
     "total": "Total",
     "payBy": "Pay by",
-    "draftT": "Payment reminder drafted in {lang} · waits for your OK",
+    "draftT": "Payment reminder drafted in {lang} · awaiting your OK",
     "ctry": {
       "PK": {
         "name": "Pakistan",
@@ -459,7 +459,7 @@
         },
         {
           "q": "How much does Coconut OS cost?",
-          "a": "There is a free plan. Paid plans are $18, $35 and $60 per person on your team per month, and clients never pay. You can try Pro free for 14 days, with no card needed."
+          "a": "There is a free plan. Paid plans are $18, $35 and $60 per team member per month, and clients never pay. You can try Pro free for 14 days, with no card needed."
         },
         {
           "q": "When can I start using Coconut OS?",
@@ -471,7 +471,7 @@
       "eyebrow": "Many challenges. One shell.",
       "h1a": "Your entire business,",
       "h1b": "in a nutshell.",
-      "lead": "From first enquiry to final payment. Your clients, projects, workflows and payments — finally together.",
+      "lead": "From first enquiry to final payment. Your clients, projects, workflows and payments, finally together.",
       "problemsAria": "Three problems Coconut OS brings together",
       "problems": [
         [
@@ -510,9 +510,9 @@
       "briefs": [
         "Harborview Properties signed overnight, so their project is ready to start. Leo needs your OK on an 18% discount for Atlas Foods. Cash collected this month is [[USD 38.4K]] of [[USD 52K]].",
         "3 invoices are due this week ([[USD 14K]]). Crescent Clinics is 7 days late; a reminder is drafted. One bank transfer of [[USD 2,500]] needs matching.",
-        "Daniel hasn't approved the Harborview homepage design yet (version 3, sent yesterday). Cedar Schools testing is 2 days behind. One ticket needs a first reply within [[1 h 12 min]]."
+        "Daniel hasn't approved the Harborview homepage design yet (version 3, sent yesterday). Cedar Schools testing is 2 days behind. One ticket needs a first reply within [[1h 12m]]."
       ],
-      "short": "Hi Dr. Elena, invoice INV-0158 ([[USD 4,120]]) was due last Monday. You can pay from this link. Thank you!",
+      "short": "Hi Dr Elena, invoice INV-0158 ([[USD 4,120]]) was due last Monday. You can pay from this link. Thank you!",
       "sent": "Approved by you · goes out at 10:00",
       "undo": "Undo",
       "editing": "Editing · your changes are kept",

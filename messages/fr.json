@@ -199,7 +199,7 @@
     }
   },
   "Legal": {
-    "draft": "Projet – en attente de relecture juridique",
+    "draft": "Projet : en attente de relecture juridique",
     "draftNote": "Ceci est un projet rédigé en langage clair pour la bêta privée. Il n’a pas encore été relu par un juriste et pourra changer avant le lancement public.",
     "englishPrevails": "Ceci est une traduction. En cas de différence avec la version anglaise, la version anglaise prévaut.",
     "updated": "Dernière mise à jour : 3 décembre 2026",
@@ -321,7 +321,7 @@
         {
           "h": "La bêta privée",
           "p": [
-            "Coconut OS est en bêta privée jusqu’à son lancement public, prévu en avril 2027. Pendant la bêta, les fonctionnalités vont évoluer, certaines choses ne fonctionneront pas comme prévu et le service pourra parfois être indisponible. Conservez vos propres copies de tout ce que vous ne pouvez pas vous permettre de perdre ; vous pouvez exporter vos données à tout moment."
+            "Coconut OS est en bêta privée jusqu’à son lancement public, prévu le 24 mai 2027. Pendant la bêta, les fonctionnalités vont évoluer, certaines choses ne fonctionneront pas comme prévu et le service pourra parfois être indisponible. Conservez vos propres copies de tout ce que vous ne pouvez pas vous permettre de perdre ; vous pouvez exporter vos données à tout moment."
           ]
         },
         {
@@ -425,7 +425,7 @@
         },
         {
           "t": "Statut",
-          "d": "Bêta privée de février à mars 2027, lancement public en avril 2027."
+          "d": "Bêta privée du 22 mars au 30 avril 2027, lancement public le 24 mai 2027."
         }
       ]
     },

@@ -6,9 +6,9 @@
       "seoTitle": "Send quotes and invoices on WhatsApp"
     },
     "eyebrow": "WhatsApp",
-    "h1a": "Your clients already reply on WhatsApp. Now your quotes and invoices",
-    "h1b": "can too.",
-    "h1": "Your clients already reply on WhatsApp. Now your quotes and invoices can too.",
+    "h1a": "Your clients are already on WhatsApp. Now your quotes and invoices",
+    "h1b": "are too.",
+    "h1": "Your clients are already on WhatsApp. Now your quotes and invoices are too.",
     "lead": "Send quotes, contracts, invoices and updates from your business number as one-tap links. Replies land in a shared inbox, on the right client, for the whole team.",
     "cta": "Join the private beta",
     "cta2": "See pricing",
@@ -24,7 +24,7 @@
       "es": "Spanish",
       "fr": "French"
     },
-    "recPath": "Clients / Harbour Properties",
+    "recPath": "Clients / Harborview Properties",
     "recSrc": "Came from",
     "recSrcV": "WhatsApp",
     "recCh": "Sends to",
@@ -75,7 +75,7 @@
       ],
       [
         "Payment reminders",
-        "Polite, on a schedule you set, and they stop when the client pays."
+        "Polite reminders on a schedule you set. They stop when the client pays."
       ],
       [
         "Updates and approvals",
@@ -83,7 +83,7 @@
       ],
       [
         "Bookings",
-        "Confirmations and reminders, so fewer calls are missed."
+        "Confirmations and reminders, so fewer appointments are missed."
       ]
     ],
     "leadEy": "Shared inbox",
@@ -121,7 +121,7 @@
       ],
       [
         "NR",
-        "Nina Rahman · Harbour Properties",
+        "Nina Rahman · Harborview Properties",
         "Paid by card just now. Thank you.",
         "09:40",
         "Paid",
@@ -150,7 +150,7 @@
     "editB": "Edit",
     "rulesEy": "Done properly",
     "rulesH": "We follow WhatsApp’s rules, so your number stays safe.",
-    "rulesP": "Two rules matter most. Clients choose to hear from you. And once a client has been quiet for a day, you can only send messages Meta has approved.",
+    "rulesP": "Two rules matter most: clients choose to hear from you, and once a client has been quiet for a day, you can only send messages Meta has approved.",
     "winK1": "START",
     "winA": "The client’s last message",
     "winAs": "The clock restarts every time they reply.",
@@ -305,7 +305,7 @@
       "es": "الإسبانية",
       "fr": "الفرنسية"
     },
-    "recPath": "العملاء / Harbour Properties",
+    "recPath": "العملاء / Harborview Properties",
     "recSrc": "المصدر",
     "recSrcV": "واتساب",
     "recCh": "يُرسل عبر",
@@ -402,7 +402,7 @@
       ],
       [
         "NR",
-        "Nina Rahman · Harbour Properties",
+        "Nina Rahman · Harborview Properties",
         "دفعت بالبطاقة الآن. شكرًا لكم.",
         "09:40",
         "مدفوعة",
@@ -586,7 +586,7 @@
       "es": "ہسپانوی",
       "fr": "فرانسیسی"
     },
-    "recPath": "کلائنٹس / Harbour Properties",
+    "recPath": "کلائنٹس / Harborview Properties",
     "recSrc": "کہاں سے آئیں",
     "recSrcV": "واٹس ایپ",
     "recCh": "بھیجنے کا ذریعہ",
@@ -683,7 +683,7 @@
       ],
       [
         "NR",
-        "Nina Rahman · Harbour Properties",
+        "Nina Rahman · Harborview Properties",
         "ابھی کارڈ سے ادائیگی کر دی ہے۔ شکریہ۔",
         "09:40",
         "ادا شدہ",
@@ -867,7 +867,7 @@
       "es": "Español",
       "fr": "Francés"
     },
-    "recPath": "Clientes / Harbour Properties",
+    "recPath": "Clientes / Harborview Properties",
     "recSrc": "Origen",
     "recSrcV": "WhatsApp",
     "recCh": "Envíos por",
@@ -964,7 +964,7 @@
       ],
       [
         "NR",
-        "Nina Rahman · Harbour Properties",
+        "Nina Rahman · Harborview Properties",
         "Acabo de pagar con tarjeta. Gracias.",
         "09:40",
         "Pagado",
@@ -1148,7 +1148,7 @@
       "es": "Espagnol",
       "fr": "Français"
     },
-    "recPath": "Clients / Harbour Properties",
+    "recPath": "Clients / Harborview Properties",
     "recSrc": "Origine",
     "recSrcV": "WhatsApp",
     "recCh": "Envois par",
@@ -1245,7 +1245,7 @@
       ],
       [
         "NR",
-        "Nina Rahman · Harbour Properties",
+        "Nina Rahman · Harborview Properties",
         "Payé par carte à l’instant. Merci.",
         "09:40",
         "Payé",

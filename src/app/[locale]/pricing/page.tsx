@@ -264,7 +264,7 @@ export default async function PricingPage({ params }: LocaleParams) {
                               ) : x === 0 ? (
                                 <>
                                   <span className="prc-no" aria-hidden="true">
-                                    —
+                                    –
                                   </span>
                                   <span className="prc-sr">{r('notIncluded')}</span>
                                 </>

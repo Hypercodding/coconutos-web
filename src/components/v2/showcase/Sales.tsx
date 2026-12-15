@@ -37,7 +37,7 @@ export default function Sales() {
                   >
                     <b>{d.client}</b>
                     <span className="sc-card-m">
-                      <N>{d.value ? usdShort(d.value) : '—'}</N>
+                      <N>{d.value ? usdShort(d.value) : '–'}</N>
                       <span className="sc-src">{st.src[d.src]}</span>
                     </span>
                     <span className="sc-card-o">

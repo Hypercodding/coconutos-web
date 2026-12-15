@@ -104,11 +104,11 @@ function Ticket({ id }: { id: TicketId }) {
         <p className="sc-ai-t plain">{st.context}</p>
         <div>
           <span>{st.projects}</span>
-          {ctx.projects.length ? ctx.projects.map((p) => <N key={p}>{p}</N>) : '—'}
+          {ctx.projects.length ? ctx.projects.map((p) => <N key={p}>{p}</N>) : '–'}
         </div>
         <div>
           <span>{st.invoices}</span>
-          {ctx.invoices.length ? ctx.invoices.map((p) => <N key={p}>{p}</N>) : '—'}
+          {ctx.invoices.length ? ctx.invoices.map((p) => <N key={p}>{p}</N>) : '–'}
         </div>
       </div>
 

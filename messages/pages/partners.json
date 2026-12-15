@@ -21,12 +21,12 @@
     "r2l": "Your first year after launch",
     "r2s": "Half price, per person per month",
     "perks": [
-      "We move your clients, open quotes and projects in for you",
+      "We import your clients, open quotes and projects for you",
       "A WhatsApp group with the founders",
       "Your requests go to the top of the list"
     ],
     "status": "Applications open",
-    "fitEb": "Is it for you",
+    "fitEb": "Is it for you?",
     "fitH": "A good fit if most of these are true",
     "fitLead": "Tick the ones that are true for you. Nothing is sent; it is just a quick check.",
     "fit": [
@@ -47,7 +47,7 @@
     "askH": "What we ask",
     "get": [
       "Pro free until public launch, then half price for your first year.",
-      "We move your clients, open quotes and projects in for you.",
+      "We import your clients, open quotes and projects for you.",
       "A WhatsApp group with the founders, for anything, any time.",
       "Your requests go to the top of the list, and you see them shipped."
     ],
@@ -83,7 +83,7 @@
     ],
     "apEb": "Apply",
     "apH": "Tell us about your team",
-    "apLead": "Takes about two minutes. If it is not a fit for the beta, we will tell you, and keep you posted for launch.",
+    "apLead": "Takes about two minutes. If it is not a fit for the beta, we will tell you and keep you posted about launch.",
     "nextH": "What happens next",
     "next": [
       "A person reads every application.",

@@ -150,7 +150,7 @@
     "aiP": "The assistant in Coconut OS writes first drafts and fills in details. It never acts on its own.",
     "ai": [
       [
-        "Send is always a person",
+        "A person always sends",
         "Nothing reaches a client until someone on your team presses Send."
       ],
       [
@@ -168,8 +168,8 @@
     ],
     "dLabel": "Drafted by the assistant",
     "dNot": "Not sent",
-    "dTo": "To Dr. Elena, Crescent Clinics · WhatsApp",
-    "dText": "Hi Dr. Elena, a quick reminder that your invoice is now due. You can pay by card or bank transfer from this link.",
+    "dTo": "To Dr Elena, Crescent Clinics · WhatsApp",
+    "dText": "Hi Dr Elena, a quick reminder that your invoice is now due. You can pay by card or bank transfer from this link.",
     "dSend": "Send",
     "dEdit": "Edit",
     "dHint": "Waiting for a person",

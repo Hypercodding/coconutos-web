@@ -192,7 +192,7 @@ function Draft({ t }: { t: Props }) {
     <div className="hs-draft">
       <div className="hs-mail">
         <p className="hs-mail-h">
-          <span>Crescent Clinics · Dr. Elena</span>
+          <span>Crescent Clinics · Dr Elena</span>
           <span className="sc-tag dang">INV-0158 · 7 d</span>
         </p>
         <div className="hs-aicard">
@@ -345,7 +345,7 @@ function Import({ t }: { t: Props }) {
         <Ico n="next" className="flip" />
         <div className={cn('hs-file', st === 'done' && 'ok')}>
           <b>{t.ai4f2}</b>
-          <span>{st === 'done' ? <Seg s={t.ai4s2} /> : '—'}</span>
+          <span>{st === 'done' ? <Seg s={t.ai4s2} /> : '–'}</span>
         </div>
       </div>
       {st === 'idle' ? (

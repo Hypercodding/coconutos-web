@@ -9,7 +9,7 @@
     "eyebrow": "Client portal",
     "h1a": "One link per client.",
     "h1b": "No passwords.",
-    "lead": "Each client gets one page for everything with you: work to approve, contracts to sign, invoices to pay and requests to raise. They sign in with a code, never an account.",
+    "lead": "Each client gets one page for everything they do with you: work to approve, contracts to sign, invoices to pay and requests to raise. They sign in with a code; no account needed.",
     "cta": "Join the private beta",
     "cta2": "Chat with us on WhatsApp",
     "note": "Free for every client, on every plan. Clients never pay.",
@@ -44,7 +44,7 @@
       [
         "Requests",
         "1 open",
-        "Reply within 4 h"
+        "Reply within 4h"
       ]
     ],
     "rowT": "Homepage designs, round 2",
@@ -112,7 +112,7 @@
     "signedFor": "Signed in for 30 days on this phone",
     "seeK": "What your client sees",
     "seeH": "Everything they used to email you about.",
-    "seeP": "One page on their phone for the whole relationship with you, built for phones first because that is where clients open links.",
+    "seeP": "One page for the whole relationship with you, built for phones first because that is where clients open links.",
     "phoneLabel": "Example portal screen on a phone: approving a homepage design",
     "pTitle": "Approvals",
     "pItem": "Homepage design, version 3",
@@ -196,7 +196,7 @@
     "brandP": "Your logo and colours on every page, link and PDF. Messages and emails come from your name.",
     "pts": [
       "Free for every client, on every plan. Clients never pay.",
-      "Each client only sees their own work; you choose which projects they see.",
+      "Each client sees only their own work; you choose which projects they see.",
       "Built for phones first, because that is where clients open links.",
       "Available in English now; more languages will follow."
     ],

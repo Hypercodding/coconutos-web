@@ -63,7 +63,10 @@ export function V2Motion() {
           (k) => (k as HTMLElement).offsetHeight > 0,
         ) as HTMLElement[];
         const d = getComputedStyle(el).display;
-        const row = kids.length >= 3 && (d.includes('grid') || d.includes('flex'));
+        // Rows you swipe sideways (phone chips, switches) reveal as one block: a child that starts
+        // off to the side never crosses the viewport vertically, so it would stay hidden.
+        const swipe = /auto|scroll/.test(getComputedStyle(el).overflowX);
+        const row = !swipe && kids.length >= 3 && (d.includes('grid') || d.includes('flex'));
         if (row && !el.matches('.sechead')) {
           kids.forEach((k, i) => {
             mark(k, i);

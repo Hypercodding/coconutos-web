@@ -356,13 +356,26 @@ export function HeaderClient({
             <Link
               href="/"
               aria-label={s.home}
-              className="flex min-h-11 min-w-0 items-center text-ink no-underline"
+              className="flex min-h-11 min-w-0 items-center overflow-hidden text-ink no-underline"
             >
-              <Wordmark size={30} text={17} textClassName="max-[359px]:hidden" />
+              <Wordmark
+                size={30}
+                text={17}
+                // The phone CTA is longer in Spanish and French, so the word drops out sooner there.
+                textClassName={
+                  locale === 'es' || locale === 'fr' ? 'max-[389px]:hidden' : 'max-[359px]:hidden'
+                }
+              />
             </Link>
             <span className="flex-1" />
             {signIn ? (
-              <SmartLink href={signIn} aria-label={s.signin} title={s.signin} className={iconBtn}>
+              // Narrow phones drop this icon (sign-in is also in the menu) so the logo never collides.
+              <SmartLink
+                href={signIn}
+                aria-label={s.signin}
+                title={s.signin}
+                className={cn(iconBtn, 'max-[419px]:hidden')}
+              >
                 <CircleUserRound aria-hidden="true" size={23} strokeWidth={1.8} />
               </SmartLink>
             ) : null}

@@ -131,7 +131,7 @@
 .v2 .aiw{margin-top:20px;background:var(--surf);color:var(--ink);border-radius:var(--r2);padding:14px 16px;font-size:14px}
 .v2 .aiw .t{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:500;color:var(--ai)}
 .v2 .aiw p{color:var(--ink2);margin:6px 0 0;font-size:14px}
-.v2 .aiw .bt{display:flex;gap:8px;margin-top:12px}
+.v2 .aiw .bt{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .v2 .ask{display:flex;align-items:center;gap:10px;border:1px solid var(--aib);border-radius:var(--r1);padding:9px 12px;font-size:14px;color:var(--ink2);background:var(--aisurf)}
 .v2 .ask kbd{margin-inline-start:auto;font:12px var(--font-geist-mono),monospace;color:var(--mut);border:1px solid var(--bd);border-radius:4px;padding:1px 6px;background:#fff}
 .v2 .ans{margin-top:10px;font-size:13px}
@@ -208,7 +208,7 @@
 .v2 .sechead{grid-template-columns:1fr;gap:16px;margin-bottom:32px}
 .v2 .h2{font-size:32px}
 .v2 .replace .wrap{flex-direction:column;align-items:flex-start;gap:20px}
-.v2 .aigrid,.v2 .roles,.v2 .plans{grid-template-columns:1fr}
+.v2 .aigrid,.v2 .roles,.v2 .plans{grid-template-columns:minmax(0,1fr)}
 .v2 .pill{grid-template-columns:1fr}
 .v2 .pill>.card{grid-column:1;grid-row:auto;padding-top:20px}
 .v2 .pill ul{columns:1}
@@ -468,3 +468,10 @@
 }
 @keyframes v2-screen{from{opacity:.35;translate:0 24px}to{opacity:1;translate:none}}
 @keyframes v2-screen-back{from{opacity:.35;translate:0 -24px}to{opacity:1;translate:none}}
+
+/* Narrow phones: the mock browser bar's address never pushes the page wider than the screen. */
+@media (max-width:480px){
+  .v2 .bar .url{padding-inline:14px;min-width:0;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+}
+/* Decorative glows may bleed past the edge; clip (not hidden) so they never widen the page and sticky still works. */
+.v2{overflow-x:clip}

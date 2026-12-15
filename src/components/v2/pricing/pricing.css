@@ -116,7 +116,7 @@
   .v2 .prc-bcard .btn{width:100%;justify-content:center}
   .v2 .prc-tl{grid-template-columns:1fr}
   .v2 .prc-calcs,.v2 .prc-cmp{padding-top:72px}
-  .v2 .prc-calc{grid-template-columns:1fr}
+  .v2 .prc-calc{grid-template-columns:minmax(0,1fr)}
   .v2 .prc-cp,.v2 .prc-rc{padding:22px}
   .v2 .prc-tot .num{font-size:40px}
   .v2 .prc-t{min-width:640px}

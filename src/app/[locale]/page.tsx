@@ -5,7 +5,8 @@ import { nastaliq, plexArabic } from '@/lib/fonts';
 import { links } from '@/lib/site';
 import { PageShell } from '@/components/layout/PageShell';
 import { HeroShell } from '@/components/v2/home/hero/HeroShell';
-import { HomeProof } from '@/components/v2/home/HomeProof';
+import { Showcase } from '@/components/v2/showcase/Showcase';
+import type { ShowcaseT } from '@/components/v2/showcase/ctx';
 import { HomeLifecycle } from '@/components/v2/home/HomeLifecycle';
 import { HomeAi, HomePortal } from '@/components/v2/home/HomeAiPortal';
 import { HomeRoles } from '@/components/v2/home/HomeRoles';
@@ -17,11 +18,15 @@ import '@/components/v2/home/home.css';
 
 export const generateMetadata = metadataFor('home', 'HomeV2', { absoluteTitle: true });
 
-/** Home (v2): dark brand hero, product screen, lifecycle, AI, client portal, roles, local invoicing, pricing, questions, close. */
+/** Home (v2): dark brand hero, interactive product demo, lifecycle, AI, client portal, roles, local invoicing, pricing, questions, close. */
 export default async function HomePage({ params }: LocaleParams) {
   const { locale, cl } = await initPage(params, 'home');
   // The whole page namespace, already merged over English by i18n/request.ts.
-  const t = ((await getMessages({ locale: cl })) as unknown as { HomeV2: HomeT }).HomeV2;
+  const msgs = (await getMessages({ locale: cl })) as unknown as {
+    HomeV2: HomeT;
+    ShowcaseV2: ShowcaseT;
+  };
+  const t = msgs.HomeV2;
   const tf = await getTranslations({ locale: cl, namespace: 'Footer' });
 
   return (
@@ -32,7 +37,7 @@ export default async function HomePage({ params }: LocaleParams) {
     >
       <div className="v2">
         <HeroShell t={{ ...t.hx, cta: t.cta, demo: t.demo, note: t.note }} rtl={isRtl(cl)} />
-        <HomeProof t={t} />
+        <Showcase t={msgs.ShowcaseV2} locale={cl} />
         <HomeLifecycle
           t={{
             lifeH: t.lifeH,

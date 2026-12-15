@@ -10,6 +10,7 @@ import security from '../../messages/pages/security.json';
 import partners from '../../messages/pages/partners.json';
 import contact from '../../messages/pages/contact.json';
 import a11y from '../../messages/pages/a11y.json';
+import showcase from '../../messages/pages/showcase.json';
 
 type Messages = { [key: string]: string | Messages | unknown };
 
@@ -45,15 +46,14 @@ const pageFiles: Record<string, Record<string, Messages>> = {
   PartnersV2: partners,
   ContactV2: contact,
   A11yV2: a11y,
+  ShowcaseV2: showcase,
 };
 
 function pageMessages(locale: string): Messages {
   const out: Messages = {};
   for (const [ns, file] of Object.entries(pageFiles)) {
     out[ns] =
-      locale === routing.defaultLocale
-        ? file.en
-        : withFallback(file.en ?? {}, file[locale] ?? {});
+      locale === routing.defaultLocale ? file.en : withFallback(file.en ?? {}, file[locale] ?? {});
   }
   return out;
 }

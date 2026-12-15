@@ -487,6 +487,174 @@
           "Disconnected clients, projects and payments."
         ]
       ]
+    },
+    "aiX": {
+      "eyebrow": "AI with a person in charge",
+      "tabsAria": "What the AI does",
+      "people": [
+        [
+          "Ayesha",
+          "Owner"
+        ],
+        [
+          "Nadia",
+          "Finance"
+        ],
+        [
+          "Sara",
+          "Project manager"
+        ]
+      ],
+      "peopleAria": "Whose brief",
+      "briefFor": "Brief for {name} · {role} · written at 07:30",
+      "briefs": [
+        "Margalla Properties signed overnight, so their project is ready to start. Bilal needs your OK on an 18% discount for Indus Foods. Cash collected this month is [[PKR 3.84M]] of [[PKR 5.2M]].",
+        "3 invoices are due this week ([[PKR 1.4M]]). Crescent Clinics is 7 days late; a reminder is drafted. One bank transfer of [[PKR 250,000]] needs matching.",
+        "Faisal hasn't approved the Margalla homepage design yet (version 3, sent yesterday). Cedar Schools testing is 2 days behind. One ticket needs a first reply within [[1 h 12 min]]."
+      ],
+      "short": "Hi Dr. Sana, invoice INV-0158 ([[PKR 412,000]]) was due last Monday. You can pay from this link. Thank you!",
+      "sent": "Approved by you · goes out at 10:00",
+      "undo": "Undo",
+      "editing": "Editing · your changes are kept",
+      "done": "Done",
+      "nothingSent": "Demo only: nothing is sent.",
+      "qs": [
+        "Which clients owe us for more than 30 days?",
+        "How much did we invoice in December?",
+        "Which projects are running late?"
+      ],
+      "ans": [
+        [
+          [
+            "Crescent Clinics",
+            "PKR 412,000"
+          ],
+          [
+            "Halcyon Retail",
+            "AED 18,500"
+          ],
+          [
+            "Indus Foods",
+            "PKR 96,000"
+          ]
+        ],
+        [
+          [
+            "Invoiced",
+            "PKR 5.2M"
+          ],
+          [
+            "Collected",
+            "PKR 3.84M"
+          ],
+          [
+            "Still to collect",
+            "PKR 1.36M"
+          ]
+        ],
+        [
+          [
+            "Ordering app · Indus Foods",
+            "2 days late"
+          ],
+          [
+            "Learning system · Cedar Schools",
+            "1 day late"
+          ]
+        ]
+      ],
+      "scope": "Answers come only from records you are allowed to see.",
+      "map": "Map the columns",
+      "mapping": "Matching columns…",
+      "cols": [
+        [
+          "Company",
+          "Client name"
+        ],
+        [
+          "Mobile",
+          "WhatsApp number"
+        ],
+        [
+          "NTN",
+          "Tax ID"
+        ],
+        [
+          "City",
+          "City"
+        ],
+        [
+          "Balance",
+          "Opening balance"
+        ]
+      ],
+      "colsAria": "Column matches",
+      "again": "Try again",
+      "guard": [
+        "Drafts wait for your OK",
+        "Sees only what you can see",
+        "Never trains on your data"
+      ],
+      "label": "Interactive · Sample data"
+    },
+    "poX": {
+      "eyebrow": "The client portal",
+      "tabsAria": "What clients do in the portal",
+      "tabs": [
+        "Approve",
+        "Sign",
+        "Pay",
+        "Ask"
+      ],
+      "wa": [
+        "Hi Faisal, version 3 of your homepage design is ready for your approval.",
+        "Hi Faisal, your contract C-0036 is ready to sign.",
+        "Hi Faisal, deposit invoice INV-0161 is ready. You can pay from your portal.",
+        "Hi Faisal, you can ask about your project any time in your portal."
+      ],
+      "waFrom": "Coconut Studio on WhatsApp",
+      "waLink": "Open your portal",
+      "approved": "Approved · Sara sees it straight away",
+      "signT": "Contract C-0036",
+      "signS": "Website redesign · PKR 1,850,000 + 16% sales tax",
+      "code": "Enter the code we sent to your phone",
+      "signBtn": "Sign contract",
+      "signed": "Signed · Coconut Studio countersigns next",
+      "payT": "Invoice INV-0161",
+      "payS": "Deposit 40% · due 21 December",
+      "payBtn": "Pay PKR 858,400",
+      "methods": [
+        "Raast",
+        "Bank transfer",
+        "Card"
+      ],
+      "methodsAria": "Payment method",
+      "paid": "Paid · receipt sent on WhatsApp",
+      "askQ": "Where is my project?",
+      "askBtn": "Ask",
+      "askA": "Design is approved. Build starts on Monday, and launch is planned for 19 March.",
+      "askNote": "Answered from your own project's records",
+      "brand": "Your brand",
+      "brandAria": "Portal brand colour",
+      "again": "Start again",
+      "label": "Interactive · Sample data · what Faisal sees on his phone"
+    },
+    "roX": {
+      "eyebrow": "Roles and permissions",
+      "nav": [
+        "Today",
+        "Sales",
+        "Projects",
+        "Finance",
+        "Support",
+        "Settings"
+      ],
+      "label": "Interactive · Sample data"
+    },
+    "loX": {
+      "eyebrow": "Made for where you work",
+      "changed": "Changes with the country",
+      "label": "Interactive · Sample data"
     }
   },
   "ar": {
@@ -977,6 +1145,174 @@
           "عملاء ومشاريع ومدفوعات غير مترابطة."
         ]
       ]
+    },
+    "aiX": {
+      "eyebrow": "ذكاء اصطناعي بإشراف بشري",
+      "tabsAria": "ما يفعله الذكاء الاصطناعي",
+      "people": [
+        [
+          "Ayesha",
+          "المالكة"
+        ],
+        [
+          "Nadia",
+          "المالية"
+        ],
+        [
+          "Sara",
+          "مديرة المشروع"
+        ]
+      ],
+      "peopleAria": "ملخّص أيّ شخص",
+      "briefFor": "ملخّص {name} · {role} · كُتب الساعة 07:30",
+      "briefs": [
+        "وقّعت Margalla Properties خلال الليل، فمشروعها جاهز للبدء. يحتاج Bilal إلى موافقتك على خصم 18% لشركة Indus Foods. النقد المحصَّل هذا الشهر [[PKR 3.84M]] من أصل [[PKR 5.2M]].",
+        "3 فواتير تستحق هذا الأسبوع ([[PKR 1.4M]]). تأخّرت Crescent Clinics 7 أيام، والتذكير جاهز كمسودة. وهناك تحويل بنكي بقيمة [[PKR 250,000]] يحتاج إلى مطابقة.",
+        "لم يعتمد Faisal تصميم الصفحة الرئيسية لمشروع Margalla بعد (النسخة 3، أُرسلت أمس). اختبارات Cedar Schools متأخرة يومين. وتذكرة واحدة تحتاج إلى أول رد خلال [[1 س 12 د]]."
+      ],
+      "short": "مرحبًا Dr. Sana، كانت الفاتورة INV-0158 ([[PKR 412,000]]) مستحقة يوم الاثنين الماضي. يمكنك الدفع من هذا الرابط. شكرًا لك!",
+      "sent": "معتمد منك · يُرسل الساعة 10:00",
+      "undo": "تراجع",
+      "editing": "جارٍ التعديل · تُحفظ تغييراتك",
+      "done": "تم",
+      "nothingSent": "عرض تجريبي فقط: لا يُرسل أي شيء.",
+      "qs": [
+        "أيّ العملاء مدينون لنا منذ أكثر من 30 يومًا؟",
+        "كم فوترنا في ديسمبر؟",
+        "أيّ المشاريع متأخرة؟"
+      ],
+      "ans": [
+        [
+          [
+            "Crescent Clinics",
+            "PKR 412,000"
+          ],
+          [
+            "Halcyon Retail",
+            "AED 18,500"
+          ],
+          [
+            "Indus Foods",
+            "PKR 96,000"
+          ]
+        ],
+        [
+          [
+            "المفوتر",
+            "PKR 5.2M"
+          ],
+          [
+            "المحصَّل",
+            "PKR 3.84M"
+          ],
+          [
+            "المتبقي للتحصيل",
+            "PKR 1.36M"
+          ]
+        ],
+        [
+          [
+            "تطبيق الطلبات · Indus Foods",
+            "متأخر يومين"
+          ],
+          [
+            "نظام التعلّم · Cedar Schools",
+            "متأخر يومًا واحدًا"
+          ]
+        ]
+      ],
+      "scope": "تأتي الإجابات فقط من السجلات المسموح لك برؤيتها.",
+      "map": "طابِق الأعمدة",
+      "mapping": "جارٍ مطابقة الأعمدة…",
+      "cols": [
+        [
+          "الشركة",
+          "اسم العميل"
+        ],
+        [
+          "الجوال",
+          "رقم WhatsApp"
+        ],
+        [
+          "NTN",
+          "الرقم الضريبي"
+        ],
+        [
+          "المدينة",
+          "المدينة"
+        ],
+        [
+          "الرصيد",
+          "الرصيد الافتتاحي"
+        ]
+      ],
+      "colsAria": "مطابقة الأعمدة",
+      "again": "أعد المحاولة",
+      "guard": [
+        "المسودات تنتظر موافقتك",
+        "يرى فقط ما يمكنك رؤيته",
+        "لا يتدرّب على بياناتك أبدًا"
+      ],
+      "label": "تفاعلي · بيانات تجريبية"
+    },
+    "poX": {
+      "eyebrow": "بوابة العميل",
+      "tabsAria": "ما يفعله العملاء في البوابة",
+      "tabs": [
+        "اعتماد",
+        "توقيع",
+        "دفع",
+        "سؤال"
+      ],
+      "wa": [
+        "مرحبًا Faisal، النسخة 3 من تصميم صفحتك الرئيسية جاهزة لاعتمادك.",
+        "مرحبًا Faisal، عقدك C-0036 جاهز للتوقيع.",
+        "مرحبًا Faisal، فاتورة الدفعة المقدّمة INV-0161 جاهزة. يمكنك الدفع من بوابتك.",
+        "مرحبًا Faisal، يمكنك السؤال عن مشروعك في أي وقت من بوابتك."
+      ],
+      "waFrom": "Coconut Studio على WhatsApp",
+      "waLink": "افتح بوابتك",
+      "approved": "تم الاعتماد · تراه Sara فورًا",
+      "signT": "العقد C-0036",
+      "signS": "إعادة تصميم الموقع · PKR 1,850,000 + ضريبة المبيعات 16%",
+      "code": "أدخل الرمز الذي أرسلناه إلى هاتفك",
+      "signBtn": "توقيع العقد",
+      "signed": "تم التوقيع · يوقّع Coconut Studio بعد ذلك",
+      "payT": "الفاتورة INV-0161",
+      "payS": "دفعة مقدّمة 40% · تستحق في 21 ديسمبر",
+      "payBtn": "ادفع PKR 858,400",
+      "methods": [
+        "Raast",
+        "تحويل بنكي",
+        "بطاقة"
+      ],
+      "methodsAria": "طريقة الدفع",
+      "paid": "تم الدفع · أُرسل الإيصال على WhatsApp",
+      "askQ": "أين وصل مشروعي؟",
+      "askBtn": "اسأل",
+      "askA": "اعتُمد التصميم. يبدأ التنفيذ يوم الاثنين، والإطلاق مقرر في 19 مارس.",
+      "askNote": "الإجابة من سجلات مشروعك فقط",
+      "brand": "علامتك التجارية",
+      "brandAria": "لون العلامة التجارية للبوابة",
+      "again": "ابدأ من جديد",
+      "label": "تفاعلي · بيانات تجريبية · ما يراه Faisal على هاتفه"
+    },
+    "roX": {
+      "eyebrow": "الأدوار والصلاحيات",
+      "nav": [
+        "اليوم",
+        "المبيعات",
+        "المشاريع",
+        "المالية",
+        "الدعم",
+        "الإعدادات"
+      ],
+      "label": "تفاعلي · بيانات تجريبية"
+    },
+    "loX": {
+      "eyebrow": "مصمَّم لمكان عملك",
+      "changed": "يتغيّر حسب البلد",
+      "label": "تفاعلي · بيانات تجريبية"
     }
   },
   "ur": {
@@ -1467,6 +1803,174 @@
           "کلائنٹس، پروجیکٹس اور ادائیگیاں الگ الگ۔"
         ]
       ]
+    },
+    "aiX": {
+      "eyebrow": "AI، مگر فیصلہ انسان کا",
+      "tabsAria": "AI کیا کرتا ہے",
+      "people": [
+        [
+          "Ayesha",
+          "مالک"
+        ],
+        [
+          "Nadia",
+          "فنانس"
+        ],
+        [
+          "Sara",
+          "پروجیکٹ مینیجر"
+        ]
+      ],
+      "peopleAria": "کس کی بریف",
+      "briefFor": "{name} کی بریف · {role} · 07:30 پر لکھی گئی",
+      "briefs": [
+        "Margalla Properties نے رات کو دستخط کر دیے، اس لیے ان کا پروجیکٹ شروع ہونے کے لیے تیار ہے۔ Bilal کو Indus Foods کے لیے 18% ڈسکاؤنٹ پر آپ کی منظوری چاہیے۔ اس مہینے [[PKR 5.2M]] میں سے [[PKR 3.84M]] وصول ہو چکے ہیں۔",
+        "اس ہفتے 3 انوائسز واجب الادا ہیں ([[PKR 1.4M]])۔ Crescent Clinics کی ادائیگی 7 دن لیٹ ہے؛ یاد دہانی کا ڈرافٹ تیار ہے۔ [[PKR 250,000]] کی ایک بینک ٹرانسفر میچ کرنی ہے۔",
+        "Faisal نے Margalla کے ہوم پیج ڈیزائن کی ابھی تک منظوری نہیں دی (ورژن 3، کل بھیجا گیا)۔ Cedar Schools کی ٹیسٹنگ 2 دن پیچھے ہے۔ ایک ٹکٹ کو [[1 گھنٹہ 12 منٹ]] کے اندر پہلا جواب چاہیے۔"
+      ],
+      "short": "السلام علیکم Dr. Sana، انوائس INV-0158 ([[PKR 412,000]]) کی آخری تاریخ پچھلا پیر تھی۔ آپ اس لنک سے ادائیگی کر سکتی ہیں۔ شکریہ!",
+      "sent": "آپ نے منظور کیا · 10:00 بجے جائے گا",
+      "undo": "واپس لیں",
+      "editing": "ترمیم جاری · آپ کی تبدیلیاں محفوظ رہتی ہیں",
+      "done": "ہو گیا",
+      "nothingSent": "صرف ڈیمو: کچھ بھی نہیں بھیجا جاتا۔",
+      "qs": [
+        "کن کلائنٹس پر 30 دن سے زیادہ کی رقم واجب ہے؟",
+        "دسمبر میں ہم نے کتنی رقم کی انوائسز بنائیں؟",
+        "کون سے پروجیکٹس تاخیر کا شکار ہیں؟"
+      ],
+      "ans": [
+        [
+          [
+            "Crescent Clinics",
+            "PKR 412,000"
+          ],
+          [
+            "Halcyon Retail",
+            "AED 18,500"
+          ],
+          [
+            "Indus Foods",
+            "PKR 96,000"
+          ]
+        ],
+        [
+          [
+            "انوائس شدہ",
+            "PKR 5.2M"
+          ],
+          [
+            "وصول شدہ",
+            "PKR 3.84M"
+          ],
+          [
+            "ابھی وصول کرنا ہے",
+            "PKR 1.36M"
+          ]
+        ],
+        [
+          [
+            "آرڈرنگ ایپ · Indus Foods",
+            "2 دن تاخیر"
+          ],
+          [
+            "لرننگ سسٹم · Cedar Schools",
+            "1 دن تاخیر"
+          ]
+        ]
+      ],
+      "scope": "جواب صرف ان ریکارڈز سے آتے ہیں جنہیں دیکھنے کی آپ کو اجازت ہے۔",
+      "map": "کالمز میچ کریں",
+      "mapping": "کالمز میچ ہو رہے ہیں…",
+      "cols": [
+        [
+          "کمپنی",
+          "کلائنٹ کا نام"
+        ],
+        [
+          "موبائل",
+          "WhatsApp نمبر"
+        ],
+        [
+          "NTN",
+          "ٹیکس آئی ڈی"
+        ],
+        [
+          "شہر",
+          "شہر"
+        ],
+        [
+          "بیلنس",
+          "اوپننگ بیلنس"
+        ]
+      ],
+      "colsAria": "کالمز کی مطابقت",
+      "again": "دوبارہ کوشش کریں",
+      "guard": [
+        "ڈرافٹ آپ کی منظوری کے منتظر رہتے ہیں",
+        "صرف وہی دیکھتا ہے جو آپ دیکھ سکتے ہیں",
+        "آپ کے ڈیٹا پر کبھی تربیت نہیں پاتا"
+      ],
+      "label": "انٹرایکٹو · نمونے کا ڈیٹا"
+    },
+    "poX": {
+      "eyebrow": "کلائنٹ پورٹل",
+      "tabsAria": "کلائنٹس پورٹل میں کیا کرتے ہیں",
+      "tabs": [
+        "منظوری",
+        "دستخط",
+        "ادائیگی",
+        "سوال"
+      ],
+      "wa": [
+        "السلام علیکم Faisal، آپ کے ہوم پیج ڈیزائن کا ورژن 3 آپ کی منظوری کے لیے تیار ہے۔",
+        "السلام علیکم Faisal، آپ کا کنٹریکٹ C-0036 دستخط کے لیے تیار ہے۔",
+        "السلام علیکم Faisal، ایڈوانس کی انوائس INV-0161 تیار ہے۔ آپ اپنے پورٹل سے ادائیگی کر سکتے ہیں۔",
+        "السلام علیکم Faisal، آپ کسی بھی وقت اپنے پورٹل میں اپنے پروجیکٹ کے بارے میں پوچھ سکتے ہیں۔"
+      ],
+      "waFrom": "Coconut Studio، WhatsApp پر",
+      "waLink": "اپنا پورٹل کھولیں",
+      "approved": "منظور ہو گیا · Sara کو فوراً نظر آ جاتا ہے",
+      "signT": "کنٹریکٹ C-0036",
+      "signS": "ویب سائٹ کی نئی ڈیزائننگ · PKR 1,850,000 + 16% سیلز ٹیکس",
+      "code": "وہ کوڈ درج کریں جو ہم نے آپ کے فون پر بھیجا ہے",
+      "signBtn": "دستخط کریں",
+      "signed": "دستخط ہو گئے · اب Coconut Studio جوابی دستخط کرے گا",
+      "payT": "انوائس INV-0161",
+      "payS": "ایڈوانس 40% · آخری تاریخ 21 دسمبر",
+      "payBtn": "PKR 858,400 ادا کریں",
+      "methods": [
+        "Raast",
+        "بینک ٹرانسفر",
+        "کارڈ"
+      ],
+      "methodsAria": "ادائیگی کا طریقہ",
+      "paid": "ادائیگی ہو گئی · رسید WhatsApp پر بھیج دی گئی",
+      "askQ": "میرا پروجیکٹ کہاں تک پہنچا؟",
+      "askBtn": "پوچھیں",
+      "askA": "ڈیزائن منظور ہو چکا ہے۔ ڈیولپمنٹ پیر سے شروع ہو گی، اور لانچ 19 مارچ کو طے ہے۔",
+      "askNote": "جواب آپ کے اپنے پروجیکٹ کے ریکارڈ سے",
+      "brand": "آپ کا برانڈ",
+      "brandAria": "پورٹل کا برانڈ رنگ",
+      "again": "دوبارہ شروع کریں",
+      "label": "انٹرایکٹو · نمونے کا ڈیٹا · جو Faisal اپنے فون پر دیکھتے ہیں"
+    },
+    "roX": {
+      "eyebrow": "رولز اور اجازتیں",
+      "nav": [
+        "آج",
+        "سیلز",
+        "پروجیکٹس",
+        "فنانس",
+        "سپورٹ",
+        "سیٹنگز"
+      ],
+      "label": "انٹرایکٹو · نمونے کا ڈیٹا"
+    },
+    "loX": {
+      "eyebrow": "آپ کے کام کی جگہ کے مطابق",
+      "changed": "ملک کے ساتھ بدلتا ہے",
+      "label": "انٹرایکٹو · نمونے کا ڈیٹا"
     }
   },
   "es": {
@@ -1957,6 +2461,174 @@
           "Clientes, proyectos y pagos desconectados."
         ]
       ]
+    },
+    "aiX": {
+      "eyebrow": "IA con una persona al mando",
+      "tabsAria": "Qué hace la IA",
+      "people": [
+        [
+          "Ayesha",
+          "Propietaria"
+        ],
+        [
+          "Nadia",
+          "Finanzas"
+        ],
+        [
+          "Sara",
+          "Jefa de proyecto"
+        ]
+      ],
+      "peopleAria": "De quién es el resumen",
+      "briefFor": "Resumen de {name} · {role} · escrito a las 07:30",
+      "briefs": [
+        "Margalla Properties firmó anoche, así que su proyecto está listo para empezar. Bilal necesita tu visto bueno para un descuento del 18% a Indus Foods. Este mes llevas cobrados [[PKR 3.84M]] de [[PKR 5.2M]].",
+        "Esta semana vencen 3 facturas ([[PKR 1.4M]]). Crescent Clinics lleva 7 días de retraso; hay un recordatorio redactado. Hay una transferencia bancaria de [[PKR 250,000]] por conciliar.",
+        "Faisal aún no ha aprobado el diseño de inicio de Margalla (versión 3, enviada ayer). Las pruebas de Cedar Schools van 2 días atrasadas. Un ticket necesita una primera respuesta en [[1 h 12 min]]."
+      ],
+      "short": "Hola, Dr. Sana: la factura INV-0158 ([[PKR 412,000]]) venció el lunes pasado. Puedes pagarla desde este enlace. ¡Gracias!",
+      "sent": "Aprobado por ti · sale a las 10:00",
+      "undo": "Deshacer",
+      "editing": "Editando · tus cambios se guardan",
+      "done": "Listo",
+      "nothingSent": "Solo es una demo: no se envía nada.",
+      "qs": [
+        "¿Qué clientes nos deben desde hace más de 30 días?",
+        "¿Cuánto facturamos en diciembre?",
+        "¿Qué proyectos van con retraso?"
+      ],
+      "ans": [
+        [
+          [
+            "Crescent Clinics",
+            "PKR 412,000"
+          ],
+          [
+            "Halcyon Retail",
+            "AED 18,500"
+          ],
+          [
+            "Indus Foods",
+            "PKR 96,000"
+          ]
+        ],
+        [
+          [
+            "Facturado",
+            "PKR 5.2M"
+          ],
+          [
+            "Cobrado",
+            "PKR 3.84M"
+          ],
+          [
+            "Por cobrar",
+            "PKR 1.36M"
+          ]
+        ],
+        [
+          [
+            "App de pedidos · Indus Foods",
+            "2 días de retraso"
+          ],
+          [
+            "Plataforma de aprendizaje · Cedar Schools",
+            "1 día de retraso"
+          ]
+        ]
+      ],
+      "scope": "Las respuestas salen solo de los registros que puedes ver.",
+      "map": "Asignar columnas",
+      "mapping": "Asignando columnas…",
+      "cols": [
+        [
+          "Empresa",
+          "Nombre del cliente"
+        ],
+        [
+          "Móvil",
+          "Número de WhatsApp"
+        ],
+        [
+          "NTN",
+          "Identificación fiscal"
+        ],
+        [
+          "Ciudad",
+          "Ciudad"
+        ],
+        [
+          "Saldo",
+          "Saldo inicial"
+        ]
+      ],
+      "colsAria": "Correspondencia de columnas",
+      "again": "Reintentar",
+      "guard": [
+        "Los borradores esperan tu visto bueno",
+        "Solo ve lo que tú puedes ver",
+        "Nunca se entrena con tus datos"
+      ],
+      "label": "Interactivo · Datos de ejemplo"
+    },
+    "poX": {
+      "eyebrow": "El portal de clientes",
+      "tabsAria": "Qué hacen los clientes en el portal",
+      "tabs": [
+        "Aprobar",
+        "Firmar",
+        "Pagar",
+        "Preguntar"
+      ],
+      "wa": [
+        "Hola, Faisal: la versión 3 del diseño de tu página de inicio está lista para que la apruebes.",
+        "Hola, Faisal: tu contrato C-0036 está listo para firmar.",
+        "Hola, Faisal: la factura del anticipo INV-0161 está lista. Puedes pagarla desde tu portal.",
+        "Hola, Faisal: puedes preguntar por tu proyecto cuando quieras en tu portal."
+      ],
+      "waFrom": "Coconut Studio en WhatsApp",
+      "waLink": "Abrir tu portal",
+      "approved": "Aprobado · Sara lo ve al momento",
+      "signT": "Contrato C-0036",
+      "signS": "Rediseño web · PKR 1,850,000 + 16% de impuesto sobre ventas",
+      "code": "Escribe el código que enviamos a tu teléfono",
+      "signBtn": "Firmar contrato",
+      "signed": "Firmado · ahora firma Coconut Studio",
+      "payT": "Factura INV-0161",
+      "payS": "Anticipo del 40% · vence el 21 de diciembre",
+      "payBtn": "Pagar PKR 858,400",
+      "methods": [
+        "Raast",
+        "Transferencia bancaria",
+        "Tarjeta"
+      ],
+      "methodsAria": "Método de pago",
+      "paid": "Pagado · recibo enviado por WhatsApp",
+      "askQ": "¿Cómo va mi proyecto?",
+      "askBtn": "Preguntar",
+      "askA": "El diseño está aprobado. El desarrollo empieza el lunes y el lanzamiento está previsto para el 19 de marzo.",
+      "askNote": "Respuesta basada en los registros de tu proyecto",
+      "brand": "Tu marca",
+      "brandAria": "Color de marca del portal",
+      "again": "Empezar de nuevo",
+      "label": "Interactivo · Datos de ejemplo · lo que Faisal ve en su teléfono"
+    },
+    "roX": {
+      "eyebrow": "Roles y permisos",
+      "nav": [
+        "Hoy",
+        "Ventas",
+        "Proyectos",
+        "Finanzas",
+        "Soporte",
+        "Ajustes"
+      ],
+      "label": "Interactivo · Datos de ejemplo"
+    },
+    "loX": {
+      "eyebrow": "Hecho para donde trabajas",
+      "changed": "Cambia según el país",
+      "label": "Interactivo · Datos de ejemplo"
     }
   },
   "fr": {
@@ -2447,6 +3119,174 @@
           "Clients, projets et paiements déconnectés."
         ]
       ]
+    },
+    "aiX": {
+      "eyebrow": "Une IA, avec un humain aux commandes",
+      "tabsAria": "Ce que fait l’IA",
+      "people": [
+        [
+          "Ayesha",
+          "Propriétaire"
+        ],
+        [
+          "Nadia",
+          "Finance"
+        ],
+        [
+          "Sara",
+          "Cheffe de projet"
+        ]
+      ],
+      "peopleAria": "Le point du jour de qui",
+      "briefFor": "Point du jour de {name} · {role} · rédigé à 07:30",
+      "briefs": [
+        "Margalla Properties a signé cette nuit : leur projet est prêt à démarrer. Bilal a besoin de votre accord pour une remise de 18% à Indus Foods. Encaissé ce mois-ci : [[PKR 3.84M]] sur [[PKR 5.2M]].",
+        "3 factures arrivent à échéance cette semaine ([[PKR 1.4M]]). Crescent Clinics a 7 jours de retard ; une relance est rédigée. Un virement de [[PKR 250,000]] est à rapprocher.",
+        "Faisal n’a pas encore validé la maquette d’accueil de Margalla (version 3, envoyée hier). Les tests de Cedar Schools ont 2 jours de retard. Un ticket attend une première réponse sous [[1 h 12 min]]."
+      ],
+      "short": "Bonjour Dr. Sana, la facture INV-0158 ([[PKR 412,000]]) était due lundi dernier. Vous pouvez la régler via ce lien. Merci !",
+      "sent": "Validé par vous · part à 10:00",
+      "undo": "Annuler",
+      "editing": "Modification en cours · vos changements sont conservés",
+      "done": "Terminé",
+      "nothingSent": "Simple démo : rien n’est envoyé.",
+      "qs": [
+        "Quels clients nous doivent de l’argent depuis plus de 30 jours ?",
+        "Combien avons-nous facturé en décembre ?",
+        "Quels projets sont en retard ?"
+      ],
+      "ans": [
+        [
+          [
+            "Crescent Clinics",
+            "PKR 412,000"
+          ],
+          [
+            "Halcyon Retail",
+            "AED 18,500"
+          ],
+          [
+            "Indus Foods",
+            "PKR 96,000"
+          ]
+        ],
+        [
+          [
+            "Facturé",
+            "PKR 5.2M"
+          ],
+          [
+            "Encaissé",
+            "PKR 3.84M"
+          ],
+          [
+            "Reste à encaisser",
+            "PKR 1.36M"
+          ]
+        ],
+        [
+          [
+            "Appli de commande · Indus Foods",
+            "2 jours de retard"
+          ],
+          [
+            "Plateforme d’apprentissage · Cedar Schools",
+            "1 jour de retard"
+          ]
+        ]
+      ],
+      "scope": "Les réponses ne viennent que des données que vous avez le droit de voir.",
+      "map": "Associer les colonnes",
+      "mapping": "Association des colonnes…",
+      "cols": [
+        [
+          "Société",
+          "Nom du client"
+        ],
+        [
+          "Mobile",
+          "Numéro WhatsApp"
+        ],
+        [
+          "NTN",
+          "Identifiant fiscal"
+        ],
+        [
+          "Ville",
+          "Ville"
+        ],
+        [
+          "Solde",
+          "Solde d’ouverture"
+        ]
+      ],
+      "colsAria": "Correspondance des colonnes",
+      "again": "Réessayer",
+      "guard": [
+        "Les brouillons attendent votre accord",
+        "Ne voit que ce que vous pouvez voir",
+        "Ne s’entraîne jamais sur vos données"
+      ],
+      "label": "Interactif · Données d’exemple"
+    },
+    "poX": {
+      "eyebrow": "Le portail client",
+      "tabsAria": "Ce que font les clients dans le portail",
+      "tabs": [
+        "Valider",
+        "Signer",
+        "Payer",
+        "Demander"
+      ],
+      "wa": [
+        "Bonjour Faisal, la version 3 de votre maquette d’accueil attend votre validation.",
+        "Bonjour Faisal, votre contrat C-0036 est prêt à signer.",
+        "Bonjour Faisal, la facture d’acompte INV-0161 est prête. Vous pouvez la régler depuis votre portail.",
+        "Bonjour Faisal, vous pouvez poser vos questions sur votre projet à tout moment dans votre portail."
+      ],
+      "waFrom": "Coconut Studio sur WhatsApp",
+      "waLink": "Ouvrir votre portail",
+      "approved": "Validé · Sara le voit tout de suite",
+      "signT": "Contrat C-0036",
+      "signS": "Refonte du site · PKR 1,850,000 + 16% de taxe sur les ventes",
+      "code": "Saisissez le code envoyé sur votre téléphone",
+      "signBtn": "Signer le contrat",
+      "signed": "Signé · Coconut Studio contresigne ensuite",
+      "payT": "Facture INV-0161",
+      "payS": "Acompte de 40% · échéance le 21 décembre",
+      "payBtn": "Payer PKR 858,400",
+      "methods": [
+        "Raast",
+        "Virement bancaire",
+        "Carte"
+      ],
+      "methodsAria": "Moyen de paiement",
+      "paid": "Payé · reçu envoyé sur WhatsApp",
+      "askQ": "Où en est mon projet ?",
+      "askBtn": "Demander",
+      "askA": "La maquette est validée. Le développement démarre lundi, et la mise en ligne est prévue le 19 mars.",
+      "askNote": "Réponse tirée des données de votre projet",
+      "brand": "Votre marque",
+      "brandAria": "Couleur de marque du portail",
+      "again": "Recommencer",
+      "label": "Interactif · Données d’exemple · ce que Faisal voit sur son téléphone"
+    },
+    "roX": {
+      "eyebrow": "Rôles et autorisations",
+      "nav": [
+        "Aujourd’hui",
+        "Ventes",
+        "Projets",
+        "Finance",
+        "Support",
+        "Réglages"
+      ],
+      "label": "Interactif · Données d’exemple"
+    },
+    "loX": {
+      "eyebrow": "Pensé pour là où vous travaillez",
+      "changed": "Change selon le pays",
+      "label": "Interactif · Données d’exemple"
     }
   }
 }

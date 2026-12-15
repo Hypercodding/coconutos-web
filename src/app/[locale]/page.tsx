@@ -7,13 +7,15 @@ import { PageShell } from '@/components/layout/PageShell';
 import { HeroShell } from '@/components/v2/home/hero/HeroShell';
 import { Showcase } from '@/components/v2/showcase/Showcase';
 import type { ShowcaseT } from '@/components/v2/showcase/ctx';
-import { HomeAi, HomePortal } from '@/components/v2/home/HomeAiPortal';
+import { HomeAiX } from '@/components/v2/home/sections/HomeAiX';
+import { HomePortalX } from '@/components/v2/home/sections/HomePortalX';
 import { HomeRoles } from '@/components/v2/home/HomeRoles';
 import { HomeLocal } from '@/components/v2/home/HomeLocal';
 import { HomePricing } from '@/components/v2/home/HomePricing';
 import { HomeFaq } from '@/components/v2/home/HomeFaq';
 import type { HomeT } from '@/components/v2/home/text';
 import '@/components/v2/home/home.css';
+import '@/components/v2/home/sections/sections.css';
 
 export const generateMetadata = metadataFor('home', 'HomeV2', { absoluteTitle: true });
 
@@ -37,8 +39,51 @@ export default async function HomePage({ params }: LocaleParams) {
       <div className="v2">
         <HeroShell t={{ ...t.hx, cta: t.cta, demo: t.demo, note: t.note }} rtl={isRtl(cl)} />
         <Showcase t={msgs.ShowcaseV2} locale={cl} />
-        <HomeAi t={t} />
-        <HomePortal t={t} />
+        <HomeAiX
+          t={{
+            aiH: t.aiH,
+            aiLead: t.aiLead,
+            ai1h: t.ai1h,
+            ai1p: t.ai1p,
+            ai2h: t.ai2h,
+            ai2p: t.ai2p,
+            ai2t: t.ai2t,
+            ai2w: t.ai2w,
+            ai3h: t.ai3h,
+            ai3p: t.ai3p,
+            ai4h: t.ai4h,
+            ai4p: t.ai4p,
+            ai4s1: t.ai4s1,
+            ai4f2: t.ai4f2,
+            ai4s2: t.ai4s2,
+            send: t.send,
+            edit: t.edit,
+            shorter: t.shorter,
+            aiX: t.aiX,
+          }}
+        />
+        <HomePortalX
+          t={{
+            pH: t.pH,
+            pLead: t.pLead,
+            f1b: t.f1b,
+            f1s: t.f1s,
+            f2b: t.f2b,
+            f2s: t.f2s,
+            f3b: t.f3b,
+            f3s: t.f3s,
+            pSub: t.pSub,
+            pc1l: t.pc1l,
+            pc1v: t.pc1v,
+            pc1k: t.pc1k,
+            pc2l: t.pc2l,
+            pc2v: t.pc2v,
+            pc2k: t.pc2k,
+            approveV3: t.approveV3,
+            askChanges: t.askChanges,
+            poX: t.poX,
+          }}
+        />
         <HomeRoles
           t={{
             rolesH: t.rolesH,
@@ -51,6 +96,7 @@ export default async function HomePage({ params }: LocaleParams) {
             roles: t.roles,
             hidden: t.hidden,
             tiles: t.tiles,
+            roX: t.roX,
           }}
         />
         <HomeLocal
@@ -71,6 +117,7 @@ export default async function HomePage({ params }: LocaleParams) {
             payBy: t.payBy,
             draftT: t.draftT,
             ctry: t.ctry,
+            loX: t.loX,
           }}
         />
         <HomePricing

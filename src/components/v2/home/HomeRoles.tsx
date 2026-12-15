@@ -1,12 +1,14 @@
 'use client';
 
 import { useState } from 'react';
-import { Glass, Spark, type HomeT } from './text';
+import { cn } from '@/lib/cn';
+import { Ico, type IconName } from '../showcase/ui';
+import { Spark, type HomeT } from './text';
 import { tabKeys } from './useTabs';
 
 type Props = Pick<
   HomeT,
-  'rolesH' | 'rolesLead' | 'viewAs' | 'sees' | 'never' | 'asks' | 'yourInvoices'
+  'rolesH' | 'rolesLead' | 'viewAs' | 'sees' | 'never' | 'asks' | 'yourInvoices' | 'roX'
 > & {
   roles: Record<Role, { t: string; can: string[]; cant: string[]; q: string; a: string }>;
   hidden: Record<Role, string>;
@@ -36,12 +38,16 @@ const WHO: readonly (readonly Role[])[] = [
   ['owner', 'finance', 'client'],
 ];
 
-const LOCK = (
-  <svg className="ico s" viewBox="0 0 24 24" aria-hidden="true">
-    <rect x="5" y="11" width="14" height="10" rx="2" />
-    <path d="M8 11V8a4 4 0 0 1 8 0v3" />
-  </svg>
-);
+/** Which sidebar sections each role can open (Today, Sales, Projects, Finance, Support, Settings). */
+const NAV: Record<Role, readonly number[]> = {
+  owner: [0, 1, 2, 3, 4, 5],
+  sales: [0, 1, 4],
+  pm: [0, 2, 4],
+  finance: [0, 3, 4],
+  team: [0, 2],
+  client: [2, 3, 4],
+};
+const NAV_ICO: readonly IconName[] = ['today', 'sales', 'projects', 'finance', 'support', 'lock'];
 
 /** Roles: pick a role and the same dashboard shows only what that role may see. */
 export function HomeRoles({ t }: { t: Props }) {
@@ -51,18 +57,19 @@ export function HomeRoles({ t }: { t: Props }) {
   const onKey = tabKeys(ORDER, role, setRole);
 
   return (
-    <section className="roles2" aria-labelledby="roles">
+    <section className="hs hs-dark hs-roles roles2" aria-labelledby="roles">
       <div className="wrap">
-        <div className="sechead">
+        <div className="sechead hs-head">
           <div>
+            <p className="eyebrow">{t.roX.eyebrow}</p>
             <h2 className="h2" id="roles">
               {t.rolesH}
             </h2>
           </div>
           <p className="lead-p">{t.rolesLead}</p>
         </div>
-        <div className="seg" role="tablist" aria-label={t.viewAs}>
-          <span className="seglabel hm-sl" aria-hidden="true">
+        <div className="hs-rpick" role="tablist" aria-label={t.viewAs}>
+          <span className="hs-rl" aria-hidden="true">
             {t.viewAs}
           </span>
           {ORDER.map((k) => {
@@ -73,66 +80,54 @@ export function HomeRoles({ t }: { t: Props }) {
                 id={`role-tab-${k}`}
                 type="button"
                 role="tab"
-                className="segb"
                 aria-selected={sel}
                 aria-controls="role-panel"
                 tabIndex={sel ? 0 : -1}
                 onClick={() => setRole(k)}
                 onKeyDown={onKey}
               >
-                {sel ? <Glass /> : null}
+                <span className="hs-ini" aria-hidden="true">
+                  {PEOPLE[k].ini}
+                </span>
                 <span>{t.roles[k].t}</span>
               </button>
             );
           })}
         </div>
         <div
-          className="vascreen"
+          className="sc-frame hs-rframe"
           data-nosnippet=""
           id="role-panel"
           role="tabpanel"
           aria-labelledby={`role-tab-${role}`}
         >
-          <div className="bar" aria-hidden="true">
+          <div className="sc-bar" aria-hidden="true">
             <i />
             <i />
             <i />
-            <span className="url" dir="ltr">
+            <span className="sc-url" dir="ltr">
               {p.url}
             </span>
           </div>
-          <div className="vagrid">
-            <div className="vtiles">
-              {t.tiles.map((x, i) => {
-                const open = WHO[i]!.includes(role);
-                const d = x.by?.[role] ?? x.all;
-                const label = role === 'client' && i === 5 ? t.yourInvoices : x.l;
+          <div className="hs-rapp" key={role}>
+            <nav className="hs-rnav" aria-hidden="true">
+              <span className="hs-rws">
+                <span className="sc-av">CS</span>
+                <b>Coconut Studio</b>
+              </span>
+              {t.roX.nav.map((n, i) => {
+                const on = NAV[role].includes(i);
                 return (
-                  <div key={x.l} className="vt" data-shut={open ? 'no' : 'yes'}>
-                    <div className="vl">{label}</div>
-                    {open ? (
-                      <>
-                        <div className="vv">{d[0]}</div>
-                        <div className="vs">{d[1]}</div>
-                      </>
-                    ) : (
-                      <>
-                        <div className="vv hid" aria-hidden="true">
-                          PKR ••••••
-                        </div>
-                        <div className="vs lock">
-                          {LOCK}
-                          <span>{t.hidden[role]}</span>
-                        </div>
-                      </>
-                    )}
-                  </div>
+                  <span key={n} className={cn('hs-rni', !on && 'off', i === 0 && on && 'cur')}>
+                    <Ico n={on ? NAV_ICO[i]! : 'lock'} />
+                    {n}
+                  </span>
                 );
               })}
-            </div>
-            <aside className="vside">
-              <div className="who2">
-                <span className="av" aria-hidden="true">
+            </nav>
+            <div className="hs-rmain">
+              <div className="hs-rwho">
+                <span className="hs-ini big" aria-hidden="true">
                   {p.ini}
                 </span>
                 <div>
@@ -140,39 +135,71 @@ export function HomeRoles({ t }: { t: Props }) {
                   <small>{r.t}</small>
                 </div>
               </div>
-              <div className="vh">{t.sees}</div>
-              <ul className="vlist">
+              <div className="hs-tiles">
+                {t.tiles.map((x, i) => {
+                  const open = WHO[i]!.includes(role);
+                  const d = x.by?.[role] ?? x.all;
+                  const label = role === 'client' && i === 5 ? t.yourInvoices : x.l;
+                  return (
+                    <div
+                      key={x.l}
+                      className="hs-tile"
+                      data-shut={open ? 'no' : 'yes'}
+                      style={{ ['--i' as string]: i }}
+                    >
+                      <div className="hs-tl">{label}</div>
+                      {open ? (
+                        <>
+                          <div className="hs-tv">{d[0]}</div>
+                          <div className="hs-ts">{d[1]}</div>
+                        </>
+                      ) : (
+                        <>
+                          <div className="hs-tv hid" aria-hidden="true">
+                            PKR ••••••
+                          </div>
+                          <div className="hs-ts lock">
+                            <Ico n="lock" />
+                            <span>{t.hidden[role]}</span>
+                          </div>
+                        </>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+            <aside className="hs-rside">
+              <p className="hs-k">{t.sees}</p>
+              <ul className="hs-list">
                 {r.can.map((x) => (
                   <li key={x}>
-                    <svg className="ico s" viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="m5 12 5 5 9-10" />
-                    </svg>
+                    <Ico n="check" className="ok" />
                     <span>{x}</span>
                   </li>
                 ))}
               </ul>
-              <div className="vh">{t.never}</div>
-              <ul className="vlist no">
+              <p className="hs-k">{t.never}</p>
+              <ul className="hs-list no">
                 {r.cant.map((x) => (
                   <li key={x}>
-                    <svg className="ico s" viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M6 6l12 12M18 6 6 18" />
-                    </svg>
+                    <Ico n="close" />
                     <span>{x}</span>
                   </li>
                 ))}
               </ul>
-              <div className="vask">
-                <div className="t">
+              <div className="hs-aicard">
+                <p className="sc-ai-t">
                   <Spark second={false} />
                   <span>{t.asks}</span>
-                </div>
-                <p className="q">{r.q}</p>
-                <p className="a">{r.a}</p>
+                </p>
+                <p className="hs-q">{r.q}</p>
+                <p className="hs-aitext">{r.a}</p>
               </div>
             </aside>
           </div>
         </div>
+        <p className="hs-label">{t.roX.label}</p>
       </div>
     </section>
   );

@@ -1,7 +1,8 @@
 'use client';
 
 import { Fragment, useState } from 'react';
-import { Glass, Seg, Spark, type HomeT } from './text';
+import { Ico } from '../showcase/ui';
+import { Seg, Spark, type HomeT } from './text';
 import { tabKeys } from './useTabs';
 
 const CODES = ['PK', 'AE', 'SA', 'US'] as const;
@@ -38,6 +39,7 @@ type Props = Pick<
   | 'total'
   | 'payBy'
   | 'draftT'
+  | 'loX'
 > & { ctry: Record<Code, Country> };
 
 /**
@@ -140,14 +142,15 @@ export function HomeLocal({ t, fontClass }: { t: Props; fontClass: string }) {
   const onKey = tabKeys(CODES, code, setCode);
 
   return (
-    <section className="local2" aria-labelledby="local">
+    <section className="hs hs-light hs-loc local2" aria-labelledby="local">
       <div className="wrap lcols">
         <div className="lleft">
+          <p className="eyebrow">{t.loX.eyebrow}</p>
           <h2 className="h2" id="local">
             {t.locH}
           </h2>
           <p className="lead-p">{t.locLead}</p>
-          <div className="ctry" role="tablist" aria-label={t.ctryAria}>
+          <div className="ctry hs-ctry" role="tablist" aria-label={t.ctryAria}>
             {CODES.map((k) => {
               const sel = k === code;
               return (
@@ -163,14 +166,14 @@ export function HomeLocal({ t, fontClass }: { t: Props; fontClass: string }) {
                   onClick={() => setCode(k)}
                   onKeyDown={onKey}
                 >
-                  {sel ? <Glass /> : null}
                   <Flag code={k} />
                   <span>{t.ctry[k].name}</span>
                 </button>
               );
             })}
           </div>
-          <dl className="chg">
+          <p className="hs-k hs-chgk">{t.loX.changed}</p>
+          <dl className="chg hs-chg" key={code}>
             <div>
               <dt>{t.dCur}</dt>
               <dd>{c.cur}</dd>
@@ -200,76 +203,92 @@ export function HomeLocal({ t, fontClass }: { t: Props; fontClass: string }) {
           role="tabpanel"
           aria-labelledby={`ctry-tab-${code}`}
         >
-          <article className="inv" aria-label={t.invAria}>
-            <div className="ih">
-              <div className="ifrom">
-                <span className="tile" aria-hidden="true">
-                  CS
-                </span>
+          <div className="sc-frame hs-lframe">
+            <div className="sc-bar" aria-hidden="true">
+              <i />
+              <i />
+              <i />
+              <span className="sc-url" dir="ltr">
+                studio.coconutos.app/finance/INV-0161
+              </span>
+            </div>
+            <article className="inv" aria-label={t.invAria} key={code}>
+              <div className="ih">
+                <div className="ifrom">
+                  <span className="tile" aria-hidden="true">
+                    CS
+                  </span>
+                  <div>
+                    <b>Coconut Studio</b>
+                    <small>{c.from}</small>
+                  </div>
+                </div>
+                <div className="ititle">
+                  <b>{c.doc}</b>
+                  <small>
+                    <Seg s={t.invNo} />
+                  </small>
+                </div>
+              </div>
+              <div className="ibill">
                 <div>
-                  <b>Coconut Studio</b>
-                  <small>{c.from}</small>
+                  <div className="l">{t.billTo}</div>
+                  <b>{f.client}</b>
+                  <span>{c.city}</span>
+                </div>
+                <div>
+                  <div className="l">{c.idLabel}</div>
+                  <span className="num hm-id">
+                    {f.id.split(' · ').map((x, i) => (
+                      <Fragment key={x}>
+                        {i ? ' · ' : null}
+                        <span>{x}</span>
+                      </Fragment>
+                    ))}
+                  </span>
                 </div>
               </div>
-              <div className="ititle">
-                <b>{c.doc}</b>
-                <small>
-                  <Seg s={t.invNo} />
-                </small>
-              </div>
-            </div>
-            <div className="ibill">
-              <div>
-                <div className="l">{t.billTo}</div>
-                <b>{f.client}</b>
-                <span>{c.city}</span>
-              </div>
-              <div>
-                <div className="l">{c.idLabel}</div>
-                <span className="num hm-id">
-                  {f.id.split(' · ').map((x, i) => (
-                    <Fragment key={x}>
-                      {i ? ' · ' : null}
-                      <span>{x}</span>
-                    </Fragment>
-                  ))}
-                </span>
-              </div>
-            </div>
-            <div className="ilines">
-              {c.lines.map((n, i) => (
-                <div key={n} className="ir">
-                  <span>{n}</span>
-                  <span className="num">{f.amts[i]}</span>
+              <div className="ilines">
+                {c.lines.map((n, i) => (
+                  <div key={n} className="ir">
+                    <span>{n}</span>
+                    <span className="num">{f.amts[i]}</span>
+                  </div>
+                ))}
+                <div className="ir tx">
+                  <span>{c.taxName}</span>
+                  <span className="num">{f.tax}</span>
                 </div>
-              ))}
-              <div className="ir tx">
-                <span>{c.taxName}</span>
-                <span className="num">{f.tax}</span>
+                <div className="ir tot">
+                  <span>{t.total}</span>
+                  <span className="num">{f.total}</span>
+                </div>
               </div>
-              <div className="ir tot">
-                <span>{t.total}</span>
-                <span className="num">{f.total}</span>
+              <div className="ipay">
+                <span className="l hm-payl">{t.payBy}</span>
+                {c.pay.map((p) => (
+                  <span key={p} className="pb2">
+                    {p}
+                  </span>
+                ))}
               </div>
-            </div>
-            <div className="ipay">
-              <span className="l hm-payl">{t.payBy}</span>
-              {c.pay.map((p) => (
-                <span key={p} className="pb2">
-                  {p}
-                </span>
-              ))}
-            </div>
-          </article>
-          <div className={`adraft ${fontClass}`}>
+            </article>
+          </div>
+          <div className={`adraft hs-wa2 ${fontClass}`}>
             <div className="t">
               <Spark second={false} />
               <span>{t.draftT.replace('{lang}', c.langName)}</span>
             </div>
-            <p lang={f.lang} dir={f.dir} className={`hm-draft hm-draft-${f.lang}`}>
-              {f.msg}
-            </p>
+            <div className="hs-bubble" key={code}>
+              <p lang={f.lang} dir={f.dir} className={`hm-draft hm-draft-${f.lang}`}>
+                {f.msg}
+              </p>
+              <small dir="ltr">
+                <Ico n="wa" /> 09:30
+              </small>
+            </div>
           </div>
+          <p className="hs-label">{t.loX.label}</p>
         </div>
       </div>
     </section>

@@ -1,32 +1,14 @@
-import { Link } from '@/i18n/navigation';
-import { SmartLink } from '@/components/ui/SmartLink';
-import { links } from '@/lib/site';
 import { Seg, Spark, strip, type HomeT } from './text';
 
-/** Hero: audience line, promise, CTAs, and the Today screen of a sample workspace. */
-export function HomeHero({ t }: { t: HomeT }) {
+/**
+ * The Today screen of a sample workspace, right under the dark hero: it straddles the dark/light
+ * edge, so the page steps from the brand story into the product.
+ */
+export function HomeProof({ t }: { t: HomeT }) {
   const s = strip;
   return (
-    <section className="hero" aria-labelledby="hm-h1">
+    <section className="hx-proof">
       <div className="wrap">
-        <div className="top">
-          <p className="aud">{t.aud}</p>
-          <h1 id="hm-h1">
-            {t.h1a} <span className="hl">{t.h1b}</span>
-            {t.h1c}
-          </h1>
-          <p className="lead-p">{t.lead}</p>
-          <div className="ctas">
-            <SmartLink className="btn lead" href={links.signUp}>
-              {t.cta}
-            </SmartLink>
-            <Link className="btn ghost" href="/contact">
-              {t.demo}
-            </Link>
-          </div>
-          <p className="note">{t.note}</p>
-        </div>
-
         <div className="stage" data-nosnippet="">
           {/* A picture of the product with sample data: hidden from screen readers as one image would be. */}
           <div className="app" aria-hidden="true">

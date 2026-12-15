@@ -52,7 +52,7 @@ export function V2Motion() {
       io.observe(el);
     };
 
-    const sections = main.querySelectorAll<HTMLElement>('section:not(.hero)');
+    const sections = main.querySelectorAll<HTMLElement>('section:not(.hero):not(.hx)');
     sections.forEach((sec) => {
       if (sec.closest('.hero')) return;
       const wrap = sec.querySelector<HTMLElement>(':scope > .wrap') ?? sec;

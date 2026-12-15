@@ -93,11 +93,23 @@ export default async function LocaleLayout({
   };
   // Structured data is always in English, so the founders' roles are too.
   const te = await getTranslations({ locale: 'en', namespace: 'Footer' });
-  const founders = FOUNDERS.map((f) => ({ name: f.name, role: te(f.role), links: f.links, photo: f.photo }));
+  const founders = FOUNDERS.map((f) => ({
+    name: f.name,
+    role: te(f.role),
+    links: f.links,
+    photo: f.photo,
+  }));
   const ts = await getTranslations({ locale: 'en', namespace: 'Site' });
 
   return (
-    <html lang={locale} dir={dirFor(locale)} className={fontVariables(locale)}>
+    // suppressHydrationWarning: the home hero's inline script may mark <html> with data-intro
+    // before React hydrates (it only touches this element's own attributes).
+    <html
+      lang={locale}
+      dir={dirFor(locale)}
+      className={fontVariables(locale)}
+      suppressHydrationWarning
+    >
       <head>
         {GA_ID ? (
           <script

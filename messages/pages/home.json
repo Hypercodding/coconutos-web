@@ -642,6 +642,27 @@
           "a": "The private beta runs from 22 March to 30 April 2027, and the public launch is on 24 May 2027. You can apply to be a design partner now."
         }
       ]
+    },
+    "hx": {
+      "eyebrow": "Many challenges. One shell.",
+      "h1a": "Your entire business,",
+      "h1b": "in a nutshell.",
+      "lead": "From first enquiry to final payment. Your clients, projects, workflows and payments — finally together.",
+      "problemsAria": "Three problems Coconut OS brings together",
+      "problems": [
+        [
+          "Too many tools.",
+          "Multiple platforms, subscriptions and logins."
+        ],
+        [
+          "Too much manual work.",
+          "Repetitive tasks and complicated workflows."
+        ],
+        [
+          "Everything is scattered.",
+          "Disconnected clients, projects and payments."
+        ]
+      ]
     }
   },
   "ar": {
@@ -1286,6 +1307,27 @@
           "q": "متى يمكنني البدء باستخدام Coconut OS؟",
           "a": "تمتد النسخة التجريبية الخاصة من 22 مارس إلى 30 أبريل 2027، والإطلاق العام في 24 مايو 2027. يمكنك التقديم الآن لتصبح شريك تصميم."
         }
+      ]
+    },
+    "hx": {
+      "eyebrow": "تحديات كثيرة. قشرة واحدة.",
+      "h1a": "أعمالك كلها،",
+      "h1b": "في قشرة واحدة.",
+      "lead": "من أول استفسار إلى آخر دفعة. عملاؤك ومشاريعك وسير عملك ومدفوعاتك، معًا أخيرًا.",
+      "problemsAria": "ثلاث مشكلات يجمعها Coconut OS",
+      "problems": [
+        [
+          "أدوات كثيرة جدًا.",
+          "منصات واشتراكات وكلمات مرور متعددة."
+        ],
+        [
+          "عمل يدوي كثير.",
+          "مهام متكررة وسير عمل معقّد."
+        ],
+        [
+          "كل شيء متفرّق.",
+          "عملاء ومشاريع ومدفوعات غير مترابطة."
+        ]
       ]
     }
   },
@@ -1932,6 +1974,27 @@
           "a": "پرائیویٹ بیٹا 22 مارچ سے 30 اپریل 2027 تک چلے گا، اور عام لانچ 24 مئی 2027 کو ہے۔ آپ ابھی ڈیزائن پارٹنر بننے کے لیے اپلائی کر سکتے ہیں۔"
         }
       ]
+    },
+    "hx": {
+      "eyebrow": "مسائل بہت، خول ایک۔",
+      "h1a": "آپ کا پورا کاروبار،",
+      "h1b": "ایک ہی خول میں۔",
+      "lead": "پہلی انکوائری سے آخری ادائیگی تک۔ آپ کے کلائنٹس، پروجیکٹس، ورک فلو اور ادائیگیاں، آخرکار ایک ساتھ۔",
+      "problemsAria": "تین مسائل جنہیں Coconut OS ایک جگہ لاتا ہے",
+      "problems": [
+        [
+          "بہت زیادہ ٹولز۔",
+          "کئی پلیٹ فارمز، سبسکرپشنز اور لاگ اِنز۔"
+        ],
+        [
+          "بہت زیادہ دستی کام۔",
+          "بار بار کے کام اور پیچیدہ ورک فلو۔"
+        ],
+        [
+          "سب کچھ بکھرا ہوا۔",
+          "کلائنٹس، پروجیکٹس اور ادائیگیاں الگ الگ۔"
+        ]
+      ]
     }
   },
   "es": {
@@ -2577,6 +2640,27 @@
           "a": "La beta privada va del 22 de marzo al 30 de abril de 2027, y el lanzamiento público es el 24 de mayo de 2027. Ya puedes solicitar plaza como socio de diseño."
         }
       ]
+    },
+    "hx": {
+      "eyebrow": "Muchos retos. Una sola cáscara.",
+      "h1a": "Todo tu negocio,",
+      "h1b": "en una cáscara de nuez.",
+      "lead": "Del primer contacto al último pago. Tus clientes, proyectos, procesos y pagos, por fin juntos.",
+      "problemsAria": "Tres problemas que Coconut OS reúne",
+      "problems": [
+        [
+          "Demasiadas herramientas.",
+          "Varias plataformas, suscripciones y contraseñas."
+        ],
+        [
+          "Demasiado trabajo manual.",
+          "Tareas repetitivas y procesos complicados."
+        ],
+        [
+          "Todo está disperso.",
+          "Clientes, proyectos y pagos desconectados."
+        ]
+      ]
     }
   },
   "fr": {
@@ -3221,6 +3305,27 @@
           "q": "Quand pourrai-je commencer à utiliser Coconut OS ?",
           "a": "La bêta privée se déroule du 22 mars au 30 avril 2027, et le lancement public a lieu le 24 mai 2027. Vous pouvez dès maintenant candidater pour devenir partenaire de conception."
         }
+      ]
+    },
+    "hx": {
+      "eyebrow": "Mille défis. Une seule coque.",
+      "h1a": "Toute votre entreprise,",
+      "h1b": "réunie sous une seule coque.",
+      "lead": "Du premier contact au dernier paiement. Vos clients, projets, processus et paiements, enfin réunis.",
+      "problemsAria": "Trois problèmes que Coconut OS réunit",
+      "problems": [
+        [
+          "Trop d’outils.",
+          "Plateformes, abonnements et identifiants multiples."
+        ],
+        [
+          "Trop de travail manuel.",
+          "Tâches répétitives et processus compliqués."
+        ],
+        [
+          "Tout est éparpillé.",
+          "Clients, projets et paiements déconnectés."
+        ]
       ]
     }
   }

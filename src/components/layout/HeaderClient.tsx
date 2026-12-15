@@ -67,6 +67,51 @@ const glass =
   'border border-[rgba(18,26,22,0.08)] bg-white/75 backdrop-blur-xl backdrop-saturate-[1.6]';
 const shadowRest = '0 1px 2px rgba(18,26,22,0.04), 0 4px 14px rgba(18,26,22,0.05)';
 const shadowScrolled = '0 1px 2px rgba(18,26,22,0.05), 0 12px 32px rgba(18,26,22,0.12)';
+/** The same bar over the dark home hero: smoked glass, light text. */
+const glassDark =
+  'border border-white/[0.09] bg-[rgba(14,17,14,0.55)] backdrop-blur-xl backdrop-saturate-[1.3]';
+const shadowDark = '0 1px 0 rgba(255,255,255,0.03) inset, 0 10px 30px rgba(0,0,0,0.28)';
+/** Text and hover tones for bar items, light page vs dark hero. */
+const TONE = {
+  light: {
+    text: 'text-ink',
+    item: 'text-ink-2 hover:bg-sand-2 hover:text-ink',
+    on: 'bg-sand text-ink',
+    open: 'data-[state=open]:bg-sand data-[state=open]:text-ink',
+    hover: 'hover:bg-sand-2',
+    icon: 'text-ink hover:bg-[rgba(18,26,22,0.06)]',
+  },
+  dark: {
+    text: 'text-[#F5F7F2]',
+    item: 'text-[#C9CDC4] hover:bg-white/[0.08] hover:text-[#F5F7F2]',
+    on: 'bg-white/[0.1] text-[#F5F7F2]',
+    open: 'data-[state=open]:bg-white/[0.1] data-[state=open]:text-[#F5F7F2]',
+    hover: 'hover:bg-white/[0.08]',
+    icon: 'text-[#F5F7F2] hover:bg-white/[0.08]',
+  },
+} as const;
+
+/**
+ * True while the dark home hero is under the bar. Known from the path on the server (no flash of
+ * the light bar on the dark hero), then kept in step with scrolling.
+ */
+function useOnDarkHero(pathname: string) {
+  const [dark, setDark] = useState(pathname === '/');
+  useEffect(() => {
+    const on = () => {
+      const el = document.querySelector('[data-hero-tone="dark"]');
+      setDark(!!el && el.getBoundingClientRect().bottom > 64);
+    };
+    on();
+    window.addEventListener('scroll', on, { passive: true });
+    window.addEventListener('resize', on);
+    return () => {
+      window.removeEventListener('scroll', on);
+      window.removeEventListener('resize', on);
+    };
+  }, [pathname]);
+  return dark;
+}
 
 function useScrolled(threshold = 8) {
   const [scrolled, setScrolled] = useState(false);
@@ -83,8 +128,9 @@ const popover =
   'z-40 rounded-2xl border border-line bg-paper p-2.5 shadow-[0_18px_48px_rgba(18,26,22,0.14)] outline-none';
 
 /** Round 44 px icon button used in the phone bar and the sheet. */
-const iconBtn =
-  'flex size-11 flex-none cursor-pointer items-center justify-center rounded-full bg-transparent text-ink transition-[background-color,transform] duration-150 ease-out hover:bg-[rgba(18,26,22,0.06)] active:scale-95';
+const iconBtnBase =
+  'flex size-11 flex-none cursor-pointer items-center justify-center rounded-full bg-transparent transition-[background-color,transform] duration-150 ease-out active:scale-95';
+const iconBtn = `${iconBtnBase} text-ink hover:bg-[rgba(18,26,22,0.06)]`;
 
 /**
  * Menu ⇄ X glyph. `to` is the icon it settles on; with `animate` it rotates and cross-fades in
@@ -145,6 +191,9 @@ export function HeaderClient({
   // Counts closes, so the trigger's icon animates X → menu after the sheet closes (not on first paint).
   const [closes, setCloses] = useState(0);
   const scrolled = useScrolled();
+  const onDark = useOnDarkHero(pathname);
+  const tone = TONE[onDark ? 'dark' : 'light'];
+  const barShadow = onDark ? shadowDark : scrolled ? shadowScrolled : shadowRest;
   const reduce = useReducedMotion();
   const productActive = s.product_items.some((p) => isActive(pathname, p.href));
   const dir = dirFor(locale);
@@ -163,6 +212,7 @@ export function HeaderClient({
   return (
     <header
       data-scrolled={scrolled ? '' : undefined}
+      data-tone={onDark ? 'dark' : undefined}
       // Fixed height on phones: the bar shrinks inside it, so nothing below ever moves (no CLS).
       className="sticky top-0 z-30 h-[74px] px-2.5 pt-2.5 sm:px-4 lg:h-auto lg:px-0 lg:pt-4"
     >
@@ -171,15 +221,15 @@ export function HeaderClient({
         <nav
           aria-label={s.mainNav}
           className={cn(
-            'hidden h-16 items-center gap-2 rounded-full ps-5 pe-2 transition-shadow duration-200 ease-out lg:flex xl:gap-5 xl:ps-6',
-            glass,
+            'hidden h-16 items-center gap-2 rounded-full ps-5 pe-2 transition-[box-shadow,background-color,border-color] duration-300 ease-out lg:flex xl:gap-5 xl:ps-6',
+            onDark ? glassDark : glass,
           )}
-          style={{ boxShadow: scrolled ? shadowScrolled : shadowRest }}
+          style={{ boxShadow: barShadow }}
         >
           <Link
             href="/"
             aria-label={s.home}
-            className="flex min-h-11 items-center text-ink no-underline"
+            className={cn('flex min-h-11 items-center no-underline', tone.text)}
           >
             <Wordmark />
           </Link>
@@ -189,10 +239,8 @@ export function HeaderClient({
                 <DM.Trigger
                   className={cn(
                     'group flex h-11 cursor-pointer items-center gap-1.5 rounded-full ps-3.5 pe-3 text-[15px] font-medium transition-colors duration-[120ms]',
-                    'data-[state=open]:bg-sand data-[state=open]:text-ink',
-                    productActive
-                      ? 'bg-sand text-ink'
-                      : 'bg-transparent text-ink-2 hover:bg-sand-2 hover:text-ink',
+                    tone.open,
+                    productActive ? tone.on : cn('bg-transparent', tone.item),
                   )}
                 >
                   {s.product}
@@ -253,7 +301,7 @@ export function HeaderClient({
                     aria-current={on ? 'page' : undefined}
                     className={cn(
                       'flex h-11 items-center rounded-full px-3 text-[15px] font-medium whitespace-nowrap no-underline transition-colors duration-[120ms] xl:px-3.5',
-                      on ? 'bg-sand text-ink' : 'text-ink-2 hover:bg-sand-2 hover:text-ink',
+                      on ? tone.on : tone.item,
                     )}
                   >
                     {n.label}
@@ -265,7 +313,13 @@ export function HeaderClient({
           <span className="flex-1" />
           <DM.Root modal={false} dir={dir}>
             {/* Same shape and hover pill as the Product menu, so it reads as a control. */}
-            <DM.Trigger className="group flex h-11 min-w-11 cursor-pointer items-center justify-center gap-1.5 rounded-full bg-transparent ps-3 pe-2.5 text-[15px] font-medium text-ink-2 transition-colors duration-[120ms] hover:bg-sand-2 hover:text-ink data-[state=open]:bg-sand data-[state=open]:text-ink">
+            <DM.Trigger
+              className={cn(
+                'group flex h-11 min-w-11 cursor-pointer items-center justify-center gap-1.5 rounded-full bg-transparent ps-3 pe-2.5 text-[15px] font-medium transition-colors duration-[120ms]',
+                tone.item,
+                tone.open,
+              )}
+            >
               <Globe aria-hidden="true" size={17} strokeWidth={1.8} />
               {/* Visible code stays in the accessible name (WCAG 2.5.3 label in name). */}
               <span>{locale.toUpperCase()}</span>
@@ -320,7 +374,11 @@ export function HeaderClient({
           {signIn ? (
             <SmartLink
               href={signIn}
-              className="flex h-11 items-center rounded-full px-3 text-[15px] font-medium whitespace-nowrap text-ink no-underline transition-colors duration-[120ms] hover:bg-sand-2 xl:px-4"
+              className={cn(
+                'flex h-11 items-center rounded-full px-3 text-[15px] font-medium whitespace-nowrap no-underline transition-colors duration-[120ms] xl:px-4',
+                tone.text,
+                tone.hover,
+              )}
             >
               {s.signin}
             </SmartLink>
@@ -342,21 +400,24 @@ export function HeaderClient({
           <m.nav
             aria-label={s.mainNav}
             className={cn(
-              'relative mx-auto flex max-w-[760px] items-center gap-0.5 rounded-[20px] ps-3 pe-1.5 lg:hidden',
-              glass,
+              'relative mx-auto flex max-w-[760px] items-center gap-0.5 rounded-[20px] ps-3 pe-1.5 transition-[background-color,border-color] duration-300 lg:hidden',
+              onDark ? glassDark : glass,
             )}
             initial={false}
             animate={{
               height: scrolled ? 54 : 62,
               y: scrolled ? -2 : 0,
-              boxShadow: scrolled ? shadowScrolled : shadowRest,
+              boxShadow: barShadow,
             }}
             transition={{ duration: reduce ? 0 : 0.25, ease: EASE_OUT }}
           >
             <Link
               href="/"
               aria-label={s.home}
-              className="flex min-h-11 min-w-0 items-center overflow-hidden text-ink no-underline"
+              className={cn(
+                'flex min-h-11 min-w-0 items-center overflow-hidden no-underline',
+                tone.text,
+              )}
             >
               <Wordmark
                 size={30}
@@ -374,7 +435,7 @@ export function HeaderClient({
                 href={signIn}
                 aria-label={s.signin}
                 title={s.signin}
-                className={cn(iconBtn, 'max-[419px]:hidden')}
+                className={cn(iconBtnBase, tone.icon, 'max-[419px]:hidden')}
               >
                 <CircleUserRound aria-hidden="true" size={23} strokeWidth={1.8} />
               </SmartLink>
@@ -387,7 +448,7 @@ export function HeaderClient({
                 {s.startShort}
               </span>
             </SmartLink>
-            <Dialog.Trigger aria-label={s.openMenu} className={iconBtn}>
+            <Dialog.Trigger aria-label={s.openMenu} className={cn(iconBtnBase, tone.icon)}>
               <MenuGlyph key={closes} to="menu" animate={closes > 0 && !reduce} />
             </Dialog.Trigger>
           </m.nav>

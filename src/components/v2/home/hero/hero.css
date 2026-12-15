@@ -1,0 +1,636 @@
+/*
+ * Home hero (dark). Final state is the default styling; the intro only exists under
+ * html[data-intro="play"] with motion allowed, as CSS animations whose delays (--d, --t-*) come
+ * from timeline.ts. If anything fails, nothing stays hidden: the attribute is removed at the end.
+ */
+
+.v2 .hx {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+  background: var(--hx-bg);
+  color: var(--hx-text);
+  /* Runs up behind the floating header (74px phones, 80px desktop) so the bar sits on the dark. */
+  margin-top: -74px;
+  padding: calc(74px + 20px) 20px 48px;
+}
+@media (min-width: 1024px) {
+  .v2 .hx {
+    margin-top: -80px;
+    padding: calc(80px + 12px) 40px 56px;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+.v2 .hx-in {
+  max-width: 1080px;
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ---------- Stage: logo, connectors, problems ---------- */
+
+.v2 .hx-stage {
+  position: relative;
+  /* Shrinks on short laptop screens so the promise and CTAs stay above the fold. */
+  width: min(1000px, 100%, max(620px, calc((100svh - 490px) * 2.5)));
+  aspect-ratio: 1000 / 400;
+  container-type: inline-size;
+}
+.v2 .hx-stage::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 60%;
+  width: 72cqw;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(
+    closest-side,
+    rgba(200, 240, 74, 0.085),
+    rgba(200, 240, 74, 0.025) 48%,
+    transparent
+  );
+  pointer-events: none;
+  z-index: -1;
+}
+.v2 .hx-lines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.v2 .hx-line {
+  fill: none;
+  stroke: var(--hx-lime);
+  stroke-width: 1.25;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+  stroke-opacity: 0.42;
+}
+.v2 .hx-end {
+  fill: var(--hx-lime);
+  opacity: 0.55;
+}
+.v2 .hx-logo {
+  position: absolute;
+  height: auto;
+  aspect-ratio: 1;
+  overflow: visible;
+}
+.v2 .hx-aura {
+  opacity: 0.5;
+}
+.v2 .hx-ring {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+}
+.v2 .hx-pulse,
+.v2 .hx-dglow {
+  opacity: 0;
+}
+
+.v2 .hx-probs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.v2 .hx-p {
+  position: absolute;
+  width: 27%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3em;
+  font-size: clamp(14px, 1.75cqw, 18px);
+  line-height: 1.3;
+}
+.v2 .hx-ph {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--hx-text);
+}
+.v2 .hx-pd {
+  display: block;
+  font-size: 0.82em;
+  line-height: 1.45;
+  color: var(--hx-mut);
+}
+.v2 .hx-w {
+  white-space: nowrap;
+}
+/* Top dot: above the logo. Bottom dots: level with their line ends, either side. */
+.v2 .hx-p1 {
+  left: 50%;
+  bottom: 79%;
+  width: 40%;
+  transform: translateX(-50%);
+  align-items: center;
+  text-align: center;
+}
+.v2 .hx-p2,
+.v2 .hx-p3 {
+  top: 79%;
+  width: 29.5%;
+  margin-top: -0.65em;
+}
+.v2 .hx-p2 {
+  right: 71.6%;
+  align-items: flex-end;
+  text-align: right;
+}
+.v2 .hx-p3 {
+  left: 71.6%;
+  align-items: flex-start;
+  text-align: left;
+}
+
+/* ---------- Copy ---------- */
+
+.v2 .hx-copy {
+  text-align: center;
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.v2 .hx-eyebrow {
+  margin: 0;
+  font: 500 12.5px/1.6 var(--font-geist-mono), ui-monospace, monospace;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--hx-lime);
+}
+.v2 .hx h1 {
+  margin: 14px 0 0;
+  font-size: clamp(40px, min(5.4vw, 6.8vh), 76px);
+  line-height: 1.04;
+  letter-spacing: -0.04em;
+  font-weight: 600;
+  color: var(--hx-text);
+  text-wrap: balance;
+}
+.v2 .hx-l1,
+.v2 .hx-l2 {
+  display: block;
+}
+.v2 .hx-l2 {
+  color: var(--hx-lime);
+}
+.v2 .hx-lead {
+  margin: 18px 0 0;
+  max-width: 600px;
+  font-size: clamp(16px, 1.3vw, 19px);
+  line-height: 1.55;
+  color: var(--hx-mut);
+  text-wrap: pretty;
+}
+.v2 .hx-ctas {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+  justify-content: center;
+}
+.v2 .hx .btn {
+  height: 48px;
+  padding: 0 22px;
+  font-size: 15.5px;
+  border-radius: 12px;
+  justify-content: center;
+}
+.v2 .hx .hx-ghost {
+  background: transparent;
+  border-color: rgba(245, 247, 242, 0.24);
+  color: var(--hx-text);
+}
+.v2 .hx .hx-ghost:hover {
+  background: rgba(245, 247, 242, 0.07);
+  border-color: rgba(245, 247, 242, 0.36);
+}
+.v2 .hx .btn:focus-visible {
+  outline: 2px solid var(--hx-lime);
+  outline-offset: 3px;
+}
+.v2 .hx-note {
+  margin: 14px 0 0;
+  font-size: 13px;
+  color: #8f948b;
+}
+
+/* Arabic and Urdu: no tracking or capitals, and room for tall scripts. */
+.v2:lang(ar) .hx-eyebrow,
+.v2:lang(ur) .hx-eyebrow {
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.8;
+  letter-spacing: 0;
+  text-transform: none;
+}
+.v2:lang(ar) .hx h1,
+.v2:lang(ur) .hx h1,
+.v2:lang(ar) .hx-ph,
+.v2:lang(ur) .hx-ph {
+  letter-spacing: 0;
+}
+.v2:lang(ar) .hx h1 {
+  line-height: 1.3;
+}
+.v2:lang(ur) .hx h1 {
+  line-height: 1.65;
+}
+.v2:lang(ur) .hx-p {
+  line-height: 1.8;
+}
+
+/* ---------- Phones: logo, then the three problems as a short list ---------- */
+
+@media (max-width: 767px) {
+  .v2 .hx-stage {
+    width: 100%;
+    aspect-ratio: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .v2 .hx-stage::before {
+    top: 64px;
+    width: 340px;
+  }
+  .v2 .hx-lines {
+    display: none;
+  }
+  .v2 .hx-logo {
+    position: relative;
+    left: auto !important;
+    top: auto !important;
+    width: 128px !important;
+  }
+  .v2 .hx-probs {
+    display: grid;
+    gap: 12px;
+    width: 100%;
+    max-width: 340px;
+    margin-top: 10px;
+  }
+  .v2 .hx-p,
+  .v2 .hx-p1,
+  .v2 .hx-p2,
+  .v2 .hx-p3 {
+    position: relative;
+    inset: auto;
+    width: auto;
+    margin: 0;
+    transform: none;
+    font-size: 15px;
+    gap: 2px;
+    align-items: flex-start;
+    text-align: start;
+    padding-inline-start: 30px;
+  }
+  /* A short connector into each problem, ending in a marker. */
+  .v2 .hx-p::before,
+  .v2 .hx-p::after {
+    content: '';
+    position: absolute;
+    top: 0.65em;
+  }
+  .v2 .hx-p::before {
+    inset-inline-start: 0;
+    width: 20px;
+    height: 1px;
+    background: var(--hx-lime);
+    opacity: 0.5;
+    transform-origin: left;
+  }
+  [dir='rtl'] .v2 .hx-p::before,
+  .v2 .hx-p[dir='rtl']::before {
+    transform-origin: right;
+  }
+  .v2 .hx-p::after {
+    inset-inline-start: 19px;
+    width: 5px;
+    height: 5px;
+    margin-top: -2px;
+    border-radius: 50%;
+    background: var(--hx-lime);
+    opacity: 0.7;
+  }
+  .v2 .hx-pd {
+    font-size: 13.5px;
+  }
+  .v2 .hx-copy {
+    margin-top: 26px;
+  }
+  .v2 .hx h1 {
+    font-size: clamp(34px, 10.4vw, 44px);
+    line-height: 1.06;
+  }
+  .v2 .hx-ctas {
+    flex-direction: column;
+    width: 100%;
+    max-width: 400px;
+    margin-top: 24px;
+  }
+}
+
+/* Short phones (SE-size): tighter, so the buttons land on the first screen. */
+@media (max-width: 767px) and (max-height: 760px) {
+  .v2 .hx {
+    padding-top: calc(74px + 6px);
+  }
+  .v2 .hx-logo {
+    width: 100px !important;
+  }
+  .v2 .hx-stage::before {
+    top: 50px;
+  }
+  .v2 .hx-probs {
+    gap: 7px;
+    margin-top: 4px;
+  }
+  .v2 .hx-p,
+  .v2 .hx-p1,
+  .v2 .hx-p2,
+  .v2 .hx-p3 {
+    font-size: 14px;
+  }
+  .v2 .hx-pd {
+    font-size: 12.5px;
+  }
+  .v2 .hx-copy {
+    margin-top: 16px;
+  }
+  .v2 .hx h1 {
+    margin-top: 8px;
+    font-size: clamp(30px, 9.4vw, 38px);
+  }
+  .v2 .hx-lead {
+    margin-top: 12px;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .v2 .hx-ctas {
+    margin-top: 18px;
+    gap: 8px;
+  }
+  .v2 .hx .btn {
+    height: 46px;
+  }
+}
+
+/* ---------- The intro ---------- */
+
+@media (prefers-reduced-motion: no-preference) {
+  html[data-intro='play'] .v2 .hx-dot {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation:
+      hx-pop var(--t-dot-dur) cubic-bezier(0.2, 0.9, 0.3, 1) var(--d) both,
+      hx-ink var(--t-close-dur) ease var(--t-close) both;
+  }
+  html[data-intro='play'] .v2 .hx-dglow {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation:
+      hx-glow-in var(--t-dot-dur) ease-out var(--d) both,
+      hx-out var(--t-close-dur) ease var(--t-close) forwards;
+  }
+  html[data-intro='play'] .v2 .hx-line {
+    animation:
+      hx-draw var(--t-line-dur) cubic-bezier(0.3, 0.7, 0.2, 1) var(--d) both,
+      hx-line-dim var(--t-dim-dur) ease var(--t-dim) both;
+  }
+  html[data-intro='play'] .v2 .hx-end {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation:
+      hx-pop 420ms cubic-bezier(0.2, 0.9, 0.3, 1) var(--d) both,
+      hx-end-dim var(--t-dim-dur) ease var(--t-dim) forwards;
+  }
+  html[data-intro='play'] .v2 .hx-ring {
+    animation:
+      hx-draw var(--t-shell-dur) cubic-bezier(0.65, 0, 0.35, 1) var(--t-shell) both,
+      hx-ring-c var(--t-close-dur) ease var(--t-close) both;
+  }
+  html[data-intro='play'] .v2 .hx-disc {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: hx-fill var(--t-close-dur) cubic-bezier(0.2, 0.8, 0.2, 1) var(--t-close) both;
+  }
+  html[data-intro='play'] .v2 .hx-pulse {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: hx-pulse 950ms cubic-bezier(0.2, 0.7, 0.2, 1) var(--t-close) both;
+  }
+  html[data-intro='play'] .v2 .hx-aura {
+    animation: hx-aura 1300ms ease-out var(--t-close) both;
+  }
+  html[data-intro='play'] .v2 .hx-c {
+    animation: hx-type 90ms linear var(--d) both;
+  }
+  html[data-intro='play'] .v2 .hx-pd,
+  html[data-intro='play'] .v2 .hx-eyebrow,
+  html[data-intro='play'] .v2 .hx-l1,
+  html[data-intro='play'] .v2 .hx-lead,
+  html[data-intro='play'] .v2 .hx-cta,
+  html[data-intro='play'] .v2 .hx-note {
+    animation: hx-up var(--t-fade-dur) cubic-bezier(0.2, 0.8, 0.2, 1) var(--d) both;
+  }
+  html[data-intro='play'] .v2 .hx-pd {
+    animation-duration: var(--t-desc-dur);
+  }
+  /* Phones: the short connectors draw in as their dots appear. */
+  @media (max-width: 767px) {
+    html[data-intro='play'] .v2 .hx-p::before {
+      animation: hx-scale-x var(--t-line-dur) cubic-bezier(0.3, 0.7, 0.2, 1) var(--dl) both;
+    }
+    html[data-intro='play'] .v2 .hx-p::after {
+      animation: hx-fade-to-7 260ms ease calc(var(--dl) + var(--t-line-dur) - 80ms) both;
+    }
+  }
+  /* Anyone who tabs into the hero gets the finished state at once. */
+  html[data-intro='play'] .v2 .hx:focus-within *,
+  html[data-intro='play'] .v2 .hx:focus-within *::before,
+  html[data-intro='play'] .v2 .hx:focus-within *::after {
+    animation: none !important;
+  }
+
+  /* The product screen below the hero tilts up into place as it scrolls in. */
+  .v2 .hx-proof .stage {
+    perspective: 1800px;
+  }
+  .v2 .hx-proof .app {
+    transform-origin: 50% 0;
+    animation: px-tilt linear both;
+    animation-timeline: view();
+    animation-range: entry 10% cover 50%;
+  }
+}
+
+@keyframes hx-pop {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  55% {
+    transform: scale(1.14);
+    opacity: 1;
+  }
+  78% {
+    transform: scale(0.97);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+@keyframes hx-ink {
+  from {
+    fill: #c8f04a;
+  }
+  to {
+    fill: #121a16;
+  }
+}
+@keyframes hx-glow-in {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+  100% {
+    opacity: 0.85;
+    transform: scale(1);
+  }
+}
+@keyframes hx-out {
+  from {
+    opacity: 0.85;
+  }
+  to {
+    opacity: 0;
+  }
+}
+@keyframes hx-draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes hx-line-dim {
+  from {
+    stroke-opacity: 0.95;
+  }
+  to {
+    stroke-opacity: 0.42;
+  }
+}
+@keyframes hx-end-dim {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0.55;
+  }
+}
+@keyframes hx-ring-c {
+  from {
+    stroke: #c8f04a;
+  }
+  to {
+    stroke: #f5f7f2;
+  }
+}
+@keyframes hx-fill {
+  from {
+    opacity: 0;
+    transform: scale(0.88);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@keyframes hx-pulse {
+  0% {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  18% {
+    opacity: 0.75;
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.4);
+  }
+}
+@keyframes hx-aura {
+  0% {
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.5;
+  }
+}
+@keyframes hx-type {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes hx-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes hx-scale-x {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+@keyframes hx-fade-to-7 {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 0.7;
+  }
+}
+
+/* ---------- Into the light page: the product screen bridges the edge ---------- */
+
+.v2 .hx-proof {
+  background: linear-gradient(var(--hx-bg, #080a08) 0 168px, var(--page) 168px);
+  padding: 0;
+}
+.v2 .hx-proof .stage {
+  margin-top: 0;
+}
+.v2 .hx-proof .sample {
+  margin-bottom: 0;
+}

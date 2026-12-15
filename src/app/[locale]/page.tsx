@@ -4,7 +4,8 @@ import { initPage, metadataFor, type LocaleParams } from '@/lib/page';
 import { nastaliq, plexArabic } from '@/lib/fonts';
 import { links } from '@/lib/site';
 import { PageShell } from '@/components/layout/PageShell';
-import { HomeHero } from '@/components/v2/home/HomeHero';
+import { HeroShell } from '@/components/v2/home/hero/HeroShell';
+import { HomeProof } from '@/components/v2/home/HomeProof';
 import { HomeLifecycle } from '@/components/v2/home/HomeLifecycle';
 import { HomeAi, HomePortal } from '@/components/v2/home/HomeAiPortal';
 import { HomeRoles } from '@/components/v2/home/HomeRoles';
@@ -16,7 +17,7 @@ import '@/components/v2/home/home.css';
 
 export const generateMetadata = metadataFor('home', 'HomeV2', { absoluteTitle: true });
 
-/** Home (v2): hero, lifecycle, AI, client portal, roles, local invoicing, pricing, questions, close. */
+/** Home (v2): dark brand hero, product screen, lifecycle, AI, client portal, roles, local invoicing, pricing, questions, close. */
 export default async function HomePage({ params }: LocaleParams) {
   const { locale, cl } = await initPage(params, 'home');
   // The whole page namespace, already merged over English by i18n/request.ts.
@@ -30,7 +31,8 @@ export default async function HomePage({ params }: LocaleParams) {
       closing={{ title: t.closing, lead: tf('lead'), founders: true }}
     >
       <div className="v2">
-        <HomeHero t={t} />
+        <HeroShell t={{ ...t.hx, cta: t.cta, demo: t.demo, note: t.note }} rtl={isRtl(cl)} />
+        <HomeProof t={t} />
         <HomeLifecycle
           t={{
             lifeH: t.lifeH,

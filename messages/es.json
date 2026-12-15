@@ -61,7 +61,9 @@
     "home": "Inicio de Coconut OS",
     "language": "Idioma",
     "footerLabel": "Pie de página",
-    "about": "Sobre nosotros"
+    "about": "Sobre nosotros",
+    "refunds": "Reembolsos",
+    "dataDeletion": "Eliminar datos"
   },
   "Languages": {
     "en": "English",
@@ -383,6 +385,114 @@
           ]
         }
       ]
+    },
+    "refunds": {
+      "meta": {
+        "title": "Reembolsos y cancelaciones",
+        "description": "Cómo funcionan las cancelaciones y los reembolsos de una suscripción a Coconut OS, y de los pagos que te hacen tus clientes."
+      },
+      "h1": "Reembolsos y cancelaciones",
+      "lead": "Cómo funcionan las cancelaciones y los reembolsos de tu suscripción a Coconut OS, y de los pagos que te hacen tus clientes.",
+      "sections": [
+        {
+          "h": "Plan gratuito y prueba",
+          "p": [
+            "El plan Free no cuesta nada. La prueba de Pro de 14 días no pide tarjeta, así que no hay nada que reembolsar. Cuando termina, eliges un plan o pasas a Free."
+          ]
+        },
+        {
+          "h": "Cancelar",
+          "p": [
+            "Puedes cancelar cuando quieras desde Ajustes. Tu plan sigue activo hasta el final del periodo pagado y después el espacio de trabajo pasa a Free. No se borra nada y puedes exportar tus datos en cualquier momento."
+          ]
+        },
+        {
+          "h": "Reembolsos de tu suscripción",
+          "list": [
+            "Planes mensuales: no reembolsamos partes de un mes, y no se te cobra de nuevo después de cancelar.",
+            "Planes anuales: si cancelas en los 14 días siguientes al pago de un nuevo año, te devolvemos el pago completo. Pasados 14 días, el plan sigue hasta el final del año y no se renueva.",
+            "Errores: si te cobramos dos veces o un importe equivocado, te devolvemos la diferencia completa.",
+            "Los cambios a un plan inferior se aplican al final del periodo pagado, así que no hay nada que reembolsar."
+          ],
+          "p2": [
+            "Los reembolsos vuelven a la tarjeta o cuenta con la que pagaste, normalmente en 10 días hábiles; tu banco puede tardar más en mostrarlos. Nada en esta página limita los derechos que te da la ley."
+          ]
+        },
+        {
+          "h": "Durante la beta privada",
+          "p": [
+            "Los socios de diseño pagan lo acordado por escrito con ellos. Si ese acuerdo difiere de esta página, se aplica el acuerdo."
+          ]
+        },
+        {
+          "h": "Pagos de tus clientes",
+          "p": [
+            "Cuando tus clientes pagan tus facturas a través de Coconut OS, el dinero va a tu propia cuenta de pagos (por ejemplo Stripe, Safepay o tu banco), no a nosotros. Los reembolsos a tus clientes son cosa tuya y suya: hazlos desde tu cuenta de pagos y regístralos en Coconut OS con una nota de crédito."
+          ]
+        },
+        {
+          "h": "Cómo pedir un reembolso",
+          "p": [
+            "Escribe a hello@coconutos.app desde el correo de tu cuenta, con el nombre de tu espacio de trabajo y la fecha del pago. Respondemos en 2 días hábiles."
+          ]
+        }
+      ],
+      "updated": "Última actualización: 15 de diciembre de 2026"
+    },
+    "dataDeletion": {
+      "meta": {
+        "title": "Eliminar tus datos",
+        "description": "Cómo eliminar tu espacio de trabajo de Coconut OS, tu cuenta o los datos que tenemos sobre ti, y cuánto tarda."
+      },
+      "h1": "Eliminar tus datos",
+      "lead": "Cómo eliminar tu espacio de trabajo de Coconut OS, tu cuenta o los datos que tenemos sobre ti, y cuánto tarda.",
+      "sections": [
+        {
+          "h": "Eliminar un espacio de trabajo",
+          "p": [
+            "El propietario puede cerrar el espacio de trabajo desde Ajustes. Exporta antes lo que quieras conservar. Eliminamos el espacio de trabajo y todo su contenido, incluidos los registros y archivos de tus clientes, en un plazo de 30 días."
+          ]
+        },
+        {
+          "h": "Eliminar tu cuenta",
+          "p": [
+            "Puedes salir de un espacio de trabajo o eliminar tu cuenta desde los ajustes de tu perfil. Si eres el único propietario de un espacio de trabajo, transfiere la propiedad o ciérralo antes."
+          ]
+        },
+        {
+          "h": "Pídenos que eliminemos tus datos",
+          "p": [
+            "Si no puedes iniciar sesión, o quieres que eliminemos datos tuyos de este sitio web (por ejemplo un mensaje o una solicitud para la beta), escribe a privacy@coconutos.app con el asunto «Eliminar datos», desde el correo al que están vinculados. Puede que te pidamos confirmar que eres tú, y te avisamos cuando esté hecho, en un plazo de 30 días."
+          ]
+        },
+        {
+          "h": "Google, Microsoft, Facebook y WhatsApp",
+          "p": [
+            "Si iniciaste sesión con Google o Microsoft, o conectaste Facebook o WhatsApp, desconectar esa cuenta en Ajustes hace que Coconut OS deje de usarla al instante. Eliminar tu cuenta o tu espacio de trabajo, o escribirnos como se indica arriba, también elimina los datos que recibimos de Google, Microsoft o Meta. También puedes quitar el acceso de Coconut OS en los ajustes de tu cuenta de Google, Microsoft o Facebook."
+          ]
+        },
+        {
+          "h": "Si eres cliente de una empresa que usa Coconut OS",
+          "p": [
+            "Esa empresa controla tus datos en su espacio de trabajo, así que pregúntale primero. Si no puedes contactar con ella, escribe a privacy@coconutos.app y le haremos llegar tu solicitud."
+          ]
+        },
+        {
+          "h": "Lo que conservamos",
+          "list": [
+            "Copias de seguridad: los datos eliminados salen de nuestras copias en los 30 días siguientes a retirarse del servicio.",
+            "Registros de facturación: facturas y pagos de tu suscripción, durante el tiempo que exija la ley fiscal.",
+            "Un registro de tu solicitud, para demostrar que se atendió."
+          ]
+        },
+        {
+          "h": "Preguntas",
+          "p": [
+            "Escribe a privacy@coconutos.app."
+          ]
+        }
+      ],
+      "updated": "Última actualización: 15 de diciembre de 2026"
     }
   },
   "About": {

@@ -14,6 +14,8 @@ const ROUTES = [
   '/blog',
   '/privacy',
   '/terms',
+  '/refunds',
+  '/data-deletion',
 ];
 const LOCALES = ['en', 'ar'] as const;
 const url = (locale: string, path: string) =>
@@ -217,17 +219,15 @@ test.describe('every page is translated', () => {
   });
 });
 
-test('privacy and terms are real, draft-marked and noindex', async ({ page }) => {
-  for (const [path, h1] of [
-    ['/privacy', 'Privacy policy'],
-    ['/terms', 'Terms'],
+test('legal pages are real, draft-marked and noindex', async ({ page }) => {
+  for (const [path, h1, link] of [
+    ['/privacy', 'Privacy policy', 'Privacy'],
+    ['/terms', 'Terms', 'Terms'],
+    ['/refunds', 'Refunds and cancellations', 'Refunds'],
+    ['/data-deletion', 'Delete your data', 'Data deletion'],
   ] as const) {
     await page.goto('/');
-    await page
-      .locator('footer')
-      .getByRole('link', { name: h1 === 'Terms' ? 'Terms' : 'Privacy' })
-      .first()
-      .click();
+    await page.locator('footer').getByRole('link', { name: link, exact: true }).first().click();
     await expect(page).toHaveURL(new RegExp(`${path}$`));
     await expect(page.locator('h1')).toHaveText(h1);
     await expect(page.locator('[data-legal-draft]')).toContainText('Draft: pending legal review');

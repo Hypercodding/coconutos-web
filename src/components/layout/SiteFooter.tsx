@@ -58,6 +58,8 @@ export async function SiteFooter({
         [t('security'), '/security'],
         [t('privacy'), '/privacy'],
         [t('terms'), '/terms'],
+        [t('refunds'), '/refunds'],
+        [t('dataDeletion'), '/data-deletion'],
         [t('a11y'), '/accessibility'],
       ],
     },
@@ -138,8 +140,18 @@ export async function SiteFooter({
             </div>
           </div>
           <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line pt-3.5 text-[13px] text-muted-2">
-            <span lang="en" dir="ltr">
-              © 2026 Coconut OS
+            <span className="flex flex-wrap items-center gap-x-3">
+              <span lang="en" dir="ltr">
+                © 2026 Coconut OS
+              </span>
+              <a
+                href="mailto:hello@coconutos.app"
+                className="flex min-h-11 items-center text-muted-2 underline"
+                lang="en"
+                dir="ltr"
+              >
+                hello@coconutos.app
+              </a>
             </span>
             <FooterLanguageLinks
               label={t('language')}

@@ -195,7 +195,7 @@
       },
       {
         "q": "Who counts as a person?",
-        "a": "Anyone on your team who signs in to Coconut OS. Freelancers you add to a project count only while they have access."
+        "a": "Anyone on your team who signs in to Coconut OS. Up to 3 people with view-only access are free. Freelancers you add to a project count only while they have access."
       },
       {
         "q": "What happens during the private beta?",
@@ -416,7 +416,7 @@
       },
       {
         "q": "من يُحتسب فردًا؟",
-        "a": "أي شخص في فريقك يسجّل الدخول إلى Coconut OS. المستقلّون الذين تضيفهم إلى مشروع يُحتسبون فقط ما دام لديهم صلاحية الوصول."
+        "a": "أي شخص في فريقك يسجّل الدخول إلى Coconut OS. ويصل إلى 3 أشخاص بصلاحية الاطلاع فقط مجانًا. المستقلّون الذين تضيفهم إلى مشروع يُحتسبون فقط ما دام لديهم صلاحية الوصول."
       },
       {
         "q": "ماذا يحدث خلال النسخة التجريبية الخاصة؟",
@@ -637,7 +637,7 @@
       },
       {
         "q": "فرد کسے شمار کیا جاتا ہے؟",
-        "a": "آپ کی ٹیم کا ہر وہ شخص جو Coconut OS میں سائن اِن کرتا ہے۔ کسی پروجیکٹ میں شامل کیے گئے فری لانسرز صرف اس وقت تک شمار ہوتے ہیں جب تک انہیں رسائی حاصل ہو۔"
+        "a": "آپ کی ٹیم کا ہر وہ شخص جو Coconut OS میں سائن اِن کرتا ہے۔ صرف دیکھنے کی رسائی والے 3 افراد تک مفت ہیں۔ کسی پروجیکٹ میں شامل کیے گئے فری لانسرز صرف اس وقت تک شمار ہوتے ہیں جب تک انہیں رسائی حاصل ہو۔"
       },
       {
         "q": "پرائیویٹ بیٹا کے دوران کیا ہوتا ہے؟",
@@ -858,7 +858,7 @@
       },
       {
         "q": "¿Quién cuenta como persona?",
-        "a": "Cualquier miembro de tu equipo que inicie sesión en Coconut OS. Los freelancers que añadas a un proyecto solo cuentan mientras tengan acceso."
+        "a": "Cualquier miembro de tu equipo que inicie sesión en Coconut OS. Hasta 3 personas con acceso de solo lectura son gratis. Los freelancers que añadas a un proyecto solo cuentan mientras tengan acceso."
       },
       {
         "q": "¿Qué pasa durante la beta privada?",
@@ -1079,7 +1079,7 @@
       },
       {
         "q": "Qui compte comme une personne ?",
-        "a": "Toute personne de votre équipe qui se connecte à Coconut OS. Les freelances ajoutés à un projet ne comptent que tant qu’ils ont accès."
+        "a": "Toute personne de votre équipe qui se connecte à Coconut OS. Jusqu’à 3 personnes en lecture seule sont gratuites. Les freelances ajoutés à un projet ne comptent que tant qu’ils ont accès."
       },
       {
         "q": "Que se passe-t-il pendant la bêta privée ?",

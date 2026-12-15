@@ -61,7 +61,9 @@
     "home": "Coconut OS home",
     "language": "Language",
     "footerLabel": "Footer",
-    "about": "About"
+    "about": "About",
+    "refunds": "Refunds",
+    "dataDeletion": "Data deletion"
   },
   "Languages": {
     "en": "English",
@@ -383,6 +385,114 @@
           ]
         }
       ]
+    },
+    "refunds": {
+      "meta": {
+        "title": "Refunds and cancellations",
+        "description": "How cancelling and refunds work for a Coconut OS subscription, and for payments your clients make to you."
+      },
+      "h1": "Refunds and cancellations",
+      "lead": "How cancelling and refunds work for your Coconut OS subscription, and for payments your clients make to you.",
+      "sections": [
+        {
+          "h": "Free plan and trial",
+          "p": [
+            "The Free plan costs nothing. The 14-day Pro trial needs no card, so there is nothing to refund. When the trial ends, you pick a plan or move to Free."
+          ]
+        },
+        {
+          "h": "Cancelling",
+          "p": [
+            "You can cancel at any time from Settings. Your plan stays active until the end of the period you have paid for, then the workspace moves to Free. Nothing is deleted, and you can export your data at any time."
+          ]
+        },
+        {
+          "h": "Refunds for your subscription",
+          "list": [
+            "Monthly plans: we do not refund part of a month, and you are not charged again after you cancel.",
+            "Yearly plans: if you cancel within 14 days of paying for a new year, we refund that payment in full. After 14 days, the plan runs to the end of the year and does not renew.",
+            "Mistakes: if we charged you twice or charged the wrong amount, we refund the difference in full.",
+            "Downgrades take effect at the end of the paid period, so there is nothing to refund."
+          ],
+          "p2": [
+            "Refunds go back to the card or account you paid with, usually within 10 working days; your bank may take longer to show them. Nothing on this page limits rights you have by law."
+          ]
+        },
+        {
+          "h": "During the private beta",
+          "p": [
+            "Design partners pay what was agreed with them in writing. If that agreement differs from this page, the agreement applies."
+          ]
+        },
+        {
+          "h": "Payments from your clients",
+          "p": [
+            "When your clients pay your invoices through Coconut OS, the money goes to your own payment account (for example Stripe, Safepay or your bank), not to us. Refunds to your clients are between you and them: issue them from your payment account and record them in Coconut OS with a credit note."
+          ]
+        },
+        {
+          "h": "How to ask for a refund",
+          "p": [
+            "Email hello@coconutos.app from the address on your account, with your workspace name and the date of the payment. We reply within 2 working days."
+          ]
+        }
+      ],
+      "updated": "Last updated 15 December 2026"
+    },
+    "dataDeletion": {
+      "meta": {
+        "title": "Delete your data",
+        "description": "How to delete your Coconut OS workspace, your account or the data we hold about you, and how long it takes."
+      },
+      "h1": "Delete your data",
+      "lead": "How to delete your Coconut OS workspace, your account or the data we hold about you, and how long it takes.",
+      "sections": [
+        {
+          "h": "Delete a workspace",
+          "p": [
+            "The workspace Owner can close the workspace in Settings. Export anything you want to keep first. We delete the workspace and everything in it, including your clients’ records and files, within 30 days."
+          ]
+        },
+        {
+          "h": "Delete your own account",
+          "p": [
+            "You can leave a workspace or delete your account in your profile settings. If you are the only Owner of a workspace, hand ownership to someone else or close the workspace first."
+          ]
+        },
+        {
+          "h": "Ask us to delete your data",
+          "p": [
+            "If you cannot sign in, or you want us to delete data we hold about you from this website (for example a message or a beta application), email privacy@coconutos.app with the subject “Data deletion”, from the email address the data is linked to. We may ask you to confirm it is you, and we tell you when it is done, within 30 days."
+          ]
+        },
+        {
+          "h": "Google, Microsoft, Facebook and WhatsApp",
+          "p": [
+            "If you signed in with Google or Microsoft, or connected Facebook or WhatsApp, disconnecting that account in Settings stops Coconut OS using it straight away. Deleting your account or workspace, or emailing us as above, also deletes the data we received from Google, Microsoft or Meta. You can remove Coconut OS’s access in your Google, Microsoft or Facebook account settings too."
+          ]
+        },
+        {
+          "h": "If you are a client of a business that uses Coconut OS",
+          "p": [
+            "That business controls your data in its workspace, so ask it first. If you cannot reach it, email privacy@coconutos.app and we will pass your request on."
+          ]
+        },
+        {
+          "h": "What we keep",
+          "list": [
+            "Backups: deleted data leaves our backups within 30 days of being removed from the live service.",
+            "Billing records: invoices and payment records for your subscription, for as long as tax law requires.",
+            "A record of your request, so we can show it was handled."
+          ]
+        },
+        {
+          "h": "Questions",
+          "p": [
+            "Email privacy@coconutos.app."
+          ]
+        }
+      ],
+      "updated": "Last updated 15 December 2026"
     }
   },
   "About": {

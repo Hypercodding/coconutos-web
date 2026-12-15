@@ -58,6 +58,8 @@ export function GET() {
     `- [Accessibility statement](${u('/accessibility')})`,
     `- [Privacy policy](${u('/privacy')})`,
     `- [Terms](${u('/terms')})`,
+    `- [Refunds and cancellations](${u('/refunds')})`,
+    `- [Delete your data](${u('/data-deletion')})`,
     '',
   ].join('\n');
 

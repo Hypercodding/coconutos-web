@@ -61,7 +61,9 @@
     "home": "Accueil Coconut OS",
     "language": "Langue",
     "footerLabel": "Pied de page",
-    "about": "À propos"
+    "about": "À propos",
+    "refunds": "Remboursements",
+    "dataDeletion": "Suppression des données"
   },
   "Languages": {
     "en": "English",
@@ -383,6 +385,114 @@
           ]
         }
       ]
+    },
+    "refunds": {
+      "meta": {
+        "title": "Remboursements et résiliation",
+        "description": "Comment fonctionnent la résiliation et les remboursements d’un abonnement Coconut OS, et des paiements que vos clients vous font."
+      },
+      "h1": "Remboursements et résiliation",
+      "lead": "Comment fonctionnent la résiliation et les remboursements de votre abonnement Coconut OS, et des paiements que vos clients vous font.",
+      "sections": [
+        {
+          "h": "Offre gratuite et essai",
+          "p": [
+            "L’offre Free ne coûte rien. L’essai Pro de 14 jours ne demande pas de carte, il n’y a donc rien à rembourser. À la fin de l’essai, vous choisissez une offre ou passez à Free."
+          ]
+        },
+        {
+          "h": "Résilier",
+          "p": [
+            "Vous pouvez résilier à tout moment depuis les Réglages. Votre offre reste active jusqu’à la fin de la période payée, puis l’espace de travail passe à Free. Rien n’est supprimé et vous pouvez exporter vos données à tout moment."
+          ]
+        },
+        {
+          "h": "Remboursements de votre abonnement",
+          "list": [
+            "Offres mensuelles : nous ne remboursons pas une partie de mois, et vous n’êtes plus prélevé après la résiliation.",
+            "Offres annuelles : si vous résiliez dans les 14 jours suivant le paiement d’une nouvelle année, nous remboursons ce paiement en entier. Après 14 jours, l’offre court jusqu’à la fin de l’année et n’est pas renouvelée.",
+            "Erreurs : si nous vous avons prélevé deux fois ou un mauvais montant, nous remboursons la différence en entier.",
+            "Un passage à une offre inférieure s’applique à la fin de la période payée, il n’y a donc rien à rembourser."
+          ],
+          "p2": [
+            "Les remboursements reviennent sur la carte ou le compte utilisé pour payer, en général sous 10 jours ouvrés ; votre banque peut mettre plus de temps à les afficher. Rien sur cette page ne limite les droits que vous tenez de la loi."
+          ]
+        },
+        {
+          "h": "Pendant la bêta privée",
+          "p": [
+            "Les partenaires de conception paient ce qui a été convenu avec eux par écrit. Si cet accord diffère de cette page, c’est l’accord qui s’applique."
+          ]
+        },
+        {
+          "h": "Paiements de vos clients",
+          "p": [
+            "Quand vos clients règlent vos factures via Coconut OS, l’argent va sur votre propre compte de paiement (par exemple Stripe, Safepay ou votre banque), pas chez nous. Les remboursements à vos clients se règlent entre vous : effectuez-les depuis votre compte de paiement et enregistrez-les dans Coconut OS avec un avoir."
+          ]
+        },
+        {
+          "h": "Demander un remboursement",
+          "p": [
+            "Écrivez à hello@coconutos.app depuis l’adresse de votre compte, avec le nom de votre espace de travail et la date du paiement. Nous répondons sous 2 jours ouvrés."
+          ]
+        }
+      ],
+      "updated": "Dernière mise à jour : 15 décembre 2026"
+    },
+    "dataDeletion": {
+      "meta": {
+        "title": "Supprimer vos données",
+        "description": "Comment supprimer votre espace de travail Coconut OS, votre compte ou les données que nous détenons sur vous, et dans quel délai."
+      },
+      "h1": "Supprimer vos données",
+      "lead": "Comment supprimer votre espace de travail Coconut OS, votre compte ou les données que nous détenons sur vous, et dans quel délai.",
+      "sections": [
+        {
+          "h": "Supprimer un espace de travail",
+          "p": [
+            "Le propriétaire de l’espace de travail peut le fermer depuis les Réglages. Exportez d’abord ce que vous voulez garder. Nous supprimons l’espace de travail et tout son contenu, y compris les fiches et fichiers de vos clients, sous 30 jours."
+          ]
+        },
+        {
+          "h": "Supprimer votre compte",
+          "p": [
+            "Vous pouvez quitter un espace de travail ou supprimer votre compte depuis les réglages de votre profil. Si vous êtes le seul propriétaire d’un espace de travail, transférez la propriété ou fermez l’espace d’abord."
+          ]
+        },
+        {
+          "h": "Nous demander de supprimer vos données",
+          "p": [
+            "Si vous ne pouvez pas vous connecter, ou si vous voulez que nous supprimions des données vous concernant issues de ce site (par exemple un message ou une candidature à la bêta), écrivez à privacy@coconutos.app avec l’objet « Suppression des données », depuis l’adresse liée à ces données. Nous pouvons vous demander de confirmer votre identité, et nous vous prévenons quand c’est fait, sous 30 jours."
+          ]
+        },
+        {
+          "h": "Google, Microsoft, Facebook et WhatsApp",
+          "p": [
+            "Si vous vous êtes connecté avec Google ou Microsoft, ou avez relié Facebook ou WhatsApp, déconnecter ce compte dans les Réglages empêche immédiatement Coconut OS de l’utiliser. Supprimer votre compte ou votre espace de travail, ou nous écrire comme ci-dessus, supprime aussi les données reçues de Google, Microsoft ou Meta. Vous pouvez aussi retirer l’accès de Coconut OS dans les réglages de votre compte Google, Microsoft ou Facebook."
+          ]
+        },
+        {
+          "h": "Si vous êtes client d’une entreprise qui utilise Coconut OS",
+          "p": [
+            "Cette entreprise contrôle vos données dans son espace de travail : adressez-vous d’abord à elle. Si vous ne pouvez pas la joindre, écrivez à privacy@coconutos.app et nous lui transmettrons votre demande."
+          ]
+        },
+        {
+          "h": "Ce que nous conservons",
+          "list": [
+            "Sauvegardes : les données supprimées sortent de nos sauvegardes dans les 30 jours suivant leur retrait du service.",
+            "Données de facturation : factures et paiements de votre abonnement, aussi longtemps que la loi fiscale l’exige.",
+            "Une trace de votre demande, pour montrer qu’elle a été traitée."
+          ]
+        },
+        {
+          "h": "Questions",
+          "p": [
+            "Écrivez à privacy@coconutos.app."
+          ]
+        }
+      ],
+      "updated": "Dernière mise à jour : 15 décembre 2026"
     }
   },
   "About": {

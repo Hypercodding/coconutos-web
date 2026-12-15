@@ -25,8 +25,10 @@ function withMail(text: string): ReactNode {
   );
 }
 
-/** Privacy and Terms: a draft banner, then numbered-free sections of short paragraphs and lists. */
-export async function LegalPage({ doc }: { doc: 'privacy' | 'terms' }) {
+/** Privacy, Terms, Refunds and Data deletion: a draft banner, then numbered-free sections of short paragraphs and lists. */
+export type LegalDoc = 'privacy' | 'terms' | 'refunds' | 'dataDeletion';
+
+export async function LegalPage({ doc }: { doc: LegalDoc }) {
   const locale = await getLocale();
   const t = await getTranslations({ locale, namespace: 'Legal' });
   const sections = t.raw(`${doc}.sections`) as LegalSection[];
@@ -49,7 +51,9 @@ export async function LegalPage({ doc }: { doc: 'privacy' | 'terms' }) {
           <Lead size="lg" className="max-w-[660px]">
             {t(`${doc}.lead`)}
           </Lead>
-          <p className="m-0 text-sm text-ink-2">{t('updated')}</p>
+          <p className="m-0 text-sm text-ink-2">
+            {t.has(`${doc}.updated`) ? t(`${doc}.updated`) : t('updated')}
+          </p>
         </Container>
       </section>
       <section aria-label={t(`${doc}.h1`)} className="pt-12 pb-section lg:pt-16">

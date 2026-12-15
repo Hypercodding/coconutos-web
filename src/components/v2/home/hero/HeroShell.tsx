@@ -109,7 +109,7 @@ export function HeroShell({
     '--t-dim-dur': ms(T.dimDur),
     '--t-dot-dur': ms(T.dotDur),
     '--t-line-dur': ms(T.lineDur),
-    '--t-fade-dur': ms(T.fadeDur),
+    '--t-rise-dur': ms(T.copyRise),
     '--t-desc-dur': ms(T.descDur),
   };
 
@@ -228,39 +228,20 @@ export function HeroShell({
         </div>
 
         <div className="hx-copy">
-          <p className="hx-eyebrow" style={{ '--d': ms(T.eyebrow) } as Vars}>
-            {t.eyebrow}
-          </p>
+          <p className="hx-eyebrow">{t.eyebrow}</p>
           <h1 id="hm-h1">
-            <span className="hx-l1" style={{ '--d': ms(T.h1a) } as Vars}>
-              {t.h1a}
-            </span>{' '}
-            <span className="hx-l2">
-              <Typed text={t.h1b} start={T.h1b} per={T.h1bPerChar} rtl={rtl} />
-            </span>
+            <span className="hx-l1">{t.h1a}</span> <span className="hx-l2">{t.h1b}</span>
           </h1>
-          <p className="hx-lead" style={{ '--d': ms(T.lead) } as Vars}>
-            {t.lead}
-          </p>
+          <p className="hx-lead">{t.lead}</p>
           <div className="hx-ctas">
-            <SmartLink
-              className="btn lead hx-cta"
-              href={links.signUp}
-              style={{ '--d': ms(T.ctas) } as Vars}
-            >
+            <SmartLink className="btn lead hx-cta" href={links.signUp}>
               {t.cta}
             </SmartLink>
-            <Link
-              className="btn hx-ghost hx-cta"
-              href="/contact"
-              style={{ '--d': ms(T.ctas + 70) } as Vars}
-            >
+            <Link className="btn hx-ghost hx-cta" href="/contact">
               {t.demo}
             </Link>
           </div>
-          <p className="hx-note" style={{ '--d': ms(T.ctas + 140) } as Vars}>
-            {t.note}
-          </p>
+          <p className="hx-note">{t.note}</p>
         </div>
       </div>
     </section>

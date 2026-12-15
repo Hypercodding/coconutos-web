@@ -40,14 +40,11 @@ export const T = {
   /** Lines and markers step back once the logo is whole; the problem text stays readable. */
   dimAt: 3900,
   dimDur: 600,
-  /** Stage 6: brand message. */
-  eyebrow: 3450,
-  h1a: 3560,
-  h1b: 3820,
-  h1bPerChar: 26,
-  lead: 3980,
-  ctas: 4080,
-  fadeDur: 460,
+  /**
+   * Stage 6: the promise, description and CTAs are on screen from the first paint (so they are the
+   * page's Largest Contentful Paint at load, not at ~4s); they only settle up into place.
+   */
+  copyRise: 700,
 } as const;
 
 /** When the shell closes (disc fills, dots turn ink, one pulse). */

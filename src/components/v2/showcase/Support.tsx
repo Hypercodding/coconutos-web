@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { gross, pkr, type TicketId } from './demo';
+import { gross, usd, type TicketId } from './demo';
 import { fmt, tour, useDemo } from './ctx';
 import { Ico, N } from './ui';
 
@@ -17,7 +17,7 @@ const ORDER: TicketId[] = ['t318', 't231', 't229', 't226'];
 const CONTEXT: Record<string, { projects: string[]; invoices: string[] }> = {
   'Halcyon Retail': { projects: ['P-0044'], invoices: ['INV-0159'] },
   'Cedar Schools': { projects: ['P-0049'], invoices: ['INV-0157'] },
-  'Indus Foods': { projects: ['P-0052'], invoices: ['INV-0160', 'INV-0149'] },
+  'Atlas Foods': { projects: ['P-0052'], invoices: ['INV-0160', 'INV-0149'] },
 };
 
 /** Support: tickets with the client's whole record beside them, and an AI draft the team edits. */
@@ -82,11 +82,11 @@ function Ticket({ id }: { id: TicketId }) {
   const [text, setText] = useState(draft ?? '');
 
   const ctx: { projects: string[]; invoices: string[] } =
-    client === 'Margalla Properties'
+    client === 'Harborview Properties'
       ? {
           projects: s.milestones ? ['P-0058'] : [],
           invoices: s.invoices.map(
-            (i) => `${i.id} · ${pkr(gross(i.net))} · ${t.finance.st[i.status]}`,
+            (i) => `${i.id} · ${usd(gross(i.net))} · ${t.finance.st[i.status]}`,
           ),
         }
       : (CONTEXT[client ?? ''] ?? { projects: [] as string[], invoices: [] as string[] });

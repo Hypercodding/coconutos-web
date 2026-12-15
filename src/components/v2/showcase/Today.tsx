@@ -1,10 +1,10 @@
 'use client';
 
-import { briefKey, kpis, pending, pkrM } from './demo';
+import { briefKey, kpis, pending, usdShort } from './demo';
 import { fmt, tour, useDemo } from './ctx';
 import { Ico, N } from './ui';
 
-/** Today: the AI brief, what needs Ayesha, and the numbers that matter, all from the shared state. */
+/** Today: the AI brief, what needs Maya, and the numbers that matter, all from the shared state. */
 export default function Today() {
   const { s, t, act, go, open, target } = useDemo();
   const tt = t.today;
@@ -154,9 +154,9 @@ export default function Today() {
         <div className="sc-kpi">
           <span>{K[0]![0]}</span>
           <b>
-            <N>{pkrM(k.collected)}</N>
+            <N>{usdShort(k.collected)}</N>
           </b>
-          <small>{fmt(K[0]![1], { amount: pkrM(k.invoiced) })}</small>
+          <small>{fmt(K[0]![1], { amount: usdShort(k.invoiced) })}</small>
           <i
             className="sc-pbar"
             style={{ ['--p' as string]: String(Math.min(1, k.collected / k.invoiced)) }}
@@ -165,14 +165,14 @@ export default function Today() {
         <div className="sc-kpi">
           <span>{K[1]![0]}</span>
           <b>
-            <N>{pkrM(k.pipeline)}</N>
+            <N>{usdShort(k.pipeline)}</N>
           </b>
           <small>{fmt(K[1]![1], { n: k.openDeals })}</small>
         </div>
         <div className="sc-kpi">
           <span>{K[2]![0]}</span>
           <b className="dang">
-            <N>{pkrM(k.overdue)}</N>
+            <N>{usdShort(k.overdue)}</N>
           </b>
           <small>{K[2]![1]}</small>
         </div>

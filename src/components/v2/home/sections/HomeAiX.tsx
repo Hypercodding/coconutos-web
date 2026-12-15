@@ -192,7 +192,7 @@ function Draft({ t }: { t: Props }) {
     <div className="hs-draft">
       <div className="hs-mail">
         <p className="hs-mail-h">
-          <span>Crescent Clinics · Dr. Sana</span>
+          <span>Crescent Clinics · Dr. Elena</span>
           <span className="sc-tag dang">INV-0158 · 7 d</span>
         </p>
         <div className="hs-aicard">

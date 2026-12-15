@@ -1,10 +1,10 @@
 'use client';
 
-import { MILESTONES, gross, pkr } from './demo';
+import { MILESTONES, gross, usd } from './demo';
 import { fmt, useDemo } from './ctx';
 import { Ico, N } from './ui';
 
-/** The client portal: Faisal's own view of the same record. Internal notes and other clients never show. */
+/** The client portal: Daniel's own view of the same record. Internal notes and other clients never show. */
 export default function Portal() {
   const { s, t, act } = useDemo();
   const pt = t.portal;
@@ -76,7 +76,7 @@ export default function Portal() {
                   className="sc-b pri"
                   onClick={() => act({ type: 'clientPay', id: i.id }, pt.payOk)}
                 >
-                  {fmt(pt.pay, { amount: pkr(gross(i.net)) })}
+                  {fmt(pt.pay, { amount: usd(gross(i.net)) })}
                 </button>
               </div>
             ))}
@@ -108,7 +108,7 @@ export default function Portal() {
               .filter((i) => i.status !== 'draft')
               .map((i) => (
                 <li key={i.id}>
-                  <N>{i.id}</N> · <N>{pkr(gross(i.net))}</N>
+                  <N>{i.id}</N> · <N>{usd(gross(i.net))}</N>
                   <em
                     className={`sc-tag ${i.status === 'paid' ? 'ok' : i.status === 'received' ? 'warn' : ''}`}
                   >

@@ -347,7 +347,7 @@ test.describe('home switches', () => {
       .getByRole('tablist', { name: 'View as' })
       .getByRole('tab', { name: 'Client' })
       .click();
-    await expect(page.locator('#role-panel')).toContainText('Faisal Qureshi');
+    await expect(page.locator('#role-panel')).toContainText('Daniel Reyes');
     await page
       .getByRole('tablist', { name: 'Client country' })
       .getByRole('tab', { name: 'UAE' })
@@ -408,7 +408,7 @@ test.describe('search and AI visibility', () => {
     const leaks = await page.evaluate(() => {
       const copy = document.body.cloneNode(true) as HTMLElement;
       copy.querySelectorAll('script, [data-nosnippet]').forEach((e) => e.remove());
-      return ['Faisal', 'Margalla', '2,146,000'].filter((s) => copy.textContent!.includes(s));
+      return ['Daniel', 'Harborview', '21,460'].filter((s) => copy.textContent!.includes(s));
     });
     expect(leaks).toEqual([]);
   });

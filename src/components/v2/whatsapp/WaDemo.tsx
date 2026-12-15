@@ -108,7 +108,7 @@ export function WaDemo({
                 NR
               </span>
               <span>
-                <b>Nadia Rahman</b>
+                <b>Nina Rahman</b>
                 <small>Harbour Properties</small>
               </span>
               <span className="wa-biz">{t.bizNo}</span>
@@ -179,7 +179,7 @@ export function WaDemo({
                   NR
                 </span>
                 <span>
-                  <b>Nadia Rahman</b>
+                  <b>Nina Rahman</b>
                   <small>Harbour Properties</small>
                 </span>
               </div>

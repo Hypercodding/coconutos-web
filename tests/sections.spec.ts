@@ -68,7 +68,7 @@ test('portal: WhatsApp link opens the portal; sign takes the code first, then si
     'aria-checked',
     'true',
   );
-  await po.getByRole('button', { name: /Pay PKR 858,400/ }).click();
+  await po.getByRole('button', { name: /Pay USD 8,584/ }).click();
   await expect(po.getByRole('status')).toContainText('Paid');
 });
 
@@ -105,3 +105,13 @@ for (const path of ['/', '/ar', '/ur']) {
     await ctx.close();
   });
 }
+
+test('the English home shows no Urdu until a visitor picks it', async ({ page }) => {
+  await page.goto('/');
+  // Letters only Urdu uses (the language picker's "اردو" has none of them).
+  const urdu = await page.evaluate(
+    () => (document.body.innerText.match(/[ٹڈڑںھہےۓ]/g) ?? []).length,
+  );
+  expect(urdu).toBe(0);
+  await expect(page.locator('#ctry-panel')).toContainText('USD 3,640.00');
+});

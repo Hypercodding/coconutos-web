@@ -16,8 +16,8 @@
     "cta3": "Talk to us",
     "note": "Private beta 22 March to 30 April 2027 · Public launch 24 May 2027",
     "jobK": "Follow one job",
-    "jobT": "Margalla Properties · Website redesign",
-    "jobD": "A property developer in Islamabad asks for a new website on WhatsApp. This is everything that happens next, step by step.",
+    "jobT": "Harborview Properties · Website redesign",
+    "jobD": "A property developer in Dubai asks for a new website on WhatsApp. This is everything that happens next, step by step.",
     "sample": "Sample data",
     "now": "Now",
     "track": [
@@ -165,26 +165,26 @@
         "sub": "3 new today",
         "reply": "Reply within 1 h",
         "score": "Score",
-        "owner": "Suggested owner: Bilal",
+        "owner": "Suggested owner: Leo",
         "dup": "1 duplicate merged",
         "rows": [
           [
             "wa",
-            "Faisal Qureshi · Margalla Properties",
+            "Daniel Reyes · Harborview Properties",
             "WhatsApp",
             "We need a new website before our spring launch.",
             "09:12"
           ],
           [
             "web",
-            "Hina Baig · Crescent Clinics",
+            "Grace Kim · Crescent Clinics",
             "Website form",
             "A booking page for three branches.",
             "08:40"
           ],
           [
             "ad",
-            "Omar Sheikh",
+            "Lucas Moreau",
             "Meta ad",
             "Could you send your price list?",
             "Sun"
@@ -193,18 +193,18 @@
       },
       "quote": {
         "title": "Q-0097",
-        "ver": "Version 2 · Margalla Properties",
+        "ver": "Version 2 · Harborview Properties",
         "opened": "Opened 3 times",
         "l1": "Website design and build, 12 pages",
-        "a1": "PKR 2,146,000",
+        "a1": "USD 21,460",
         "l2": "Content migration",
-        "a2": "PKR 150,000",
+        "a2": "USD 1,500",
         "newTag": "Added in v2",
-        "tax": "Sales tax 16%",
-        "taxA": "PKR 367,360",
+        "tax": "Tax 16%",
+        "taxA": "USD 3,673.60",
         "total": "Total",
-        "totalA": "PKR 2,663,360",
-        "acc": "Accepted by Faisal, Tuesday 15:02",
+        "totalA": "USD 26,633.60",
+        "acc": "Accepted by Daniel, Tuesday 15:02",
         "accChip": "Accepted"
       },
       "contract": {
@@ -228,10 +228,10 @@
             2
           ]
         ],
-        "s1": "Faisal Qureshi",
+        "s1": "Daniel Reyes",
         "s1k": "Signed with a code, Tuesday 15:10",
         "signed": "Signed",
-        "s2": "Ayesha Yousuf",
+        "s2": "Maya Collins",
         "s2k": "Your countersignature",
         "btn": "Countersign"
       },
@@ -262,11 +262,11 @@
         "load": "Workload this week",
         "ppl": [
           [
-            "Usman",
+            "Omar",
             "82%"
           ],
           [
-            "Hira",
+            "Chloe",
             "104%"
           ]
         ]
@@ -276,11 +276,11 @@
         "sub": "Deposit, 40% · due Friday",
         "paid": "Paid",
         "l1": "Deposit for contract C-0036",
-        "a1": "PKR 858,400",
-        "tax": "Sales tax 16%",
-        "taxA": "PKR 137,344",
+        "a1": "USD 8,584",
+        "tax": "Tax 16%",
+        "taxA": "USD 1,373.44",
         "total": "Total",
-        "totalA": "PKR 995,744",
+        "totalA": "USD 9,957.44",
         "tl": [
           [
             "done",
@@ -305,22 +305,22 @@
         ],
         "payBy": "Pay by",
         "pays": [
-          "Raast",
+          "Apple Pay",
           "Bank transfer",
           "Card"
         ]
       },
       "support": {
         "title": "T-0240",
-        "from": "From the portal · Margalla Properties",
+        "from": "From the portal · Harborview Properties",
         "due": "Reply due in 3h 40m",
-        "who": "Faisal Qureshi",
+        "who": "Daniel Reyes",
         "q": "Could you add a careers page to the new site?",
         "out": "Outside the agreed scope, so it becomes a change",
         "cr": "Change request CR-012",
-        "crV": "PKR 96,000",
+        "crV": "USD 960",
         "crD": "3 working days",
-        "wait": "Waiting for Faisal"
+        "wait": "Waiting for Daniel"
       }
     },
     "mockLabels": [
@@ -395,8 +395,8 @@
     "cta3": "تحدّث إلينا",
     "note": "النسخة التجريبية الخاصة من 22 مارس إلى 30 أبريل 2027 · الإطلاق العام في 24 مايو 2027",
     "jobK": "تابع مشروعًا واحدًا",
-    "jobT": "Margalla Properties · إعادة تصميم الموقع",
-    "jobD": "شركة تطوير عقاري في إسلام آباد تطلب موقعًا جديدًا عبر واتساب. هذا كل ما يحدث بعد ذلك، خطوة بخطوة.",
+    "jobT": "Harborview Properties · إعادة تصميم الموقع",
+    "jobD": "شركة تطوير عقاري في دبي تطلب موقعًا جديدًا عبر واتساب. هذا كل ما يحدث بعد ذلك، خطوة بخطوة.",
     "sample": "بيانات توضيحية",
     "now": "الآن",
     "track": [
@@ -544,26 +544,26 @@
         "sub": "3 جدد اليوم",
         "reply": "الرد خلال ساعة",
         "score": "التقييم",
-        "owner": "المسؤول المقترح: بلال",
+        "owner": "المسؤول المقترح: ليو",
         "dup": "دُمج تكرار واحد",
         "rows": [
           [
             "wa",
-            "فيصل قريشي · Margalla Properties",
+            "دانيال رييس · Harborview Properties",
             "واتساب",
             "نحتاج موقعًا جديدًا قبل إطلاق الربيع.",
             "09:12"
           ],
           [
             "web",
-            "هنا بيغ · Crescent Clinics",
+            "غريس كيم · Crescent Clinics",
             "نموذج الموقع",
             "صفحة حجز لثلاثة فروع.",
             "08:40"
           ],
           [
             "ad",
-            "عمر شيخ",
+            "لوكاس مورو",
             "إعلان Meta",
             "هل يمكنكم إرسال قائمة الأسعار؟",
             "الأحد"
@@ -572,18 +572,18 @@
       },
       "quote": {
         "title": "Q-0097",
-        "ver": "النسخة 2 · Margalla Properties",
+        "ver": "النسخة 2 · Harborview Properties",
         "opened": "فُتح 3 مرات",
         "l1": "تصميم الموقع وبناؤه، 12 صفحة",
-        "a1": "PKR 2,146,000",
+        "a1": "USD 21,460",
         "l2": "نقل المحتوى",
-        "a2": "PKR 150,000",
+        "a2": "USD 1,500",
         "newTag": "أُضيف في النسخة 2",
-        "tax": "ضريبة المبيعات 16%",
-        "taxA": "PKR 367,360",
+        "tax": "الضريبة 16%",
+        "taxA": "USD 3,673.60",
         "total": "الإجمالي",
-        "totalA": "PKR 2,663,360",
-        "acc": "قبله فيصل، الثلاثاء 15:02",
+        "totalA": "USD 26,633.60",
+        "acc": "قبله دانيال، الثلاثاء 15:02",
         "accChip": "مقبول"
       },
       "contract": {
@@ -607,10 +607,10 @@
             2
           ]
         ],
-        "s1": "فيصل قريشي",
+        "s1": "دانيال رييس",
         "s1k": "وقّع برمز، الثلاثاء 15:10",
         "signed": "موقّع",
-        "s2": "عائشة يوسف",
+        "s2": "مايا كولينز",
         "s2k": "توقيعك المقابل",
         "btn": "وقّع"
       },
@@ -641,11 +641,11 @@
         "load": "عبء العمل هذا الأسبوع",
         "ppl": [
           [
-            "عثمان",
+            "عمر",
             "82%"
           ],
           [
-            "حرا",
+            "كلوي",
             "104%"
           ]
         ]
@@ -655,11 +655,11 @@
         "sub": "دفعة مقدمة 40% · مستحقة الجمعة",
         "paid": "مدفوعة",
         "l1": "دفعة مقدمة للعقد C-0036",
-        "a1": "PKR 858,400",
-        "tax": "ضريبة المبيعات 16%",
-        "taxA": "PKR 137,344",
+        "a1": "USD 8,584",
+        "tax": "الضريبة 16%",
+        "taxA": "USD 1,373.44",
         "total": "الإجمالي",
-        "totalA": "PKR 995,744",
+        "totalA": "USD 9,957.44",
         "tl": [
           [
             "done",
@@ -684,22 +684,22 @@
         ],
         "payBy": "الدفع عبر",
         "pays": [
-          "Raast",
+          "Apple Pay",
           "تحويل بنكي",
           "بطاقة"
         ]
       },
       "support": {
         "title": "T-0240",
-        "from": "من البوابة · Margalla Properties",
+        "from": "من البوابة · Harborview Properties",
         "due": "الرد خلال 3h 40m",
-        "who": "فيصل قريشي",
+        "who": "دانيال رييس",
         "q": "هل يمكنكم إضافة صفحة للوظائف إلى الموقع الجديد؟",
         "out": "خارج النطاق المتفق عليه، لذا يصبح تعديلًا",
         "cr": "طلب تعديل CR-012",
-        "crV": "PKR 96,000",
+        "crV": "USD 960",
         "crD": "3 أيام عمل",
-        "wait": "بانتظار فيصل"
+        "wait": "بانتظار دانيال"
       }
     },
     "mockLabels": [
@@ -774,8 +774,8 @@
     "cta3": "ہم سے بات کریں",
     "note": "پرائیویٹ بیٹا 22 مارچ سے 30 اپریل 2027 تک · عام لانچ 24 مئی 2027",
     "jobK": "ایک کام کو شروع سے آخر تک دیکھیں",
-    "jobT": "Margalla Properties · ویب سائٹ کی نئی ڈیزائننگ",
-    "jobD": "اسلام آباد کی ایک پراپرٹی کمپنی واٹس ایپ پر نئی ویب سائٹ کا پوچھتی ہے۔ اس کے بعد جو کچھ ہوتا ہے، قدم بہ قدم۔",
+    "jobT": "Harborview Properties · ویب سائٹ کی نئی ڈیزائننگ",
+    "jobD": "دبئی کی ایک پراپرٹی کمپنی واٹس ایپ پر نئی ویب سائٹ کا پوچھتی ہے۔ اس کے بعد جو کچھ ہوتا ہے، قدم بہ قدم۔",
     "sample": "نمونے کا ڈیٹا",
     "now": "ابھی",
     "track": [
@@ -923,26 +923,26 @@
         "sub": "آج 3 نئی",
         "reply": "1 گھنٹے میں جواب",
         "score": "اسکور",
-        "owner": "تجویز کردہ ذمہ دار: بلال",
+        "owner": "تجویز کردہ ذمہ دار: لیو",
         "dup": "1 دہرا ریکارڈ ملایا گیا",
         "rows": [
           [
             "wa",
-            "فیصل قریشی · Margalla Properties",
+            "ڈینیئل ریئس · Harborview Properties",
             "واٹس ایپ",
             "بہار کے لانچ سے پہلے ہمیں نئی ویب سائٹ چاہیے۔",
             "09:12"
           ],
           [
             "web",
-            "حنا بیگ · Crescent Clinics",
+            "گریس کم · Crescent Clinics",
             "ویب سائٹ فارم",
             "تین برانچوں کے لیے بکنگ پیج۔",
             "08:40"
           ],
           [
             "ad",
-            "عمر شیخ",
+            "لوکاس مورو",
             "Meta اشتہار",
             "کیا آپ اپنی قیمتوں کی فہرست بھیج سکتے ہیں؟",
             "اتوار"
@@ -951,18 +951,18 @@
       },
       "quote": {
         "title": "Q-0097",
-        "ver": "ورژن 2 · Margalla Properties",
+        "ver": "ورژن 2 · Harborview Properties",
         "opened": "3 بار کھولی گئی",
         "l1": "ویب سائٹ ڈیزائن اور تیاری، 12 صفحات",
-        "a1": "PKR 2,146,000",
+        "a1": "USD 21,460",
         "l2": "مواد کی منتقلی",
-        "a2": "PKR 150,000",
+        "a2": "USD 1,500",
         "newTag": "ورژن 2 میں شامل",
-        "tax": "سیلز ٹیکس 16%",
-        "taxA": "PKR 367,360",
+        "tax": "ٹیکس 16%",
+        "taxA": "USD 3,673.60",
         "total": "کل",
-        "totalA": "PKR 2,663,360",
-        "acc": "فیصل نے منظور کی، منگل 15:02",
+        "totalA": "USD 26,633.60",
+        "acc": "ڈینیئل نے منظور کی، منگل 15:02",
         "accChip": "منظور"
       },
       "contract": {
@@ -986,10 +986,10 @@
             2
           ]
         ],
-        "s1": "فیصل قریشی",
+        "s1": "ڈینیئل ریئس",
         "s1k": "کوڈ سے دستخط، منگل 15:10",
         "signed": "دستخط شدہ",
-        "s2": "عائشہ یوسف",
+        "s2": "مایا کولنز",
         "s2k": "آپ کے جوابی دستخط",
         "btn": "دستخط کریں"
       },
@@ -1020,11 +1020,11 @@
         "load": "اس ہفتے کا کام",
         "ppl": [
           [
-            "عثمان",
+            "عمر",
             "82%"
           ],
           [
-            "حرا",
+            "کلوئی",
             "104%"
           ]
         ]
@@ -1034,11 +1034,11 @@
         "sub": "ایڈوانس 40% · جمعہ تک",
         "paid": "ادا شدہ",
         "l1": "معاہدہ C-0036 کا ایڈوانس",
-        "a1": "PKR 858,400",
-        "tax": "سیلز ٹیکس 16%",
-        "taxA": "PKR 137,344",
+        "a1": "USD 8,584",
+        "tax": "ٹیکس 16%",
+        "taxA": "USD 1,373.44",
         "total": "کل",
-        "totalA": "PKR 995,744",
+        "totalA": "USD 9,957.44",
         "tl": [
           [
             "done",
@@ -1063,22 +1063,22 @@
         ],
         "payBy": "ادائیگی",
         "pays": [
-          "Raast",
+          "Apple Pay",
           "بینک ٹرانسفر",
           "کارڈ"
         ]
       },
       "support": {
         "title": "T-0240",
-        "from": "پورٹل سے · Margalla Properties",
+        "from": "پورٹل سے · Harborview Properties",
         "due": "جواب 3h 40m میں",
-        "who": "فیصل قریشی",
+        "who": "ڈینیئل ریئس",
         "q": "کیا آپ نئی سائٹ میں کیریئرز کا صفحہ شامل کر سکتے ہیں؟",
         "out": "طے شدہ اسکوپ سے باہر، اس لیے یہ تبدیلی بنتی ہے",
         "cr": "تبدیلی کی درخواست CR-012",
-        "crV": "PKR 96,000",
+        "crV": "USD 960",
         "crD": "3 کاروباری دن",
-        "wait": "فیصل کی منظوری کا انتظار"
+        "wait": "ڈینیئل کی منظوری کا انتظار"
       }
     },
     "mockLabels": [
@@ -1153,8 +1153,8 @@
     "cta3": "Habla con nosotros",
     "note": "Beta privada del 22 de marzo al 30 de abril de 2027 · Lanzamiento público el 24 de mayo de 2027",
     "jobK": "Sigue un trabajo",
-    "jobT": "Margalla Properties · Rediseño del sitio web",
-    "jobD": "Una promotora inmobiliaria de Islamabad pide un sitio web nuevo por WhatsApp. Esto es todo lo que pasa después, paso a paso.",
+    "jobT": "Harborview Properties · Rediseño del sitio web",
+    "jobD": "Una promotora inmobiliaria de Dubái pide un sitio web nuevo por WhatsApp. Esto es todo lo que pasa después, paso a paso.",
     "sample": "Datos de ejemplo",
     "now": "Ahora",
     "track": [
@@ -1302,26 +1302,26 @@
         "sub": "3 nuevos hoy",
         "reply": "Responder en 1 h",
         "score": "Puntuación",
-        "owner": "Responsable sugerido: Bilal",
+        "owner": "Responsable sugerido: Leo",
         "dup": "1 duplicado unido",
         "rows": [
           [
             "wa",
-            "Faisal Qureshi · Margalla Properties",
+            "Daniel Reyes · Harborview Properties",
             "WhatsApp",
             "Necesitamos un sitio nuevo antes del lanzamiento de primavera.",
             "09:12"
           ],
           [
             "web",
-            "Hina Baig · Crescent Clinics",
+            "Grace Kim · Crescent Clinics",
             "Formulario web",
             "Una página de reservas para tres sedes.",
             "08:40"
           ],
           [
             "ad",
-            "Omar Sheikh",
+            "Lucas Moreau",
             "Anuncio de Meta",
             "¿Pueden enviarme su lista de precios?",
             "dom"
@@ -1330,18 +1330,18 @@
       },
       "quote": {
         "title": "Q-0097",
-        "ver": "Versión 2 · Margalla Properties",
+        "ver": "Versión 2 · Harborview Properties",
         "opened": "Abierto 3 veces",
         "l1": "Diseño y desarrollo web, 12 páginas",
-        "a1": "PKR 2,146,000",
+        "a1": "USD 21,460",
         "l2": "Migración de contenidos",
-        "a2": "PKR 150,000",
+        "a2": "USD 1,500",
         "newTag": "Añadido en v2",
-        "tax": "Impuesto sobre ventas 16%",
-        "taxA": "PKR 367,360",
+        "tax": "Impuesto 16%",
+        "taxA": "USD 3,673.60",
         "total": "Total",
-        "totalA": "PKR 2,663,360",
-        "acc": "Aceptado por Faisal, martes 15:02",
+        "totalA": "USD 26,633.60",
+        "acc": "Aceptado por Daniel, martes 15:02",
         "accChip": "Aceptado"
       },
       "contract": {
@@ -1365,10 +1365,10 @@
             2
           ]
         ],
-        "s1": "Faisal Qureshi",
+        "s1": "Daniel Reyes",
         "s1k": "Firmado con código, martes 15:10",
         "signed": "Firmado",
-        "s2": "Ayesha Yousuf",
+        "s2": "Maya Collins",
         "s2k": "Tu firma",
         "btn": "Firmar"
       },
@@ -1399,11 +1399,11 @@
         "load": "Carga esta semana",
         "ppl": [
           [
-            "Usman",
+            "Omar",
             "82%"
           ],
           [
-            "Hira",
+            "Chloe",
             "104%"
           ]
         ]
@@ -1413,11 +1413,11 @@
         "sub": "Anticipo 40% · vence el viernes",
         "paid": "Pagada",
         "l1": "Anticipo del contrato C-0036",
-        "a1": "PKR 858,400",
-        "tax": "Impuesto sobre ventas 16%",
-        "taxA": "PKR 137,344",
+        "a1": "USD 8,584",
+        "tax": "Impuesto 16%",
+        "taxA": "USD 1,373.44",
         "total": "Total",
-        "totalA": "PKR 995,744",
+        "totalA": "USD 9,957.44",
         "tl": [
           [
             "done",
@@ -1442,22 +1442,22 @@
         ],
         "payBy": "Pagar con",
         "pays": [
-          "Raast",
+          "Apple Pay",
           "Transferencia",
           "Tarjeta"
         ]
       },
       "support": {
         "title": "T-0240",
-        "from": "Desde el portal · Margalla Properties",
+        "from": "Desde el portal · Harborview Properties",
         "due": "Responder en 3h 40m",
-        "who": "Faisal Qureshi",
+        "who": "Daniel Reyes",
         "q": "¿Podrían añadir una página de empleo al sitio nuevo?",
         "out": "Fuera del alcance acordado, así que pasa a ser un cambio",
         "cr": "Solicitud de cambio CR-012",
-        "crV": "PKR 96,000",
+        "crV": "USD 960",
         "crD": "3 días laborables",
-        "wait": "Esperando a Faisal"
+        "wait": "Esperando a Daniel"
       }
     },
     "mockLabels": [
@@ -1532,8 +1532,8 @@
     "cta3": "Nous parler",
     "note": "Bêta privée du 22 mars au 30 avril 2027 · Lancement public le 24 mai 2027",
     "jobK": "Suivez un projet",
-    "jobT": "Margalla Properties · Refonte du site web",
-    "jobD": "Un promoteur immobilier d'Islamabad demande un nouveau site sur WhatsApp. Voici tout ce qui se passe ensuite, étape par étape.",
+    "jobT": "Harborview Properties · Refonte du site web",
+    "jobD": "Un promoteur immobilier de Dubaï demande un nouveau site sur WhatsApp. Voici tout ce qui se passe ensuite, étape par étape.",
     "sample": "Données d'exemple",
     "now": "En cours",
     "track": [
@@ -1681,26 +1681,26 @@
         "sub": "3 nouveaux aujourd'hui",
         "reply": "Répondre sous 1 h",
         "score": "Score",
-        "owner": "Responsable suggéré : Bilal",
+        "owner": "Responsable suggéré : Leo",
         "dup": "1 doublon fusionné",
         "rows": [
           [
             "wa",
-            "Faisal Qureshi · Margalla Properties",
+            "Daniel Reyes · Harborview Properties",
             "WhatsApp",
             "Il nous faut un nouveau site avant notre lancement de printemps.",
             "09:12"
           ],
           [
             "web",
-            "Hina Baig · Crescent Clinics",
+            "Grace Kim · Crescent Clinics",
             "Formulaire du site",
             "Une page de réservation pour trois cliniques.",
             "08:40"
           ],
           [
             "ad",
-            "Omar Sheikh",
+            "Lucas Moreau",
             "Publicité Meta",
             "Pouvez-vous m'envoyer vos tarifs ?",
             "dim."
@@ -1709,18 +1709,18 @@
       },
       "quote": {
         "title": "Q-0097",
-        "ver": "Version 2 · Margalla Properties",
+        "ver": "Version 2 · Harborview Properties",
         "opened": "Ouvert 3 fois",
         "l1": "Conception et réalisation du site, 12 pages",
-        "a1": "PKR 2,146,000",
+        "a1": "USD 21,460",
         "l2": "Migration des contenus",
-        "a2": "PKR 150,000",
+        "a2": "USD 1,500",
         "newTag": "Ajouté en v2",
-        "tax": "Taxe sur les ventes 16%",
-        "taxA": "PKR 367,360",
+        "tax": "Taxe 16%",
+        "taxA": "USD 3,673.60",
         "total": "Total",
-        "totalA": "PKR 2,663,360",
-        "acc": "Accepté par Faisal, mardi 15:02",
+        "totalA": "USD 26,633.60",
+        "acc": "Accepté par Daniel, mardi 15:02",
         "accChip": "Accepté"
       },
       "contract": {
@@ -1744,10 +1744,10 @@
             2
           ]
         ],
-        "s1": "Faisal Qureshi",
+        "s1": "Daniel Reyes",
         "s1k": "Signé avec un code, mardi 15:10",
         "signed": "Signé",
-        "s2": "Ayesha Yousuf",
+        "s2": "Maya Collins",
         "s2k": "Votre contresignature",
         "btn": "Contresigner"
       },
@@ -1778,11 +1778,11 @@
         "load": "Charge cette semaine",
         "ppl": [
           [
-            "Usman",
+            "Omar",
             "82%"
           ],
           [
-            "Hira",
+            "Chloe",
             "104%"
           ]
         ]
@@ -1792,11 +1792,11 @@
         "sub": "Acompte 40% · échéance vendredi",
         "paid": "Payée",
         "l1": "Acompte du contrat C-0036",
-        "a1": "PKR 858,400",
-        "tax": "Taxe sur les ventes 16%",
-        "taxA": "PKR 137,344",
+        "a1": "USD 8,584",
+        "tax": "Taxe 16%",
+        "taxA": "USD 1,373.44",
         "total": "Total",
-        "totalA": "PKR 995,744",
+        "totalA": "USD 9,957.44",
         "tl": [
           [
             "done",
@@ -1821,22 +1821,22 @@
         ],
         "payBy": "Payer par",
         "pays": [
-          "Raast",
+          "Apple Pay",
           "Virement",
           "Carte"
         ]
       },
       "support": {
         "title": "T-0240",
-        "from": "Depuis le portail · Margalla Properties",
+        "from": "Depuis le portail · Harborview Properties",
         "due": "Réponse sous 3h 40m",
-        "who": "Faisal Qureshi",
+        "who": "Daniel Reyes",
         "q": "Pourriez-vous ajouter une page carrières au nouveau site ?",
         "out": "Hors du périmètre convenu, donc c'est une modification",
         "cr": "Demande de modification CR-012",
-        "crV": "PKR 96,000",
+        "crV": "USD 960",
         "crD": "3 jours ouvrés",
-        "wait": "En attente de Faisal"
+        "wait": "En attente de Daniel"
       }
     },
     "mockLabels": [

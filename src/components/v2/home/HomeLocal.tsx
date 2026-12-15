@@ -5,7 +5,7 @@ import { Ico } from '../showcase/ui';
 import { Seg, Spark, type HomeT } from './text';
 import { tabKeys } from './useTabs';
 
-const CODES = ['PK', 'AE', 'SA', 'US'] as const;
+const CODES = ['US', 'AE', 'SA', 'PK'] as const;
 type Code = (typeof CODES)[number];
 
 type Country = {
@@ -136,7 +136,7 @@ function Flag({ code }: { code: Code }) {
  * `fontClass` defines the Arabic and Urdu font variables, which the page only loads in those locales.
  */
 export function HomeLocal({ t, fontClass }: { t: Props; fontClass: string }) {
-  const [code, setCode] = useState<Code>('PK');
+  const [code, setCode] = useState<Code>('US');
   const c = t.ctry[code];
   const f = FIXED[code];
   const onKey = tabKeys(CODES, code, setCode);

@@ -1,7 +1,7 @@
 'use client';
 
 import { cn } from '@/lib/cn';
-import { gross, kpis, pkr, pkrM, type InvStatus } from './demo';
+import { gross, kpis, usd, usdShort, type InvStatus } from './demo';
 import { tour, useDemo } from './ctx';
 import { Ico, N } from './ui';
 
@@ -11,10 +11,10 @@ const STATIC: {
   amount: number;
   status: 'overdue' | 'sent' | 'paid';
 }[] = [
-  { id: 'INV-0160', client: 'Indus Foods', amount: 380_000, status: 'sent' },
-  { id: 'INV-0159', client: 'Halcyon Retail', amount: 150_000, status: 'paid' },
-  { id: 'INV-0158', client: 'Crescent Clinics', amount: 412_000, status: 'overdue' },
-  { id: 'INV-0157', client: 'Cedar Schools', amount: 870_000, status: 'paid' },
+  { id: 'INV-0160', client: 'Atlas Foods', amount: 3_800, status: 'sent' },
+  { id: 'INV-0159', client: 'Halcyon Retail', amount: 1_500, status: 'paid' },
+  { id: 'INV-0158', client: 'Crescent Clinics', amount: 4_120, status: 'overdue' },
+  { id: 'INV-0157', client: 'Cedar Schools', amount: 8_700, status: 'paid' },
 ];
 
 const TONE: Record<InvStatus | 'overdue', string> = {
@@ -25,7 +25,7 @@ const TONE: Record<InvStatus | 'overdue', string> = {
   overdue: 'dang',
 };
 
-/** Finance: Margalla's invoices sit in the same list as everyone else's, and the totals move with them. */
+/** Finance: Harborview's invoices sit in the same list as everyone else's, and the totals move with them. */
 export default function Finance() {
   const { s, t, open, target, focus } = useDemo();
   const ft = t.finance;
@@ -41,19 +41,19 @@ export default function Finance() {
         <div className="sc-kpi">
           <span>{ft.kpis[0]}</span>
           <b>
-            <N>{pkrM(k.collected)}</N>
+            <N>{usdShort(k.collected)}</N>
           </b>
         </div>
         <div className="sc-kpi">
           <span>{ft.kpis[1]}</span>
           <b>
-            <N>{pkrM(k.outstanding)}</N>
+            <N>{usdShort(k.outstanding)}</N>
           </b>
         </div>
         <div className="sc-kpi">
           <span>{ft.kpis[2]}</span>
           <b className="dang">
-            <N>{pkrM(k.overdue)}</N>
+            <N>{usdShort(k.overdue)}</N>
           </b>
         </div>
       </div>
@@ -78,7 +78,7 @@ export default function Finance() {
                 <N>{i.id}</N>
               </td>
               <td>
-                Margalla Properties
+                Harborview Properties
                 <small>
                   {i.kind === 'deposit' ? ft.deposit : ft.milestone}
                   {i.status === 'sent' || i.status === 'received'
@@ -89,7 +89,7 @@ export default function Finance() {
                 </small>
               </td>
               <td>
-                <N>{pkr(gross(i.net))}</N>
+                <N>{usd(gross(i.net))}</N>
               </td>
               <td>
                 <em className={`sc-tag ${TONE[i.status]}`}>{ft.st[i.status]}</em>
@@ -126,7 +126,7 @@ export default function Finance() {
               </td>
               <td>{i.client}</td>
               <td>
-                <N>{pkr(i.amount)}</N>
+                <N>{usd(i.amount)}</N>
               </td>
               <td>
                 <em className={`sc-tag ${TONE[i.status]}`}>{ft.st[i.status]}</em>

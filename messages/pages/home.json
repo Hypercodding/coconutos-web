@@ -27,15 +27,15 @@
     "gSupport": "Support",
     "sTickets": "Tickets",
     "sClients": "Clients",
-    "greet": "Good morning, Ayesha",
+    "greet": "Good morning, Maya",
     "sub": "Monday 14 December · 7 things need you today",
     "briefT": "Your brief · written at 07:30",
-    "briefP": "Margalla Properties signed overnight, so their project is set up and the deposit invoice is ready for review. Crescent Clinics has not paid [[INV-0158]] for 7 days. Two leads from your website are waiting more than 2 hours.",
-    "a1": "Approve 18% discount on Q-0092 · Indus Foods",
-    "a1k": "Asked by Bilal (Sales) · above your 15% limit",
+    "briefP": "Harborview Properties signed overnight, so their project is set up and the deposit invoice is ready for review. Crescent Clinics has not paid [[INV-0158]] for 7 days. Two leads from your website are waiting more than 2 hours.",
+    "a1": "Approve 18% discount on Q-0092 · Atlas Foods",
+    "a1k": "Asked by Leo (Sales) · above your 15% limit",
     "decline": "Decline",
     "approve": "Approve",
-    "a2": "Chase [[PKR 412,000]] from Crescent Clinics",
+    "a2": "Chase [[USD 4,120]] from Crescent Clinics",
     "a2k": "INV-0158 · 7 days overdue · reminder drafted",
     "reviewDraft": "Review draft",
     "a3": "Reply to ticket T-0231 · \"Login page not loading\"",
@@ -44,10 +44,10 @@
     "a4": "Two new website leads to assign",
     "a4k": "Routed to you by rule · scored by AI",
     "open": "Open",
-    "a5": "Countersign contract C-0036 · Margalla Properties",
+    "a5": "Countersign contract C-0036 · Harborview Properties",
     "a5k": "Client signed Sun 22:14 · deposit invoice waits for this",
     "k1l": "Cash collected · December",
-    "k1d": "of [[PKR 5.2M]] invoiced",
+    "k1d": "of [[USD 52K]] invoiced",
     "k2l": "Weighted pipeline",
     "k2d": "[[23]] open deals · win rate [[34%]]",
     "k3l": "Overdue",
@@ -60,12 +60,12 @@
     "aiLead": "It works from your own records and only sees what the person asking is allowed to see. Messages, quotes, contracts and payments stay drafts until someone on your team approves them. Customer data is not used to train AI models.",
     "ai1h": "A daily brief for everyone",
     "ai1p": "At 07:30 each person gets their own list: what is due, what is stuck and what to do first.",
-    "ai1t": "Brief for Nadia · Finance",
-    "ai1w": "3 invoices are due this week ([[PKR 1.4M]]). Crescent Clinics is 7 days late; a reminder is drafted. One bank transfer of [[PKR 250,000]] needs matching.",
+    "ai1t": "Brief for Nina · Finance",
+    "ai1w": "3 invoices are due this week ([[USD 14K]]). Crescent Clinics is 7 days late; a reminder is drafted. One bank transfer of [[USD 2,500]] needs matching.",
     "ai2h": "First drafts everywhere",
     "ai2p": "Follow-ups, proposal text, payment reminders and ticket replies, in your tone and your client's language.",
     "ai2t": "Draft reply · checked before sending",
-    "ai2w": "Hi Dr. Sana, a quick reminder that invoice INV-0158 for [[PKR 412,000]] was due last Monday. You can pay by card or bank transfer from this link.",
+    "ai2w": "Hi Dr. Elena, a quick reminder that invoice INV-0158 for [[USD 4,120]] was due last Monday. You can pay by card or bank transfer from this link.",
     "send": "Send",
     "edit": "Edit",
     "shorter": "Make it shorter",
@@ -85,11 +85,11 @@
     "f2s": "Internal notes, costs, margins and other clients never reach the portal.",
     "f3b": "A helper for your clients",
     "f3s": "Clients ask \"where is my project?\" and get an answer from their own records.",
-    "pvia": "Opened from a WhatsApp or email link · [[studio.coconutos.app/p/margalla]] · no password",
-    "pSub": "Client portal · Margalla Properties",
+    "pvia": "Opened from a WhatsApp or email link · [[studio.coconutos.app/p/harborview]] · no password",
+    "pSub": "Client portal · Harborview Properties",
     "pc1l": "Waiting for you",
     "pc1v": "Approve homepage design, version 3",
-    "pc1k": "Shared by Ayesha · 2 hours ago",
+    "pc1k": "Shared by Maya · 2 hours ago",
     "approveV3": "Approve version 3",
     "askChanges": "Ask for changes",
     "pc2l": "Project",
@@ -97,7 +97,7 @@
     "pc2k": "Milestone 2 of 3 · design",
     "pc3l": "Invoices",
     "pc3v": "[[Nothing due]]",
-    "pc3k": "Last paid [[PKR 858,400]] · Fri",
+    "pc3k": "Last paid [[USD 8,584]] · Fri",
     "pc4l": "Documents",
     "pc4v": "Contract C-0036",
     "pc4k": "Signed by both sides",
@@ -121,7 +121,7 @@
         "cant": [
           "Client passwords or card numbers"
         ],
-        "q": "\"What was our margin on Margalla?\"",
+        "q": "\"What was our margin on Harborview?\"",
         "a": "38% so far. Costs are on track; 31 hours are left in the budget."
       },
       "sales": {
@@ -150,7 +150,7 @@
           "Cash and invoices"
         ],
         "q": "\"Who has room for 10 more hours this week?\"",
-        "a": "Usman has 12 free hours. Hira is fully booked until Thursday."
+        "a": "Omar has 12 free hours. Chloe is fully booked until Thursday."
       },
       "finance": {
         "t": "Finance",
@@ -163,7 +163,7 @@
           "Pipeline and private deal notes"
         ],
         "q": "\"Who owes us for more than 30 days?\"",
-        "a": "Crescent Clinics, PKR 412,000, 37 days. A reminder is drafted for you."
+        "a": "Crescent Clinics, USD 4,120, 37 days. A reminder is drafted for you."
       },
       "team": {
         "t": "Team member",
@@ -176,7 +176,7 @@
           "Money of any kind",
           "Leads, deals and other clients"
         ],
-        "q": "\"How much is the Margalla project worth?\"",
+        "q": "\"How much is the Harborview project worth?\"",
         "a": "I can't share amounts with your role. Your next task there is due at 15:00."
       },
       "client": {
@@ -206,32 +206,32 @@
       {
         "l": "Cash collected · December",
         "all": [
-          "PKR 3.84M",
-          "of PKR 5.2M invoiced"
+          "USD 38.4K",
+          "of USD 52K invoiced"
         ]
       },
       {
         "l": "Pipeline",
         "all": [
-          "PKR 11.6M",
+          "USD 116K",
           "23 open deals · win rate 34%"
         ],
         "by": {
           "sales": [
-            "PKR 4.2M",
+            "USD 42K",
             "Your 9 open deals"
           ]
         }
       },
       {
-        "l": "Margin · Margalla website",
+        "l": "Margin · Harborview website",
         "all": [
           "38%",
-          "Budget PKR 2.1M · cost PKR 1.3M"
+          "Budget USD 21K · cost USD 13K"
         ]
       },
       {
-        "l": "Margalla website",
+        "l": "Harborview website",
         "all": [
           "Milestone 2 of 3",
           "7 of 12 designs approved"
@@ -279,13 +279,13 @@
       {
         "l": "Overdue invoices",
         "all": [
-          "PKR 1.12M",
+          "USD 11.2K",
           "4 invoices · oldest 37 days"
         ],
         "by": {
           "client": [
             "Nothing due",
-            "Last paid PKR 858,400 on Friday"
+            "Last paid USD 8,584 on Friday"
           ]
         }
       }
@@ -333,7 +333,7 @@
         "taxShort": "VAT 5%",
         "idLabel": "TRN",
         "doc": "Tax invoice",
-        "from": "Islamabad · UAE VAT registered",
+        "from": "Dubai · UAE VAT registered",
         "city": "Dubai",
         "lines": [
           "Website build, milestone 2",
@@ -353,7 +353,7 @@
         "taxShort": "VAT 15%",
         "idLabel": "VAT number",
         "doc": "Tax invoice",
-        "from": "Islamabad · KSA VAT registered",
+        "from": "Dubai · KSA VAT registered",
         "city": "Riyadh",
         "lines": [
           "Website build, milestone 2",
@@ -373,7 +373,7 @@
         "taxShort": "Set per state; none on this invoice",
         "idLabel": "Tax ID",
         "doc": "Invoice",
-        "from": "Islamabad",
+        "from": "Dubai",
         "city": "Austin, Texas",
         "lines": [
           "Website build, milestone 2",
@@ -493,11 +493,11 @@
       "tabsAria": "What the AI does",
       "people": [
         [
-          "Ayesha",
+          "Maya",
           "Owner"
         ],
         [
-          "Nadia",
+          "Nina",
           "Finance"
         ],
         [
@@ -508,11 +508,11 @@
       "peopleAria": "Whose brief",
       "briefFor": "Brief for {name} · {role} · written at 07:30",
       "briefs": [
-        "Margalla Properties signed overnight, so their project is ready to start. Bilal needs your OK on an 18% discount for Indus Foods. Cash collected this month is [[PKR 3.84M]] of [[PKR 5.2M]].",
-        "3 invoices are due this week ([[PKR 1.4M]]). Crescent Clinics is 7 days late; a reminder is drafted. One bank transfer of [[PKR 250,000]] needs matching.",
-        "Faisal hasn't approved the Margalla homepage design yet (version 3, sent yesterday). Cedar Schools testing is 2 days behind. One ticket needs a first reply within [[1 h 12 min]]."
+        "Harborview Properties signed overnight, so their project is ready to start. Leo needs your OK on an 18% discount for Atlas Foods. Cash collected this month is [[USD 38.4K]] of [[USD 52K]].",
+        "3 invoices are due this week ([[USD 14K]]). Crescent Clinics is 7 days late; a reminder is drafted. One bank transfer of [[USD 2,500]] needs matching.",
+        "Daniel hasn't approved the Harborview homepage design yet (version 3, sent yesterday). Cedar Schools testing is 2 days behind. One ticket needs a first reply within [[1 h 12 min]]."
       ],
-      "short": "Hi Dr. Sana, invoice INV-0158 ([[PKR 412,000]]) was due last Monday. You can pay from this link. Thank you!",
+      "short": "Hi Dr. Elena, invoice INV-0158 ([[USD 4,120]]) was due last Monday. You can pay from this link. Thank you!",
       "sent": "Approved by you · goes out at 10:00",
       "undo": "Undo",
       "editing": "Editing · your changes are kept",
@@ -527,34 +527,34 @@
         [
           [
             "Crescent Clinics",
-            "PKR 412,000"
+            "USD 4,120"
           ],
           [
             "Halcyon Retail",
             "AED 18,500"
           ],
           [
-            "Indus Foods",
-            "PKR 96,000"
+            "Atlas Foods",
+            "USD 960"
           ]
         ],
         [
           [
             "Invoiced",
-            "PKR 5.2M"
+            "USD 52K"
           ],
           [
             "Collected",
-            "PKR 3.84M"
+            "USD 38.4K"
           ],
           [
             "Still to collect",
-            "PKR 1.36M"
+            "USD 13.6K"
           ]
         ],
         [
           [
-            "Ordering app · Indus Foods",
+            "Ordering app · Atlas Foods",
             "2 days late"
           ],
           [
@@ -576,7 +576,7 @@
           "WhatsApp number"
         ],
         [
-          "NTN",
+          "VAT No",
           "Tax ID"
         ],
         [
@@ -607,24 +607,24 @@
         "Ask"
       ],
       "wa": [
-        "Hi Faisal, version 3 of your homepage design is ready for your approval.",
-        "Hi Faisal, your contract C-0036 is ready to sign.",
-        "Hi Faisal, deposit invoice INV-0161 is ready. You can pay from your portal.",
-        "Hi Faisal, you can ask about your project any time in your portal."
+        "Hi Daniel, version 3 of your homepage design is ready for your approval.",
+        "Hi Daniel, your contract C-0036 is ready to sign.",
+        "Hi Daniel, deposit invoice INV-0161 is ready. You can pay from your portal.",
+        "Hi Daniel, you can ask about your project any time in your portal."
       ],
       "waFrom": "Coconut Studio on WhatsApp",
       "waLink": "Open your portal",
       "approved": "Approved · Sara sees it straight away",
       "signT": "Contract C-0036",
-      "signS": "Website redesign · PKR 1,850,000 + 16% sales tax",
+      "signS": "Website redesign · USD 18,500 + 16% tax",
       "code": "Enter the code we sent to your phone",
       "signBtn": "Sign contract",
       "signed": "Signed · Coconut Studio countersigns next",
       "payT": "Invoice INV-0161",
       "payS": "Deposit 40% · due 21 December",
-      "payBtn": "Pay PKR 858,400",
+      "payBtn": "Pay USD 8,584",
       "methods": [
-        "Raast",
+        "Apple Pay",
         "Bank transfer",
         "Card"
       ],
@@ -637,7 +637,7 @@
       "brand": "Your brand",
       "brandAria": "Portal brand colour",
       "again": "Start again",
-      "label": "Interactive · Sample data · what Faisal sees on his phone"
+      "label": "Interactive · Sample data · what Daniel sees on his phone"
     },
     "roX": {
       "eyebrow": "Roles and permissions",
@@ -685,15 +685,15 @@
     "gSupport": "الدعم",
     "sTickets": "التذاكر",
     "sClients": "العملاء",
-    "greet": "صباح الخير، Ayesha",
+    "greet": "صباح الخير، Maya",
     "sub": "الاثنين 14 ديسمبر · 7 أمور تحتاج إليك اليوم",
     "briefT": "ملخّصك · كُتب الساعة 07:30",
-    "briefP": "وقّعت Margalla Properties خلال الليل، فأُنشئ مشروعها وأصبحت فاتورة الدفعة المقدّمة جاهزة للمراجعة. لم تسدّد Crescent Clinics الفاتورة [[INV-0158]] منذ 7 أيام. وهناك عميلان محتملان من موقعك ينتظران منذ أكثر من ساعتين.",
-    "a1": "اعتماد خصم 18% على Q-0092 · Indus Foods",
-    "a1k": "طلبه Bilal (المبيعات) · أعلى من حدّك البالغ 15%",
+    "briefP": "وقّعت Harborview Properties خلال الليل، فأُنشئ مشروعها وأصبحت فاتورة الدفعة المقدّمة جاهزة للمراجعة. لم تسدّد Crescent Clinics الفاتورة [[INV-0158]] منذ 7 أيام. وهناك عميلان محتملان من موقعك ينتظران منذ أكثر من ساعتين.",
+    "a1": "اعتماد خصم 18% على Q-0092 · Atlas Foods",
+    "a1k": "طلبه Leo (المبيعات) · أعلى من حدّك البالغ 15%",
     "decline": "رفض",
     "approve": "اعتماد",
-    "a2": "تحصيل [[PKR 412,000]] من Crescent Clinics",
+    "a2": "تحصيل [[USD 4,120]] من Crescent Clinics",
     "a2k": "INV-0158 · متأخرة 7 أيام · التذكير جاهز كمسودة",
     "reviewDraft": "مراجعة المسودة",
     "a3": "الرد على التذكرة T-0231 · «صفحة تسجيل الدخول لا تعمل»",
@@ -702,10 +702,10 @@
     "a4": "عميلان محتملان جديدان من الموقع بانتظار التعيين",
     "a4k": "وُجّها إليك وفق قاعدة · قيّمهما الذكاء الاصطناعي",
     "open": "فتح",
-    "a5": "التوقيع المقابل على العقد C-0036 · Margalla Properties",
+    "a5": "التوقيع المقابل على العقد C-0036 · Harborview Properties",
     "a5k": "وقّع العميل الأحد 22:14 · فاتورة الدفعة المقدّمة بانتظار ذلك",
     "k1l": "النقد المحصَّل · ديسمبر",
-    "k1d": "من أصل [[PKR 5.2M]] مفوترة",
+    "k1d": "من أصل [[USD 52K]] مفوترة",
     "k2l": "خط الصفقات المرجَّح",
     "k2d": "[[23]] صفقة مفتوحة · نسبة الفوز [[34%]]",
     "k3l": "المتأخرات",
@@ -718,12 +718,12 @@
     "aiLead": "يعمل من سجلاتك أنت، ولا يرى إلا ما يحق للشخص السائل رؤيته. تبقى الرسائل وعروض الأسعار والعقود والمدفوعات مسودات حتى يعتمدها أحد أفراد فريقك. ولا تُستخدم بيانات العملاء لتدريب نماذج الذكاء الاصطناعي.",
     "ai1h": "ملخّص يومي لكل شخص",
     "ai1p": "في الساعة 07:30 يتلقى كل شخص قائمته: ما المستحق، وما المتعثّر، وبماذا يبدأ.",
-    "ai1t": "ملخّص Nadia · المالية",
-    "ai1w": "3 فواتير بقيمة [[PKR 1.4M]] مستحقة هذا الأسبوع. وتأخرت Crescent Clinics في السداد 7 أيام، والتذكير جاهز كمسودة. وهناك تحويل بنكي بقيمة [[PKR 250,000]] يحتاج إلى مطابقة.",
+    "ai1t": "ملخّص Nina · المالية",
+    "ai1w": "3 فواتير بقيمة [[USD 14K]] مستحقة هذا الأسبوع. وتأخرت Crescent Clinics في السداد 7 أيام، والتذكير جاهز كمسودة. وهناك تحويل بنكي بقيمة [[USD 2,500]] يحتاج إلى مطابقة.",
     "ai2h": "مسودات أولى في كل مكان",
     "ai2p": "المتابعات ونصوص العروض وتذكيرات الدفع والردود على التذاكر، بأسلوبك وبلغة عميلك.",
     "ai2t": "مسودة رد · تُراجَع قبل الإرسال",
-    "ai2w": "مرحبًا د. Sana، نذكّرك بأن الفاتورة INV-0158 بقيمة [[PKR 412,000]] كانت مستحقة يوم الاثنين الماضي. يمكنك الدفع بالبطاقة أو بالتحويل البنكي من هذا الرابط.",
+    "ai2w": "مرحبًا د. Elena، نذكّرك بأن الفاتورة INV-0158 بقيمة [[USD 4,120]] كانت مستحقة يوم الاثنين الماضي. يمكنك الدفع بالبطاقة أو بالتحويل البنكي من هذا الرابط.",
     "send": "إرسال",
     "edit": "تعديل",
     "shorter": "اجعلها أقصر",
@@ -743,11 +743,11 @@
     "f2s": "الملاحظات الداخلية والتكاليف والهوامش والعملاء الآخرون لا تصل إلى البوابة أبدًا.",
     "f3b": "مساعد لعملائك",
     "f3s": "يسأل العملاء «أين وصل مشروعي؟» فيحصلون على إجابة من سجلاتهم.",
-    "pvia": "فُتحت من رابط واتساب أو بريد إلكتروني · [[studio.coconutos.app/p/margalla]] · بلا كلمة مرور",
-    "pSub": "بوابة العميل · Margalla Properties",
+    "pvia": "فُتحت من رابط واتساب أو بريد إلكتروني · [[studio.coconutos.app/p/harborview]] · بلا كلمة مرور",
+    "pSub": "بوابة العميل · Harborview Properties",
     "pc1l": "بانتظارك",
     "pc1v": "اعتماد تصميم الصفحة الرئيسية، النسخة 3",
-    "pc1k": "شاركته Ayesha · قبل ساعتين",
+    "pc1k": "شاركته Maya · قبل ساعتين",
     "approveV3": "اعتماد النسخة 3",
     "askChanges": "طلب تعديلات",
     "pc2l": "المشروع",
@@ -755,7 +755,7 @@
     "pc2k": "المرحلة 2 من 3 · التصميم",
     "pc3l": "الفواتير",
     "pc3v": "لا شيء مستحق",
-    "pc3k": "آخر دفعة [[PKR 858,400]] · الجمعة",
+    "pc3k": "آخر دفعة [[USD 8,584]] · الجمعة",
     "pc4l": "المستندات",
     "pc4v": "العقد C-0036",
     "pc4k": "موقّع من الطرفين",
@@ -779,7 +779,7 @@
         "cant": [
           "كلمات مرور العملاء أو أرقام بطاقاتهم"
         ],
-        "q": "«كم كان هامشنا في مشروع Margalla؟»",
+        "q": "«كم كان هامشنا في مشروع Harborview؟»",
         "a": "38% حتى الآن. التكاليف ضمن الخطة، وتبقّت 31 ساعة في الميزانية."
       },
       "sales": {
@@ -808,7 +808,7 @@
           "النقد والفواتير"
         ],
         "q": "«من لديه متّسع لـ10 ساعات إضافية هذا الأسبوع؟»",
-        "a": "لدى Usman 12 ساعة متاحة، وHira مشغولة بالكامل حتى الخميس."
+        "a": "لدى Omar 12 ساعة متاحة، وChloe مشغولة بالكامل حتى الخميس."
       },
       "finance": {
         "t": "المالية",
@@ -821,7 +821,7 @@
           "خط الصفقات وملاحظات الصفقات الخاصة"
         ],
         "q": "«من يدين لنا منذ أكثر من 30 يومًا؟»",
-        "a": "Crescent Clinics بمبلغ PKR 412,000 منذ 37 يومًا. التذكير جاهز كمسودة لك."
+        "a": "Crescent Clinics بمبلغ USD 4,120 منذ 37 يومًا. التذكير جاهز كمسودة لك."
       },
       "team": {
         "t": "عضو الفريق",
@@ -834,7 +834,7 @@
           "أي مبالغ مالية",
           "العملاء المحتملون والصفقات والعملاء الآخرون"
         ],
-        "q": "«كم قيمة مشروع Margalla؟»",
+        "q": "«كم قيمة مشروع Harborview؟»",
         "a": "لا يمكنني مشاركة المبالغ مع دورك. مهمتك التالية فيه مستحقة الساعة 15:00."
       },
       "client": {
@@ -864,32 +864,32 @@
       {
         "l": "النقد المحصَّل · ديسمبر",
         "all": [
-          "PKR 3.84M",
-          "من أصل PKR 5.2M مفوترة"
+          "USD 38.4K",
+          "من أصل USD 52K مفوترة"
         ]
       },
       {
         "l": "خط الصفقات",
         "all": [
-          "PKR 11.6M",
+          "USD 116K",
           "23 صفقة مفتوحة · نسبة الفوز 34%"
         ],
         "by": {
           "sales": [
-            "PKR 4.2M",
+            "USD 42K",
             "صفقاتك المفتوحة: 9"
           ]
         }
       },
       {
-        "l": "الهامش · موقع Margalla",
+        "l": "الهامش · موقع Harborview",
         "all": [
           "38%",
-          "الميزانية PKR 2.1M · التكلفة PKR 1.3M"
+          "الميزانية USD 21K · التكلفة USD 13K"
         ]
       },
       {
-        "l": "موقع Margalla",
+        "l": "موقع Harborview",
         "all": [
           "المرحلة 2 من 3",
           "اعتُمد 7 من 12 تصميمًا"
@@ -937,13 +937,13 @@
       {
         "l": "الفواتير المتأخرة",
         "all": [
-          "PKR 1.12M",
+          "USD 11.2K",
           "4 فواتير · أقدمها منذ 37 يومًا"
         ],
         "by": {
           "client": [
             "لا شيء مستحق",
-            "آخر دفعة PKR 858,400 يوم الجمعة"
+            "آخر دفعة USD 8,584 يوم الجمعة"
           ]
         }
       }
@@ -991,7 +991,7 @@
         "taxShort": "ضريبة القيمة المضافة 5%",
         "idLabel": "TRN",
         "doc": "فاتورة ضريبية",
-        "from": "إسلام آباد · مسجّلة لضريبة القيمة المضافة في الإمارات",
+        "from": "دبي · مسجّلة لضريبة القيمة المضافة في الإمارات",
         "city": "دبي",
         "lines": [
           "بناء الموقع، المرحلة 2",
@@ -1011,7 +1011,7 @@
         "taxShort": "ضريبة القيمة المضافة 15%",
         "idLabel": "الرقم الضريبي",
         "doc": "فاتورة ضريبية",
-        "from": "إسلام آباد · مسجّلة لضريبة القيمة المضافة في السعودية",
+        "from": "دبي · مسجّلة لضريبة القيمة المضافة في السعودية",
         "city": "الرياض",
         "lines": [
           "بناء الموقع، المرحلة 2",
@@ -1031,7 +1031,7 @@
         "taxShort": "تُحدَّد حسب الولاية؛ لا شيء في هذه الفاتورة",
         "idLabel": "المعرّف الضريبي",
         "doc": "فاتورة",
-        "from": "إسلام آباد",
+        "from": "دبي",
         "city": "أوستن، تكساس",
         "lines": [
           "بناء الموقع، المرحلة 2",
@@ -1151,11 +1151,11 @@
       "tabsAria": "ما يفعله الذكاء الاصطناعي",
       "people": [
         [
-          "Ayesha",
+          "Maya",
           "المالكة"
         ],
         [
-          "Nadia",
+          "Nina",
           "المالية"
         ],
         [
@@ -1166,11 +1166,11 @@
       "peopleAria": "ملخّص أيّ شخص",
       "briefFor": "ملخّص {name} · {role} · كُتب الساعة 07:30",
       "briefs": [
-        "وقّعت Margalla Properties خلال الليل، فمشروعها جاهز للبدء. يحتاج Bilal إلى موافقتك على خصم 18% لشركة Indus Foods. النقد المحصَّل هذا الشهر [[PKR 3.84M]] من أصل [[PKR 5.2M]].",
-        "3 فواتير تستحق هذا الأسبوع ([[PKR 1.4M]]). تأخّرت Crescent Clinics 7 أيام، والتذكير جاهز كمسودة. وهناك تحويل بنكي بقيمة [[PKR 250,000]] يحتاج إلى مطابقة.",
-        "لم يعتمد Faisal تصميم الصفحة الرئيسية لمشروع Margalla بعد (النسخة 3، أُرسلت أمس). اختبارات Cedar Schools متأخرة يومين. وتذكرة واحدة تحتاج إلى أول رد خلال [[1 س 12 د]]."
+        "وقّعت Harborview Properties خلال الليل، فمشروعها جاهز للبدء. يحتاج Leo إلى موافقتك على خصم 18% لشركة Atlas Foods. النقد المحصَّل هذا الشهر [[USD 38.4K]] من أصل [[USD 52K]].",
+        "3 فواتير تستحق هذا الأسبوع ([[USD 14K]]). تأخّرت Crescent Clinics 7 أيام، والتذكير جاهز كمسودة. وهناك تحويل بنكي بقيمة [[USD 2,500]] يحتاج إلى مطابقة.",
+        "لم يعتمد Daniel تصميم الصفحة الرئيسية لمشروع Harborview بعد (النسخة 3، أُرسلت أمس). اختبارات Cedar Schools متأخرة يومين. وتذكرة واحدة تحتاج إلى أول رد خلال [[1 س 12 د]]."
       ],
-      "short": "مرحبًا Dr. Sana، كانت الفاتورة INV-0158 ([[PKR 412,000]]) مستحقة يوم الاثنين الماضي. يمكنك الدفع من هذا الرابط. شكرًا لك!",
+      "short": "مرحبًا Dr. Elena، كانت الفاتورة INV-0158 ([[USD 4,120]]) مستحقة يوم الاثنين الماضي. يمكنك الدفع من هذا الرابط. شكرًا لك!",
       "sent": "معتمد منك · يُرسل الساعة 10:00",
       "undo": "تراجع",
       "editing": "جارٍ التعديل · تُحفظ تغييراتك",
@@ -1185,34 +1185,34 @@
         [
           [
             "Crescent Clinics",
-            "PKR 412,000"
+            "USD 4,120"
           ],
           [
             "Halcyon Retail",
             "AED 18,500"
           ],
           [
-            "Indus Foods",
-            "PKR 96,000"
+            "Atlas Foods",
+            "USD 960"
           ]
         ],
         [
           [
             "المفوتر",
-            "PKR 5.2M"
+            "USD 52K"
           ],
           [
             "المحصَّل",
-            "PKR 3.84M"
+            "USD 38.4K"
           ],
           [
             "المتبقي للتحصيل",
-            "PKR 1.36M"
+            "USD 13.6K"
           ]
         ],
         [
           [
-            "تطبيق الطلبات · Indus Foods",
+            "تطبيق الطلبات · Atlas Foods",
             "متأخر يومين"
           ],
           [
@@ -1234,7 +1234,7 @@
           "رقم WhatsApp"
         ],
         [
-          "NTN",
+          "VAT No",
           "الرقم الضريبي"
         ],
         [
@@ -1265,24 +1265,24 @@
         "سؤال"
       ],
       "wa": [
-        "مرحبًا Faisal، النسخة 3 من تصميم صفحتك الرئيسية جاهزة لاعتمادك.",
-        "مرحبًا Faisal، عقدك C-0036 جاهز للتوقيع.",
-        "مرحبًا Faisal، فاتورة الدفعة المقدّمة INV-0161 جاهزة. يمكنك الدفع من بوابتك.",
-        "مرحبًا Faisal، يمكنك السؤال عن مشروعك في أي وقت من بوابتك."
+        "مرحبًا Daniel، النسخة 3 من تصميم صفحتك الرئيسية جاهزة لاعتمادك.",
+        "مرحبًا Daniel، عقدك C-0036 جاهز للتوقيع.",
+        "مرحبًا Daniel، فاتورة الدفعة المقدّمة INV-0161 جاهزة. يمكنك الدفع من بوابتك.",
+        "مرحبًا Daniel، يمكنك السؤال عن مشروعك في أي وقت من بوابتك."
       ],
       "waFrom": "Coconut Studio على WhatsApp",
       "waLink": "افتح بوابتك",
       "approved": "تم الاعتماد · تراه Sara فورًا",
       "signT": "العقد C-0036",
-      "signS": "إعادة تصميم الموقع · PKR 1,850,000 + ضريبة المبيعات 16%",
+      "signS": "إعادة تصميم الموقع · USD 18,500 + ضريبة 16%",
       "code": "أدخل الرمز الذي أرسلناه إلى هاتفك",
       "signBtn": "توقيع العقد",
       "signed": "تم التوقيع · يوقّع Coconut Studio بعد ذلك",
       "payT": "الفاتورة INV-0161",
       "payS": "دفعة مقدّمة 40% · تستحق في 21 ديسمبر",
-      "payBtn": "ادفع PKR 858,400",
+      "payBtn": "ادفع USD 8,584",
       "methods": [
-        "Raast",
+        "Apple Pay",
         "تحويل بنكي",
         "بطاقة"
       ],
@@ -1295,7 +1295,7 @@
       "brand": "علامتك التجارية",
       "brandAria": "لون العلامة التجارية للبوابة",
       "again": "ابدأ من جديد",
-      "label": "تفاعلي · بيانات تجريبية · ما يراه Faisal على هاتفه"
+      "label": "تفاعلي · بيانات تجريبية · ما يراه Daniel على هاتفه"
     },
     "roX": {
       "eyebrow": "الأدوار والصلاحيات",
@@ -1343,15 +1343,15 @@
     "gSupport": "سپورٹ",
     "sTickets": "ٹکٹس",
     "sClients": "کلائنٹس",
-    "greet": "صبح بخیر، Ayesha",
+    "greet": "صبح بخیر، Maya",
     "sub": "پیر 14 دسمبر · آج 7 کام آپ کے منتظر ہیں",
     "briefT": "آپ کی بریف · 07:30 پر لکھی گئی",
-    "briefP": "Margalla Properties نے رات کو دستخط کر دیے، اس لیے ان کا پروجیکٹ بن چکا ہے اور ایڈوانس کی انوائس جائزے کے لیے تیار ہے۔ Crescent Clinics نے 7 دن سے [[INV-0158]] ادا نہیں کی۔ آپ کی ویب سائٹ کی دو لیڈز 2 گھنٹے سے زیادہ سے انتظار میں ہیں۔",
-    "a1": "Q-0092 پر 18% ڈسکاؤنٹ منظور کریں · Indus Foods",
-    "a1k": "Bilal (سیلز) کی درخواست · آپ کی 15% حد سے زیادہ",
+    "briefP": "Harborview Properties نے رات کو دستخط کر دیے، اس لیے ان کا پروجیکٹ بن چکا ہے اور ایڈوانس کی انوائس جائزے کے لیے تیار ہے۔ Crescent Clinics نے 7 دن سے [[INV-0158]] ادا نہیں کی۔ آپ کی ویب سائٹ کی دو لیڈز 2 گھنٹے سے زیادہ سے انتظار میں ہیں۔",
+    "a1": "Q-0092 پر 18% ڈسکاؤنٹ منظور کریں · Atlas Foods",
+    "a1k": "Leo (سیلز) کی درخواست · آپ کی 15% حد سے زیادہ",
     "decline": "مسترد",
     "approve": "منظور",
-    "a2": "Crescent Clinics سے [[PKR 412,000]] وصول کریں",
+    "a2": "Crescent Clinics سے [[USD 4,120]] وصول کریں",
     "a2k": "INV-0158 · 7 دن کی تاخیر · یاد دہانی کا ڈرافٹ تیار",
     "reviewDraft": "ڈرافٹ دیکھیں",
     "a3": "ٹکٹ T-0231 کا جواب دیں · “لاگ اِن پیج نہیں کھل رہا”",
@@ -1360,10 +1360,10 @@
     "a4": "ویب سائٹ کی دو نئی لیڈز تفویض کرنی ہیں",
     "a4k": "قاعدے کے تحت آپ کو بھیجی گئیں · AI نے اسکور کیا",
     "open": "کھولیں",
-    "a5": "کنٹریکٹ C-0036 پر جوابی دستخط · Margalla Properties",
+    "a5": "کنٹریکٹ C-0036 پر جوابی دستخط · Harborview Properties",
     "a5k": "کلائنٹ نے اتوار 22:14 پر دستخط کیے · ایڈوانس انوائس اسی کی منتظر ہے",
     "k1l": "وصول شدہ رقم · دسمبر",
-    "k1d": "[[PKR 5.2M]] کی انوائسز میں سے",
+    "k1d": "[[USD 52K]] کی انوائسز میں سے",
     "k2l": "ویٹڈ پائپ لائن",
     "k2d": "[[23]] کھلی ڈیلز · کامیابی کی شرح [[34%]]",
     "k3l": "واجب الادا",
@@ -1376,12 +1376,12 @@
     "aiLead": "یہ آپ کے اپنے ریکارڈز سے کام کرتا ہے اور صرف وہی دیکھتا ہے جو سوال کرنے والے کو دیکھنے کی اجازت ہو۔ پیغامات، کوٹس، کنٹریکٹس اور ادائیگیاں اس وقت تک ڈرافٹ رہتی ہیں جب تک آپ کی ٹیم کا کوئی فرد انہیں منظور نہ کرے۔ کلائنٹس کا ڈیٹا AI ماڈلز کی تربیت کے لیے استعمال نہیں ہوتا۔",
     "ai1h": "ہر فرد کے لیے روزانہ بریف",
     "ai1p": "صبح 07:30 پر ہر فرد کو اپنی فہرست ملتی ہے: کیا واجب ہے، کیا رکا ہوا ہے اور پہلے کیا کرنا ہے۔",
-    "ai1t": "Nadia کے لیے بریف · فنانس",
-    "ai1w": "اس ہفتے [[PKR 1.4M]] کی 3 انوائسز واجب الادا ہیں۔ Crescent Clinics کی ادائیگی 7 دن لیٹ ہے؛ یاد دہانی کا ڈرافٹ تیار ہے۔ [[PKR 250,000]] کی ایک بینک ٹرانسفر میچ کرنی ہے۔",
+    "ai1t": "Nina کے لیے بریف · فنانس",
+    "ai1w": "اس ہفتے [[USD 14K]] کی 3 انوائسز واجب الادا ہیں۔ Crescent Clinics کی ادائیگی 7 دن لیٹ ہے؛ یاد دہانی کا ڈرافٹ تیار ہے۔ [[USD 2,500]] کی ایک بینک ٹرانسفر میچ کرنی ہے۔",
     "ai2h": "ہر جگہ پہلا ڈرافٹ",
     "ai2p": "فالو اپس، پروپوزل کا متن، ادائیگی کی یاد دہانیاں اور ٹکٹ کے جواب، آپ کے انداز اور آپ کے کلائنٹ کی زبان میں۔",
     "ai2t": "جوابی ڈرافٹ · بھیجنے سے پہلے چیک ہوتا ہے",
-    "ai2w": "ڈاکٹر Sana، یاد دہانی کے طور پر عرض ہے کہ [[PKR 412,000]] کی انوائس INV-0158 پچھلے پیر کو واجب الادا تھی۔ آپ اسی لنک سے کارڈ یا بینک ٹرانسفر کے ذریعے ادائیگی کر سکتی ہیں۔",
+    "ai2w": "ڈاکٹر Elena، یاد دہانی کے طور پر عرض ہے کہ [[USD 4,120]] کی انوائس INV-0158 پچھلے پیر کو واجب الادا تھی۔ آپ اسی لنک سے کارڈ یا بینک ٹرانسفر کے ذریعے ادائیگی کر سکتی ہیں۔",
     "send": "بھیجیں",
     "edit": "ترمیم",
     "shorter": "مختصر کریں",
@@ -1401,11 +1401,11 @@
     "f2s": "اندرونی نوٹس، لاگت، مارجن اور دوسرے کلائنٹس کبھی پورٹل تک نہیں پہنچتے۔",
     "f3b": "آپ کے کلائنٹس کے لیے ایک مددگار",
     "f3s": "کلائنٹس پوچھتے ہیں “میرا پروجیکٹ کہاں تک پہنچا؟” اور انہیں اپنے ہی ریکارڈ سے جواب ملتا ہے۔",
-    "pvia": "واٹس ایپ یا ای میل لنک سے کھولا گیا · [[studio.coconutos.app/p/margalla]] · بغیر پاس ورڈ",
-    "pSub": "کلائنٹ پورٹل · Margalla Properties",
+    "pvia": "واٹس ایپ یا ای میل لنک سے کھولا گیا · [[studio.coconutos.app/p/harborview]] · بغیر پاس ورڈ",
+    "pSub": "کلائنٹ پورٹل · Harborview Properties",
     "pc1l": "آپ کی منتظر",
     "pc1v": "ہوم پیج ڈیزائن، ورژن 3 منظور کریں",
-    "pc1k": "Ayesha نے شیئر کیا · 2 گھنٹے پہلے",
+    "pc1k": "Maya نے شیئر کیا · 2 گھنٹے پہلے",
     "approveV3": "ورژن 3 منظور کریں",
     "askChanges": "تبدیلیاں مانگیں",
     "pc2l": "پروجیکٹ",
@@ -1413,7 +1413,7 @@
     "pc2k": "مائل اسٹون 3 میں سے 2 · ڈیزائن",
     "pc3l": "انوائسز",
     "pc3v": "کچھ واجب نہیں",
-    "pc3k": "آخری ادائیگی [[PKR 858,400]] · جمعہ",
+    "pc3k": "آخری ادائیگی [[USD 8,584]] · جمعہ",
     "pc4l": "دستاویزات",
     "pc4v": "کنٹریکٹ C-0036",
     "pc4k": "دونوں فریقوں کے دستخط",
@@ -1437,7 +1437,7 @@
         "cant": [
           "کلائنٹس کے پاس ورڈ یا کارڈ نمبر"
         ],
-        "q": "“Margalla پر ہمارا مارجن کتنا رہا؟”",
+        "q": "“Harborview پر ہمارا مارجن کتنا رہا؟”",
         "a": "اب تک 38%۔ لاگت قابو میں ہے؛ بجٹ میں 31 گھنٹے باقی ہیں۔"
       },
       "sales": {
@@ -1466,7 +1466,7 @@
           "کیش اور انوائسز"
         ],
         "q": "“اس ہفتے کس کے پاس مزید 10 گھنٹوں کی گنجائش ہے؟”",
-        "a": "Usman کے پاس 12 گھنٹے خالی ہیں۔ Hira جمعرات تک مکمل مصروف ہیں۔"
+        "a": "Omar کے پاس 12 گھنٹے خالی ہیں۔ Chloe جمعرات تک مکمل مصروف ہیں۔"
       },
       "finance": {
         "t": "فنانس",
@@ -1479,7 +1479,7 @@
           "پائپ لائن اور ڈیلز کے نجی نوٹس"
         ],
         "q": "“کس پر 30 دن سے زیادہ کی رقم واجب ہے؟”",
-        "a": "Crescent Clinics، PKR 412,000، 37 دن۔ آپ کے لیے یاد دہانی کا ڈرافٹ تیار ہے۔"
+        "a": "Crescent Clinics، USD 4,120، 37 دن۔ آپ کے لیے یاد دہانی کا ڈرافٹ تیار ہے۔"
       },
       "team": {
         "t": "ٹیم ممبر",
@@ -1492,7 +1492,7 @@
           "کسی بھی قسم کی رقم",
           "لیڈز، ڈیلز اور دوسرے کلائنٹس"
         ],
-        "q": "“Margalla پروجیکٹ کی مالیت کتنی ہے؟”",
+        "q": "“Harborview پروجیکٹ کی مالیت کتنی ہے؟”",
         "a": "میں آپ کے رول کے ساتھ رقوم شیئر نہیں کر سکتا۔ وہاں آپ کا اگلا ٹاسک 15:00 بجے تک ہے۔"
       },
       "client": {
@@ -1522,32 +1522,32 @@
       {
         "l": "وصول شدہ رقم · دسمبر",
         "all": [
-          "PKR 3.84M",
-          "PKR 5.2M کی انوائسز میں سے"
+          "USD 38.4K",
+          "USD 52K کی انوائسز میں سے"
         ]
       },
       {
         "l": "پائپ لائن",
         "all": [
-          "PKR 11.6M",
+          "USD 116K",
           "23 کھلی ڈیلز · کامیابی کی شرح 34%"
         ],
         "by": {
           "sales": [
-            "PKR 4.2M",
+            "USD 42K",
             "آپ کی 9 کھلی ڈیلز"
           ]
         }
       },
       {
-        "l": "مارجن · Margalla ویب سائٹ",
+        "l": "مارجن · Harborview ویب سائٹ",
         "all": [
           "38%",
-          "بجٹ PKR 2.1M · لاگت PKR 1.3M"
+          "بجٹ USD 21K · لاگت USD 13K"
         ]
       },
       {
-        "l": "Margalla ویب سائٹ",
+        "l": "Harborview ویب سائٹ",
         "all": [
           "مائل اسٹون 3 میں سے 2",
           "12 میں سے 7 ڈیزائن منظور"
@@ -1595,13 +1595,13 @@
       {
         "l": "واجب الادا انوائسز",
         "all": [
-          "PKR 1.12M",
+          "USD 11.2K",
           "4 انوائسز · سب سے پرانی 37 دن"
         ],
         "by": {
           "client": [
             "کچھ واجب نہیں",
-            "آخری ادائیگی PKR 858,400 جمعہ کو"
+            "آخری ادائیگی USD 8,584 جمعہ کو"
           ]
         }
       }
@@ -1649,7 +1649,7 @@
         "taxShort": "VAT 5%",
         "idLabel": "TRN",
         "doc": "ٹیکس انوائس",
-        "from": "اسلام آباد · UAE VAT میں رجسٹرڈ",
+        "from": "دبئی · UAE VAT میں رجسٹرڈ",
         "city": "دبئی",
         "lines": [
           "ویب سائٹ کی تیاری، مائل اسٹون 2",
@@ -1669,7 +1669,7 @@
         "taxShort": "VAT 15%",
         "idLabel": "VAT نمبر",
         "doc": "ٹیکس انوائس",
-        "from": "اسلام آباد · KSA VAT میں رجسٹرڈ",
+        "from": "دبئی · KSA VAT میں رجسٹرڈ",
         "city": "ریاض",
         "lines": [
           "ویب سائٹ کی تیاری، مائل اسٹون 2",
@@ -1689,7 +1689,7 @@
         "taxShort": "ہر ریاست کے لحاظ سے؛ اس انوائس پر کوئی نہیں",
         "idLabel": "ٹیکس آئی ڈی",
         "doc": "انوائس",
-        "from": "اسلام آباد",
+        "from": "دبئی",
         "city": "آسٹن، ٹیکساس",
         "lines": [
           "ویب سائٹ کی تیاری، مائل اسٹون 2",
@@ -1809,11 +1809,11 @@
       "tabsAria": "AI کیا کرتا ہے",
       "people": [
         [
-          "Ayesha",
+          "Maya",
           "مالک"
         ],
         [
-          "Nadia",
+          "Nina",
           "فنانس"
         ],
         [
@@ -1824,11 +1824,11 @@
       "peopleAria": "کس کی بریف",
       "briefFor": "{name} کی بریف · {role} · 07:30 پر لکھی گئی",
       "briefs": [
-        "Margalla Properties نے رات کو دستخط کر دیے، اس لیے ان کا پروجیکٹ شروع ہونے کے لیے تیار ہے۔ Bilal کو Indus Foods کے لیے 18% ڈسکاؤنٹ پر آپ کی منظوری چاہیے۔ اس مہینے [[PKR 5.2M]] میں سے [[PKR 3.84M]] وصول ہو چکے ہیں۔",
-        "اس ہفتے 3 انوائسز واجب الادا ہیں ([[PKR 1.4M]])۔ Crescent Clinics کی ادائیگی 7 دن لیٹ ہے؛ یاد دہانی کا ڈرافٹ تیار ہے۔ [[PKR 250,000]] کی ایک بینک ٹرانسفر میچ کرنی ہے۔",
-        "Faisal نے Margalla کے ہوم پیج ڈیزائن کی ابھی تک منظوری نہیں دی (ورژن 3، کل بھیجا گیا)۔ Cedar Schools کی ٹیسٹنگ 2 دن پیچھے ہے۔ ایک ٹکٹ کو [[1 گھنٹہ 12 منٹ]] کے اندر پہلا جواب چاہیے۔"
+        "Harborview Properties نے رات کو دستخط کر دیے، اس لیے ان کا پروجیکٹ شروع ہونے کے لیے تیار ہے۔ Leo کو Atlas Foods کے لیے 18% ڈسکاؤنٹ پر آپ کی منظوری چاہیے۔ اس مہینے [[USD 52K]] میں سے [[USD 38.4K]] وصول ہو چکے ہیں۔",
+        "اس ہفتے 3 انوائسز واجب الادا ہیں ([[USD 14K]])۔ Crescent Clinics کی ادائیگی 7 دن لیٹ ہے؛ یاد دہانی کا ڈرافٹ تیار ہے۔ [[USD 2,500]] کی ایک بینک ٹرانسفر میچ کرنی ہے۔",
+        "Daniel نے Harborview کے ہوم پیج ڈیزائن کی ابھی تک منظوری نہیں دی (ورژن 3، کل بھیجا گیا)۔ Cedar Schools کی ٹیسٹنگ 2 دن پیچھے ہے۔ ایک ٹکٹ کو [[1 گھنٹہ 12 منٹ]] کے اندر پہلا جواب چاہیے۔"
       ],
-      "short": "السلام علیکم Dr. Sana، انوائس INV-0158 ([[PKR 412,000]]) کی آخری تاریخ پچھلا پیر تھی۔ آپ اس لنک سے ادائیگی کر سکتی ہیں۔ شکریہ!",
+      "short": "السلام علیکم Dr. Elena، انوائس INV-0158 ([[USD 4,120]]) کی آخری تاریخ پچھلا پیر تھی۔ آپ اس لنک سے ادائیگی کر سکتی ہیں۔ شکریہ!",
       "sent": "آپ نے منظور کیا · 10:00 بجے جائے گا",
       "undo": "واپس لیں",
       "editing": "ترمیم جاری · آپ کی تبدیلیاں محفوظ رہتی ہیں",
@@ -1843,34 +1843,34 @@
         [
           [
             "Crescent Clinics",
-            "PKR 412,000"
+            "USD 4,120"
           ],
           [
             "Halcyon Retail",
             "AED 18,500"
           ],
           [
-            "Indus Foods",
-            "PKR 96,000"
+            "Atlas Foods",
+            "USD 960"
           ]
         ],
         [
           [
             "انوائس شدہ",
-            "PKR 5.2M"
+            "USD 52K"
           ],
           [
             "وصول شدہ",
-            "PKR 3.84M"
+            "USD 38.4K"
           ],
           [
             "ابھی وصول کرنا ہے",
-            "PKR 1.36M"
+            "USD 13.6K"
           ]
         ],
         [
           [
-            "آرڈرنگ ایپ · Indus Foods",
+            "آرڈرنگ ایپ · Atlas Foods",
             "2 دن تاخیر"
           ],
           [
@@ -1892,7 +1892,7 @@
           "WhatsApp نمبر"
         ],
         [
-          "NTN",
+          "VAT No",
           "ٹیکس آئی ڈی"
         ],
         [
@@ -1923,24 +1923,24 @@
         "سوال"
       ],
       "wa": [
-        "السلام علیکم Faisal، آپ کے ہوم پیج ڈیزائن کا ورژن 3 آپ کی منظوری کے لیے تیار ہے۔",
-        "السلام علیکم Faisal، آپ کا کنٹریکٹ C-0036 دستخط کے لیے تیار ہے۔",
-        "السلام علیکم Faisal، ایڈوانس کی انوائس INV-0161 تیار ہے۔ آپ اپنے پورٹل سے ادائیگی کر سکتے ہیں۔",
-        "السلام علیکم Faisal، آپ کسی بھی وقت اپنے پورٹل میں اپنے پروجیکٹ کے بارے میں پوچھ سکتے ہیں۔"
+        "السلام علیکم Daniel، آپ کے ہوم پیج ڈیزائن کا ورژن 3 آپ کی منظوری کے لیے تیار ہے۔",
+        "السلام علیکم Daniel، آپ کا کنٹریکٹ C-0036 دستخط کے لیے تیار ہے۔",
+        "السلام علیکم Daniel، ایڈوانس کی انوائس INV-0161 تیار ہے۔ آپ اپنے پورٹل سے ادائیگی کر سکتے ہیں۔",
+        "السلام علیکم Daniel، آپ کسی بھی وقت اپنے پورٹل میں اپنے پروجیکٹ کے بارے میں پوچھ سکتے ہیں۔"
       ],
       "waFrom": "Coconut Studio، WhatsApp پر",
       "waLink": "اپنا پورٹل کھولیں",
       "approved": "منظور ہو گیا · Sara کو فوراً نظر آ جاتا ہے",
       "signT": "کنٹریکٹ C-0036",
-      "signS": "ویب سائٹ کی نئی ڈیزائننگ · PKR 1,850,000 + 16% سیلز ٹیکس",
+      "signS": "ویب سائٹ کی نئی ڈیزائننگ · USD 18,500 + 16% ٹیکس",
       "code": "وہ کوڈ درج کریں جو ہم نے آپ کے فون پر بھیجا ہے",
       "signBtn": "دستخط کریں",
       "signed": "دستخط ہو گئے · اب Coconut Studio جوابی دستخط کرے گا",
       "payT": "انوائس INV-0161",
       "payS": "ایڈوانس 40% · آخری تاریخ 21 دسمبر",
-      "payBtn": "PKR 858,400 ادا کریں",
+      "payBtn": "USD 8,584 ادا کریں",
       "methods": [
-        "Raast",
+        "Apple Pay",
         "بینک ٹرانسفر",
         "کارڈ"
       ],
@@ -1953,7 +1953,7 @@
       "brand": "آپ کا برانڈ",
       "brandAria": "پورٹل کا برانڈ رنگ",
       "again": "دوبارہ شروع کریں",
-      "label": "انٹرایکٹو · نمونے کا ڈیٹا · جو Faisal اپنے فون پر دیکھتے ہیں"
+      "label": "انٹرایکٹو · نمونے کا ڈیٹا · جو Daniel اپنے فون پر دیکھتے ہیں"
     },
     "roX": {
       "eyebrow": "رولز اور اجازتیں",
@@ -2001,15 +2001,15 @@
     "gSupport": "Soporte",
     "sTickets": "Tickets",
     "sClients": "Clientes",
-    "greet": "Buenos días, Ayesha",
+    "greet": "Buenos días, Maya",
     "sub": "Lunes 14 de diciembre · 7 cosas te necesitan hoy",
     "briefT": "Tu resumen · escrito a las 07:30",
-    "briefP": "Margalla Properties firmó anoche, así que su proyecto ya está creado y la factura del anticipo está lista para revisar. Crescent Clinics lleva 7 días sin pagar [[INV-0158]]. Dos prospectos de tu web esperan desde hace más de 2 horas.",
-    "a1": "Aprobar un 18% de descuento en Q-0092 · Indus Foods",
-    "a1k": "Lo pide Bilal (Ventas) · supera tu límite del 15%",
+    "briefP": "Harborview Properties firmó anoche, así que su proyecto ya está creado y la factura del anticipo está lista para revisar. Crescent Clinics lleva 7 días sin pagar [[INV-0158]]. Dos prospectos de tu web esperan desde hace más de 2 horas.",
+    "a1": "Aprobar un 18% de descuento en Q-0092 · Atlas Foods",
+    "a1k": "Lo pide Leo (Ventas) · supera tu límite del 15%",
     "decline": "Rechazar",
     "approve": "Aprobar",
-    "a2": "Cobrar [[PKR 412,000]] a Crescent Clinics",
+    "a2": "Cobrar [[USD 4,120]] a Crescent Clinics",
     "a2k": "INV-0158 · 7 días de retraso · recordatorio redactado",
     "reviewDraft": "Revisar borrador",
     "a3": "Responder al ticket T-0231 · “La página de acceso no carga”",
@@ -2018,10 +2018,10 @@
     "a4": "Dos prospectos nuevos de la web por asignar",
     "a4k": "Asignados a ti por regla · puntuados por la IA",
     "open": "Abrir",
-    "a5": "Contrafirmar el contrato C-0036 · Margalla Properties",
+    "a5": "Contrafirmar el contrato C-0036 · Harborview Properties",
     "a5k": "El cliente firmó el dom. a las 22:14 · la factura del anticipo espera esto",
     "k1l": "Cobrado · diciembre",
-    "k1d": "de [[PKR 5.2M]] facturados",
+    "k1d": "de [[USD 52K]] facturados",
     "k2l": "Pipeline ponderado",
     "k2d": "[[23]] oportunidades abiertas · tasa de cierre [[34%]]",
     "k3l": "Vencido",
@@ -2034,12 +2034,12 @@
     "aiLead": "Trabaja con tus propios registros y solo ve lo que la persona que pregunta tiene permiso para ver. Mensajes, presupuestos, contratos y pagos siguen siendo borradores hasta que alguien de tu equipo los aprueba. Los datos de clientes no se usan para entrenar modelos de IA.",
     "ai1h": "Un resumen diario para cada persona",
     "ai1p": "A las 07:30 cada persona recibe su propia lista: qué vence, qué está atascado y qué hacer primero.",
-    "ai1t": "Resumen para Nadia · Finanzas",
-    "ai1w": "3 facturas vencen esta semana ([[PKR 1.4M]]). Crescent Clinics lleva 7 días de retraso; hay un recordatorio redactado. Una transferencia bancaria de [[PKR 250,000]] está pendiente de conciliar.",
+    "ai1t": "Resumen para Nina · Finanzas",
+    "ai1w": "3 facturas vencen esta semana ([[USD 14K]]). Crescent Clinics lleva 7 días de retraso; hay un recordatorio redactado. Una transferencia bancaria de [[USD 2,500]] está pendiente de conciliar.",
     "ai2h": "Primeros borradores en todas partes",
     "ai2p": "Seguimientos, textos de propuestas, recordatorios de pago y respuestas a tickets, con tu tono y en el idioma de tu cliente.",
     "ai2t": "Borrador de respuesta · se revisa antes de enviar",
-    "ai2w": "Hola, Dra. Sana: le recordamos que la factura INV-0158 por [[PKR 412,000]] venció el lunes pasado. Puede pagar con tarjeta o transferencia bancaria desde este enlace.",
+    "ai2w": "Hola, Dra. Elena: le recordamos que la factura INV-0158 por [[USD 4,120]] venció el lunes pasado. Puede pagar con tarjeta o transferencia bancaria desde este enlace.",
     "send": "Enviar",
     "edit": "Editar",
     "shorter": "Hazlo más corto",
@@ -2059,11 +2059,11 @@
     "f2s": "Las notas internas, los costes, los márgenes y los demás clientes nunca llegan al portal.",
     "f3b": "Un asistente para tus clientes",
     "f3s": "Los clientes preguntan “¿cómo va mi proyecto?” y reciben una respuesta basada en sus propios registros.",
-    "pvia": "Abierto desde un enlace de WhatsApp o correo · [[studio.coconutos.app/p/margalla]] · sin contraseña",
-    "pSub": "Portal de clientes · Margalla Properties",
+    "pvia": "Abierto desde un enlace de WhatsApp o correo · [[studio.coconutos.app/p/harborview]] · sin contraseña",
+    "pSub": "Portal de clientes · Harborview Properties",
     "pc1l": "Te espera",
     "pc1v": "Aprobar el diseño de inicio, versión 3",
-    "pc1k": "Compartido por Ayesha · hace 2 horas",
+    "pc1k": "Compartido por Maya · hace 2 horas",
     "approveV3": "Aprobar versión 3",
     "askChanges": "Pedir cambios",
     "pc2l": "Proyecto",
@@ -2071,7 +2071,7 @@
     "pc2k": "Hito 2 de 3 · diseño",
     "pc3l": "Facturas",
     "pc3v": "[[Nada pendiente]]",
-    "pc3k": "Último pago [[PKR 858,400]] · vie.",
+    "pc3k": "Último pago [[USD 8,584]] · vie.",
     "pc4l": "Documentos",
     "pc4v": "Contrato C-0036",
     "pc4k": "Firmado por ambas partes",
@@ -2095,7 +2095,7 @@
         "cant": [
           "Contraseñas o números de tarjeta de clientes"
         ],
-        "q": "“¿Qué margen tuvimos en Margalla?”",
+        "q": "“¿Qué margen tuvimos en Harborview?”",
         "a": "Un 38% por ahora. Los costes van según lo previsto; quedan 31 horas de presupuesto."
       },
       "sales": {
@@ -2124,7 +2124,7 @@
           "Caja y facturas"
         ],
         "q": "“¿Quién tiene hueco para 10 horas más esta semana?”",
-        "a": "Usman tiene 12 horas libres. Hira está completa hasta el jueves."
+        "a": "Omar tiene 12 horas libres. Chloe está completa hasta el jueves."
       },
       "finance": {
         "t": "Finanzas",
@@ -2137,7 +2137,7 @@
           "Pipeline y notas privadas de oportunidades"
         ],
         "q": "“¿Quién nos debe desde hace más de 30 días?”",
-        "a": "Crescent Clinics, PKR 412,000, 37 días. Tienes un recordatorio redactado."
+        "a": "Crescent Clinics, USD 4,120, 37 días. Tienes un recordatorio redactado."
       },
       "team": {
         "t": "Miembro del equipo",
@@ -2150,7 +2150,7 @@
           "Dinero de cualquier tipo",
           "Prospectos, oportunidades y otros clientes"
         ],
-        "q": "“¿Cuánto vale el proyecto Margalla?”",
+        "q": "“¿Cuánto vale el proyecto Harborview?”",
         "a": "No puedo compartir importes con tu rol. Tu próxima tarea allí vence a las 15:00."
       },
       "client": {
@@ -2180,32 +2180,32 @@
       {
         "l": "Cobrado · diciembre",
         "all": [
-          "PKR 3.84M",
-          "de PKR 5.2M facturados"
+          "USD 38.4K",
+          "de USD 52K facturados"
         ]
       },
       {
         "l": "Pipeline",
         "all": [
-          "PKR 11.6M",
+          "USD 116K",
           "23 oportunidades abiertas · tasa de cierre 34%"
         ],
         "by": {
           "sales": [
-            "PKR 4.2M",
+            "USD 42K",
             "Tus 9 oportunidades abiertas"
           ]
         }
       },
       {
-        "l": "Margen · web de Margalla",
+        "l": "Margen · web de Harborview",
         "all": [
           "38%",
-          "Presupuesto PKR 2.1M · coste PKR 1.3M"
+          "Presupuesto USD 21K · coste USD 13K"
         ]
       },
       {
-        "l": "Web de Margalla",
+        "l": "Web de Harborview",
         "all": [
           "Hito 2 de 3",
           "7 de 12 diseños aprobados"
@@ -2253,13 +2253,13 @@
       {
         "l": "Facturas vencidas",
         "all": [
-          "PKR 1.12M",
+          "USD 11.2K",
           "4 facturas · la más antigua de 37 días"
         ],
         "by": {
           "client": [
             "Nada pendiente",
-            "Último pago PKR 858,400 el viernes"
+            "Último pago USD 8,584 el viernes"
           ]
         }
       }
@@ -2307,7 +2307,7 @@
         "taxShort": "IVA 5%",
         "idLabel": "TRN",
         "doc": "Factura fiscal",
-        "from": "Islamabad · registrada en el IVA de los EAU",
+        "from": "Dubái · registrada en el IVA de los EAU",
         "city": "Dubái",
         "lines": [
           "Desarrollo web, hito 2",
@@ -2327,7 +2327,7 @@
         "taxShort": "IVA 15%",
         "idLabel": "Número de IVA",
         "doc": "Factura fiscal",
-        "from": "Islamabad · registrada en el IVA de Arabia Saudí",
+        "from": "Dubái · registrada en el IVA de Arabia Saudí",
         "city": "Riad",
         "lines": [
           "Desarrollo web, hito 2",
@@ -2347,7 +2347,7 @@
         "taxShort": "Según el estado; ninguno en esta factura",
         "idLabel": "Identificación fiscal",
         "doc": "Factura",
-        "from": "Islamabad",
+        "from": "Dubái",
         "city": "Austin, Texas",
         "lines": [
           "Desarrollo web, hito 2",
@@ -2467,11 +2467,11 @@
       "tabsAria": "Qué hace la IA",
       "people": [
         [
-          "Ayesha",
+          "Maya",
           "Propietaria"
         ],
         [
-          "Nadia",
+          "Nina",
           "Finanzas"
         ],
         [
@@ -2482,11 +2482,11 @@
       "peopleAria": "De quién es el resumen",
       "briefFor": "Resumen de {name} · {role} · escrito a las 07:30",
       "briefs": [
-        "Margalla Properties firmó anoche, así que su proyecto está listo para empezar. Bilal necesita tu visto bueno para un descuento del 18% a Indus Foods. Este mes llevas cobrados [[PKR 3.84M]] de [[PKR 5.2M]].",
-        "Esta semana vencen 3 facturas ([[PKR 1.4M]]). Crescent Clinics lleva 7 días de retraso; hay un recordatorio redactado. Hay una transferencia bancaria de [[PKR 250,000]] por conciliar.",
-        "Faisal aún no ha aprobado el diseño de inicio de Margalla (versión 3, enviada ayer). Las pruebas de Cedar Schools van 2 días atrasadas. Un ticket necesita una primera respuesta en [[1 h 12 min]]."
+        "Harborview Properties firmó anoche, así que su proyecto está listo para empezar. Leo necesita tu visto bueno para un descuento del 18% a Atlas Foods. Este mes llevas cobrados [[USD 38.4K]] de [[USD 52K]].",
+        "Esta semana vencen 3 facturas ([[USD 14K]]). Crescent Clinics lleva 7 días de retraso; hay un recordatorio redactado. Hay una transferencia bancaria de [[USD 2,500]] por conciliar.",
+        "Daniel aún no ha aprobado el diseño de inicio de Harborview (versión 3, enviada ayer). Las pruebas de Cedar Schools van 2 días atrasadas. Un ticket necesita una primera respuesta en [[1 h 12 min]]."
       ],
-      "short": "Hola, Dr. Sana: la factura INV-0158 ([[PKR 412,000]]) venció el lunes pasado. Puedes pagarla desde este enlace. ¡Gracias!",
+      "short": "Hola, Dr. Elena: la factura INV-0158 ([[USD 4,120]]) venció el lunes pasado. Puedes pagarla desde este enlace. ¡Gracias!",
       "sent": "Aprobado por ti · sale a las 10:00",
       "undo": "Deshacer",
       "editing": "Editando · tus cambios se guardan",
@@ -2501,34 +2501,34 @@
         [
           [
             "Crescent Clinics",
-            "PKR 412,000"
+            "USD 4,120"
           ],
           [
             "Halcyon Retail",
             "AED 18,500"
           ],
           [
-            "Indus Foods",
-            "PKR 96,000"
+            "Atlas Foods",
+            "USD 960"
           ]
         ],
         [
           [
             "Facturado",
-            "PKR 5.2M"
+            "USD 52K"
           ],
           [
             "Cobrado",
-            "PKR 3.84M"
+            "USD 38.4K"
           ],
           [
             "Por cobrar",
-            "PKR 1.36M"
+            "USD 13.6K"
           ]
         ],
         [
           [
-            "App de pedidos · Indus Foods",
+            "App de pedidos · Atlas Foods",
             "2 días de retraso"
           ],
           [
@@ -2550,7 +2550,7 @@
           "Número de WhatsApp"
         ],
         [
-          "NTN",
+          "VAT No",
           "Identificación fiscal"
         ],
         [
@@ -2581,24 +2581,24 @@
         "Preguntar"
       ],
       "wa": [
-        "Hola, Faisal: la versión 3 del diseño de tu página de inicio está lista para que la apruebes.",
-        "Hola, Faisal: tu contrato C-0036 está listo para firmar.",
-        "Hola, Faisal: la factura del anticipo INV-0161 está lista. Puedes pagarla desde tu portal.",
-        "Hola, Faisal: puedes preguntar por tu proyecto cuando quieras en tu portal."
+        "Hola, Daniel: la versión 3 del diseño de tu página de inicio está lista para que la apruebes.",
+        "Hola, Daniel: tu contrato C-0036 está listo para firmar.",
+        "Hola, Daniel: la factura del anticipo INV-0161 está lista. Puedes pagarla desde tu portal.",
+        "Hola, Daniel: puedes preguntar por tu proyecto cuando quieras en tu portal."
       ],
       "waFrom": "Coconut Studio en WhatsApp",
       "waLink": "Abrir tu portal",
       "approved": "Aprobado · Sara lo ve al momento",
       "signT": "Contrato C-0036",
-      "signS": "Rediseño web · PKR 1,850,000 + 16% de impuesto sobre ventas",
+      "signS": "Rediseño web · USD 18,500 + 16% de impuesto",
       "code": "Escribe el código que enviamos a tu teléfono",
       "signBtn": "Firmar contrato",
       "signed": "Firmado · ahora firma Coconut Studio",
       "payT": "Factura INV-0161",
       "payS": "Anticipo del 40% · vence el 21 de diciembre",
-      "payBtn": "Pagar PKR 858,400",
+      "payBtn": "Pagar USD 8,584",
       "methods": [
-        "Raast",
+        "Apple Pay",
         "Transferencia bancaria",
         "Tarjeta"
       ],
@@ -2611,7 +2611,7 @@
       "brand": "Tu marca",
       "brandAria": "Color de marca del portal",
       "again": "Empezar de nuevo",
-      "label": "Interactivo · Datos de ejemplo · lo que Faisal ve en su teléfono"
+      "label": "Interactivo · Datos de ejemplo · lo que Daniel ve en su teléfono"
     },
     "roX": {
       "eyebrow": "Roles y permisos",
@@ -2659,15 +2659,15 @@
     "gSupport": "Support",
     "sTickets": "Tickets",
     "sClients": "Clients",
-    "greet": "Bonjour, Ayesha",
+    "greet": "Bonjour, Maya",
     "sub": "Lundi 14 décembre · 7 choses vous attendent aujourd’hui",
     "briefT": "Votre point du jour · rédigé à 07:30",
-    "briefP": "Margalla Properties a signé cette nuit : leur projet est créé et la facture d’acompte est prête à vérifier. Crescent Clinics n’a pas réglé [[INV-0158]] depuis 7 jours. Deux prospects venus de votre site attendent depuis plus de 2 heures.",
-    "a1": "Valider une remise de 18% sur Q-0092 · Indus Foods",
-    "a1k": "Demandée par Bilal (Ventes) · au-delà de votre limite de 15%",
+    "briefP": "Harborview Properties a signé cette nuit : leur projet est créé et la facture d’acompte est prête à vérifier. Crescent Clinics n’a pas réglé [[INV-0158]] depuis 7 jours. Deux prospects venus de votre site attendent depuis plus de 2 heures.",
+    "a1": "Valider une remise de 18% sur Q-0092 · Atlas Foods",
+    "a1k": "Demandée par Leo (Ventes) · au-delà de votre limite de 15%",
     "decline": "Refuser",
     "approve": "Valider",
-    "a2": "Relancer Crescent Clinics pour [[PKR 412,000]]",
+    "a2": "Relancer Crescent Clinics pour [[USD 4,120]]",
     "a2k": "INV-0158 · 7 jours de retard · relance rédigée",
     "reviewDraft": "Voir le brouillon",
     "a3": "Répondre au ticket T-0231 · « La page de connexion ne charge pas »",
@@ -2676,10 +2676,10 @@
     "a4": "Deux nouveaux prospects du site à attribuer",
     "a4k": "Attribués par règle · notés par l’IA",
     "open": "Ouvrir",
-    "a5": "Contresigner le contrat C-0036 · Margalla Properties",
+    "a5": "Contresigner le contrat C-0036 · Harborview Properties",
     "a5k": "Le client a signé dim. à 22:14 · la facture d’acompte en dépend",
     "k1l": "Encaissé · décembre",
-    "k1d": "sur [[PKR 5.2M]] facturés",
+    "k1d": "sur [[USD 52K]] facturés",
     "k2l": "Pipeline pondéré",
     "k2d": "[[23]] affaires ouvertes · taux de réussite [[34%]]",
     "k3l": "En retard",
@@ -2692,12 +2692,12 @@
     "aiLead": "Elle s’appuie sur vos propres données et ne voit que ce que la personne qui pose la question a le droit de voir. Messages, devis, contrats et paiements restent des brouillons jusqu’à ce qu’un membre de votre équipe les valide. Les données clients ne servent pas à entraîner des modèles d’IA.",
     "ai1h": "Un point quotidien pour chacun",
     "ai1p": "À 07:30, chaque personne reçoit sa propre liste : ce qui arrive à échéance, ce qui bloque et par quoi commencer.",
-    "ai1t": "Point pour Nadia · Finance",
-    "ai1w": "3 factures arrivent à échéance cette semaine ([[PKR 1.4M]]). Crescent Clinics a 7 jours de retard ; une relance est rédigée. Un virement de [[PKR 250,000]] reste à rapprocher.",
+    "ai1t": "Point pour Nina · Finance",
+    "ai1w": "3 factures arrivent à échéance cette semaine ([[USD 14K]]). Crescent Clinics a 7 jours de retard ; une relance est rédigée. Un virement de [[USD 2,500]] reste à rapprocher.",
     "ai2h": "Des premiers jets partout",
     "ai2p": "Relances, textes de propositions, rappels de paiement et réponses aux tickets, dans votre ton et la langue de votre client.",
     "ai2t": "Brouillon de réponse · vérifié avant envoi",
-    "ai2w": "Bonjour Dr Sana, petit rappel : la facture INV-0158 de [[PKR 412,000]] était due lundi dernier. Vous pouvez payer par carte ou par virement depuis ce lien.",
+    "ai2w": "Bonjour Dr Elena, petit rappel : la facture INV-0158 de [[USD 4,120]] était due lundi dernier. Vous pouvez payer par carte ou par virement depuis ce lien.",
     "send": "Envoyer",
     "edit": "Modifier",
     "shorter": "Plus court",
@@ -2717,11 +2717,11 @@
     "f2s": "Notes internes, coûts, marges et autres clients n’atteignent jamais le portail.",
     "f3b": "Un assistant pour vos clients",
     "f3s": "Les clients demandent « où en est mon projet ? » et obtiennent une réponse tirée de leurs propres données.",
-    "pvia": "Ouvert depuis un lien WhatsApp ou e-mail · [[studio.coconutos.app/p/margalla]] · sans mot de passe",
-    "pSub": "Portail client · Margalla Properties",
+    "pvia": "Ouvert depuis un lien WhatsApp ou e-mail · [[studio.coconutos.app/p/harborview]] · sans mot de passe",
+    "pSub": "Portail client · Harborview Properties",
     "pc1l": "En attente de votre part",
     "pc1v": "Valider la maquette d’accueil, version 3",
-    "pc1k": "Partagée par Ayesha · il y a 2 heures",
+    "pc1k": "Partagée par Maya · il y a 2 heures",
     "approveV3": "Valider la version 3",
     "askChanges": "Demander des changements",
     "pc2l": "Projet",
@@ -2729,7 +2729,7 @@
     "pc2k": "Jalon 2 sur 3 · design",
     "pc3l": "Factures",
     "pc3v": "[[Rien à payer]]",
-    "pc3k": "Dernier paiement [[PKR 858,400]] · ven.",
+    "pc3k": "Dernier paiement [[USD 8,584]] · ven.",
     "pc4l": "Documents",
     "pc4v": "Contrat C-0036",
     "pc4k": "Signé par les deux parties",
@@ -2753,7 +2753,7 @@
         "cant": [
           "Mots de passe ou numéros de carte des clients"
         ],
-        "q": "« Quelle marge avons-nous faite sur Margalla ? »",
+        "q": "« Quelle marge avons-nous faite sur Harborview ? »",
         "a": "38% pour l’instant. Les coûts sont maîtrisés ; il reste 31 heures au budget."
       },
       "sales": {
@@ -2782,7 +2782,7 @@
           "Trésorerie et factures"
         ],
         "q": "« Qui peut prendre 10 heures de plus cette semaine ? »",
-        "a": "Usman a 12 heures libres. Hira est complète jusqu’à jeudi."
+        "a": "Omar a 12 heures libres. Chloe est complète jusqu’à jeudi."
       },
       "finance": {
         "t": "Finance",
@@ -2795,7 +2795,7 @@
           "Pipeline et notes privées sur les affaires"
         ],
         "q": "« Qui nous doit de l’argent depuis plus de 30 jours ? »",
-        "a": "Crescent Clinics, PKR 412,000, 37 jours. Une relance est rédigée pour vous."
+        "a": "Crescent Clinics, USD 4,120, 37 jours. Une relance est rédigée pour vous."
       },
       "team": {
         "t": "Membre de l’équipe",
@@ -2808,7 +2808,7 @@
           "Tout montant, quel qu’il soit",
           "Prospects, affaires et autres clients"
         ],
-        "q": "« Combien vaut le projet Margalla ? »",
+        "q": "« Combien vaut le projet Harborview ? »",
         "a": "Je ne peux pas communiquer de montants à votre rôle. Votre prochaine tâche sur ce projet est due à 15:00."
       },
       "client": {
@@ -2838,32 +2838,32 @@
       {
         "l": "Encaissé · décembre",
         "all": [
-          "PKR 3.84M",
-          "sur PKR 5.2M facturés"
+          "USD 38.4K",
+          "sur USD 52K facturés"
         ]
       },
       {
         "l": "Pipeline",
         "all": [
-          "PKR 11.6M",
+          "USD 116K",
           "23 affaires ouvertes · taux de réussite 34%"
         ],
         "by": {
           "sales": [
-            "PKR 4.2M",
+            "USD 42K",
             "Vos 9 affaires ouvertes"
           ]
         }
       },
       {
-        "l": "Marge · site Margalla",
+        "l": "Marge · site Harborview",
         "all": [
           "38%",
-          "Budget PKR 2.1M · coût PKR 1.3M"
+          "Budget USD 21K · coût USD 13K"
         ]
       },
       {
-        "l": "Site Margalla",
+        "l": "Site Harborview",
         "all": [
           "Jalon 2 sur 3",
           "7 maquettes sur 12 validées"
@@ -2911,13 +2911,13 @@
       {
         "l": "Factures en retard",
         "all": [
-          "PKR 1.12M",
+          "USD 11.2K",
           "4 factures · la plus ancienne à 37 jours"
         ],
         "by": {
           "client": [
             "Rien à payer",
-            "Dernier paiement PKR 858,400 vendredi"
+            "Dernier paiement USD 8,584 vendredi"
           ]
         }
       }
@@ -2965,7 +2965,7 @@
         "taxShort": "TVA 5%",
         "idLabel": "TRN",
         "doc": "Facture fiscale",
-        "from": "Islamabad · assujettie à la TVA aux Émirats",
+        "from": "Dubaï · assujettie à la TVA aux Émirats",
         "city": "Dubaï",
         "lines": [
           "Création du site, jalon 2",
@@ -2985,7 +2985,7 @@
         "taxShort": "TVA 15%",
         "idLabel": "Numéro de TVA",
         "doc": "Facture fiscale",
-        "from": "Islamabad · assujettie à la TVA en Arabie saoudite",
+        "from": "Dubaï · assujettie à la TVA en Arabie saoudite",
         "city": "Riyad",
         "lines": [
           "Création du site, jalon 2",
@@ -3005,7 +3005,7 @@
         "taxShort": "Selon l’État ; aucune sur cette facture",
         "idLabel": "Identifiant fiscal",
         "doc": "Facture",
-        "from": "Islamabad",
+        "from": "Dubaï",
         "city": "Austin, Texas",
         "lines": [
           "Création du site, jalon 2",
@@ -3125,11 +3125,11 @@
       "tabsAria": "Ce que fait l’IA",
       "people": [
         [
-          "Ayesha",
+          "Maya",
           "Propriétaire"
         ],
         [
-          "Nadia",
+          "Nina",
           "Finance"
         ],
         [
@@ -3140,11 +3140,11 @@
       "peopleAria": "Le point du jour de qui",
       "briefFor": "Point du jour de {name} · {role} · rédigé à 07:30",
       "briefs": [
-        "Margalla Properties a signé cette nuit : leur projet est prêt à démarrer. Bilal a besoin de votre accord pour une remise de 18% à Indus Foods. Encaissé ce mois-ci : [[PKR 3.84M]] sur [[PKR 5.2M]].",
-        "3 factures arrivent à échéance cette semaine ([[PKR 1.4M]]). Crescent Clinics a 7 jours de retard ; une relance est rédigée. Un virement de [[PKR 250,000]] est à rapprocher.",
-        "Faisal n’a pas encore validé la maquette d’accueil de Margalla (version 3, envoyée hier). Les tests de Cedar Schools ont 2 jours de retard. Un ticket attend une première réponse sous [[1 h 12 min]]."
+        "Harborview Properties a signé cette nuit : leur projet est prêt à démarrer. Leo a besoin de votre accord pour une remise de 18% à Atlas Foods. Encaissé ce mois-ci : [[USD 38.4K]] sur [[USD 52K]].",
+        "3 factures arrivent à échéance cette semaine ([[USD 14K]]). Crescent Clinics a 7 jours de retard ; une relance est rédigée. Un virement de [[USD 2,500]] est à rapprocher.",
+        "Daniel n’a pas encore validé la maquette d’accueil de Harborview (version 3, envoyée hier). Les tests de Cedar Schools ont 2 jours de retard. Un ticket attend une première réponse sous [[1 h 12 min]]."
       ],
-      "short": "Bonjour Dr. Sana, la facture INV-0158 ([[PKR 412,000]]) était due lundi dernier. Vous pouvez la régler via ce lien. Merci !",
+      "short": "Bonjour Dr. Elena, la facture INV-0158 ([[USD 4,120]]) était due lundi dernier. Vous pouvez la régler via ce lien. Merci !",
       "sent": "Validé par vous · part à 10:00",
       "undo": "Annuler",
       "editing": "Modification en cours · vos changements sont conservés",
@@ -3159,34 +3159,34 @@
         [
           [
             "Crescent Clinics",
-            "PKR 412,000"
+            "USD 4,120"
           ],
           [
             "Halcyon Retail",
             "AED 18,500"
           ],
           [
-            "Indus Foods",
-            "PKR 96,000"
+            "Atlas Foods",
+            "USD 960"
           ]
         ],
         [
           [
             "Facturé",
-            "PKR 5.2M"
+            "USD 52K"
           ],
           [
             "Encaissé",
-            "PKR 3.84M"
+            "USD 38.4K"
           ],
           [
             "Reste à encaisser",
-            "PKR 1.36M"
+            "USD 13.6K"
           ]
         ],
         [
           [
-            "Appli de commande · Indus Foods",
+            "Appli de commande · Atlas Foods",
             "2 jours de retard"
           ],
           [
@@ -3208,7 +3208,7 @@
           "Numéro WhatsApp"
         ],
         [
-          "NTN",
+          "VAT No",
           "Identifiant fiscal"
         ],
         [
@@ -3239,24 +3239,24 @@
         "Demander"
       ],
       "wa": [
-        "Bonjour Faisal, la version 3 de votre maquette d’accueil attend votre validation.",
-        "Bonjour Faisal, votre contrat C-0036 est prêt à signer.",
-        "Bonjour Faisal, la facture d’acompte INV-0161 est prête. Vous pouvez la régler depuis votre portail.",
-        "Bonjour Faisal, vous pouvez poser vos questions sur votre projet à tout moment dans votre portail."
+        "Bonjour Daniel, la version 3 de votre maquette d’accueil attend votre validation.",
+        "Bonjour Daniel, votre contrat C-0036 est prêt à signer.",
+        "Bonjour Daniel, la facture d’acompte INV-0161 est prête. Vous pouvez la régler depuis votre portail.",
+        "Bonjour Daniel, vous pouvez poser vos questions sur votre projet à tout moment dans votre portail."
       ],
       "waFrom": "Coconut Studio sur WhatsApp",
       "waLink": "Ouvrir votre portail",
       "approved": "Validé · Sara le voit tout de suite",
       "signT": "Contrat C-0036",
-      "signS": "Refonte du site · PKR 1,850,000 + 16% de taxe sur les ventes",
+      "signS": "Refonte du site · USD 18,500 + 16% de taxe",
       "code": "Saisissez le code envoyé sur votre téléphone",
       "signBtn": "Signer le contrat",
       "signed": "Signé · Coconut Studio contresigne ensuite",
       "payT": "Facture INV-0161",
       "payS": "Acompte de 40% · échéance le 21 décembre",
-      "payBtn": "Payer PKR 858,400",
+      "payBtn": "Payer USD 8,584",
       "methods": [
-        "Raast",
+        "Apple Pay",
         "Virement bancaire",
         "Carte"
       ],
@@ -3269,7 +3269,7 @@
       "brand": "Votre marque",
       "brandAria": "Couleur de marque du portail",
       "again": "Recommencer",
-      "label": "Interactif · Données d’exemple · ce que Faisal voit sur son téléphone"
+      "label": "Interactif · Données d’exemple · ce que Daniel voit sur son téléphone"
     },
     "roX": {
       "eyebrow": "Rôles et autorisations",

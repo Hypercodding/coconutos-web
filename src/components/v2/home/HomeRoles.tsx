@@ -20,12 +20,12 @@ type Role = (typeof ORDER)[number];
 
 /** Sample people for each role (names stay as written in every language). */
 const PEOPLE: Record<Role, { name: string; ini: string; url: string }> = {
-  owner: { name: 'Sana Ahmed', ini: 'SA', url: 'studio.coconutos.app/today' },
-  sales: { name: 'Bilal Aslam', ini: 'BA', url: 'studio.coconutos.app/today' },
-  pm: { name: 'Ayesha Yousuf', ini: 'AY', url: 'studio.coconutos.app/today' },
-  finance: { name: 'Nadia Malik', ini: 'NM', url: 'studio.coconutos.app/today' },
-  team: { name: 'Usman Raza', ini: 'UR', url: 'studio.coconutos.app/today' },
-  client: { name: 'Faisal Qureshi', ini: 'FQ', url: 'studio.coconutos.app/portal/margalla' },
+  owner: { name: 'Hannah Weber', ini: 'HW', url: 'studio.coconutos.app/today' },
+  sales: { name: 'Leo Martins', ini: 'LM', url: 'studio.coconutos.app/today' },
+  pm: { name: 'Maya Collins', ini: 'MC', url: 'studio.coconutos.app/today' },
+  finance: { name: 'Nina Park', ini: 'NP', url: 'studio.coconutos.app/today' },
+  team: { name: 'Omar Haddad', ini: 'OH', url: 'studio.coconutos.app/today' },
+  client: { name: 'Daniel Reyes', ini: 'DR', url: 'studio.coconutos.app/portal/harborview' },
 };
 
 /** Which roles can open each tile, in tile order. */
@@ -156,7 +156,7 @@ export function HomeRoles({ t }: { t: Props }) {
                       ) : (
                         <>
                           <div className="hs-tv hid" aria-hidden="true">
-                            PKR ••••••
+                            USD ••••••
                           </div>
                           <div className="hs-ts lock">
                             <Ico n="lock" />

@@ -2,7 +2,7 @@
 
 import * as Dialog from '@radix-ui/react-dialog';
 import { useState, type ReactNode } from 'react';
-import { gross, pkr, TAX } from './demo';
+import { gross, usd, TAX } from './demo';
 import { fmt, useDemo, type DialogSpec } from './ctx';
 import { Ico, N } from './ui';
 
@@ -74,11 +74,11 @@ function Body({ spec, onClose }: { spec: DialogSpec; onClose: () => void }) {
       <Shell title={quote ? t.sales.coverT : t.finance.remT} onClose={onClose}>
         {quote ? (
           <p className="sc-sub">
-            Margalla Properties · <N>Q-0087</N> · <N>{pkr(gross(1_850_000))}</N>
+            Harborview Properties · <N>Q-0087</N> · <N>{usd(gross(18_500))}</N>
           </p>
         ) : (
           <p className="sc-sub">
-            Crescent Clinics · <N>INV-0158</N> · <N>{pkr(412_000)}</N>
+            Crescent Clinics · <N>INV-0158</N> · <N>{usd(4_120)}</N>
           </p>
         )}
         <label className="sc-ai-t" htmlFor="sc-draft">
@@ -116,7 +116,7 @@ function Body({ spec, onClose }: { spec: DialogSpec; onClose: () => void }) {
   if (spec.kind === 'invoice') {
     return (
       <Shell title={fmt(t.finance.invT, { id: inv.id, label })} onClose={onClose}>
-        <p className="sc-sub">Margalla Properties · Faisal Qureshi</p>
+        <p className="sc-sub">Harborview Properties · Daniel Reyes</p>
         <table className="sc-inv">
           <tbody>
             <tr>
@@ -124,19 +124,19 @@ function Body({ spec, onClose }: { spec: DialogSpec; onClose: () => void }) {
                 {t.sales.needs.margalla[0]} · {label}
               </td>
               <td>
-                <N>{pkr(inv.net)}</N>
+                <N>{usd(inv.net)}</N>
               </td>
             </tr>
             <tr>
               <td>{t.finance.tax}</td>
               <td>
-                <N>{pkr(inv.net * TAX)}</N>
+                <N>{usd(inv.net * TAX)}</N>
               </td>
             </tr>
             <tr className="tot">
               <th scope="row">{t.finance.total}</th>
               <td>
-                <N>{pkr(total)}</N>
+                <N>{usd(total)}</N>
               </td>
             </tr>
           </tbody>
@@ -163,7 +163,7 @@ function Body({ spec, onClose }: { spec: DialogSpec; onClose: () => void }) {
     <Shell title={fmt(t.finance.payT, { id: inv.id })} onClose={onClose}>
       <p className="sc-sub">{t.finance.payFrom}</p>
       <p className="sc-amt">
-        <N>{pkr(total)}</N>
+        <N>{usd(total)}</N>
       </p>
       <p className="sc-match">
         <Ico n="check" />

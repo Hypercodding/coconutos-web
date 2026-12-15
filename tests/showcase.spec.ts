@@ -32,17 +32,17 @@ test('modules are keyboard tabs: arrows, Home and End switch the view and the ad
   await expect(url(page)).toHaveText('studio.coconutos.app/sales');
   await page.keyboard.press('End');
   await expect(tab(page, /Client portal/)).toHaveAttribute('aria-selected', 'true');
-  await expect(url(page)).toHaveText('studio.coconutos.app/p/margalla');
+  await expect(url(page)).toHaveText('studio.coconutos.app/p/harborview');
   await page.keyboard.press('Home');
   await expect(tab(page, /Today/)).toHaveAttribute('aria-selected', 'true');
-  await expect(demo(page).getByRole('tabpanel')).toContainText('Good morning, Ayesha');
+  await expect(demo(page).getByRole('tabpanel')).toContainText('Good morning, Maya');
 });
 
 test('one shared record: countersign, invoice, client payment and confirmation agree everywhere', async ({
   page,
 }) => {
   const d = demo(page);
-  await expect(d.getByText('PKR 3.84M').first()).toBeVisible();
+  await expect(d.getByText('USD 38.4K').first()).toBeVisible();
   await d.getByRole('button', { name: 'Countersign', exact: true }).click();
 
   await tab(page, /Projects/).click();
@@ -52,7 +52,7 @@ test('one shared record: countersign, invoice, client payment and confirmation a
   await d.getByRole('button', { name: 'Review and send' }).click();
   const dlg = page.getByRole('dialog');
   await expect(dlg).toBeVisible();
-  await expect(dlg).toContainText('PKR 858,400');
+  await expect(dlg).toContainText('USD 8,584');
   await page.keyboard.press('Escape');
   await expect(dlg).toBeHidden();
   await d.getByRole('button', { name: 'Review and send' }).click();
@@ -60,7 +60,7 @@ test('one shared record: countersign, invoice, client payment and confirmation a
   await expect(d.locator('.sc-table')).toContainText('Sent');
 
   await tab(page, /Client portal/).click();
-  await d.getByRole('button', { name: /Pay PKR 858,400/ }).click();
+  await d.getByRole('button', { name: /Pay USD 8,584/ }).click();
   await tab(page, /Finance/).click();
   await expect(d.locator('.sc-table')).toContainText('Paid by client');
   await d.getByRole('button', { name: 'Record payment' }).click();
@@ -68,12 +68,12 @@ test('one shared record: countersign, invoice, client payment and confirmation a
   await expect(d.locator('.sc-table')).toContainText('Stopped when paid');
 
   await tab(page, /Today/).click();
-  await expect(d.getByRole('tabpanel')).toContainText('PKR 4.7M');
+  await expect(d.getByRole('tabpanel')).toContainText('USD 47K');
   await expect(d.getByRole('tabpanel')).toContainText('paid their deposit');
 
   await d.getByRole('button', { name: 'Reset demo' }).click();
   await expect(d.getByRole('button', { name: 'Countersign', exact: true })).toBeVisible();
-  await expect(d.getByRole('tabpanel')).toContainText('PKR 3.84M');
+  await expect(d.getByRole('tabpanel')).toContainText('USD 38.4K');
 });
 
 test('AI drafts are reviewed and edited by a person before anything goes out', async ({ page }) => {
@@ -83,7 +83,7 @@ test('AI drafts are reviewed and edited by a person before anything goes out', a
   const box = dlg.getByRole('textbox');
   // Focus moves into the dialog, and stays trapped there while it is open.
   expect(await dlg.evaluate((el) => el.contains(document.activeElement))).toBe(true);
-  await box.fill('Edited by Ayesha');
+  await box.fill('Edited by Maya');
   await expect(dlg).toContainText('nothing is sent');
   await dlg.getByRole('button', { name: /Approve and schedule/ }).click();
   await expect(d.getByRole('tabpanel')).toContainText('Reminder approved');
@@ -155,8 +155,13 @@ test.describe('on a phone', () => {
     // Open a draft as a bottom sheet (whichever language the locale cookie now serves).
     await demo(page).locator('[role="tab"]').first().click();
     await demo(page).locator('.sc-tasks .sc-b.ai').click();
-    const box = await page.getByRole('dialog').boundingBox();
-    expect(box && box.x >= 0 && box.x + box.width <= 320 && box.y + box.height <= 641).toBe(true);
+    // Poll: the sheet settles a frame or two after it opens.
+    await expect
+      .poll(async () => {
+        const box = await page.getByRole('dialog').boundingBox();
+        return !!box && box.x >= 0 && box.x + box.width <= 320 && box.y + box.height <= 641;
+      })
+      .toBe(true);
   });
 });
 
@@ -168,8 +173,8 @@ test.describe('without JavaScript', () => {
     await expect(
       d.getByRole('heading', { name: 'Everything works better together.' }),
     ).toBeVisible();
-    await expect(d.getByText('Good morning, Ayesha')).toBeVisible();
-    await expect(d.getByText('PKR 3.84M').first()).toBeVisible();
+    await expect(d.getByText('Good morning, Maya')).toBeVisible();
+    await expect(d.getByText('USD 38.4K').first()).toBeVisible();
     await expect(d.locator('.sc-tour')).toBeHidden();
   });
 });

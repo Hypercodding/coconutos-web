@@ -1,16 +1,16 @@
 'use client';
 
-import { MILESTONES, day, gross, pkr, type MsId } from './demo';
+import { MILESTONES, day, gross, usd, type MsId } from './demo';
 import { fmt, tour, useDemo } from './ctx';
 import { Avatar, Ico, N } from './ui';
 
 const OTHERS = [
-  { id: 'indus', ref: 'P-0052', client: 'Indus Foods', health: 'risk', done: 1, total: 4 },
+  { id: 'indus', ref: 'P-0052', client: 'Atlas Foods', health: 'risk', done: 1, total: 4 },
   { id: 'cedar', ref: 'P-0049', client: 'Cedar Schools', health: 'track', done: 3, total: 4 },
   { id: 'halcyon', ref: 'P-0044', client: 'Halcyon Retail', health: 'ongoing', done: 4, total: 12 },
 ] as const;
 
-/** Projects: Margalla's P-0058 appears the moment its contract is signed, with milestones from the quote. */
+/** Projects: Harborview's P-0058 appears the moment its contract is signed, with milestones from the quote. */
 export default function Projects() {
   const { s, t, focus, setFocus } = useDemo();
   const pt = t.projects;
@@ -37,7 +37,7 @@ export default function Projects() {
                 <span>
                   <b>{t.sales.needs.margalla[0]}</b>
                   <small>
-                    <N>P-0058</N> · Margalla Properties
+                    <N>P-0058</N> · Harborview Properties
                   </small>
                 </span>
                 <em className="sc-tag ok">{doneN ? pt.health.track : pt.health.new}</em>
@@ -97,14 +97,14 @@ function P58() {
   return (
     <>
       <p className="sc-ref">
-        <N>P-0058</N> · Margalla Properties
+        <N>P-0058</N> · Harborview Properties
       </p>
       <h4>{t.sales.needs.margalla[0]}</h4>
       <div className="sc-meta">
         <span>
           {pt.pm}: <Avatar name="Sara Javed" tone={2} /> Sara Javed
         </span>
-        <span>{pt.team}: Hamza Ali, Usman Tariq</span>
+        <span>{pt.team}: Ryan Cole, Lena Fischer</span>
       </div>
       <p className="sc-prog">
         <span>{fmt(pt.progress, { done: doneN, total: MILESTONES.length })}</span>
@@ -126,7 +126,7 @@ function P58() {
                   {m.share ? (
                     <>
                       {' '}
-                      · {pt.billable} <N>{pkr(gross(1_850_000 * m.share))}</N>
+                      · {pt.billable} <N>{usd(gross(18_500 * m.share))}</N>
                     </>
                   ) : null}
                 </small>

@@ -168,8 +168,8 @@
     ],
     "dLabel": "Drafted by the assistant",
     "dNot": "Not sent",
-    "dTo": "To Dr. Sana, Crescent Clinics · WhatsApp",
-    "dText": "Hi Dr. Sana, a quick reminder that your invoice is now due. You can pay by card or bank transfer from this link.",
+    "dTo": "To Dr. Elena, Crescent Clinics · WhatsApp",
+    "dText": "Hi Dr. Elena, a quick reminder that your invoice is now due. You can pay by card or bank transfer from this link.",
     "dSend": "Send",
     "dEdit": "Edit",
     "dHint": "Waiting for a person",
@@ -182,15 +182,15 @@
         "ai"
       ],
       [
-        "AY",
-        "Ayesha",
+        "MC",
+        "Maya",
         "checked and edited it",
         "14:01",
         "me"
       ],
       [
-        "AY",
-        "Ayesha",
+        "MC",
+        "Maya",
         "pressed Send",
         "14:02",
         "me"
@@ -386,8 +386,8 @@
     ],
     "dLabel": "مسودة من المساعد",
     "dNot": "لم تُرسل",
-    "dTo": "إلى د. سناء، Crescent Clinics · واتساب",
-    "dText": "مرحبًا د. سناء، تذكير سريع بأن فاتورتك مستحقة الآن. يمكنك الدفع بالبطاقة أو التحويل البنكي من هذا الرابط.",
+    "dTo": "إلى د. إيلينا، Crescent Clinics · واتساب",
+    "dText": "مرحبًا د. إيلينا، تذكير سريع بأن فاتورتك مستحقة الآن. يمكنك الدفع بالبطاقة أو التحويل البنكي من هذا الرابط.",
     "dSend": "إرسال",
     "dEdit": "تعديل",
     "dHint": "بانتظار شخص",
@@ -400,15 +400,15 @@
         "ai"
       ],
       [
-        "AY",
-        "عائشة",
+        "MC",
+        "مايا",
         "راجعتها وعدّلتها",
         "14:01",
         "me"
       ],
       [
-        "AY",
-        "عائشة",
+        "MC",
+        "مايا",
         "ضغطت «إرسال»",
         "14:02",
         "me"
@@ -604,8 +604,8 @@
     ],
     "dLabel": "اسسٹنٹ کا مسودہ",
     "dNot": "نہیں بھیجا گیا",
-    "dTo": "ڈاکٹر ثنا، Crescent Clinics کے لیے · واٹس ایپ",
-    "dText": "ڈاکٹر ثنا، یاد دہانی ہے کہ آپ کی انوائس کی ادائیگی کا وقت ہو گیا ہے۔ آپ اس لنک سے کارڈ یا بینک ٹرانسفر کے ذریعے ادا کر سکتی ہیں۔",
+    "dTo": "ڈاکٹر ایلینا، Crescent Clinics کے لیے · واٹس ایپ",
+    "dText": "ڈاکٹر ایلینا، یاد دہانی ہے کہ آپ کی انوائس کی ادائیگی کا وقت ہو گیا ہے۔ آپ اس لنک سے کارڈ یا بینک ٹرانسفر کے ذریعے ادا کر سکتی ہیں۔",
     "dSend": "بھیجیں",
     "dEdit": "ترمیم",
     "dHint": "انسان کا انتظار",
@@ -618,15 +618,15 @@
         "ai"
       ],
       [
-        "AY",
-        "عائشہ",
+        "MC",
+        "مایا",
         "دیکھا اور ترمیم کی",
         "14:01",
         "me"
       ],
       [
-        "AY",
-        "عائشہ",
+        "MC",
+        "مایا",
         "«بھیجیں» دبایا",
         "14:02",
         "me"
@@ -822,8 +822,8 @@
     ],
     "dLabel": "Redactado por el asistente",
     "dNot": "No enviado",
-    "dTo": "Para la Dra. Sana, Crescent Clinics · WhatsApp",
-    "dText": "Hola Dra. Sana, un recordatorio rápido: su factura ya está pendiente de pago. Puede pagar con tarjeta o transferencia desde este enlace.",
+    "dTo": "Para la Dra. Elena, Crescent Clinics · WhatsApp",
+    "dText": "Hola Dra. Elena, un recordatorio rápido: su factura ya está pendiente de pago. Puede pagar con tarjeta o transferencia desde este enlace.",
     "dSend": "Enviar",
     "dEdit": "Editar",
     "dHint": "Esperando a una persona",
@@ -836,15 +836,15 @@
         "ai"
       ],
       [
-        "AY",
-        "Ayesha",
+        "MC",
+        "Maya",
         "lo revisó y lo editó",
         "14:01",
         "me"
       ],
       [
-        "AY",
-        "Ayesha",
+        "MC",
+        "Maya",
         "pulsó Enviar",
         "14:02",
         "me"
@@ -1040,8 +1040,8 @@
     ],
     "dLabel": "Rédigé par l’assistant",
     "dNot": "Non envoyé",
-    "dTo": "À Dr Sana, Crescent Clinics · WhatsApp",
-    "dText": "Bonjour Dr Sana, petit rappel : votre facture est maintenant à régler. Vous pouvez payer par carte ou par virement depuis ce lien.",
+    "dTo": "À Dr Elena, Crescent Clinics · WhatsApp",
+    "dText": "Bonjour Dr Elena, petit rappel : votre facture est maintenant à régler. Vous pouvez payer par carte ou par virement depuis ce lien.",
     "dSend": "Envoyer",
     "dEdit": "Modifier",
     "dHint": "En attente d’une personne",
@@ -1054,15 +1054,15 @@
         "ai"
       ],
       [
-        "AY",
-        "Ayesha",
+        "MC",
+        "Maya",
         "l’a relu et modifié",
         "14:01",
         "me"
       ],
       [
-        "AY",
-        "Ayesha",
+        "MC",
+        "Maya",
         "a cliqué sur Envoyer",
         "14:02",
         "me"

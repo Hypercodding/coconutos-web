@@ -13,7 +13,7 @@ export const URLS: Record<ModuleId, string> = {
   projects: 'studio.coconutos.app/projects',
   finance: 'studio.coconutos.app/finance',
   support: 'studio.coconutos.app/support',
-  portal: 'studio.coconutos.app/p/margalla',
+  portal: 'studio.coconutos.app/p/harborview',
 };
 
 export type Stage = 'new' | 'qualified' | 'quote' | 'contract' | 'won';
@@ -45,24 +45,24 @@ export const DEALS: DealInfo[] = [
   {
     id: 'margalla',
     ref: 'L-0418',
-    client: 'Margalla Properties',
-    contact: 'Faisal Qureshi',
-    value: 1_850_000,
+    client: 'Harborview Properties',
+    contact: 'Daniel Reyes',
+    value: 18_500,
     src: 'whatsapp',
   },
   {
     id: 'saffron',
     ref: 'L-0421',
     client: 'Saffron Hotels',
-    contact: 'Rabia Siddiqui',
-    value: 2_400_000,
+    contact: 'Sofia Rossi',
+    value: 24_000,
     src: 'form',
   },
   {
     id: 'zara',
     ref: 'L-0422',
     client: 'Zara Textiles',
-    contact: 'Omar Sheikh',
+    contact: 'Lucas Moreau',
     value: 0,
     src: 'form',
   },
@@ -70,40 +70,40 @@ export const DEALS: DealInfo[] = [
     id: 'nimbus',
     ref: 'L-0409',
     client: 'Nimbus Health',
-    contact: 'Dr Sana Malik',
-    value: 1_500_000,
+    contact: 'Dr Elena Ruiz',
+    value: 15_000,
     src: 'referral',
   },
   {
     id: 'orbit',
     ref: 'L-0402',
     client: 'Orbit Logistics',
-    contact: 'Kamran Butt',
-    value: 3_100_000,
+    contact: 'James Walker',
+    value: 31_000,
     src: 'email',
   },
   {
     id: 'indus',
     ref: 'Q-0092',
-    client: 'Indus Foods',
-    contact: 'Tariq Mehmood',
-    value: 1_600_000,
+    client: 'Atlas Foods',
+    contact: 'Ahmed Karim',
+    value: 16_000,
     src: 'referral',
   },
   {
     id: 'cedar',
     ref: 'C-0031',
     client: 'Cedar Schools',
-    contact: 'Mrs Farooqui',
-    value: 2_900_000,
+    contact: 'Mrs Bennett',
+    value: 29_000,
     src: 'email',
   },
   {
     id: 'halcyon',
     ref: 'C-0029',
     client: 'Halcyon Retail',
-    contact: 'Ali Raza',
-    value: 1_800_000,
+    contact: 'Kenji Sato',
+    value: 18_000,
     src: 'referral',
   },
 ];
@@ -119,14 +119,14 @@ export const MILESTONES: { id: MsId; due: string; share: number }[] = [
 export type MsState = 'done' | 'active' | 'waiting' | 'upcoming';
 
 export type InvStatus = 'draft' | 'sent' | 'received' | 'paid';
-export interface MargallaInvoice {
+export interface ProjectInvoice {
   id: string;
   kind: 'deposit' | 'milestone';
   net: number;
   status: InvStatus;
 }
 
-export const QUOTE_NET = 1_850_000;
+export const QUOTE_NET = 18_500;
 export const TAX = 0.16;
 export const gross = (net: number) => Math.round(net * (1 + TAX));
 
@@ -139,17 +139,17 @@ export interface DemoState {
   discount: 'pending' | 'approved' | 'declined';
   crescent: 'draft' | 'approved';
   contract: 'none' | 'clientSigned' | 'signed';
-  /** Margalla's project P-0058: null until the contract is signed by both sides. */
+  /** Harborview's project P-0058: null until the contract is signed by both sides. */
   milestones: Record<MsId, MsState> | null;
-  invoices: MargallaInvoice[];
+  invoices: ProjectInvoice[];
   tickets: Partial<Record<TicketId, TicketState>>;
   /** Monotonic counter so the UI can tell one change from the next. */
   rev: number;
 }
 
-const OWNER = 'Ayesha';
+const OWNER = 'Maya';
 
-/** The morning snapshot a visitor lands on: Margalla has signed and waits for Ayesha's countersignature. */
+/** The morning snapshot a visitor lands on: Harborview has signed and waits for Maya's countersignature. */
 export function morning(): DemoState {
   return {
     stage: {
@@ -166,9 +166,9 @@ export function morning(): DemoState {
       margalla: OWNER,
       saffron: null,
       zara: null,
-      nimbus: 'Bilal',
-      orbit: 'Bilal',
-      indus: 'Bilal',
+      nimbus: 'Leo',
+      orbit: 'Leo',
+      indus: 'Leo',
       cedar: OWNER,
       halcyon: OWNER,
     },
@@ -182,7 +182,7 @@ export function morning(): DemoState {
   };
 }
 
-/** Where the guided tour starts: the same morning, with Margalla's WhatsApp enquiry just in. */
+/** Where the guided tour starts: the same morning, with Harborview's WhatsApp enquiry just in. */
 export function journeyStart(): DemoState {
   const s = morning();
   return {
@@ -326,18 +326,18 @@ export function reducer(s: DemoState, a: Action): DemoState {
 
 /* ---------- Selectors: every number on screen comes from here, so modules never disagree. ---------- */
 
-const BASE = { collected: 3_840_000, invoiced: 5_200_000, overdue: 1_120_000, projects: 8 };
+const BASE = { collected: 38_400, invoiced: 52_000, overdue: 11_200, projects: 8 };
 const M = morning();
 const weightOf = (s: DemoState) => DEALS.reduce((sum, d) => sum + d.value * PROB[s.stage[d.id]], 0);
 const openOf = (s: DemoState) => DEALS.filter((d) => s.stage[d.id] !== 'won').length;
-/** Deals not drawn on the board, sized so the morning reads PKR 11.6M across 23 open deals. */
-const REST_WEIGHT = 11_600_000 - weightOf(M);
+/** Deals not drawn on the board, sized so the morning reads USD 116K across 23 open deals. */
+const REST_WEIGHT = 116_000 - weightOf(M);
 const REST_OPEN = 23 - openOf(M);
 
 export function kpis(s: DemoState) {
   const billed = s.invoices.filter((i) => i.status !== 'draft');
   const paid = s.invoices.filter((i) => i.status === 'paid');
-  const sum = (l: MargallaInvoice[]) => l.reduce((t, i) => t + gross(i.net), 0);
+  const sum = (l: ProjectInvoice[]) => l.reduce((t, i) => t + gross(i.net), 0);
   const collected = BASE.collected + sum(paid);
   const invoiced = BASE.invoiced + sum(billed);
   return {
@@ -351,7 +351,7 @@ export function kpis(s: DemoState) {
   };
 }
 
-/** Today's to-do count: what still needs Ayesha. */
+/** Today's to-do count: what still needs Maya. */
 export function pending(s: DemoState) {
   return (
     (s.discount === 'pending' ? 1 : 0) +
@@ -383,7 +383,7 @@ export type EventKey =
   | 'invoice'
   | 'paid'
   | 'ticket';
-/** Margalla's record, newest last. */
+/** Harborview's record, newest last. */
 export function history(s: DemoState): EventKey[] {
   const st = STAGES.indexOf(s.stage.margalla);
   const e: EventKey[] = ['lead'];
@@ -400,7 +400,7 @@ export function history(s: DemoState): EventKey[] {
 
 /* ---------- Formatting: digits stay Western in every language, as on the rest of the page. ---------- */
 
-export const pkr = (n: number) => `PKR ${Math.round(n).toLocaleString('en-US')}`;
+export const usd = (n: number) => `USD ${Math.round(n).toLocaleString('en-US')}`;
 /** A short date in the page's language, with Western digits. */
 export const day = (locale: string, iso: string) =>
   new Intl.DateTimeFormat(`${locale}-u-nu-latn`, {
@@ -408,7 +408,11 @@ export const day = (locale: string, iso: string) =>
     month: 'short',
     timeZone: 'UTC',
   }).format(new Date(`${iso}T00:00:00Z`));
-export const pkrM = (n: number) => `PKR ${parseFloat((n / 1e6).toPrecision(3))}M`;
+/** Short amounts: USD 38.4K, USD 1.2M. */
+export const usdShort = (n: number) =>
+  n >= 1e6
+    ? `USD ${parseFloat((n / 1e6).toPrecision(3))}M`
+    : `USD ${parseFloat((n / 1e3).toPrecision(3))}K`;
 
 /* ---------- The guided tour: seven steps, each a fixed state, so Back and Next always agree. ---------- */
 

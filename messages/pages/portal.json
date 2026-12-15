@@ -13,10 +13,10 @@
     "cta": "Join the private beta",
     "cta2": "Chat with us on WhatsApp",
     "note": "Free for every client, on every plan. Clients never pay.",
-    "mockLabel": "Example client portal for Margalla Properties",
+    "mockLabel": "Example client portal for Harborview Properties",
     "via": "Opened from a WhatsApp link",
     "nopw": "no password",
-    "brandSub": "Client portal · Margalla Properties",
+    "brandSub": "Client portal · Harborview Properties",
     "nav": [
       "Home",
       "Approvals",
@@ -24,7 +24,7 @@
       "Invoices",
       "Support"
     ],
-    "hi": "Hi Faisal, 2 things need you.",
+    "hi": "Hi Daniel, 2 things need you.",
     "tiles": [
       [
         "Needs you",
@@ -101,7 +101,7 @@
     "codeL": "Code sent by WhatsApp",
     "devices": [
       [
-        "iPhone · Islamabad",
+        "iPhone · Dubai",
         "This device"
       ],
       [
@@ -158,7 +158,7 @@
       "t": "Homepage design, version 3",
       "d": "Comments sit on the work itself. Changes outside the scope are priced before anyone starts.",
       "btn": "Approve version 3",
-      "done": "Approved by Faisal, 11:20"
+      "done": "Approved by Daniel, 11:20"
     },
     "fs": {
       "k": "Sign",
@@ -170,7 +170,7 @@
       "k": "Pay",
       "d": "Card, bank transfer or local payment apps, with a receipt the moment it is paid.",
       "pays": [
-        "Raast",
+        "Apple Pay",
         "Bank transfer",
         "Card"
       ],
@@ -201,9 +201,9 @@
       "Available in English now; more languages will follow."
     ],
     "bWa": "WhatsApp message",
-    "bWaMsg": "Hi Faisal, your contract is ready to sign.",
+    "bWaMsg": "Hi Daniel, your contract is ready to sign.",
     "bPdf": "Contract C-0036",
-    "bPdfSub": "Coconut Studio · Islamabad",
+    "bPdfSub": "Coconut Studio · Dubai",
     "bFree": "Free for clients"
   },
   "ar": {
@@ -220,10 +220,10 @@
     "cta": "انضم إلى النسخة التجريبية الخاصة",
     "cta2": "تحدّث معنا على واتساب",
     "note": "مجانية لكل عميل، في كل الباقات. العملاء لا يدفعون شيئًا.",
-    "mockLabel": "مثال على بوابة عميل لشركة Margalla Properties",
+    "mockLabel": "مثال على بوابة عميل لشركة Harborview Properties",
     "via": "فُتحت من رابط على واتساب",
     "nopw": "بلا كلمة مرور",
-    "brandSub": "بوابة العميل · Margalla Properties",
+    "brandSub": "بوابة العميل · Harborview Properties",
     "nav": [
       "الرئيسية",
       "الاعتمادات",
@@ -231,7 +231,7 @@
       "الفواتير",
       "الدعم"
     ],
-    "hi": "مرحبًا فيصل، أمران بانتظارك.",
+    "hi": "مرحبًا دانيال، أمران بانتظارك.",
     "tiles": [
       [
         "بانتظارك",
@@ -308,7 +308,7 @@
     "codeL": "رمز أُرسل عبر واتساب",
     "devices": [
       [
-        "iPhone · إسلام آباد",
+        "iPhone · دبي",
         "هذا الجهاز"
       ],
       [
@@ -365,7 +365,7 @@
       "t": "تصميم الصفحة الرئيسية، النسخة 3",
       "d": "التعليقات على العمل نفسه. والتعديلات خارج النطاق تُسعَّر قبل أن يبدأ أحد بها.",
       "btn": "اعتمد النسخة 3",
-      "done": "اعتمده فيصل، 11:20"
+      "done": "اعتمده دانيال، 11:20"
     },
     "fs": {
       "k": "توقيع",
@@ -377,7 +377,7 @@
       "k": "دفع",
       "d": "بطاقة أو تحويل بنكي أو تطبيقات دفع محلية، مع إيصال لحظة الدفع.",
       "pays": [
-        "Raast",
+        "Apple Pay",
         "تحويل بنكي",
         "بطاقة"
       ],
@@ -408,9 +408,9 @@
       "متاحة بالإنجليزية الآن، وستتبعها لغات أخرى."
     ],
     "bWa": "رسالة واتساب",
-    "bWaMsg": "مرحبًا فيصل، عقدك جاهز للتوقيع.",
+    "bWaMsg": "مرحبًا دانيال، عقدك جاهز للتوقيع.",
     "bPdf": "العقد C-0036",
-    "bPdfSub": "Coconut Studio · إسلام آباد",
+    "bPdfSub": "Coconut Studio · دبي",
     "bFree": "مجانية للعملاء"
   },
   "ur": {
@@ -427,10 +427,10 @@
     "cta": "پرائیویٹ بیٹا میں شامل ہوں",
     "cta2": "واٹس ایپ پر ہم سے بات کریں",
     "note": "ہر پلان میں ہر کلائنٹ کے لیے مفت۔ کلائنٹ کبھی ادائیگی نہیں کرتے۔",
-    "mockLabel": "Margalla Properties کے کلائنٹ پورٹل کی مثال",
+    "mockLabel": "Harborview Properties کے کلائنٹ پورٹل کی مثال",
     "via": "واٹس ایپ لنک سے کھولا گیا",
     "nopw": "کوئی پاس ورڈ نہیں",
-    "brandSub": "کلائنٹ پورٹل · Margalla Properties",
+    "brandSub": "کلائنٹ پورٹل · Harborview Properties",
     "nav": [
       "ہوم",
       "منظوریاں",
@@ -438,7 +438,7 @@
       "انوائس",
       "سپورٹ"
     ],
-    "hi": "فیصل صاحب، 2 کام آپ کے منتظر ہیں۔",
+    "hi": "ہیلو ڈینیئل، 2 کام آپ کے منتظر ہیں۔",
     "tiles": [
       [
         "آپ کے منتظر",
@@ -515,7 +515,7 @@
     "codeL": "کوڈ واٹس ایپ پر بھیجا گیا",
     "devices": [
       [
-        "iPhone · اسلام آباد",
+        "iPhone · دبئی",
         "یہ ڈیوائس"
       ],
       [
@@ -572,7 +572,7 @@
       "t": "ہوم پیج ڈیزائن، ورژن 3",
       "d": "تبصرے کام پر ہی ہوتے ہیں۔ اسکوپ سے باہر تبدیلیوں کی قیمت کام شروع ہونے سے پہلے طے ہوتی ہے۔",
       "btn": "ورژن 3 منظور کریں",
-      "done": "فیصل نے منظور کیا، 11:20"
+      "done": "ڈینیئل نے منظور کیا، 11:20"
     },
     "fs": {
       "k": "دستخط",
@@ -584,7 +584,7 @@
       "k": "ادائیگی",
       "d": "کارڈ، بینک ٹرانسفر یا مقامی ادائیگی ایپس، اور ادائیگی ہوتے ہی رسید۔",
       "pays": [
-        "Raast",
+        "Apple Pay",
         "بینک ٹرانسفر",
         "کارڈ"
       ],
@@ -615,9 +615,9 @@
       "ابھی انگریزی میں دستیاب؛ مزید زبانیں بعد میں آئیں گی۔"
     ],
     "bWa": "واٹس ایپ پیغام",
-    "bWaMsg": "فیصل صاحب، آپ کا معاہدہ دستخط کے لیے تیار ہے۔",
+    "bWaMsg": "ہیلو ڈینیئل، آپ کا معاہدہ دستخط کے لیے تیار ہے۔",
     "bPdf": "معاہدہ C-0036",
-    "bPdfSub": "Coconut Studio · اسلام آباد",
+    "bPdfSub": "Coconut Studio · دبئی",
     "bFree": "کلائنٹس کے لیے مفت"
   },
   "es": {
@@ -634,10 +634,10 @@
     "cta": "Únete a la beta privada",
     "cta2": "Escríbenos por WhatsApp",
     "note": "Gratis para todos tus clientes, en todos los planes. Los clientes nunca pagan.",
-    "mockLabel": "Ejemplo de portal del cliente para Margalla Properties",
+    "mockLabel": "Ejemplo de portal del cliente para Harborview Properties",
     "via": "Abierto desde un enlace de WhatsApp",
     "nopw": "sin contraseña",
-    "brandSub": "Portal del cliente · Margalla Properties",
+    "brandSub": "Portal del cliente · Harborview Properties",
     "nav": [
       "Inicio",
       "Aprobaciones",
@@ -645,7 +645,7 @@
       "Facturas",
       "Soporte"
     ],
-    "hi": "Hola, Faisal: tienes 2 cosas pendientes.",
+    "hi": "Hola, Daniel: tienes 2 cosas pendientes.",
     "tiles": [
       [
         "Pendiente",
@@ -722,7 +722,7 @@
     "codeL": "Código enviado por WhatsApp",
     "devices": [
       [
-        "iPhone · Islamabad",
+        "iPhone · Dubái",
         "Este dispositivo"
       ],
       [
@@ -779,7 +779,7 @@
       "t": "Diseño de la portada, versión 3",
       "d": "Los comentarios van sobre el propio trabajo. Los cambios fuera del alcance se presupuestan antes de empezar.",
       "btn": "Aprobar la versión 3",
-      "done": "Aprobado por Faisal, 11:20"
+      "done": "Aprobado por Daniel, 11:20"
     },
     "fs": {
       "k": "Firmar",
@@ -791,7 +791,7 @@
       "k": "Pagar",
       "d": "Tarjeta, transferencia o apps de pago locales, con recibo en cuanto se paga.",
       "pays": [
-        "Raast",
+        "Apple Pay",
         "Transferencia",
         "Tarjeta"
       ],
@@ -822,9 +822,9 @@
       "Disponible en inglés por ahora; llegarán más idiomas."
     ],
     "bWa": "Mensaje de WhatsApp",
-    "bWaMsg": "Hola, Faisal: tu contrato está listo para firmar.",
+    "bWaMsg": "Hola, Daniel: tu contrato está listo para firmar.",
     "bPdf": "Contrato C-0036",
-    "bPdfSub": "Coconut Studio · Islamabad",
+    "bPdfSub": "Coconut Studio · Dubái",
     "bFree": "Gratis para clientes"
   },
   "fr": {
@@ -841,10 +841,10 @@
     "cta": "Rejoindre la bêta privée",
     "cta2": "Écrivez-nous sur WhatsApp",
     "note": "Gratuit pour tous vos clients, avec toutes les offres. Les clients ne paient jamais.",
-    "mockLabel": "Exemple de portail client pour Margalla Properties",
+    "mockLabel": "Exemple de portail client pour Harborview Properties",
     "via": "Ouvert depuis un lien WhatsApp",
     "nopw": "sans mot de passe",
-    "brandSub": "Portail client · Margalla Properties",
+    "brandSub": "Portail client · Harborview Properties",
     "nav": [
       "Accueil",
       "Validations",
@@ -852,7 +852,7 @@
       "Factures",
       "Support"
     ],
-    "hi": "Bonjour Faisal, 2 choses vous attendent.",
+    "hi": "Bonjour Daniel, 2 choses vous attendent.",
     "tiles": [
       [
         "À faire",
@@ -929,7 +929,7 @@
     "codeL": "Code envoyé par WhatsApp",
     "devices": [
       [
-        "iPhone · Islamabad",
+        "iPhone · Dubaï",
         "Cet appareil"
       ],
       [
@@ -986,7 +986,7 @@
       "t": "Page d'accueil, version 3",
       "d": "Les commentaires se placent sur le travail lui-même. Les modifications hors périmètre sont chiffrées avant de commencer.",
       "btn": "Valider la version 3",
-      "done": "Validé par Faisal, 11:20"
+      "done": "Validé par Daniel, 11:20"
     },
     "fs": {
       "k": "Signer",
@@ -998,7 +998,7 @@
       "k": "Payer",
       "d": "Carte, virement ou applications de paiement locales, avec un reçu dès le paiement.",
       "pays": [
-        "Raast",
+        "Apple Pay",
         "Virement",
         "Carte"
       ],
@@ -1029,9 +1029,9 @@
       "Disponible en anglais pour l'instant ; d'autres langues suivront."
     ],
     "bWa": "Message WhatsApp",
-    "bWaMsg": "Bonjour Faisal, votre contrat est prêt à être signé.",
+    "bWaMsg": "Bonjour Daniel, votre contrat est prêt à être signé.",
     "bPdf": "Contrat C-0036",
-    "bPdfSub": "Coconut Studio · Islamabad",
+    "bPdfSub": "Coconut Studio · Dubaï",
     "bFree": "Gratuit pour les clients"
   }
 }

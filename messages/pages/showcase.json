@@ -7,7 +7,7 @@
     "reset": "Reset demo",
     "resetDone": "Demo reset to the start.",
     "ws": "Coconut Studio",
-    "you": "Ayesha Khan · Owner",
+    "you": "Maya Collins · Owner",
     "nav": {
       "aria": "Workspace areas",
       "today": "Today",
@@ -21,7 +21,7 @@
     "tour": {
       "title": "From first enquiry to final payment.",
       "start": "See how it works",
-      "intro": "Follow one client, Margalla Properties, through seven steps. About 40 seconds, or go at your own pace.",
+      "intro": "Follow one client, Harborview Properties, through seven steps. About 40 seconds, or go at your own pace.",
       "stepOf": "Step {n} of {total}",
       "prev": "Back",
       "next": "Next",
@@ -33,35 +33,35 @@
       "steps": [
         [
           "New enquiry",
-          "Faisal's WhatsApp message becomes lead L-0418, with the details filled in. Ayesha checks them and takes the lead."
+          "Daniel's WhatsApp message becomes lead L-0418, with the details filled in. Maya checks them and takes the lead."
         ],
         [
           "Proposal and quote",
-          "The lead becomes a deal. Quote Q-0087 starts from the same details; the AI drafts the cover note and Ayesha edits it before sending."
+          "The lead becomes a deal. Quote Q-0087 starts from the same details; the AI drafts the cover note and Maya edits it before sending."
         ],
         [
           "Contract signed",
-          "Faisal signs C-0036 on his phone with a code. Ayesha countersigns, and the deal is won."
+          "Daniel signs C-0036 on his phone with a code. Maya countersigns, and the deal is won."
         ],
         [
           "Project delivery",
-          "Signing creates project P-0058, with milestones from the quote. Sara is project manager; Hamza and Usman join the team."
+          "Signing creates project P-0058, with milestones from the quote. Sara is project manager; Ryan and Lena join the team."
         ],
         [
           "Invoice",
-          "The 40% deposit invoice is drafted from the contract terms, with the client's details already in. Nadia reviews it and sends it."
+          "The 40% deposit invoice is drafted from the contract terms, with the client's details already in. Nina reviews it and sends it."
         ],
         [
           "Payment received",
-          "Faisal pays by bank transfer. The receipt is matched to INV-0161, Nadia confirms it, and the reminders stop."
+          "Daniel pays by bank transfer. The receipt is matched to INV-0161, Nina confirms it, and the reminders stop."
         ],
         [
           "Ongoing support",
-          "Faisal asks a question in his portal. Ticket T-0318 opens with his project and invoices beside it, so Sara answers in context."
+          "Daniel asks a question in his portal. Ticket T-0318 opens with his project and invoices beside it, so Sara answers in context."
         ]
       ],
       "doneTitle": "One client. One record. One workspace.",
-      "doneText": "Every step used the same Margalla Properties record: enquiry, quote, contract, project, invoice, payment and support. Nothing was typed twice.",
+      "doneText": "Every step used the same Harborview Properties record: enquiry, quote, contract, project, invoice, payment and support. Nothing was typed twice.",
       "explore": "Explore on your own"
     },
     "after": {
@@ -95,34 +95,34 @@
       "approveSend": "Approve and send"
     },
     "today": {
-      "greet": "Good morning, Ayesha",
+      "greet": "Good morning, Maya",
       "sub": "Monday 14 December · {n} things need you today",
       "briefT": "Your brief · written at 07:30",
       "brief": {
         "none": "No new enquiries overnight.",
-        "lead": "Margalla Properties sent a new enquiry on WhatsApp overnight.",
-        "quote": "Margalla Properties has opened quote Q-0087 three times.",
-        "clientSigned": "Margalla Properties signed their contract overnight. Once you countersign, their project is set up and the deposit invoice is drafted for review.",
-        "signed": "Margalla Properties is fully signed: project P-0058 is set up and deposit invoice INV-0161 is waiting for review.",
-        "sent": "Margalla Properties' deposit invoice INV-0161 is sent and due on 21 December.",
-        "paid": "Margalla Properties paid their deposit; project P-0058 is under way.",
+        "lead": "Harborview Properties sent a new enquiry on WhatsApp overnight.",
+        "quote": "Harborview Properties has opened quote Q-0087 three times.",
+        "clientSigned": "Harborview Properties signed their contract overnight. Once you countersign, their project is set up and the deposit invoice is drafted for review.",
+        "signed": "Harborview Properties is fully signed: project P-0058 is set up and deposit invoice INV-0161 is waiting for review.",
+        "sent": "Harborview Properties' deposit invoice INV-0161 is sent and due on 21 December.",
+        "paid": "Harborview Properties paid their deposit; project P-0058 is under way.",
         "rest": "Crescent Clinics is 7 days late on INV-0158, and two website leads have waited more than 2 hours."
       },
       "tasks": {
         "discount": [
-          "Approve 18% discount on Q-0092 · Indus Foods",
-          "Asked by Bilal (Sales) · above your 15% limit"
+          "Approve 18% discount on Q-0092 · Atlas Foods",
+          "Asked by Leo (Sales) · above your 15% limit"
         ],
-        "discountOk": "Approved · Bilal can send the quote",
-        "discountNo": "Declined · Bilal has been told",
+        "discountOk": "Approved · Leo can send the quote",
+        "discountNo": "Declined · Leo has been told",
         "countersign": [
-          "Countersign contract C-0036 · Margalla Properties",
-          "Faisal signed on Thursday at 10:52"
+          "Countersign contract C-0036 · Harborview Properties",
+          "Daniel signed on Thursday at 10:52"
         ],
         "countersignBtn": "Countersign",
         "countersignOk": "Signed · project P-0058 and invoice INV-0161 are set up",
         "reminder": [
-          "Chase PKR 412,000 from Crescent Clinics",
+          "Chase USD 4,120 from Crescent Clinics",
           "INV-0158 · 7 days overdue · reminder drafted"
         ],
         "reminderOk": "Reminder approved · goes out at 10:00",
@@ -188,13 +188,13 @@
       "won": "Won · handed to delivery",
       "timeline": "On this record",
       "coverT": "Cover note · AI draft",
-      "cover": "Hi Faisal, thanks for Monday's call. Here is version 2 of the quote, now with content migration for your 140 listings. The 40% deposit starts discovery the week you sign. Happy to walk through it on a call.",
+      "cover": "Hi Daniel, thanks for Monday's call. Here is version 2 of the quote, now with content migration for your 140 listings. The 40% deposit starts discovery the week you sign. Happy to walk through it on a call.",
       "events": {
         "lead": "Lead L-0418 from WhatsApp · Mon 10:12",
-        "owner": "Ayesha took the lead · Mon 10:20",
+        "owner": "Maya took the lead · Mon 10:20",
         "quote": "Quote Q-0087 v2 sent · viewed 3 times",
-        "clientSigned": "Faisal signed C-0036 · Thu 10:52",
-        "signed": "Ayesha countersigned · deal won",
+        "clientSigned": "Daniel signed C-0036 · Thu 10:52",
+        "signed": "Maya countersigned · deal won",
         "project": "Project P-0058 created",
         "invoice": "Invoice INV-0161 sent",
         "paid": "Deposit paid · Fri 09:20",
@@ -209,7 +209,7 @@
         "saffron": [
           "Booking website",
           "3 hotels",
-          "PKR 2.4M"
+          "USD 24K"
         ],
         "zara": [
           "Online store",
@@ -219,31 +219,31 @@
         "nimbus": [
           "Patient booking app",
           "2 clinics",
-          "PKR 1.5M"
+          "USD 15K"
         ],
         "orbit": [
           "Shipment tracking portal",
           "B2B, 40 customers",
-          "PKR 3.1M"
+          "USD 31K"
         ],
         "indus": [
           "Ordering app",
           "Distributors",
-          "PKR 1.6M"
+          "USD 16K"
         ],
         "cedar": [
           "School learning system",
           "1,200 students",
-          "PKR 2.9M"
+          "USD 29K"
         ],
         "halcyon": [
           "Support retainer",
           "12 months",
-          "PKR 1.8M"
+          "USD 18K"
         ]
       },
       "sendQuote": "Review and send quote",
-      "quoteSentOk": "Quote Q-0087 sent to Faisal",
+      "quoteSentOk": "Quote Q-0087 sent to Daniel",
       "moveOk": "Moved to {stage}",
       "takeOk": "Lead assigned to you",
       "noBudget": "Not said yet"
@@ -321,16 +321,16 @@
       "invT": "Invoice {id} · {label}",
       "fromContract": "Client details and terms come from contract C-0036",
       "terms": "Due in 7 days · bank transfer or card link",
-      "tax": "Sales tax 16%",
+      "tax": "Tax 16%",
       "total": "Total",
-      "sendOk": "Invoice sent to Faisal by WhatsApp and email",
+      "sendOk": "Invoice sent to Daniel by WhatsApp and email",
       "payT": "Record payment for {id}",
-      "payFrom": "Bank transfer from Margalla Properties · Fri 09:20",
+      "payFrom": "Bank transfer from Harborview Properties · Fri 09:20",
       "matched": "Matches {id} exactly · confirm to mark it paid",
       "confirm": "Confirm payment",
       "paidOk": "Paid · reminders stopped",
       "remT": "Payment reminder · Crescent Clinics",
-      "rem": "Hi Dr Imran, a quick reminder that invoice INV-0158 for PKR 412,000 was due on 7 December. You can pay by bank transfer or with this card link. If it's already on its way, thank you, and please ignore this message.",
+      "rem": "Hi Dr Elena, a quick reminder that invoice INV-0158 for USD 4,120 was due on 7 December. You can pay by bank transfer or with this card link. If it's already on its way, thank you, and please ignore this message.",
       "remSchedule": "Approve and schedule for 10:00",
       "reminders": "Reminders",
       "remStopped": "Stopped when paid",
@@ -374,26 +374,26 @@
         "t226": [
           "T-0226",
           "Copy of last invoice",
-          "Indus Foods",
+          "Atlas Foods",
           "Please resend INV-0149 for our records."
         ],
         "t318": [
           "T-0318",
-          "Can we add an Urdu page?",
-          "Margalla Properties",
-          "Could the new site have an Urdu version of the listings page?"
+          "Can we add an Arabic page?",
+          "Harborview Properties",
+          "Could the new site have an Arabic version of the listings page?"
         ]
       },
       "replies": {
-        "t231": "Hi Ali, sorry about this. We've found the cause: a security certificate expired overnight. It's renewed now, so please try signing in again. I'll keep this ticket open until you confirm it works.",
-        "t318": "Hi Faisal, yes, we can. It's outside the agreed scope, so I'll send a change request for the Urdu listings page to approve in your portal. It won't move the launch date.",
-        "t229": "Hello Mrs Farooqui, happy to help. Send us the 40 names and emails as a spreadsheet and we'll have the accounts ready by Friday, before term starts."
+        "t231": "Hi Kenji, sorry about this. We've found the cause: a security certificate expired overnight. It's renewed now, so please try signing in again. I'll keep this ticket open until you confirm it works.",
+        "t318": "Hi Daniel, yes, we can. It's outside the agreed scope, so I'll send a change request for the Arabic listings page to approve in your portal. It won't move the launch date.",
+        "t229": "Hello Mrs Bennett, happy to help. Send us the 40 names and emails as a spreadsheet and we'll have the accounts ready by Friday, before term starts."
       }
     },
     "portal": {
       "via": "Opened from a WhatsApp link · no password",
-      "hello": "Hello Faisal",
-      "sub": "Margalla Properties · with Coconut Studio",
+      "hello": "Hello Daniel",
+      "sub": "Harborview Properties · with Coconut Studio",
       "project": "Your project",
       "noProject": "Your project appears here once the contract is signed by both sides.",
       "waiting": "Waiting for you",
@@ -407,7 +407,7 @@
       "nothingDue": "Nothing due",
       "help": "Need something?",
       "ask": "Ask a question",
-      "askText": "Could the new site have an Urdu version of the listings page?",
+      "askText": "Could the new site have an Arabic version of the listings page?",
       "askSend": "Send to Coconut Studio",
       "askOk": "Sent · it opens as ticket T-0318 in Support",
       "hidden": "Internal notes, costs and other clients never appear here.",
@@ -430,7 +430,7 @@
     "reset": "إعادة ضبط العرض",
     "resetDone": "أُعيد العرض إلى البداية.",
     "ws": "Coconut Studio",
-    "you": "Ayesha Khan · المالكة",
+    "you": "Maya Collins · المالكة",
     "nav": {
       "aria": "أقسام مساحة العمل",
       "today": "اليوم",
@@ -444,7 +444,7 @@
     "tour": {
       "title": "من أول استفسار إلى الدفعة الأخيرة.",
       "start": "شاهد كيف يعمل",
-      "intro": "تابع عميلًا واحدًا، Margalla Properties، عبر سبع خطوات. نحو 40 ثانية، أو بالسرعة التي تناسبك.",
+      "intro": "تابع عميلًا واحدًا، Harborview Properties، عبر سبع خطوات. نحو 40 ثانية، أو بالسرعة التي تناسبك.",
       "stepOf": "الخطوة {n} من {total}",
       "prev": "رجوع",
       "next": "التالي",
@@ -456,35 +456,35 @@
       "steps": [
         [
           "استفسار جديد",
-          "تتحول رسالة Faisal على WhatsApp إلى العميل المحتمل L-0418، مع تعبئة التفاصيل تلقائيًا. تراجعها Ayesha وتتولى العميل المحتمل."
+          "تتحول رسالة Daniel على WhatsApp إلى العميل المحتمل L-0418، مع تعبئة التفاصيل تلقائيًا. تراجعها Maya وتتولى العميل المحتمل."
         ],
         [
           "العرض وعرض السعر",
-          "يتحول العميل المحتمل إلى صفقة. يبدأ عرض السعر Q-0087 من التفاصيل نفسها؛ يكتب الذكاء الاصطناعي مسودة الرسالة المرافقة وتعدّلها Ayesha قبل الإرسال."
+          "يتحول العميل المحتمل إلى صفقة. يبدأ عرض السعر Q-0087 من التفاصيل نفسها؛ يكتب الذكاء الاصطناعي مسودة الرسالة المرافقة وتعدّلها Maya قبل الإرسال."
         ],
         [
           "توقيع العقد",
-          "يوقّع Faisal العقد C-0036 من هاتفه باستخدام رمز. توقّع Ayesha بدورها، وتُكسب الصفقة."
+          "يوقّع Daniel العقد C-0036 من هاتفه باستخدام رمز. توقّع Maya بدورها، وتُكسب الصفقة."
         ],
         [
           "تنفيذ المشروع",
-          "ينشئ التوقيع المشروع P-0058 بمراحل مأخوذة من عرض السعر. Sara مديرة المشروع، وينضم Hamza وUsman إلى الفريق."
+          "ينشئ التوقيع المشروع P-0058 بمراحل مأخوذة من عرض السعر. Sara مديرة المشروع، وينضم Ryan وLena إلى الفريق."
         ],
         [
           "الفاتورة",
-          "تُعدّ فاتورة الدفعة المقدمة بنسبة 40% من شروط العقد، مع بيانات العميل جاهزة. تراجعها Nadia وترسلها."
+          "تُعدّ فاتورة الدفعة المقدمة بنسبة 40% من شروط العقد، مع بيانات العميل جاهزة. تراجعها Nina وترسلها."
         ],
         [
           "استلام الدفعة",
-          "يدفع Faisal بتحويل بنكي. تُطابَق الدفعة مع INV-0161، وتؤكدها Nadia، وتتوقف التذكيرات."
+          "يدفع Daniel بتحويل بنكي. تُطابَق الدفعة مع INV-0161، وتؤكدها Nina، وتتوقف التذكيرات."
         ],
         [
           "دعم مستمر",
-          "يطرح Faisal سؤالًا في بوابته. تُفتح التذكرة T-0318 ومعها مشروعه وفواتيره، فتجيب Sara وهي على اطلاع بالسياق."
+          "يطرح Daniel سؤالًا في بوابته. تُفتح التذكرة T-0318 ومعها مشروعه وفواتيره، فتجيب Sara وهي على اطلاع بالسياق."
         ]
       ],
       "doneTitle": "عميل واحد. سجل واحد. مساحة عمل واحدة.",
-      "doneText": "استخدمت كل خطوة سجل Margalla Properties نفسه: الاستفسار، وعرض السعر، والعقد، والمشروع، والفاتورة، والدفع، والدعم. لم يُكتب شيء مرتين.",
+      "doneText": "استخدمت كل خطوة سجل Harborview Properties نفسه: الاستفسار، وعرض السعر، والعقد، والمشروع، والفاتورة، والدفع، والدعم. لم يُكتب شيء مرتين.",
       "explore": "استكشف بنفسك"
     },
     "after": {
@@ -518,34 +518,34 @@
       "approveSend": "موافقة وإرسال"
     },
     "today": {
-      "greet": "صباح الخير يا Ayesha",
+      "greet": "صباح الخير يا Maya",
       "sub": "الاثنين 14 ديسمبر · {n} أمور تحتاجك اليوم",
       "briefT": "ملخصك · كُتب الساعة 07:30",
       "brief": {
         "none": "لا استفسارات جديدة خلال الليل.",
-        "lead": "أرسلت Margalla Properties استفسارًا جديدًا عبر WhatsApp خلال الليل.",
-        "quote": "فتحت Margalla Properties عرض السعر Q-0087 ثلاث مرات.",
-        "clientSigned": "وقّعت Margalla Properties عقدها خلال الليل. بمجرد أن توقّع بدورك، يُنشأ مشروعها وتُعدّ فاتورة الدفعة المقدمة للمراجعة.",
-        "signed": "اكتمل توقيع Margalla Properties: أُنشئ المشروع P-0058 وفاتورة الدفعة المقدمة INV-0161 بانتظار المراجعة.",
-        "sent": "أُرسلت فاتورة الدفعة المقدمة INV-0161 إلى Margalla Properties، وتستحق في 21 ديسمبر.",
-        "paid": "دفعت Margalla Properties الدفعة المقدمة، والمشروع P-0058 قيد التنفيذ.",
+        "lead": "أرسلت Harborview Properties استفسارًا جديدًا عبر WhatsApp خلال الليل.",
+        "quote": "فتحت Harborview Properties عرض السعر Q-0087 ثلاث مرات.",
+        "clientSigned": "وقّعت Harborview Properties عقدها خلال الليل. بمجرد أن توقّع بدورك، يُنشأ مشروعها وتُعدّ فاتورة الدفعة المقدمة للمراجعة.",
+        "signed": "اكتمل توقيع Harborview Properties: أُنشئ المشروع P-0058 وفاتورة الدفعة المقدمة INV-0161 بانتظار المراجعة.",
+        "sent": "أُرسلت فاتورة الدفعة المقدمة INV-0161 إلى Harborview Properties، وتستحق في 21 ديسمبر.",
+        "paid": "دفعت Harborview Properties الدفعة المقدمة، والمشروع P-0058 قيد التنفيذ.",
         "rest": "تأخرت Crescent Clinics 7 أيام في سداد INV-0158، وينتظر عميلان محتملان من الموقع منذ أكثر من ساعتين."
       },
       "tasks": {
         "discount": [
-          "الموافقة على خصم 18% على Q-0092 · Indus Foods",
-          "طلبه Bilal (المبيعات) · يتجاوز حدّك البالغ 15%"
+          "الموافقة على خصم 18% على Q-0092 · Atlas Foods",
+          "طلبه Leo (المبيعات) · يتجاوز حدّك البالغ 15%"
         ],
-        "discountOk": "تمت الموافقة · يمكن لـ Bilal إرسال عرض السعر",
-        "discountNo": "مرفوض · تم إبلاغ Bilal",
+        "discountOk": "تمت الموافقة · يمكن لـ Leo إرسال عرض السعر",
+        "discountNo": "مرفوض · تم إبلاغ Leo",
         "countersign": [
-          "التوقيع على العقد C-0036 · Margalla Properties",
-          "وقّع Faisal يوم الخميس الساعة 10:52"
+          "التوقيع على العقد C-0036 · Harborview Properties",
+          "وقّع Daniel يوم الخميس الساعة 10:52"
         ],
         "countersignBtn": "وقّع بدورك",
         "countersignOk": "تم التوقيع · أُنشئ المشروع P-0058 والفاتورة INV-0161",
         "reminder": [
-          "تحصيل PKR 412,000 من Crescent Clinics",
+          "تحصيل USD 4,120 من Crescent Clinics",
           "INV-0158 · متأخرة 7 أيام · مسودة التذكير جاهزة"
         ],
         "reminderOk": "تمت الموافقة على التذكير · يُرسل الساعة 10:00",
@@ -611,13 +611,13 @@
       "won": "مكسوبة · سُلّمت للتنفيذ",
       "timeline": "في هذا السجل",
       "coverT": "رسالة مرافقة · مسودة بالذكاء الاصطناعي",
-      "cover": "مرحبًا Faisal، شكرًا على مكالمة يوم الاثنين. إليك النسخة 2 من عرض السعر، وهي تشمل الآن نقل محتوى إعلاناتك الـ140. تبدأ مرحلة الاستكشاف بالدفعة المقدمة البالغة 40% في أسبوع التوقيع نفسه. يسعدني أن أشرحه لك في مكالمة.",
+      "cover": "مرحبًا Daniel، شكرًا على مكالمة يوم الاثنين. إليك النسخة 2 من عرض السعر، وهي تشمل الآن نقل محتوى إعلاناتك الـ140. تبدأ مرحلة الاستكشاف بالدفعة المقدمة البالغة 40% في أسبوع التوقيع نفسه. يسعدني أن أشرحه لك في مكالمة.",
       "events": {
         "lead": "العميل المحتمل L-0418 من WhatsApp · الاثنين 10:12",
-        "owner": "تولّت Ayesha العميل المحتمل · الاثنين 10:20",
+        "owner": "تولّت Maya العميل المحتمل · الاثنين 10:20",
         "quote": "أُرسل عرض السعر Q-0087 النسخة 2 · شوهد 3 مرات",
-        "clientSigned": "وقّع Faisal العقد C-0036 · الخميس 10:52",
-        "signed": "وقّعت Ayesha بدورها · كُسبت الصفقة",
+        "clientSigned": "وقّع Daniel العقد C-0036 · الخميس 10:52",
+        "signed": "وقّعت Maya بدورها · كُسبت الصفقة",
         "project": "أُنشئ المشروع P-0058",
         "invoice": "أُرسلت الفاتورة INV-0161",
         "paid": "دُفعت الدفعة المقدمة · الجمعة 09:20",
@@ -632,7 +632,7 @@
         "saffron": [
           "موقع حجوزات",
           "3 فنادق",
-          "PKR 2.4M"
+          "USD 24K"
         ],
         "zara": [
           "متجر إلكتروني",
@@ -642,31 +642,31 @@
         "nimbus": [
           "تطبيق حجز مواعيد للمرضى",
           "2 عيادة",
-          "PKR 1.5M"
+          "USD 15K"
         ],
         "orbit": [
           "بوابة تتبع الشحنات",
           "B2B، 40 عميلًا",
-          "PKR 3.1M"
+          "USD 31K"
         ],
         "indus": [
           "تطبيق طلبات",
           "الموزعون",
-          "PKR 1.6M"
+          "USD 16K"
         ],
         "cedar": [
           "نظام تعليمي للمدارس",
           "1,200 طالب",
-          "PKR 2.9M"
+          "USD 29K"
         ],
         "halcyon": [
           "عقد دعم مستمر",
           "12 شهرًا",
-          "PKR 1.8M"
+          "USD 18K"
         ]
       },
       "sendQuote": "مراجعة وإرسال العرض",
-      "quoteSentOk": "أُرسل عرض السعر Q-0087 إلى Faisal",
+      "quoteSentOk": "أُرسل عرض السعر Q-0087 إلى Daniel",
       "moveOk": "نُقل إلى {stage}",
       "takeOk": "أُسند العميل المحتمل إليك",
       "noBudget": "لم تُذكر بعد"
@@ -744,16 +744,16 @@
       "invT": "الفاتورة {id} · {label}",
       "fromContract": "بيانات العميل والشروط مأخوذة من العقد C-0036",
       "terms": "تستحق خلال 7 أيام · تحويل بنكي أو رابط دفع بالبطاقة",
-      "tax": "ضريبة المبيعات 16%",
+      "tax": "الضريبة 16%",
       "total": "الإجمالي",
-      "sendOk": "أُرسلت الفاتورة إلى Faisal عبر WhatsApp والبريد الإلكتروني",
+      "sendOk": "أُرسلت الفاتورة إلى Daniel عبر WhatsApp والبريد الإلكتروني",
       "payT": "تسجيل دفعة للفاتورة {id}",
-      "payFrom": "تحويل بنكي من Margalla Properties · الجمعة 09:20",
+      "payFrom": "تحويل بنكي من Harborview Properties · الجمعة 09:20",
       "matched": "تطابق {id} تمامًا · أكّد لتسجيلها مدفوعة",
       "confirm": "تأكيد الدفعة",
       "paidOk": "مدفوعة · توقفت التذكيرات",
       "remT": "تذكير بالدفع · Crescent Clinics",
-      "rem": "مرحبًا Dr Imran، نودّ تذكيرك بأن الفاتورة INV-0158 بمبلغ PKR 412,000 كانت مستحقة في 7 ديسمبر. يمكنك الدفع بتحويل بنكي أو عبر رابط الدفع بالبطاقة هذا. إذا كانت الدفعة في الطريق، فشكرًا لك، ويُرجى تجاهل هذه الرسالة.",
+      "rem": "مرحبًا Dr Elena، نودّ تذكيرك بأن الفاتورة INV-0158 بمبلغ USD 4,120 كانت مستحقة في 7 ديسمبر. يمكنك الدفع بتحويل بنكي أو عبر رابط الدفع بالبطاقة هذا. إذا كانت الدفعة في الطريق، فشكرًا لك، ويُرجى تجاهل هذه الرسالة.",
       "remSchedule": "موافقة وجدولة للساعة 10:00",
       "reminders": "التذكيرات",
       "remStopped": "تتوقف عند الدفع",
@@ -797,26 +797,26 @@
         "t226": [
           "T-0226",
           "نسخة من آخر فاتورة",
-          "Indus Foods",
+          "Atlas Foods",
           "يُرجى إعادة إرسال INV-0149 لسجلاتنا."
         ],
         "t318": [
           "T-0318",
-          "هل يمكن إضافة صفحة بالأردية؟",
-          "Margalla Properties",
-          "هل يمكن أن يتضمن الموقع الجديد نسخة بالأردية من صفحة الإعلانات؟"
+          "هل يمكن إضافة صفحة بالعربية؟",
+          "Harborview Properties",
+          "هل يمكن أن يتضمن الموقع الجديد نسخة بالعربية من صفحة الإعلانات؟"
         ]
       },
       "replies": {
-        "t231": "مرحبًا Ali، نعتذر عن ذلك. وجدنا السبب: انتهت صلاحية شهادة أمان خلال الليل. جُدّدت الآن، لذا يُرجى محاولة تسجيل الدخول مجددًا. ستبقى هذه التذكرة مفتوحة حتى تؤكد أن كل شيء يعمل.",
-        "t318": "مرحبًا Faisal، نعم يمكننا ذلك. هذا خارج النطاق المتفق عليه، لذا سأرسل طلب تغيير لصفحة الإعلانات بالأردية لتوافق عليه في بوابتك. لن يؤثر ذلك على موعد الإطلاق.",
-        "t229": "مرحبًا Mrs Farooqui، يسعدنا المساعدة. أرسلوا لنا أسماء المعلمين الـ40 وعناوين بريدهم الإلكتروني في جدول بيانات، وستكون الحسابات جاهزة يوم الجمعة قبل بدء الفصل الدراسي."
+        "t231": "مرحبًا Kenji، نعتذر عن ذلك. وجدنا السبب: انتهت صلاحية شهادة أمان خلال الليل. جُدّدت الآن، لذا يُرجى محاولة تسجيل الدخول مجددًا. ستبقى هذه التذكرة مفتوحة حتى تؤكد أن كل شيء يعمل.",
+        "t318": "مرحبًا Daniel، نعم يمكننا ذلك. هذا خارج النطاق المتفق عليه، لذا سأرسل طلب تغيير لصفحة الإعلانات بالعربية لتوافق عليه في بوابتك. لن يؤثر ذلك على موعد الإطلاق.",
+        "t229": "مرحبًا Mrs Bennett، يسعدنا المساعدة. أرسلوا لنا أسماء المعلمين الـ40 وعناوين بريدهم الإلكتروني في جدول بيانات، وستكون الحسابات جاهزة يوم الجمعة قبل بدء الفصل الدراسي."
       }
     },
     "portal": {
       "via": "فُتحت من رابط WhatsApp · بلا كلمة مرور",
-      "hello": "مرحبًا Faisal",
-      "sub": "Margalla Properties · مع Coconut Studio",
+      "hello": "مرحبًا Daniel",
+      "sub": "Harborview Properties · مع Coconut Studio",
       "project": "مشروعك",
       "noProject": "سيظهر مشروعك هنا بعد توقيع الطرفين على العقد.",
       "waiting": "بانتظارك",
@@ -830,7 +830,7 @@
       "nothingDue": "لا مستحقات",
       "help": "تحتاج إلى شيء؟",
       "ask": "اطرح سؤالًا",
-      "askText": "هل يمكن أن يتضمن الموقع الجديد نسخة بالأردية من صفحة الإعلانات؟",
+      "askText": "هل يمكن أن يتضمن الموقع الجديد نسخة بالعربية من صفحة الإعلانات؟",
       "askSend": "إرسال إلى Coconut Studio",
       "askOk": "أُرسل · يُفتح كتذكرة T-0318 في الدعم",
       "hidden": "لا تظهر هنا أبدًا الملاحظات الداخلية أو التكاليف أو العملاء الآخرون.",
@@ -853,7 +853,7 @@
     "reset": "ڈیمو ری سیٹ کریں",
     "resetDone": "ڈیمو شروع سے ری سیٹ ہو گیا۔",
     "ws": "Coconut Studio",
-    "you": "Ayesha Khan · مالک",
+    "you": "Maya Collins · مالک",
     "nav": {
       "aria": "ورک اسپیس کے حصے",
       "today": "آج",
@@ -867,7 +867,7 @@
     "tour": {
       "title": "پہلی انکوائری سے آخری ادائیگی تک۔",
       "start": "دیکھیے کیسے کام کرتا ہے",
-      "intro": "ایک کلائنٹ، Margalla Properties، کو سات مراحل میں فالو کیجیے۔ تقریباً 40 سیکنڈ، یا اپنی رفتار سے۔",
+      "intro": "ایک کلائنٹ، Harborview Properties، کو سات مراحل میں فالو کیجیے۔ تقریباً 40 سیکنڈ، یا اپنی رفتار سے۔",
       "stepOf": "مرحلہ {n} از {total}",
       "prev": "پیچھے",
       "next": "آگے",
@@ -879,35 +879,35 @@
       "steps": [
         [
           "نئی انکوائری",
-          "Faisal کا WhatsApp میسج لیڈ L-0418 بن جاتا ہے، تفصیلات پہلے سے بھری ہوئی۔ Ayesha انہیں چیک کر کے لیڈ اپنے ذمے لیتی ہیں۔"
+          "Daniel کا WhatsApp میسج لیڈ L-0418 بن جاتا ہے، تفصیلات پہلے سے بھری ہوئی۔ Maya انہیں چیک کر کے لیڈ اپنے ذمے لیتی ہیں۔"
         ],
         [
           "پروپوزل اور کوٹیشن",
-          "لیڈ ایک ڈیل بن جاتی ہے۔ کوٹیشن Q-0087 انہی تفصیلات سے شروع ہوتی ہے؛ AI کور نوٹ کا ڈرافٹ لکھتا ہے اور Ayesha بھیجنے سے پہلے اس میں ترمیم کرتی ہیں۔"
+          "لیڈ ایک ڈیل بن جاتی ہے۔ کوٹیشن Q-0087 انہی تفصیلات سے شروع ہوتی ہے؛ AI کور نوٹ کا ڈرافٹ لکھتا ہے اور Maya بھیجنے سے پہلے اس میں ترمیم کرتی ہیں۔"
         ],
         [
           "کنٹریکٹ پر دستخط",
-          "Faisal اپنے فون پر ایک کوڈ کے ذریعے C-0036 پر دستخط کرتے ہیں۔ Ayesha جوابی دستخط کرتی ہیں، اور ڈیل جیت لی جاتی ہے۔"
+          "Daniel اپنے فون پر ایک کوڈ کے ذریعے C-0036 پر دستخط کرتے ہیں۔ Maya جوابی دستخط کرتی ہیں، اور ڈیل جیت لی جاتی ہے۔"
         ],
         [
           "پروجیکٹ کی ڈلیوری",
-          "دستخط ہوتے ہی پروجیکٹ P-0058 بن جاتا ہے، کوٹیشن کے مائل اسٹونز کے ساتھ۔ Sara پروجیکٹ مینیجر ہیں؛ Hamza اور Usman ٹیم میں شامل ہوتے ہیں۔"
+          "دستخط ہوتے ہی پروجیکٹ P-0058 بن جاتا ہے، کوٹیشن کے مائل اسٹونز کے ساتھ۔ Sara پروجیکٹ مینیجر ہیں؛ Ryan اور Lena ٹیم میں شامل ہوتے ہیں۔"
         ],
         [
           "انوائس",
-          "40% ڈپازٹ کی انوائس کنٹریکٹ کی شرائط سے تیار ہوتی ہے، کلائنٹ کی تفصیلات پہلے سے درج۔ Nadia اسے ریویو کر کے بھیج دیتی ہیں۔"
+          "40% ڈپازٹ کی انوائس کنٹریکٹ کی شرائط سے تیار ہوتی ہے، کلائنٹ کی تفصیلات پہلے سے درج۔ Nina اسے ریویو کر کے بھیج دیتی ہیں۔"
         ],
         [
           "ادائیگی موصول",
-          "Faisal بینک ٹرانسفر سے ادائیگی کرتے ہیں۔ رسید INV-0161 سے میچ ہو جاتی ہے، Nadia تصدیق کرتی ہیں، اور ریمائنڈرز رک جاتے ہیں۔"
+          "Daniel بینک ٹرانسفر سے ادائیگی کرتے ہیں۔ رسید INV-0161 سے میچ ہو جاتی ہے، Nina تصدیق کرتی ہیں، اور ریمائنڈرز رک جاتے ہیں۔"
         ],
         [
           "مسلسل سپورٹ",
-          "Faisal اپنے پورٹل میں ایک سوال پوچھتے ہیں۔ ٹکٹ T-0318 ان کے پروجیکٹ اور انوائسز کے ساتھ کھلتا ہے، اس لیے Sara پورے سیاق و سباق کے ساتھ جواب دیتی ہیں۔"
+          "Daniel اپنے پورٹل میں ایک سوال پوچھتے ہیں۔ ٹکٹ T-0318 ان کے پروجیکٹ اور انوائسز کے ساتھ کھلتا ہے، اس لیے Sara پورے سیاق و سباق کے ساتھ جواب دیتی ہیں۔"
         ]
       ],
       "doneTitle": "ایک کلائنٹ۔ ایک ریکارڈ۔ ایک ورک اسپیس۔",
-      "doneText": "ہر مرحلے میں Margalla Properties کا ایک ہی ریکارڈ استعمال ہوا: انکوائری، کوٹیشن، کنٹریکٹ، پروجیکٹ، انوائس، ادائیگی اور سپورٹ۔ کچھ بھی دو بار ٹائپ نہیں کرنا پڑا۔",
+      "doneText": "ہر مرحلے میں Harborview Properties کا ایک ہی ریکارڈ استعمال ہوا: انکوائری، کوٹیشن، کنٹریکٹ، پروجیکٹ، انوائس، ادائیگی اور سپورٹ۔ کچھ بھی دو بار ٹائپ نہیں کرنا پڑا۔",
       "explore": "خود دیکھیے"
     },
     "after": {
@@ -941,34 +941,34 @@
       "approveSend": "منظور کر کے بھیجیں"
     },
     "today": {
-      "greet": "صبح بخیر، Ayesha",
+      "greet": "صبح بخیر، Maya",
       "sub": "پیر 14 دسمبر · آج {n} کام آپ کے منتظر ہیں",
       "briefT": "آپ کی بریف · 07:30 پر لکھی گئی",
       "brief": {
         "none": "رات بھر میں کوئی نئی انکوائری نہیں آئی۔",
-        "lead": "Margalla Properties نے رات کو WhatsApp پر نئی انکوائری بھیجی۔",
-        "quote": "Margalla Properties نے کوٹیشن Q-0087 تین بار کھولی ہے۔",
-        "clientSigned": "Margalla Properties نے رات کو اپنے کنٹریکٹ پر دستخط کر دیے۔ آپ کے جوابی دستخط ہوتے ہی ان کا پروجیکٹ بن جائے گا اور ڈپازٹ انوائس ریویو کے لیے تیار ہو جائے گی۔",
-        "signed": "Margalla Properties کے دستخط مکمل ہیں: پروجیکٹ P-0058 بن گیا ہے اور ڈپازٹ انوائس INV-0161 ریویو کی منتظر ہے۔",
-        "sent": "Margalla Properties کی ڈپازٹ انوائس INV-0161 بھیج دی گئی ہے اور 21 دسمبر کو واجب الادا ہے۔",
-        "paid": "Margalla Properties نے ڈپازٹ ادا کر دیا؛ پروجیکٹ P-0058 پر کام شروع ہو گیا ہے۔",
+        "lead": "Harborview Properties نے رات کو WhatsApp پر نئی انکوائری بھیجی۔",
+        "quote": "Harborview Properties نے کوٹیشن Q-0087 تین بار کھولی ہے۔",
+        "clientSigned": "Harborview Properties نے رات کو اپنے کنٹریکٹ پر دستخط کر دیے۔ آپ کے جوابی دستخط ہوتے ہی ان کا پروجیکٹ بن جائے گا اور ڈپازٹ انوائس ریویو کے لیے تیار ہو جائے گی۔",
+        "signed": "Harborview Properties کے دستخط مکمل ہیں: پروجیکٹ P-0058 بن گیا ہے اور ڈپازٹ انوائس INV-0161 ریویو کی منتظر ہے۔",
+        "sent": "Harborview Properties کی ڈپازٹ انوائس INV-0161 بھیج دی گئی ہے اور 21 دسمبر کو واجب الادا ہے۔",
+        "paid": "Harborview Properties نے ڈپازٹ ادا کر دیا؛ پروجیکٹ P-0058 پر کام شروع ہو گیا ہے۔",
         "rest": "Crescent Clinics کی INV-0158 کی ادائیگی 7 دن لیٹ ہے، اور ویب سائٹ کی دو لیڈز 2 گھنٹے سے زیادہ سے انتظار میں ہیں۔"
       },
       "tasks": {
         "discount": [
-          "Q-0092 پر 18% ڈسکاؤنٹ منظور کریں · Indus Foods",
-          "Bilal (سیلز) کی درخواست · آپ کی 15% حد سے زیادہ"
+          "Q-0092 پر 18% ڈسکاؤنٹ منظور کریں · Atlas Foods",
+          "Leo (سیلز) کی درخواست · آپ کی 15% حد سے زیادہ"
         ],
-        "discountOk": "منظور · Bilal کوٹیشن بھیج سکتے ہیں",
-        "discountNo": "مسترد · Bilal کو بتا دیا گیا",
+        "discountOk": "منظور · Leo کوٹیشن بھیج سکتے ہیں",
+        "discountNo": "مسترد · Leo کو بتا دیا گیا",
         "countersign": [
-          "کنٹریکٹ C-0036 پر جوابی دستخط کریں · Margalla Properties",
-          "Faisal نے جمعرات 10:52 پر دستخط کیے"
+          "کنٹریکٹ C-0036 پر جوابی دستخط کریں · Harborview Properties",
+          "Daniel نے جمعرات 10:52 پر دستخط کیے"
         ],
         "countersignBtn": "جوابی دستخط کریں",
         "countersignOk": "دستخط ہو گئے · پروجیکٹ P-0058 اور انوائس INV-0161 تیار ہیں",
         "reminder": [
-          "Crescent Clinics سے PKR 412,000 کی وصولی",
+          "Crescent Clinics سے USD 4,120 کی وصولی",
           "INV-0158 · 7 دن سے واجب الادا · ریمائنڈر کا ڈرافٹ تیار"
         ],
         "reminderOk": "ریمائنڈر منظور · 10:00 بجے جائے گا",
@@ -1034,13 +1034,13 @@
       "won": "جیتی گئی · ڈلیوری کے حوالے",
       "timeline": "اس ریکارڈ پر",
       "coverT": "کور نوٹ · AI ڈرافٹ",
-      "cover": "السلام علیکم Faisal، پیر کی کال کا شکریہ۔ کوٹیشن کا ورژن 2 حاضر ہے، اب آپ کی 140 لسٹنگز کی کنٹینٹ مائیگریشن کے ساتھ۔ 40% ڈپازٹ کے ساتھ ڈسکوری اسی ہفتے شروع ہو جائے گی جس ہفتے آپ دستخط کریں گے۔ کال پر تفصیل سے سمجھانے میں خوشی ہوگی۔",
+      "cover": "السلام علیکم Daniel، پیر کی کال کا شکریہ۔ کوٹیشن کا ورژن 2 حاضر ہے، اب آپ کی 140 لسٹنگز کی کنٹینٹ مائیگریشن کے ساتھ۔ 40% ڈپازٹ کے ساتھ ڈسکوری اسی ہفتے شروع ہو جائے گی جس ہفتے آپ دستخط کریں گے۔ کال پر تفصیل سے سمجھانے میں خوشی ہوگی۔",
       "events": {
         "lead": "WhatsApp سے لیڈ L-0418 · پیر 10:12",
-        "owner": "Ayesha نے لیڈ لی · پیر 10:20",
+        "owner": "Maya نے لیڈ لی · پیر 10:20",
         "quote": "کوٹیشن Q-0087 v2 بھیجی گئی · 3 بار دیکھی گئی",
-        "clientSigned": "Faisal نے C-0036 پر دستخط کیے · جمعرات 10:52",
-        "signed": "Ayesha نے جوابی دستخط کیے · ڈیل جیت لی",
+        "clientSigned": "Daniel نے C-0036 پر دستخط کیے · جمعرات 10:52",
+        "signed": "Maya نے جوابی دستخط کیے · ڈیل جیت لی",
         "project": "پروجیکٹ P-0058 بن گیا",
         "invoice": "انوائس INV-0161 بھیج دی گئی",
         "paid": "ڈپازٹ ادا ہو گیا · جمعہ 09:20",
@@ -1055,7 +1055,7 @@
         "saffron": [
           "بکنگ ویب سائٹ",
           "3 ہوٹل",
-          "PKR 2.4M"
+          "USD 24K"
         ],
         "zara": [
           "آن لائن اسٹور",
@@ -1065,31 +1065,31 @@
         "nimbus": [
           "مریضوں کی بکنگ ایپ",
           "2 کلینکس",
-          "PKR 1.5M"
+          "USD 15K"
         ],
         "orbit": [
           "شپمنٹ ٹریکنگ پورٹل",
           "B2B، 40 کسٹمرز",
-          "PKR 3.1M"
+          "USD 31K"
         ],
         "indus": [
           "آرڈرنگ ایپ",
           "ڈسٹری بیوٹرز",
-          "PKR 1.6M"
+          "USD 16K"
         ],
         "cedar": [
           "اسکول لرننگ سسٹم",
           "1,200 طلبہ",
-          "PKR 2.9M"
+          "USD 29K"
         ],
         "halcyon": [
           "سپورٹ ریٹینر",
           "12 ماہ",
-          "PKR 1.8M"
+          "USD 18K"
         ]
       },
       "sendQuote": "ریویو کر کے بھیجیں",
-      "quoteSentOk": "کوٹیشن Q-0087 Faisal کو بھیج دی گئی",
+      "quoteSentOk": "کوٹیشن Q-0087 Daniel کو بھیج دی گئی",
       "moveOk": "{stage} میں منتقل ہو گئی",
       "takeOk": "لیڈ آپ کو تفویض ہو گئی",
       "noBudget": "ابھی نہیں بتایا"
@@ -1167,16 +1167,16 @@
       "invT": "انوائس {id} · {label}",
       "fromContract": "کلائنٹ کی تفصیلات اور شرائط کنٹریکٹ C-0036 سے لی گئی ہیں",
       "terms": "7 دن میں واجب الادا · بینک ٹرانسفر یا کارڈ لنک",
-      "tax": "سیلز ٹیکس 16%",
+      "tax": "ٹیکس 16%",
       "total": "کل",
-      "sendOk": "انوائس Faisal کو WhatsApp اور ای میل پر بھیج دی گئی",
+      "sendOk": "انوائس Daniel کو WhatsApp اور ای میل پر بھیج دی گئی",
       "payT": "{id} کی ادائیگی درج کریں",
-      "payFrom": "Margalla Properties سے بینک ٹرانسفر · جمعہ 09:20",
+      "payFrom": "Harborview Properties سے بینک ٹرانسفر · جمعہ 09:20",
       "matched": "{id} سے بالکل میچ · ادا شدہ مارک کرنے کے لیے تصدیق کریں",
       "confirm": "ادائیگی کی تصدیق کریں",
       "paidOk": "ادا شدہ · ریمائنڈرز بند",
       "remT": "ادائیگی ریمائنڈر · Crescent Clinics",
-      "rem": "السلام علیکم Dr Imran، یاد دہانی کے طور پر عرض ہے کہ PKR 412,000 کی انوائس INV-0158 کی آخری تاریخ 7 دسمبر تھی۔ آپ بینک ٹرانسفر سے یا اس کارڈ لنک سے ادائیگی کر سکتے ہیں۔ اگر ادائیگی پہلے ہی بھیج دی گئی ہے تو شکریہ، براہِ کرم اس پیغام کو نظرانداز کر دیں۔",
+      "rem": "السلام علیکم Dr Elena، یاد دہانی کے طور پر عرض ہے کہ USD 4,120 کی انوائس INV-0158 کی آخری تاریخ 7 دسمبر تھی۔ آپ بینک ٹرانسفر سے یا اس کارڈ لنک سے ادائیگی کر سکتے ہیں۔ اگر ادائیگی پہلے ہی بھیج دی گئی ہے تو شکریہ، براہِ کرم اس پیغام کو نظرانداز کر دیں۔",
       "remSchedule": "منظور کر کے 10:00 کے لیے شیڈول کریں",
       "reminders": "ریمائنڈرز",
       "remStopped": "ادائیگی پر بند",
@@ -1220,26 +1220,26 @@
         "t226": [
           "T-0226",
           "پچھلی انوائس کی کاپی",
-          "Indus Foods",
+          "Atlas Foods",
           "براہِ کرم ہمارے ریکارڈ کے لیے INV-0149 دوبارہ بھیج دیں۔"
         ],
         "t318": [
           "T-0318",
-          "کیا ہم اردو پیج شامل کر سکتے ہیں؟",
-          "Margalla Properties",
-          "کیا نئی ویب سائٹ میں لسٹنگز پیج کا اردو ورژن ہو سکتا ہے؟"
+          "کیا ہم عربی پیج شامل کر سکتے ہیں؟",
+          "Harborview Properties",
+          "کیا نئی ویب سائٹ میں لسٹنگز پیج کا عربی ورژن ہو سکتا ہے؟"
         ]
       },
       "replies": {
-        "t231": "السلام علیکم Ali، اس زحمت کے لیے معذرت۔ ہمیں وجہ مل گئی ہے: رات کو ایک سکیورٹی سرٹیفکیٹ کی میعاد ختم ہو گئی تھی۔ اب اسے رینیو کر دیا گیا ہے، براہِ کرم دوبارہ سائن اِن کر کے دیکھیں۔ جب تک آپ تصدیق نہ کر دیں کہ سب ٹھیک چل رہا ہے، یہ ٹکٹ کھلا رہے گا۔",
-        "t318": "السلام علیکم Faisal، جی ہاں، بالکل ہو سکتا ہے۔ یہ طے شدہ اسکوپ سے باہر ہے، اس لیے اردو لسٹنگز پیج کے لیے ایک چینج ریکویسٹ بھیجی جائے گی جسے آپ اپنے پورٹل میں منظور کر سکتے ہیں۔ اس سے لانچ کی تاریخ پر کوئی فرق نہیں پڑے گا۔",
-        "t229": "السلام علیکم Mrs Farooqui، مدد کر کے خوشی ہوگی۔ 40 اساتذہ کے نام اور ای میلز ایک اسپریڈشیٹ میں بھیج دیں، ٹرم شروع ہونے سے پہلے جمعہ تک اکاؤنٹس تیار ہو جائیں گے۔"
+        "t231": "السلام علیکم Kenji، اس زحمت کے لیے معذرت۔ ہمیں وجہ مل گئی ہے: رات کو ایک سکیورٹی سرٹیفکیٹ کی میعاد ختم ہو گئی تھی۔ اب اسے رینیو کر دیا گیا ہے، براہِ کرم دوبارہ سائن اِن کر کے دیکھیں۔ جب تک آپ تصدیق نہ کر دیں کہ سب ٹھیک چل رہا ہے، یہ ٹکٹ کھلا رہے گا۔",
+        "t318": "السلام علیکم Daniel، جی ہاں، بالکل ہو سکتا ہے۔ یہ طے شدہ اسکوپ سے باہر ہے، اس لیے عربی لسٹنگز پیج کے لیے ایک چینج ریکویسٹ بھیجی جائے گی جسے آپ اپنے پورٹل میں منظور کر سکتے ہیں۔ اس سے لانچ کی تاریخ پر کوئی فرق نہیں پڑے گا۔",
+        "t229": "السلام علیکم Mrs Bennett، مدد کر کے خوشی ہوگی۔ 40 اساتذہ کے نام اور ای میلز ایک اسپریڈشیٹ میں بھیج دیں، ٹرم شروع ہونے سے پہلے جمعہ تک اکاؤنٹس تیار ہو جائیں گے۔"
       }
     },
     "portal": {
       "via": "WhatsApp لنک سے کھولا گیا · پاس ورڈ کی ضرورت نہیں",
-      "hello": "السلام علیکم Faisal",
-      "sub": "Margalla Properties · Coconut Studio کے ساتھ",
+      "hello": "السلام علیکم Daniel",
+      "sub": "Harborview Properties · Coconut Studio کے ساتھ",
       "project": "آپ کا پروجیکٹ",
       "noProject": "دونوں فریقین کے کنٹریکٹ پر دستخط ہوتے ہی آپ کا پروجیکٹ یہاں نظر آئے گا۔",
       "waiting": "آپ کا انتظار ہے",
@@ -1253,7 +1253,7 @@
       "nothingDue": "کچھ واجب الادا نہیں",
       "help": "کچھ چاہیے؟",
       "ask": "سوال پوچھیں",
-      "askText": "کیا نئی ویب سائٹ میں لسٹنگز پیج کا اردو ورژن ہو سکتا ہے؟",
+      "askText": "کیا نئی ویب سائٹ میں لسٹنگز پیج کا عربی ورژن ہو سکتا ہے؟",
       "askSend": "Coconut Studio کو بھیجیں",
       "askOk": "بھیج دیا گیا · یہ سپورٹ میں ٹکٹ T-0318 کے طور پر کھلے گا",
       "hidden": "اندرونی نوٹس، لاگت اور دوسرے کلائنٹس یہاں کبھی نظر نہیں آتے۔",
@@ -1276,7 +1276,7 @@
     "reset": "Reiniciar demo",
     "resetDone": "Demo reiniciada desde el principio.",
     "ws": "Coconut Studio",
-    "you": "Ayesha Khan · Propietaria",
+    "you": "Maya Collins · Propietaria",
     "nav": {
       "aria": "Áreas del espacio de trabajo",
       "today": "Hoy",
@@ -1290,7 +1290,7 @@
     "tour": {
       "title": "De la primera consulta al último pago.",
       "start": "Mira cómo funciona",
-      "intro": "Sigue a un cliente, Margalla Properties, a lo largo de siete pasos. Unos 40 segundos, o a tu ritmo.",
+      "intro": "Sigue a un cliente, Harborview Properties, a lo largo de siete pasos. Unos 40 segundos, o a tu ritmo.",
       "stepOf": "Paso {n} de {total}",
       "prev": "Atrás",
       "next": "Siguiente",
@@ -1302,35 +1302,35 @@
       "steps": [
         [
           "Nueva consulta",
-          "El mensaje de WhatsApp de Faisal se convierte en el lead L-0418, con los datos ya completados. Ayesha los revisa y se queda con el lead."
+          "El mensaje de WhatsApp de Daniel se convierte en el lead L-0418, con los datos ya completados. Maya los revisa y se queda con el lead."
         ],
         [
           "Propuesta y cotización",
-          "El lead pasa a ser una oportunidad. La cotización Q-0087 parte de los mismos datos; la IA redacta la nota de presentación y Ayesha la edita antes de enviarla."
+          "El lead pasa a ser una oportunidad. La cotización Q-0087 parte de los mismos datos; la IA redacta la nota de presentación y Maya la edita antes de enviarla."
         ],
         [
           "Contrato firmado",
-          "Faisal firma C-0036 en su móvil con un código. Ayesha añade su firma y la oportunidad queda ganada."
+          "Daniel firma C-0036 en su móvil con un código. Maya añade su firma y la oportunidad queda ganada."
         ],
         [
           "Entrega del proyecto",
-          "La firma crea el proyecto P-0058, con los hitos de la cotización. Sara es la responsable del proyecto; Hamza y Usman se unen al equipo."
+          "La firma crea el proyecto P-0058, con los hitos de la cotización. Sara es la responsable del proyecto; Ryan y Lena se unen al equipo."
         ],
         [
           "Factura",
-          "La factura del anticipo del 40% se prepara a partir de las condiciones del contrato, con los datos del cliente ya incluidos. Nadia la revisa y la envía."
+          "La factura del anticipo del 40% se prepara a partir de las condiciones del contrato, con los datos del cliente ya incluidos. Nina la revisa y la envía."
         ],
         [
           "Pago recibido",
-          "Faisal paga por transferencia bancaria. El cobro se vincula a INV-0161, Nadia lo confirma y los recordatorios se detienen."
+          "Daniel paga por transferencia bancaria. El cobro se vincula a INV-0161, Nina lo confirma y los recordatorios se detienen."
         ],
         [
           "Soporte continuo",
-          "Faisal hace una pregunta en su portal. Se abre el ticket T-0318 con su proyecto y sus facturas al lado, así Sara responde con todo el contexto."
+          "Daniel hace una pregunta en su portal. Se abre el ticket T-0318 con su proyecto y sus facturas al lado, así Sara responde con todo el contexto."
         ]
       ],
       "doneTitle": "Un cliente. Una ficha. Un espacio de trabajo.",
-      "doneText": "Cada paso usó la misma ficha de Margalla Properties: consulta, cotización, contrato, proyecto, factura, pago y soporte. Nada se escribió dos veces.",
+      "doneText": "Cada paso usó la misma ficha de Harborview Properties: consulta, cotización, contrato, proyecto, factura, pago y soporte. Nada se escribió dos veces.",
       "explore": "Explora por tu cuenta"
     },
     "after": {
@@ -1364,34 +1364,34 @@
       "approveSend": "Aprobar y enviar"
     },
     "today": {
-      "greet": "Buenos días, Ayesha",
+      "greet": "Buenos días, Maya",
       "sub": "Lunes 14 de diciembre · {n} cosas te necesitan hoy",
       "briefT": "Tu resumen · escrito a las 07:30",
       "brief": {
         "none": "Sin consultas nuevas durante la noche.",
-        "lead": "Margalla Properties envió una nueva consulta por WhatsApp durante la noche.",
-        "quote": "Margalla Properties ha abierto la cotización Q-0087 tres veces.",
-        "clientSigned": "Margalla Properties firmó su contrato durante la noche. Cuando firmes tú también, se crea su proyecto y se prepara la factura del anticipo para revisión.",
-        "signed": "Margalla Properties tiene todo firmado: el proyecto P-0058 está creado y la factura de anticipo INV-0161 espera revisión.",
-        "sent": "La factura de anticipo INV-0161 de Margalla Properties está enviada y vence el 21 de diciembre.",
-        "paid": "Margalla Properties pagó su anticipo; el proyecto P-0058 está en marcha.",
+        "lead": "Harborview Properties envió una nueva consulta por WhatsApp durante la noche.",
+        "quote": "Harborview Properties ha abierto la cotización Q-0087 tres veces.",
+        "clientSigned": "Harborview Properties firmó su contrato durante la noche. Cuando firmes tú también, se crea su proyecto y se prepara la factura del anticipo para revisión.",
+        "signed": "Harborview Properties tiene todo firmado: el proyecto P-0058 está creado y la factura de anticipo INV-0161 espera revisión.",
+        "sent": "La factura de anticipo INV-0161 de Harborview Properties está enviada y vence el 21 de diciembre.",
+        "paid": "Harborview Properties pagó su anticipo; el proyecto P-0058 está en marcha.",
         "rest": "Crescent Clinics lleva 7 días de retraso con INV-0158, y dos leads de la web esperan desde hace más de 2 horas."
       },
       "tasks": {
         "discount": [
-          "Aprobar 18% de descuento en Q-0092 · Indus Foods",
-          "Lo pide Bilal (Ventas) · supera tu límite del 15%"
+          "Aprobar 18% de descuento en Q-0092 · Atlas Foods",
+          "Lo pide Leo (Ventas) · supera tu límite del 15%"
         ],
-        "discountOk": "Aprobado · Bilal puede enviar la cotización",
-        "discountNo": "Rechazado · Bilal ya está avisado",
+        "discountOk": "Aprobado · Leo puede enviar la cotización",
+        "discountNo": "Rechazado · Leo ya está avisado",
         "countersign": [
-          "Firmar el contrato C-0036 · Margalla Properties",
-          "Faisal firmó el jueves a las 10:52"
+          "Firmar el contrato C-0036 · Harborview Properties",
+          "Daniel firmó el jueves a las 10:52"
         ],
         "countersignBtn": "Firmar",
         "countersignOk": "Firmado · proyecto P-0058 y factura INV-0161 creados",
         "reminder": [
-          "Reclamar PKR 412,000 a Crescent Clinics",
+          "Reclamar USD 4,120 a Crescent Clinics",
           "INV-0158 · 7 días vencida · recordatorio redactado"
         ],
         "reminderOk": "Recordatorio aprobado · sale a las 10:00",
@@ -1457,13 +1457,13 @@
       "won": "Ganado · pasa a entrega",
       "timeline": "En esta ficha",
       "coverT": "Nota de presentación · borrador de IA",
-      "cover": "Hola Faisal, gracias por la llamada del lunes. Aquí tienes la versión 2 de la cotización, ahora con la migración de contenido de tus 140 anuncios. El anticipo del 40% pone en marcha la fase de descubrimiento la misma semana que firmes. Si quieres, la repasamos en una llamada.",
+      "cover": "Hola Daniel, gracias por la llamada del lunes. Aquí tienes la versión 2 de la cotización, ahora con la migración de contenido de tus 140 anuncios. El anticipo del 40% pone en marcha la fase de descubrimiento la misma semana que firmes. Si quieres, la repasamos en una llamada.",
       "events": {
         "lead": "Lead L-0418 desde WhatsApp · lun 10:12",
-        "owner": "Ayesha tomó el lead · lun 10:20",
+        "owner": "Maya tomó el lead · lun 10:20",
         "quote": "Cotización Q-0087 v2 enviada · vista 3 veces",
-        "clientSigned": "Faisal firmó C-0036 · jue 10:52",
-        "signed": "Ayesha firmó · oportunidad ganada",
+        "clientSigned": "Daniel firmó C-0036 · jue 10:52",
+        "signed": "Maya firmó · oportunidad ganada",
         "project": "Proyecto P-0058 creado",
         "invoice": "Factura INV-0161 enviada",
         "paid": "Anticipo pagado · vie 09:20",
@@ -1478,7 +1478,7 @@
         "saffron": [
           "Web de reservas",
           "3 hoteles",
-          "PKR 2.4M"
+          "USD 24K"
         ],
         "zara": [
           "Tienda online",
@@ -1488,31 +1488,31 @@
         "nimbus": [
           "App de citas para pacientes",
           "2 clínicas",
-          "PKR 1.5M"
+          "USD 15K"
         ],
         "orbit": [
           "Portal de seguimiento de envíos",
           "B2B, 40 clientes",
-          "PKR 3.1M"
+          "USD 31K"
         ],
         "indus": [
           "App de pedidos",
           "Distribuidores",
-          "PKR 1.6M"
+          "USD 16K"
         ],
         "cedar": [
           "Plataforma educativa escolar",
           "1,200 alumnos",
-          "PKR 2.9M"
+          "USD 29K"
         ],
         "halcyon": [
           "Contrato de soporte",
           "12 meses",
-          "PKR 1.8M"
+          "USD 18K"
         ]
       },
       "sendQuote": "Revisar y enviar",
-      "quoteSentOk": "Cotización Q-0087 enviada a Faisal",
+      "quoteSentOk": "Cotización Q-0087 enviada a Daniel",
       "moveOk": "Movido a {stage}",
       "takeOk": "Lead asignado a ti",
       "noBudget": "Aún no lo indica"
@@ -1590,16 +1590,16 @@
       "invT": "Factura {id} · {label}",
       "fromContract": "Datos del cliente y condiciones tomados del contrato C-0036",
       "terms": "Vence en 7 días · transferencia o enlace de pago con tarjeta",
-      "tax": "Impuesto sobre ventas 16%",
+      "tax": "Impuesto 16%",
       "total": "Total",
-      "sendOk": "Factura enviada a Faisal por WhatsApp y correo",
+      "sendOk": "Factura enviada a Daniel por WhatsApp y correo",
       "payT": "Registrar pago de {id}",
-      "payFrom": "Transferencia bancaria de Margalla Properties · vie 09:20",
+      "payFrom": "Transferencia bancaria de Harborview Properties · vie 09:20",
       "matched": "Coincide exactamente con {id} · confirma para marcarla como pagada",
       "confirm": "Confirmar pago",
       "paidOk": "Pagada · recordatorios detenidos",
       "remT": "Recordatorio de pago · Crescent Clinics",
-      "rem": "Hola Dr Imran, un breve recordatorio: la factura INV-0158 por PKR 412,000 venció el 7 de diciembre. Puedes pagar por transferencia bancaria o con este enlace de pago con tarjeta. Si el pago ya está en camino, gracias, y por favor ignora este mensaje.",
+      "rem": "Hola Dr Elena, un breve recordatorio: la factura INV-0158 por USD 4,120 venció el 7 de diciembre. Puedes pagar por transferencia bancaria o con este enlace de pago con tarjeta. Si el pago ya está en camino, gracias, y por favor ignora este mensaje.",
       "remSchedule": "Aprobar y programar a las 10:00",
       "reminders": "Recordatorios",
       "remStopped": "Detenidos al pagar",
@@ -1643,26 +1643,26 @@
         "t226": [
           "T-0226",
           "Copia de la última factura",
-          "Indus Foods",
+          "Atlas Foods",
           "Por favor, reenvíennos INV-0149 para nuestros registros."
         ],
         "t318": [
           "T-0318",
-          "¿Podemos añadir una página en urdu?",
-          "Margalla Properties",
-          "¿La nueva web podría tener una versión en urdu de la página de anuncios?"
+          "¿Podemos añadir una página en árabe?",
+          "Harborview Properties",
+          "¿La nueva web podría tener una versión en árabe de la página de anuncios?"
         ]
       },
       "replies": {
-        "t231": "Hola Ali, disculpa las molestias. Ya encontramos la causa: un certificado de seguridad caducó durante la noche. Ya está renovado, así que intenta iniciar sesión de nuevo. Mantendré este ticket abierto hasta que confirmes que funciona.",
-        "t318": "Hola Faisal, sí, podemos. Queda fuera del alcance acordado, así que te enviaré una solicitud de cambio para la página de anuncios en urdu, para que la apruebes en tu portal. No cambiará la fecha de lanzamiento.",
-        "t229": "Hola Mrs Farooqui, encantados de ayudar. Envíanos los 40 nombres y correos en una hoja de cálculo y tendremos las cuentas listas el viernes, antes de que empiece el trimestre."
+        "t231": "Hola Kenji, disculpa las molestias. Ya encontramos la causa: un certificado de seguridad caducó durante la noche. Ya está renovado, así que intenta iniciar sesión de nuevo. Mantendré este ticket abierto hasta que confirmes que funciona.",
+        "t318": "Hola Daniel, sí, podemos. Queda fuera del alcance acordado, así que te enviaré una solicitud de cambio para la página de anuncios en árabe, para que la apruebes en tu portal. No cambiará la fecha de lanzamiento.",
+        "t229": "Hola Mrs Bennett, encantados de ayudar. Envíanos los 40 nombres y correos en una hoja de cálculo y tendremos las cuentas listas el viernes, antes de que empiece el trimestre."
       }
     },
     "portal": {
       "via": "Abierto desde un enlace de WhatsApp · sin contraseña",
-      "hello": "Hola, Faisal",
-      "sub": "Margalla Properties · con Coconut Studio",
+      "hello": "Hola, Daniel",
+      "sub": "Harborview Properties · con Coconut Studio",
       "project": "Tu proyecto",
       "noProject": "Tu proyecto aparecerá aquí cuando ambas partes firmen el contrato.",
       "waiting": "Pendiente de ti",
@@ -1676,7 +1676,7 @@
       "nothingDue": "Nada pendiente",
       "help": "¿Necesitas algo?",
       "ask": "Hacer una pregunta",
-      "askText": "¿La nueva web podría tener una versión en urdu de la página de anuncios?",
+      "askText": "¿La nueva web podría tener una versión en árabe de la página de anuncios?",
       "askSend": "Enviar a Coconut Studio",
       "askOk": "Enviado · se abre como ticket T-0318 en Soporte",
       "hidden": "Las notas internas, los costes y otros clientes nunca aparecen aquí.",
@@ -1699,7 +1699,7 @@
     "reset": "Réinitialiser la démo",
     "resetDone": "Démo remise au début.",
     "ws": "Coconut Studio",
-    "you": "Ayesha Khan · Propriétaire",
+    "you": "Maya Collins · Propriétaire",
     "nav": {
       "aria": "Sections de l'espace de travail",
       "today": "Aujourd'hui",
@@ -1713,7 +1713,7 @@
     "tour": {
       "title": "De la première demande au paiement final.",
       "start": "Voir comment ça marche",
-      "intro": "Suivez un client, Margalla Properties, en sept étapes. Environ 40 secondes, ou à votre rythme.",
+      "intro": "Suivez un client, Harborview Properties, en sept étapes. Environ 40 secondes, ou à votre rythme.",
       "stepOf": "Étape {n} sur {total}",
       "prev": "Retour",
       "next": "Suivant",
@@ -1725,35 +1725,35 @@
       "steps": [
         [
           "Nouvelle demande",
-          "Le message WhatsApp de Faisal devient le prospect L-0418, avec les informations déjà remplies. Ayesha les vérifie et prend le prospect en charge."
+          "Le message WhatsApp de Daniel devient le prospect L-0418, avec les informations déjà remplies. Maya les vérifie et prend le prospect en charge."
         ],
         [
           "Proposition et devis",
-          "Le prospect devient une affaire. Le devis Q-0087 reprend les mêmes informations ; l'IA rédige le mot d'accompagnement et Ayesha le modifie avant l'envoi."
+          "Le prospect devient une affaire. Le devis Q-0087 reprend les mêmes informations ; l'IA rédige le mot d'accompagnement et Maya le modifie avant l'envoi."
         ],
         [
           "Contrat signé",
-          "Faisal signe C-0036 sur son téléphone avec un code. Ayesha contresigne, et l'affaire est gagnée."
+          "Daniel signe C-0036 sur son téléphone avec un code. Maya contresigne, et l'affaire est gagnée."
         ],
         [
           "Réalisation du projet",
-          "La signature crée le projet P-0058, avec les jalons du devis. Sara est cheffe de projet ; Hamza et Usman rejoignent l'équipe."
+          "La signature crée le projet P-0058, avec les jalons du devis. Sara est cheffe de projet ; Ryan et Lena rejoignent l'équipe."
         ],
         [
           "Facture",
-          "La facture d'acompte de 40 % est préparée à partir des conditions du contrat, avec les coordonnées du client déjà renseignées. Nadia la vérifie et l'envoie."
+          "La facture d'acompte de 40 % est préparée à partir des conditions du contrat, avec les coordonnées du client déjà renseignées. Nina la vérifie et l'envoie."
         ],
         [
           "Paiement reçu",
-          "Faisal paie par virement bancaire. Le paiement est rapproché de INV-0161, Nadia le confirme et les relances s'arrêtent."
+          "Daniel paie par virement bancaire. Le paiement est rapproché de INV-0161, Nina le confirme et les relances s'arrêtent."
         ],
         [
           "Support continu",
-          "Faisal pose une question dans son portail. Le ticket T-0318 s'ouvre avec son projet et ses factures à côté, et Sara répond en contexte."
+          "Daniel pose une question dans son portail. Le ticket T-0318 s'ouvre avec son projet et ses factures à côté, et Sara répond en contexte."
         ]
       ],
       "doneTitle": "Un client. Une fiche. Un espace de travail.",
-      "doneText": "Chaque étape a utilisé la même fiche Margalla Properties : demande, devis, contrat, projet, facture, paiement et support. Rien n'a été saisi deux fois.",
+      "doneText": "Chaque étape a utilisé la même fiche Harborview Properties : demande, devis, contrat, projet, facture, paiement et support. Rien n'a été saisi deux fois.",
       "explore": "Explorer par vous-même"
     },
     "after": {
@@ -1787,34 +1787,34 @@
       "approveSend": "Approuver et envoyer"
     },
     "today": {
-      "greet": "Bonjour Ayesha",
+      "greet": "Bonjour Maya",
       "sub": "Lundi 14 décembre · {n} points vous attendent aujourd'hui",
       "briefT": "Votre résumé · rédigé à 07:30",
       "brief": {
         "none": "Aucune nouvelle demande cette nuit.",
-        "lead": "Margalla Properties a envoyé une nouvelle demande sur WhatsApp cette nuit.",
-        "quote": "Margalla Properties a ouvert le devis Q-0087 trois fois.",
-        "clientSigned": "Margalla Properties a signé son contrat cette nuit. Dès que vous contresignez, son projet est créé et la facture d'acompte est préparée pour vérification.",
-        "signed": "Margalla Properties a tout signé : le projet P-0058 est créé et la facture d'acompte INV-0161 attend votre vérification.",
-        "sent": "La facture d'acompte INV-0161 de Margalla Properties est envoyée, avec une échéance au 21 décembre.",
-        "paid": "Margalla Properties a payé son acompte ; le projet P-0058 est lancé.",
+        "lead": "Harborview Properties a envoyé une nouvelle demande sur WhatsApp cette nuit.",
+        "quote": "Harborview Properties a ouvert le devis Q-0087 trois fois.",
+        "clientSigned": "Harborview Properties a signé son contrat cette nuit. Dès que vous contresignez, son projet est créé et la facture d'acompte est préparée pour vérification.",
+        "signed": "Harborview Properties a tout signé : le projet P-0058 est créé et la facture d'acompte INV-0161 attend votre vérification.",
+        "sent": "La facture d'acompte INV-0161 de Harborview Properties est envoyée, avec une échéance au 21 décembre.",
+        "paid": "Harborview Properties a payé son acompte ; le projet P-0058 est lancé.",
         "rest": "Crescent Clinics a 7 jours de retard sur INV-0158, et deux prospects du site attendent depuis plus de 2 heures."
       },
       "tasks": {
         "discount": [
-          "Approuver une remise de 18 % sur Q-0092 · Indus Foods",
-          "Demandée par Bilal (Ventes) · au-delà de votre limite de 15 %"
+          "Approuver une remise de 18 % sur Q-0092 · Atlas Foods",
+          "Demandée par Leo (Ventes) · au-delà de votre limite de 15 %"
         ],
-        "discountOk": "Approuvée · Bilal peut envoyer le devis",
-        "discountNo": "Refusée · Bilal a été prévenu",
+        "discountOk": "Approuvée · Leo peut envoyer le devis",
+        "discountNo": "Refusée · Leo a été prévenu",
         "countersign": [
-          "Contresigner le contrat C-0036 · Margalla Properties",
-          "Faisal a signé jeudi à 10:52"
+          "Contresigner le contrat C-0036 · Harborview Properties",
+          "Daniel a signé jeudi à 10:52"
         ],
         "countersignBtn": "Contresigner",
         "countersignOk": "Signé · projet P-0058 et facture INV-0161 créés",
         "reminder": [
-          "Relancer Crescent Clinics pour PKR 412,000",
+          "Relancer Crescent Clinics pour USD 4,120",
           "INV-0158 · 7 jours de retard · relance rédigée"
         ],
         "reminderOk": "Relance approuvée · envoi à 10:00",
@@ -1880,13 +1880,13 @@
       "won": "Gagné · transmis à la production",
       "timeline": "Sur cette fiche",
       "coverT": "Mot d'accompagnement · brouillon IA",
-      "cover": "Bonjour Faisal, merci pour notre appel de lundi. Voici la version 2 du devis, qui inclut désormais la migration du contenu de vos 140 annonces. L'acompte de 40 % lance la phase de cadrage dès la semaine de la signature. Je peux vous le présenter lors d'un appel si vous le souhaitez.",
+      "cover": "Bonjour Daniel, merci pour notre appel de lundi. Voici la version 2 du devis, qui inclut désormais la migration du contenu de vos 140 annonces. L'acompte de 40 % lance la phase de cadrage dès la semaine de la signature. Je peux vous le présenter lors d'un appel si vous le souhaitez.",
       "events": {
         "lead": "Prospect L-0418 via WhatsApp · lun. 10:12",
-        "owner": "Ayesha a pris le prospect · lun. 10:20",
+        "owner": "Maya a pris le prospect · lun. 10:20",
         "quote": "Devis Q-0087 v2 envoyé · consulté 3 fois",
-        "clientSigned": "Faisal a signé C-0036 · jeu. 10:52",
-        "signed": "Ayesha a contresigné · affaire gagnée",
+        "clientSigned": "Daniel a signé C-0036 · jeu. 10:52",
+        "signed": "Maya a contresigné · affaire gagnée",
         "project": "Projet P-0058 créé",
         "invoice": "Facture INV-0161 envoyée",
         "paid": "Acompte payé · ven. 09:20",
@@ -1901,7 +1901,7 @@
         "saffron": [
           "Site de réservation",
           "3 hôtels",
-          "PKR 2.4M"
+          "USD 24K"
         ],
         "zara": [
           "Boutique en ligne",
@@ -1911,31 +1911,31 @@
         "nimbus": [
           "App de rendez-vous patients",
           "2 cliniques",
-          "PKR 1.5M"
+          "USD 15K"
         ],
         "orbit": [
           "Portail de suivi des expéditions",
           "B2B, 40 clients",
-          "PKR 3.1M"
+          "USD 31K"
         ],
         "indus": [
           "App de commande",
           "Distributeurs",
-          "PKR 1.6M"
+          "USD 16K"
         ],
         "cedar": [
           "Plateforme d'apprentissage scolaire",
           "1,200 élèves",
-          "PKR 2.9M"
+          "USD 29K"
         ],
         "halcyon": [
           "Contrat de support",
           "12 mois",
-          "PKR 1.8M"
+          "USD 18K"
         ]
       },
       "sendQuote": "Vérifier et envoyer",
-      "quoteSentOk": "Devis Q-0087 envoyé à Faisal",
+      "quoteSentOk": "Devis Q-0087 envoyé à Daniel",
       "moveOk": "Passé à {stage}",
       "takeOk": "Prospect qui vous est attribué",
       "noBudget": "Pas encore indiqué"
@@ -2013,16 +2013,16 @@
       "invT": "Facture {id} · {label}",
       "fromContract": "Coordonnées et conditions issues du contrat C-0036",
       "terms": "Payable sous 7 jours · virement ou lien de paiement par carte",
-      "tax": "Taxe sur les ventes 16 %",
+      "tax": "Taxe 16 %",
       "total": "Total",
-      "sendOk": "Facture envoyée à Faisal par WhatsApp et e-mail",
+      "sendOk": "Facture envoyée à Daniel par WhatsApp et e-mail",
       "payT": "Saisir le paiement de {id}",
-      "payFrom": "Virement de Margalla Properties · ven. 09:20",
+      "payFrom": "Virement de Harborview Properties · ven. 09:20",
       "matched": "Correspond exactement à {id} · confirmez pour la marquer payée",
       "confirm": "Confirmer le paiement",
       "paidOk": "Payée · relances arrêtées",
       "remT": "Relance de paiement · Crescent Clinics",
-      "rem": "Bonjour Dr Imran, petit rappel : la facture INV-0158 de PKR 412,000 était due le 7 décembre. Vous pouvez payer par virement bancaire ou via ce lien de paiement par carte. Si le règlement est déjà en cours, merci, et ne tenez pas compte de ce message.",
+      "rem": "Bonjour Dr Elena, petit rappel : la facture INV-0158 de USD 4,120 était due le 7 décembre. Vous pouvez payer par virement bancaire ou via ce lien de paiement par carte. Si le règlement est déjà en cours, merci, et ne tenez pas compte de ce message.",
       "remSchedule": "Approuver et programmer à 10:00",
       "reminders": "Relances",
       "remStopped": "Arrêtées au paiement",
@@ -2066,26 +2066,26 @@
         "t226": [
           "T-0226",
           "Copie de la dernière facture",
-          "Indus Foods",
+          "Atlas Foods",
           "Merci de nous renvoyer INV-0149 pour nos archives."
         ],
         "t318": [
           "T-0318",
-          "Peut-on ajouter une page en ourdou ?",
-          "Margalla Properties",
-          "Le nouveau site pourrait-il avoir une version en ourdou de la page des annonces ?"
+          "Peut-on ajouter une page en arabe ?",
+          "Harborview Properties",
+          "Le nouveau site pourrait-il avoir une version en arabe de la page des annonces ?"
         ]
       },
       "replies": {
-        "t231": "Bonjour Ali, toutes nos excuses. Nous avons trouvé la cause : un certificat de sécurité a expiré cette nuit. Il est maintenant renouvelé, vous pouvez donc réessayer de vous connecter. Je garde ce ticket ouvert jusqu'à ce que vous confirmiez que tout fonctionne.",
-        "t318": "Bonjour Faisal, oui, c'est possible. Cela sort du périmètre convenu, je vous enverrai donc une demande de modification pour la page des annonces en ourdou, à approuver dans votre portail. La date de mise en ligne ne changera pas.",
-        "t229": "Bonjour Mrs Farooqui, avec plaisir. Envoyez-nous les 40 noms et adresses e-mail dans un tableur, et les comptes seront prêts vendredi, avant la rentrée."
+        "t231": "Bonjour Kenji, toutes nos excuses. Nous avons trouvé la cause : un certificat de sécurité a expiré cette nuit. Il est maintenant renouvelé, vous pouvez donc réessayer de vous connecter. Je garde ce ticket ouvert jusqu'à ce que vous confirmiez que tout fonctionne.",
+        "t318": "Bonjour Daniel, oui, c'est possible. Cela sort du périmètre convenu, je vous enverrai donc une demande de modification pour la page des annonces en arabe, à approuver dans votre portail. La date de mise en ligne ne changera pas.",
+        "t229": "Bonjour Mrs Bennett, avec plaisir. Envoyez-nous les 40 noms et adresses e-mail dans un tableur, et les comptes seront prêts vendredi, avant la rentrée."
       }
     },
     "portal": {
       "via": "Ouvert depuis un lien WhatsApp · sans mot de passe",
-      "hello": "Bonjour Faisal",
-      "sub": "Margalla Properties · avec Coconut Studio",
+      "hello": "Bonjour Daniel",
+      "sub": "Harborview Properties · avec Coconut Studio",
       "project": "Votre projet",
       "noProject": "Votre projet apparaîtra ici une fois le contrat signé par les deux parties.",
       "waiting": "En attente de votre part",
@@ -2099,7 +2099,7 @@
       "nothingDue": "Rien à payer",
       "help": "Besoin de quelque chose ?",
       "ask": "Poser une question",
-      "askText": "Le nouveau site pourrait-il avoir une version en ourdou de la page des annonces ?",
+      "askText": "Le nouveau site pourrait-il avoir une version en arabe de la page des annonces ?",
       "askSend": "Envoyer à Coconut Studio",
       "askOk": "Envoyé · ouvert comme ticket T-0318 dans Support",
       "hidden": "Les notes internes, les coûts et les autres clients n'apparaissent jamais ici.",

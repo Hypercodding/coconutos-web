@@ -1,7 +1,7 @@
 'use client';
 
 import { cn } from '@/lib/cn';
-import { DEALS, STAGES, deal, history, kpis, pkrM, type DealId, type Stage } from './demo';
+import { DEALS, STAGES, deal, history, kpis, usdShort, type DealId, type Stage } from './demo';
 import { fmt, tour, useDemo } from './ctx';
 import { Avatar, Ico, N } from './ui';
 
@@ -16,7 +16,7 @@ export default function Sales() {
     <div className={cn('sc-sales', open && 'has-panel')}>
       <header className="sc-mh">
         <h3>{st.h}</h3>
-        <p>{fmt(st.sub, { n: k.openDeals, amount: pkrM(k.pipeline) })}</p>
+        <p>{fmt(st.sub, { n: k.openDeals, amount: usdShort(k.pipeline) })}</p>
       </header>
       <div className="sc-sales-g">
         <div className="sc-board" role="list">
@@ -37,7 +37,7 @@ export default function Sales() {
                   >
                     <b>{d.client}</b>
                     <span className="sc-card-m">
-                      <N>{d.value ? pkrM(d.value) : '—'}</N>
+                      <N>{d.value ? usdShort(d.value) : '—'}</N>
                       <span className="sc-src">{st.src[d.src]}</span>
                     </span>
                     <span className="sc-card-o">
@@ -157,7 +157,7 @@ function DealPanel({ id }: { id: DealId }) {
         </div>
         <div>
           <dt>{st.fields[2]}</dt>
-          <dd>{m && si >= 2 ? <N>{pkrM(d.value)}</N> : need[2]}</dd>
+          <dd>{m && si >= 2 ? <N>{usdShort(d.value)}</N> : need[2]}</dd>
         </div>
         <div>
           <dt>{st.fields[3]}</dt>

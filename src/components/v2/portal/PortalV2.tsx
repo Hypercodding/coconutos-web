@@ -8,7 +8,7 @@ type Pair = [string, string];
 type Triple = [string, string, string];
 type Flow = { k: string; t?: string; d: string; btn?: string; done: string; pays?: string[] };
 
-const URL_SAMPLE = 'studio.coconutos.app/p/margalla';
+const URL_SAMPLE = 'studio.coconutos.app/p/harborview';
 const STUDIO = 'Coconut Studio';
 
 const Svg = ({ children, s = true }: { children: ReactNode; s?: boolean }) => (
@@ -355,7 +355,7 @@ export async function PortalV2({ locale }: { locale: string }) {
                     <span className="pp-pin">1</span>
                   </div>
                   <div className="pp-cmt">
-                    <b>1 · Faisal</b> {t('pPin')}
+                    <b>1 · Daniel</b> {t('pPin')}
                   </div>
                   <div className="pp-pbtn dk">{t('pApprove')}</div>
                   <div className="pp-pbtn">{t('pChanges')}</div>
@@ -459,7 +459,7 @@ export async function PortalV2({ locale }: { locale: string }) {
                 <h3>
                   <span className="num">INV-0157</span>
                 </h3>
-                <div className="pp-amt num">PKR 995,744</div>
+                <div className="pp-amt num">USD 9,957.44</div>
                 <div className="pp-pays">
                   {(fp.pays ?? []).map((p) => (
                     <span key={p} className="pb2">
@@ -523,7 +523,7 @@ export async function PortalV2({ locale }: { locale: string }) {
                 ))}
               </ul>
               <div className="blur" aria-hidden="true">
-                <span data-v="PKR ••••••" />
+                <span data-v="USD ••••••" />
                 <span data-v="38% ••" />
                 <span data-v="•••• ••••" />
               </div>

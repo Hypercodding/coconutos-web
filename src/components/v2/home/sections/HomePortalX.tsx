@@ -3,6 +3,7 @@
 import { useId, useState } from 'react';
 import { track } from '@/lib/analytics/track';
 import { cn } from '@/lib/cn';
+import { IPhone } from '../../device/IPhone';
 import { Ico } from '../../showcase/ui';
 import { Seg, type HomeT } from '../text';
 import { tabKeys } from '../useTabs';
@@ -104,20 +105,36 @@ export function HomePortalX({ t }: { t: Props }) {
         </div>
 
         <div className="hs-stage" data-nosnippet="">
-          <div
-            className="hs-phone"
-            id={`${uid}-panel`}
-            role="tabpanel"
-            aria-labelledby={`${uid}-${tab}`}
-            style={{ ['--brand' as string]: BRANDS[brand] }}
+          <IPhone
+            className="hs-iphone"
+            screen={{
+              className: cn('hs-phone', open ? 'pt' : 'wa'),
+              id: `${uid}-panel`,
+              role: 'tabpanel',
+              'aria-labelledby': `${uid}-${tab}`,
+              style: { ['--brand' as string]: BRANDS[brand] },
+            }}
           >
-            <div className="hs-notch" aria-hidden="true" />
+            <div className="hs-status" aria-hidden="true" dir="ltr">
+              <b>9:41</b>
+              <span>
+                <i className="sig" />
+                <i className="wifi" />
+                <i className="bat" />
+              </span>
+            </div>
             {!open ? (
               <div className="hs-wa" key={`wa-${tab}`}>
-                <p className="hs-wa-h">
-                  <Ico n="wa" />
-                  {x.waFrom}
-                </p>
+                <div className="hs-wa-h">
+                  <Ico n="prev" className="flip" />
+                  <span className="hs-wa-av" aria-hidden="true">
+                    CS
+                  </span>
+                  <p>
+                    <b>Coconut Studio</b>
+                    <small>{x.waFrom}</small>
+                  </p>
+                </div>
                 <div className="hs-bubble">
                   <p>{x.wa[i]}</p>
                   <button
@@ -185,7 +202,7 @@ export function HomePortalX({ t }: { t: Props }) {
                 </div>
               </div>
             )}
-          </div>
+          </IPhone>
           <div className="hs-brand" role="radiogroup" aria-label={x.brandAria}>
             <span>{x.brand}</span>
             {BRANDS.map((c, n) => (

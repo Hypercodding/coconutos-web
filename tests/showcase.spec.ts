@@ -6,6 +6,8 @@ import { expect, test, type Page } from '@playwright/test';
 const demo = (page: Page) => page.locator('section.sc');
 const tab = (page: Page, name: RegExp) => demo(page).getByRole('tab', { name });
 const url = (page: Page) => demo(page).locator('.sc-url');
+/** The demo's dialog, not the cookie banner (which is also a dialog where analytics are on). */
+const dialog = (page: Page) => page.getByRole('dialog').filter({ hasNotText: 'Cookies on' });
 
 async function serious(page: Page) {
   const r = await new AxeBuilder({ page })
@@ -50,7 +52,7 @@ test('one shared record: countersign, invoice, client payment and confirmation a
 
   await tab(page, /Finance/).click();
   await d.getByRole('button', { name: 'Review and send' }).click();
-  const dlg = page.getByRole('dialog');
+  const dlg = dialog(page);
   await expect(dlg).toBeVisible();
   await expect(dlg).toContainText('USD 8,584');
   await page.keyboard.press('Escape');
@@ -158,7 +160,7 @@ test.describe('on a phone', () => {
     // Poll: the sheet settles a frame or two after it opens.
     await expect
       .poll(async () => {
-        const box = await page.getByRole('dialog').boundingBox();
+        const box = await dialog(page).boundingBox();
         return !!box && box.x >= 0 && box.x + box.width <= 320 && box.y + box.height <= 641;
       })
       .toBe(true);
